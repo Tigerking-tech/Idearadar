@@ -345,7 +345,7 @@ test("extractIdeaRecords：尾部漏引号毁掉外层结构时，按字段名�
        seg("rootObstacle", "导出未把单元格转纯文本", "exporter writes cells verbatim"),
        seg("build", "写入前统一转纯文本的导出开关", "a toggle that stringifies cells before write"),
        seg("test", "做一个上传CSV就出纯净文件的单页当天发给3人试用", "ship a one-page CSV cleaner today"),
-       seg("stopIf", "准确率低于50%就放弃", "if accuracy below 50% drop it")].join(",")
+       seg("stopIf", "试用者仍要每次手工改一遍才肯用时就放弃", "drop it if testers still must hand-fix every entry")].join(",")
     + ',"whyNow":{"zh":"无时间证据","en":"no timing evidence.'  // 故意漏闭合引号
     + '}}]}]';
   const out = extractIdeaRecords(broken);
@@ -357,10 +357,13 @@ test("extractIdeaRecords：尾部漏引号毁掉外层结构时，按字段名�
   assert.ok(n.brief.build.zh.includes("纯文本"));
 });
 
-test("normalizeBrief：停止条件里的合理百分比阈值不被误杀", () => {
+// 与「数据产物」闸门同口径：stopIf 里的百分比阈值一律判不合格。
+// 停止条件是让创始人自己定的「该不该放弃」信号，模型替用户拍一个数字，用户
+// 点「对照原话核对」时原话里并没有该数字，与首页「0 个编造的分数」承诺冲突。
+test("normalizeBrief：停止条件里的百分比阈值判不合格", () => {
   const b = briefRec("p0").brief;
   b.stopIf = { zh: "准确率低于 50% 就放弃", en: "if accuracy below 50% drop it" };
-  assert.ok(normalizeBrief(b), "合理阈值不是编造规模，不该回退");
+  assert.equal(normalizeBrief(b), null, "百分比阈值是替创始人拍数字，整条回退");
   const c = briefRec("p0").brief;
   c.test = { zh: "做一个单页当天发给 3 位目标用户试用", en: "ship a one-page tool to 3 target users today" };
   assert.ok(normalizeBrief(c), "有具体 artifact 的验证动作不是万能套话");
@@ -411,6 +414,26 @@ test("generateIdeas：缓存里不合格的简报不复用，重新生成而不�
   assert.equal(stats.generated, 1, "应重新生成");
   assert.ok(!/做个?最小版本|build an MVP|找\s*3\s*个人试用/.test(JSON.stringify(items[0].idea)));
   assert.ok(items[0].idea.brief, "重新生成的结果应是合法简报");
+});
+
+test("generateIdeas：缓存里带百分比停止条件的简报不复用，重新生成", async () => {
+  // 事故复现：脏简报一旦落进 data/idea.json，每轮都会命中缓存并写回产物，
+  // 让数据产物闸门（stopIf 不含百分比）永远变红。这里锁住「缓存也要过闸门」。
+  const it = item();
+  const key = ideaKey(it);
+  const brief = JSON.parse(JSON.stringify(briefRec("p0").brief));
+  brief.stopIf = { zh: "准确率低于 20% 就放弃", en: "drop it if accuracy is below 20%" };
+  const dirty = {
+    version: IDEA_VERSION, origin: "llm", persona: "general", brief,
+    headline: { zh: "旧", en: "Old" },
+    who: { zh: "", en: "" }, why: { zh: "", en: "" }, step: { zh: "", en: "" },
+  };
+  const { items, stats } = await generateIdeas([it], OPTS(ideaFetch({ items: [briefRec("p0")] }), {
+    cache: { [key]: dirty },
+  }));
+  assert.equal(stats.cached, 0, "带百分比阈值的缓存不算命中");
+  assert.equal(stats.generated, 1, "应重新生成");
+  assert.ok(!/\d{1,3}\s*%/.test(JSON.stringify(items[0].idea.brief.stopIf)), "重新生成的结果不含百分比阈值");
 });
 
 // 客户视角：停止条件是「该不该放弃」的判断标准，不能由模型凭空拍一个百分比。

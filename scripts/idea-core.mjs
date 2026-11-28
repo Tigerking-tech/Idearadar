@@ -139,7 +139,7 @@ HARD RULES — evidence-bound, never fabricate:
 - Everything MUST be grounded ONLY in the given title/quote/signals. Do NOT invent market size, revenue, user counts, competitors, funding, growth rates, percentages, timing, or any number not in the input. If the evidence does not support a claim, say plainly it is unknown / an assumption.
 - Think FIRST PRINCIPLES for rootObstacle and build: strip away the surface symptom, name the ONE underlying obstacle blocking the outcome, then name the SMALLEST single concrete thing that could be built to remove exactly that obstacle (one function, buildable & shippable — never a vague "platform", never "build an MVP and find 3 users").
 - FORBIDDEN generic filler anywhere: "做个最小版本找 3 个人试用" / "build an MVP" / "do user interviews" / "make a spreadsheet" / "look it up on the website" / "write a blog post" / any pure research with no concrete artifact.
-- For stopIf, describe an OBSERVABLE signal in plain words. NEVER invent a percentage, count or numeric threshold that is not in the input; the founder sets their own stop threshold, do not pick one for them.
+- For stopIf, describe an OBSERVABLE signal in plain words. NEVER use a percentage, count or numeric threshold; the founder sets their own stop threshold, do not pick one for them.
 - Each of the 8 fields is ONE short sentence, in BOTH "zh" (Simplified Chinese) and "en" (English). Keep it concrete and specific to THIS complaint, not reusable boilerplate.
 
 Return ONLY a JSON object with EXACTLY this shape, one element per input, same order, same k, no extra keys, no prose, no markdown:
@@ -193,16 +193,24 @@ function briefPair(v) {
 
 /**
  * 万能套话 / 编造数字硬闸门：命中即判这条简报不合格，交上层 fail-open 回退。
- * 只拦「真套话」与「编造的市场规模」语境 —— 停止条件里「准确率低于 50% 就放弃」
- * 这类合理阈值不能误杀，所以不拦裸百分比；验证动作里「发给 3 位目标用户试用」是
+ * 只拦「真套话」与「编造的市场规模」语境；验证动作里「发给 3 位目标用户试用」是
  * 具体动作也不拦，只拦「做个最小版本找 3 个人试用」这种无 artifact 的万能句。
+ * stopIf 的百分比阈值单独交给 STOP_PCT_RE，不与通用套话规则混在一起。
  */
 const FILLER_RE = /(做个?最小(版本|MVP|可行性产品)|建个?MVP|build an MVP|minimum viable product|最小起步|找\s*[0-9３三]\s*(个|位|名)?人?\s*(试用|访谈)|find 3 (users|people)|[0-9５]\s*场?(用户)?访谈|user interviews|做市场调研|market research|查官网|写(篇)?博客|市场规模|TAM\b|\d+\s*(亿|万)\s*(美元|市场|用户|规模)|\d+\s*(million|billion)|\$\s?\d)/i;
 
 /**
+ * 停止条件不许由模型替创始人拍一个百分比阈值：用户点「对照原话核对」时会发现
+ * 原话里没有这个数字，与首页「0 个编造的分数」承诺冲突。prompt 已明文禁止，
+ * 这里再做一道硬闸门，并与 idea.test.mjs 的数据产物闸门保持同一口径。
+ */
+const STOP_PCT_RE = /\d{1,3}\s*%/;
+
+/**
  * 归一化模型输出的简报。质量闸门：
  * - build 与 jobStory 至少各有一种语言有内容（这两个是「可决策」的核心）；
- * - 任一段命中套话/编造数字 → 整条判不合格（宁可诚实留白，不拿废话充数）。
+ * - 任一段命中套话/编造数字，或 stopIf 出现百分比阈值 → 整条判不合格
+ *   （宁可诚实留白，不拿废话充数）。
  * 返回 Brief 或 null。
  */
 export function normalizeBrief(raw) {
@@ -213,6 +221,7 @@ export function normalizeBrief(raw) {
   if (!brief.jobStory.zh && !brief.jobStory.en) return null;
   const all = BRIEF_FIELDS.map((f) => `${brief[f].zh} ${brief[f].en}`).join(" ");
   if (FILLER_RE.test(all)) return null;
+  if (STOP_PCT_RE.test(`${brief.stopIf.zh} ${brief.stopIf.en}`)) return null;
   return brief;
 }
 

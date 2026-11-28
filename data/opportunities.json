@@ -458,8 +458,8 @@
             "en": "Test the module using 5 real receipt images of different types to see if it accurately extracts amounts and categories."
           },
           "stopIf": {
-            "zh": "若扫描多张收据后仍出现超过20%的提取错误率，则无需继续开发。",
-            "en": "If extraction errors exceed 20% across multiple scanned receipts, drop the development."
+            "zh": "若扫描真实收据时仍反复出现金额或分类识别错误、每次都要人工重录，就说明这个模块没解决问题，应停止开发。",
+            "en": "If scanning real receipts still keeps misreading amounts or categories and every entry needs manual rework, the module isn't solving the problem — stop."
           },
           "whyNow": {
             "zh": "现有手工方式效率低下且易出错，存在明确的改进需求。",

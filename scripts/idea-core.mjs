@@ -30,6 +30,22 @@ export const BRIEF_FIELDS = Object.freeze([
   "whyNow",        // 为何现在（无证据则诚实留白）
 ]);
 
+/**
+ * 信号分级：opportunity（值得完整 8 段简报的强信号）vs lead（弱线索）。
+ * 强信号 = 被反复提到 / 证据分达标 / 有显式付费意愿；其余都是单条提及的弱线索，
+ * 不配浪费 LLM 调用硬编 build，前端也分档展示（lead 诚实标注「未验证」）。
+ * 阈值按 2026-11 快照校准：60 条 → opportunity 12 / lead 48；采集规模变化后需复核。
+ */
+export const TIER_MIN_MENTIONS = 2;
+export const TIER_MIN_SCORE = 30;
+export function tierOf(item = {}) {
+  const mentions = Number(item.mentions) || 0;
+  const score = Number(item.score) || 0;
+  return mentions >= TIER_MIN_MENTIONS || score >= TIER_MIN_SCORE || item.willingnessToPay === true
+    ? "opportunity"
+    : "lead";
+}
+
 /** 赛道 → 人群 / 场景的稳定映射（确定性模板与前端分组共用，语言无关）。 */
 export const NICHE_PERSONA = Object.freeze({
   "everyday-money": "budget-keeper",

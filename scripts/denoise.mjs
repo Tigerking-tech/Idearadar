@@ -55,9 +55,16 @@ const MAX_TOKENS = 4000;
 export const DEFAULT_MAX_REJECT_RATIO = 0.4;
 
 export const CODES = Object.freeze([
-  "complaint", "status-news", "issue-template", "announcement", "off-topic", "meta", "other",
+  "complaint", "status-news", "issue-template", "announcement", "off-topic", "meta", "product-bug", "other",
 ]);
 const CODE_SET = new Set(CODES);
+
+/**
+ * Prompt 版本：判定规则变化时递增。verdict 缓存带版本号，版本不符视为未判定，
+ * 让存量条目在新规则下自动重判一轮（缓存键不变，避免误用旧口径的 keep:true）。
+ * v2：新增 product-bug 类别（属于既有产品/仓库自身的 bug，修复义务在维护者）。
+ */
+export const DENOISE_PROMPT_VERSION = 2;
 
 const SYSTEM_PROMPT = `You are a relevance filter for "IdeaRadar", a product that surfaces REAL software pain points from public developer forums and issue trackers so founders can find product opportunities.
 
@@ -73,15 +80,17 @@ REJECT (keep:false) ONLY when the record is UNAMBIGUOUSLY one of these AND conta
 - announcement: release notes, changelog, launch/marketing copy, "we're hiring"
 - off-topic: celebrity / movie / crypto price / giveaway / promo, or industry news unrelated to a software workflow
 - meta: discussion ABOUT idea-discovery tools, surveys, or meta commentary instead of a pain point
+- product-bug: a bug report that belongs to ONE specific existing product/repo, where fixing it is that project's own maintainers' job — NOT a founder opportunity. Signals: the quote references that product's internals (chart axis, settings page, exporter, a plugin of the named tool), the title reads like a GitHub issue against a named repo, and there is no cross-tool workflow pain. Example: "Analytics: Chart Y axis keeps the currency of the first render after the report currency changes" (a defect inside the reporting tool itself) → product-bug.
 
 KEEP (keep:true) — THIS IS THE DEFAULT — when the record contains ANY of:
 - a specific broken behavior, error, data loss or failure (anything like "returns Error 9", "never recovered", "exposes passwords", "keeps breaking", "no POST request", "cannot be navigated")
 - a concrete complaint, workaround, friction, or unmet feature request
 - a repeated pain point with observable evidence
+- cross-tool workflow friction or a missing capability that NO single vendor owns (e.g. "export keeps breaking and there is no workaround", "I have to re-enter receipts by hand") — even if one product is named, KEEP when the pain is about the user's workflow, not about that product's internal defect
 
 Rules:
 - Output ONLY a JSON object {"items":[{"k":"...","keep":true|false,"code":"...","reason":"..."}]}, exactly one element per input, in the same order, with the same "k". No extra keys.
-- "code" MUST be one of: complaint, status-news, issue-template, announcement, off-topic, meta, other.
+- "code" MUST be one of: complaint, status-news, issue-template, announcement, off-topic, meta, product-bug, other.
 - "reason" is ONE short Simplified Chinese sentence (<=40 chars), a single line with no line breaks and no unescaped double quotes.
 - If you REJECT, "reason" MUST cite a specific phrase actually present in the title or quote that proves it is noise. Generic boilerplate such as "内容为服务故障相关说明" / "related to service failure" is FORBIDDEN. If you cannot cite such a phrase, KEEP.
 - KEEP is the default. When in doubt, KEEP. Rejecting a real signal is far worse than leaving one noisy item.
@@ -298,7 +307,7 @@ export async function denoiseItems(items = [], opts = {}) {
   const pending = [];
   out.forEach((it, i) => {
     const v = verdicts[denoiseKey(it)];
-    if (v && typeof v.keep === "boolean") stats.cached += 1;
+    if (v && typeof v.keep === "boolean" && v.v === DENOISE_PROMPT_VERSION) stats.cached += 1;
     else pending.push(i);
   });
   stats.pending = pending.length;
@@ -317,6 +326,7 @@ export async function denoiseItems(items = [], opts = {}) {
         if (!v) continue;
         verdicts[denoiseKey(out[i])] = {
           ...v,
+          v: DENOISE_PROMPT_VERSION,
           id: String(out[i].id),
           title: String(out[i].title || "").slice(0, 120),
           at,

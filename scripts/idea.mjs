@@ -31,14 +31,14 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import {
   IDEA_VERSION, ideaKey, ideaInput, templateIdea, normalizeIdea,
-  IDEA_SYSTEM_PROMPT, IDEA_USER_PREFIX, BRIEF_FIELDS,
+  IDEA_SYSTEM_PROMPT, IDEA_USER_PREFIX, BRIEF_FIELDS, tierOf,
 } from "./idea-core.mjs";
 
 // 纯逻辑统一从 idea-core re-export，保持既有 import "./idea.mjs" 的单测兼容。
 export {
   IDEA_VERSION, NICHE_PERSONA, PERSONAS, PERSONA_LABEL,
   ideaKey, ideaInput, templateIdea, normalizeIdea,
-  BRIEF_FIELDS, normalizeBrief,
+  BRIEF_FIELDS, normalizeBrief, tierOf, TIER_MIN_MENTIONS, TIER_MIN_SCORE,
 } from "./idea-core.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -231,7 +231,7 @@ export async function generateIdeas(items = [], opts = {}) {
   };
   const stats = {
     enabled, model: ctx.model, total: items.length, cached: 0, generated: 0,
-    templated: 0, requests: 0, errors: [], skippedReason: null,
+    templated: 0, leads: 0, requests: 0, errors: [], skippedReason: null,
   };
   const ideas = { ...(opts.cache || {}) };
   const out = items.map((x) => ({ ...x }));
@@ -249,6 +249,15 @@ export async function generateIdeas(items = [], opts = {}) {
   const pending = [];
   out.forEach((it, i) => {
     const key = ideaKey(it);
+    // lead 档位（单条提及的弱线索）：不花 LLM 调用硬编简报，确定性模板 +
+    // 前端「判断框架」空态更诚实；覆写 ideas[key] 同时自愈掉历史 LLM 脏缓存。
+    // lead 升级为 opportunity 时模板缓存自然 miss，回到正常 LLM 流程。
+    if (tierOf(it) === "lead") {
+      out[i].idea = templateIdea(out[i]);
+      ideas[key] = out[i].idea;
+      stats.leads += 1;
+      return;
+    }
     const hit = ideas[key];
     // 只有 LLM 结果才算「已生成」可命中缓存。模板是失败/关闭时的兜底，
     // 必须留待下一轮重新尝试，否则一次 429/畸形 JSON 就会让该条永远停在模板。
@@ -323,8 +332,12 @@ export async function main() {
   const { items, ideas, stats } = await generateIdeas(raw.items, { cache });
   if (stats.skippedReason) console.log(`[idea] LLM 未启用（${stats.skippedReason}），全部用确定性模板`);
   for (const e of stats.errors.slice(0, 3)) console.warn(`[idea] 批次失败（该批回退模板）：${e}`);
+  // 分级标签随产物下发：前端按 tier 分档展示，强信号置顶、弱线索诚实标注。
+  for (const it of items) it.tier = tierOf(it);
 
-  const status = !stats.enabled || stats.generated === 0
+  // status 语义：opportunity 从缓存命中（generated=0、cached>0）也是正常服务，
+  // 只有 LLM 关闭或一条 opportunity 都没有时才报 template。
+  const status = !stats.enabled || (stats.generated === 0 && stats.cached === 0)
     ? "template"
     : stats.errors.length ? "partial" : "ok";
   const output = {
@@ -340,6 +353,7 @@ export async function main() {
       cached: stats.cached,
       generated: stats.generated,
       templated: stats.templated,
+      leads: stats.leads,
       requests: stats.requests,
       errors: stats.errors.slice(0, 3),
     },
@@ -356,7 +370,7 @@ export async function main() {
     totalVerdicts: Object.keys(pruned).length, verdicts: pruned,
   }, null, 2)}\n`);
   console.log(
-    `[idea] total=${stats.total} cached=${stats.cached} generated=${stats.generated} templated=${stats.templated} requests=${stats.requests} status=${status}`,
+    `[idea] total=${stats.total} cached=${stats.cached} generated=${stats.generated} templated=${stats.templated} leads=${stats.leads} requests=${stats.requests} status=${status}`,
   );
 }
 

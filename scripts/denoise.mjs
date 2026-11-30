@@ -54,8 +54,16 @@ const MAX_TOKENS = 4000;
  */
 export const DEFAULT_MAX_REJECT_RATIO = 0.4;
 
+/**
+ * prompt 版本：判定标准变更（增删类别、改口径）时 +1。
+ * 缓存 verdict 带写入时的版本号，命中校验要求版本一致 —— 旧版本判定
+ * 自动失效重判，避免 prompt 修了而旧噪声判定永久滞留（这次就是：
+ * v1 没有 product-bug 类别，仓库自身 bug 被 KEEP 进产物）。
+ */
+export const DENOISE_PROMPT_VERSION = 2;
+
 export const CODES = Object.freeze([
-  "complaint", "status-news", "issue-template", "announcement", "off-topic", "meta", "other",
+  "complaint", "status-news", "issue-template", "announcement", "off-topic", "meta", "product-bug", "other",
 ]);
 const CODE_SET = new Set(CODES);
 
@@ -73,15 +81,18 @@ REJECT (keep:false) ONLY when the record is UNAMBIGUOUSLY one of these AND conta
 - announcement: release notes, changelog, launch/marketing copy, "we're hiring"
 - off-topic: celebrity / movie / crypto price / giveaway / promo, or industry news unrelated to a software workflow
 - meta: discussion ABOUT idea-discovery tools, surveys, or meta commentary instead of a pain point
+- product-bug: a narrow defect in the project's OWN product filed in its OWN issue tracker — e.g. a wrong currency symbol on the Y axis of a chart, a mislabeled field, a small rendering glitch in one component. Fixing it is the maintainer's backlog task, not an unmet market need; no new product can be built around it.
 
 KEEP (keep:true) — THIS IS THE DEFAULT — when the record contains ANY of:
-- a specific broken behavior, error, data loss or failure (anything like "returns Error 9", "never recovered", "exposes passwords", "keeps breaking", "no POST request", "cannot be navigated")
+- a specific broken behavior, error, data loss or failure in a BIG widely-used platform or in a cross-tool workflow (anything like "returns Error 9", "never recovered", "exposes passwords", "keeps breaking", "no POST request", "cannot be navigated", "export from X breaks in Y", "no way to sync A with B") — many users share these, and a founder CAN build around them
 - a concrete complaint, workaround, friction, or unmet feature request
 - a repeated pain point with observable evidence
 
+product-bug vs KEEP — the discriminator is WHO can act on it: if only the repo's own maintainer can fix it (cosmetic / single-component defect in their own product), it is product-bug → REJECT. If it is friction spanning tools, platforms, or a whole category of users, it is an opportunity → KEEP. When in doubt, KEEP.
+
 Rules:
 - Output ONLY a JSON object {"items":[{"k":"...","keep":true|false,"code":"...","reason":"..."}]}, exactly one element per input, in the same order, with the same "k". No extra keys.
-- "code" MUST be one of: complaint, status-news, issue-template, announcement, off-topic, meta, other.
+- "code" MUST be one of: complaint, status-news, issue-template, announcement, off-topic, meta, product-bug, other.
 - "reason" is ONE short Simplified Chinese sentence (<=40 chars), a single line with no line breaks and no unescaped double quotes.
 - If you REJECT, "reason" MUST cite a specific phrase actually present in the title or quote that proves it is noise. Generic boilerplate such as "内容为服务故障相关说明" / "related to service failure" is FORBIDDEN. If you cannot cite such a phrase, KEEP.
 - KEEP is the default. When in doubt, KEEP. Rejecting a real signal is far worse than leaving one noisy item.
@@ -298,7 +309,8 @@ export async function denoiseItems(items = [], opts = {}) {
   const pending = [];
   out.forEach((it, i) => {
     const v = verdicts[denoiseKey(it)];
-    if (v && typeof v.keep === "boolean") stats.cached += 1;
+    // 版本不符的旧判定视为未命中：prompt 口径已变，旧结论不可信，必须重判。
+    if (v && typeof v.keep === "boolean" && v.v === DENOISE_PROMPT_VERSION) stats.cached += 1;
     else pending.push(i);
   });
   stats.pending = pending.length;
@@ -317,6 +329,7 @@ export async function denoiseItems(items = [], opts = {}) {
         if (!v) continue;
         verdicts[denoiseKey(out[i])] = {
           ...v,
+          v: DENOISE_PROMPT_VERSION,
           id: String(out[i].id),
           title: String(out[i].title || "").slice(0, 120),
           at,
@@ -341,7 +354,10 @@ export async function denoiseItems(items = [], opts = {}) {
       continue;
     }
     const v = verdicts[denoiseKey(it)];
-    if (v && v.keep === false) {
+    // 只应用当前 prompt 版本的判定：LLM 未启用/失败时，旧版本 keep:false
+    // 不能继续生效（fail-open），否则一次 prompt 升级会在无 LLM 的环境下
+    // 按过期标准误杀条目。
+    if (v && v.v === DENOISE_PROMPT_VERSION && v.keep === false) {
       rejected.push({
         id: String(it.id ?? ""),
         title: String(it.title || "").slice(0, 120),
@@ -473,6 +489,7 @@ async function main() {
 
   const cacheDoc = {
     schemaVersion: 1,
+    promptVersion: DENOISE_PROMPT_VERSION,
     updatedAt: at,
     model: stats.model,
     totalVerdicts: Object.keys(verdicts).length,

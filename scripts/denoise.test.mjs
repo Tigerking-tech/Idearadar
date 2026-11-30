@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {
-  CODES, DEFAULT_MAX_REJECT_RATIO, denoiseInput, denoiseItems, denoiseKey,
+  CODES, DEFAULT_MAX_REJECT_RATIO, DENOISE_PROMPT_VERSION, denoiseInput, denoiseItems, denoiseKey,
   judgeBatch, mergeRejected, normalizeVerdict, parseVerdictArray,
 } from "./denoise.mjs";
 
@@ -144,6 +144,48 @@ test("批次请求失败：该批整批保留、不抛异常、status=partial", 
   assert.equal(out.length, 2, "失败批次必须 fail-open 全部保留");
   assert.equal(rejected.length, 0);
   assert.equal(stats.judged, 0);
+});
+
+test("prompt 版本升级：旧版本缓存判定自动失效重判", async () => {
+  const it = item("a", "Export keeps breaking");
+  const key = denoiseKey(it);
+  // 旧版本（v1 无字段 / 显式旧版本号）的 keep 判定不得命中缓存。
+  for (const stale of [
+    { keep: true, code: "complaint", reason: "旧版无版本号" },
+    { keep: true, code: "complaint", reason: "旧版本号", v: DENOISE_PROMPT_VERSION - 1 },
+  ]) {
+    const fetchImpl = denoiseFetch();
+    const { stats, verdicts } = await denoiseItems([it], OPTS(fetchImpl, {
+      cache: { verdicts: { [key]: stale } },
+    }));
+    assert.equal(stats.cached, 0, "旧版本判定不算命中");
+    assert.equal(stats.judged, 1, "必须重新判定");
+    assert.equal(fetchImpl.calls.length, 1);
+    assert.equal(verdicts[key].v, DENOISE_PROMPT_VERSION, "重判后写入当前版本号");
+  }
+});
+
+test("prompt 版本升级：旧版 keep:false 在判定时失败不得继续生效（fail-open）", async () => {
+  const it = item("a", "Global Microsoft Outage");
+  const key = denoiseKey(it);
+  const stale = { keep: false, code: "status-news", reason: "旧版驳回", v: DENOISE_PROMPT_VERSION - 1 };
+  const fetchImpl = denoiseFetch({ fail: true });
+  // maxRejectRatio:1 关掉比例安全阀 —— 否则整批回退会掩盖「旧判定被误用」。
+  const { items: out, rejected, stats } = await denoiseItems([it], OPTS(fetchImpl, {
+    cache: { verdicts: { [key]: stale } },
+    maxRejectRatio: 1,
+  }));
+  assert.equal(out.length, 1, "重判失败时按过期标准驳回 = fail-closed，不允许");
+  assert.equal(rejected.length, 0);
+});
+
+test("缓存命中要求当前版本：本轮写入的判定下轮零请求", async () => {
+  const it = item("a", "Export keeps breaking");
+  const first = await denoiseItems([it], OPTS(denoiseFetch()));
+  const fetch2 = denoiseFetch({ fail: true });
+  const second = await denoiseItems([it], OPTS(fetch2, { cache: { verdicts: first.verdicts } }));
+  assert.equal(fetch2.calls.length, 0, "同版本判定应命中缓存");
+  assert.equal(second.stats.cached, 1);
 });
 
 test("模型返回非法 JSON：整批保留，不误杀", async () => {

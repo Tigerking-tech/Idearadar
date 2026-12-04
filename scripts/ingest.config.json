@@ -247,6 +247,21 @@
       "queries": [
         "pet app booking"
       ]
+    },
+    {
+      "id": "auto-6c3c0d95be",
+      "label": "宠物寄养",
+      "auto": true,
+      "topicTerms": [
+        "宠物寄养",
+        "pet app",
+        "pet care"
+      ],
+      "queries": [
+        "宠物寄养",
+        "pet app",
+        "pet care"
+      ]
     }
   ],
   "_feedsNote": "新增源一律 enabled:false（默认关）。这些是资讯/发布型源，与「用户抱怨」相关性低，贸然开启会用新闻标题稀释召回相关率。每个源产出的记录仍要经过 buildOpportunities 的噪音链与 curation.json 策展闸门；按需把 enabled 改为 true 即可生效，无需改代码。",

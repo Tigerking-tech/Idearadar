@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 3,
-  "generatedAt": "2026-12-04T10:01:01.009Z",
+  "generatedAt": "2026-12-04T20:51:19.593Z",
   "totalVerdicts": 60,
   "verdicts": {
     "idea-3-1k43m2p": {
@@ -224,28 +224,6 @@
         "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
       }
     },
-    "idea-3-77r9bs": {
-      "version": 3,
-      "origin": "template",
-      "persona": "indie-dev",
-      "brief": null,
-      "headline": {
-        "zh": "关于「Nifi：如何将Oauth2访问令牌提供程序作为控制器服务配置」：给独立开发者把这个老出错的环节做稳",
-        "en": "Re: \"Nifi: How to create Oauth2 access token provider\" — make this failing step reliable for indie developers"
-      },
-      "who": {
-        "zh": "独立开发者",
-        "en": "indie developers"
-      },
-      "why": {
-        "zh": "公开讨论里有人在问「Nifi：如何将Oauth2访问令牌提供程序作为控制器服务配置」，现有做法还不省心；具体价值需点开原帖判断。",
-        "en": "Someone raised \"Nifi: How to create Oauth2 access token provider as a contro\" in public Q&A; open the source to judge the value."
-      },
-      "step": {
-        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-      }
-    },
     "idea-3-14is1mm": {
       "version": 3,
       "origin": "template",
@@ -356,105 +334,6 @@
         "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
       }
     },
-    "idea-3-17e0ktv": {
-      "version": 3,
-      "origin": "llm",
-      "persona": "indie-dev",
-      "brief": {
-        "jobStory": {
-          "zh": "当从迁移平台向Autodesk Forma Build传输文档和文件夹结构时，开发人员希望自动完成该数据导入流程，以便快速集成到企业系统中。",
-          "en": "When transferring documents and folder structures from a migration platform to Autodesk Forma Build, developers want to automate this data import process to qui"
-        },
-        "pain": {
-          "zh": "在通过Autodesk Platform Services传输数据时，系统返回403错误，导致导入操作无法继续。",
-          "en": "When transmitting data via Autodesk Platform Services, the system returns a 403 error, preventing the import operation from continuing."
-        },
-        "workaround": {
-          "zh": "假设开发人员需要手动检查API请求状态并修复错误，否则只能暂停迁移任务。",
-          "en": "Assuming developers must manually check API request status and fix errors, otherwise they have to pause migration tasks."
-        },
-        "rootObstacle": {
-          "zh": "缺乏实时验证API响应状态的能力，使得开发者无法在错误发生时立即知晓问题原因。",
-          "en": "The lack of real-time capability to verify API response status prevents developers from immediately identifying issues when errors occur."
-        },
-        "build": {
-          "zh": "实现一个简单的API响应监控函数，能够在接收到403错误时立即返回错误码给调用方。",
-          "en": "Build a simple API response monitoring function that immediately returns an error code to the caller when a 403 error is received."
-        },
-        "test": {
-          "zh": "编写一段测试代码调用该API并触发403错误，验证函数是否能正确返回错误信息。",
-          "en": "Write a test script that calls the API and triggers a 403 error to verify if the function correctly returns error information."
-        },
-        "stopIf": {
-          "zh": "如果测试代码在正常情况下也能触发403错误，则说明该问题并非普遍存在。",
-          "en": "If the test script triggers a 403 error under normal conditions, it indicates the issue is not widespread."
-        },
-        "whyNow": {
-          "zh": "现有证据仅描述了单个项目的特定错误场景，无更多时间相关提示。",
-          "en": ""
-        }
-      },
-      "headline": {
-        "zh": "实现一个简单的API响应监控函数，能够在接收到403错误时立即返回错误码给调用方。",
-        "en": "Build a simple API response monitoring function that immediately returns an error code to the caller when a 403 error is received."
-      },
-      "who": {
-        "zh": "当从迁移平台向Autodesk Forma Build传输文档和文件夹结构时，开发人员希望自动完成该数据导入流程，以便快速集成到企业系统中。",
-        "en": "When transferring documents and folder structures from a migration platform to Autodesk Forma Build, developers want to automate this data import process to qui"
-      },
-      "why": {
-        "zh": "缺乏实时验证API响应状态的能力，使得开发者无法在错误发生时立即知晓问题原因。",
-        "en": "The lack of real-time capability to verify API response status prevents developers from immediately identifying issues when errors occur."
-      },
-      "step": {
-        "zh": "编写一段测试代码调用该API并触发403错误，验证函数是否能正确返回错误信息。",
-        "en": "Write a test script that calls the API and triggers a 403 error to verify if the function correctly returns error information."
-      }
-    },
-    "idea-3-qkqmps": {
-      "version": 3,
-      "origin": "template",
-      "persona": "support-team",
-      "brief": null,
-      "headline": {
-        "zh": "关于「Gemini 4 Neon」：给客服团队把这个麻烦解决掉",
-        "en": "Re: \"Gemini 4 Neon\" — remove this friction for support teams"
-      },
-      "who": {
-        "zh": "客服团队",
-        "en": "support teams"
-      },
-      "why": {
-        "zh": "公开讨论里有人在问「Gemini 4 Neon」，现有做法还不省心；具体价值需点开原帖判断。",
-        "en": "Someone raised \"Gemini 4 Neon\" in public Q&A; open the source to judge the value."
-      },
-      "step": {
-        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-      }
-    },
-    "idea-3-1la32vm": {
-      "version": 3,
-      "origin": "template",
-      "persona": "scheduler",
-      "brief": null,
-      "headline": {
-        "zh": "关于「诊断报告会暴露Linux驱动器路径、本地电话号码及无协议链接」：给天天排期、约时间的人把这个老出错的环节做稳",
-        "en": "Re: \"Diagnostic reports leave Linux drive paths, loca\" — make this failing step reliable for people scheduling appointments"
-      },
-      "who": {
-        "zh": "天天排期、约时间的人",
-        "en": "people scheduling appointments"
-      },
-      "why": {
-        "zh": "公开讨论里有人在问「诊断报告会暴露Linux驱动器路径、本地电话号码及无协议链接」，现有做法还不省心；具体价值需点开原帖判断。",
-        "en": "Someone raised \"Diagnostic reports leave Linux drive paths, local phone numb\" in public Q&A; open the source to judge the value."
-      },
-      "step": {
-        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-      }
-    },
     "idea-3-4kivcq": {
       "version": 3,
       "origin": "llm",
@@ -508,61 +387,6 @@
       "step": {
         "zh": "Build a static webpage with two input fields for flight and hotel costs, plus a toggle for food expenses, and share it v",
         "en": "Build a static webpage with two input fields for flight and hotel costs, plus a toggle for food expenses, and share it via email to test if the candidate unders"
-      }
-    },
-    "idea-3-14m2b3v": {
-      "version": 3,
-      "origin": "llm",
-      "persona": "indie-dev",
-      "brief": {
-        "jobStory": {
-          "zh": "当报告的货币类型被更改后，生成的报告仍显示初始渲染时的货币类型时，希望，以便。",
-          "en": "When the currency type of a report is changed, wants the updated currency type to be displayed so that"
-        },
-        "pain": {
-          "zh": "在报告货币更换后，Y轴仍保持原有货币，导致无法识别实际费用金额。",
-          "en": "After changing the report currency, the Y-axis retains the original currency, preventing recognition of the actual expense amounts."
-        },
-        "workaround": {
-          "zh": "假设用户需手动将Y轴货币重新设置为新货币类型。",
-          "en": "Assuming users must manually reset the Y-axis currency to the new type."
-        },
-        "rootObstacle": {
-          "zh": "状态持久化机制未在报告参数变更时同步更新可视化元素的配置。",
-          "en": "The state persistence mechanism fails to sync visualization settings when report parameters change."
-        },
-        "build": {
-          "zh": "实现一个函数，在报告货币更改时自动更新所有相关图表的Y轴货币格式。",
-          "en": "Build a function that automatically updates the Y-axis currency format of all related charts when the report currency changes."
-        },
-        "test": {
-          "zh": "创建两个测试报告，分别设置初始货币为美元和欧元，然后更改其中一个报告的货币类型，验证Y轴是否立即更新。",
-          "en": "Create two test reports set to USD and EUR initially, then change the currency type of one report to verify if the Y-axis updates immediately."
-        },
-        "stopIf": {
-          "zh": "两次更改报告货币后，Y轴仍未显示新货币类型。",
-          "en": "The Y-axis still shows the old currency type after two currency changes."
-        },
-        "whyNow": {
-          "zh": "无相关时间证据。",
-          "en": "There is no timing evidence provided."
-        }
-      },
-      "headline": {
-        "zh": "实现一个函数，在报告货币更改时自动更新所有相关图表的Y轴货币格式。",
-        "en": "Build a function that automatically updates the Y-axis currency format of all related charts when the report currency changes."
-      },
-      "who": {
-        "zh": "当报告的货币类型被更改后，生成的报告仍显示初始渲染时的货币类型时，希望，以便。",
-        "en": "When the currency type of a report is changed, wants the updated currency type to be displayed so that"
-      },
-      "why": {
-        "zh": "状态持久化机制未在报告参数变更时同步更新可视化元素的配置。",
-        "en": "The state persistence mechanism fails to sync visualization settings when report parameters change."
-      },
-      "step": {
-        "zh": "创建两个测试报告，分别设置初始货币为美元和欧元，然后更改其中一个报告的货币类型，验证Y轴是否立即更新。",
-        "en": "Create two test reports set to USD and EUR initially, then change the currency type of one report to verify if the Y-axis updates immediately."
       }
     },
     "idea-3-tl2dfw": {
@@ -675,35 +499,13 @@
         "en": "Have a tester input subscription fees for three months and save them to verify correct storage."
       }
     },
-    "idea-3-1vlxupt": {
-      "version": 3,
-      "origin": "template",
-      "persona": "indie-dev",
-      "brief": null,
-      "headline": {
-        "zh": "关于「Chrome AI features wasting much bandwidth」：给独立开发者把这个老出错的环节做稳",
-        "en": "Re: \"Chrome AI features wasting much bandwidth\" — make this failing step reliable for indie developers"
-      },
-      "who": {
-        "zh": "独立开发者",
-        "en": "indie developers"
-      },
-      "why": {
-        "zh": "公开讨论里有人在问「Chrome AI features wasting much bandwidth」，现有做法还不省心；具体价值需点开原帖判断。",
-        "en": "Someone raised \"Chrome AI features wasting much bandwidth\" in public Q&A; open the source to judge the value."
-      },
-      "step": {
-        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-      }
-    },
     "idea-3-1rl6xus": {
       "version": 3,
       "origin": "template",
       "persona": "home-organizer",
       "brief": null,
       "headline": {
-        "zh": "关于「Export personal Outlook 2016 contacts, excluding the global 」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
+        "zh": "关于「导出Outlook 2016个人联系人，排除全局地址列表中的联系人」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
         "en": "Re: \"Export personal Outlook 2016 contacts, excluding\" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
       },
       "who": {
@@ -711,118 +513,8 @@
         "en": "people organizing contacts, photos and files"
       },
       "why": {
-        "zh": "公开讨论里有人在问「Export personal Outlook 2016 contacts, excluding the global 」，现有做法还不省心；具体价值需点开原帖判断。",
+        "zh": "公开讨论里有人在问「导出Outlook 2016个人联系人，排除全局地址列表中的联系人」，现有做法还不省心；具体价值需点开原帖判断。",
         "en": "Someone raised \"Export personal Outlook 2016 contacts, excluding the global \" in public Q&A; open the source to judge the value."
-      },
-      "step": {
-        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-      }
-    },
-    "idea-3-19h4lj5": {
-      "version": 3,
-      "origin": "template",
-      "persona": "scheduler",
-      "brief": null,
-      "headline": {
-        "zh": "关于「Bot hands the chat to a person when nobody asked for one」：给天天排期、约时间的人把这个老出错的环节做稳",
-        "en": "Re: \"Bot hands the chat to a person when nobody asked\" — make this failing step reliable for people scheduling appointments"
-      },
-      "who": {
-        "zh": "天天排期、约时间的人",
-        "en": "people scheduling appointments"
-      },
-      "why": {
-        "zh": "公开讨论里有人在问「Bot hands the chat to a person when nobody asked for one」，现有做法还不省心；具体价值需点开原帖判断。",
-        "en": "Someone raised \"Bot hands the chat to a person when nobody asked for one\" in public Q&A; open the source to judge the value."
-      },
-      "step": {
-        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-      }
-    },
-    "idea-3-17datix": {
-      "version": 3,
-      "origin": "template",
-      "persona": "scheduler",
-      "brief": null,
-      "headline": {
-        "zh": "关于「BUG: Dashboard pending booking count is case-sensitive」：给天天排期、约时间的人把这个老出错的环节做稳",
-        "en": "Re: \"BUG: Dashboard pending booking count is case-sen\" — make this failing step reliable for people scheduling appointments"
-      },
-      "who": {
-        "zh": "天天排期、约时间的人",
-        "en": "people scheduling appointments"
-      },
-      "why": {
-        "zh": "公开讨论里有人在问「BUG: Dashboard pending booking count is case-sensitive」，现有做法还不省心；具体价值需点开原帖判断。",
-        "en": "Someone raised \"BUG: Dashboard pending booking count is case-sensitive\" in public Q&A; open the source to judge the value."
-      },
-      "step": {
-        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-      }
-    },
-    "idea-3-72325": {
-      "version": 3,
-      "origin": "template",
-      "persona": "scheduler",
-      "brief": null,
-      "headline": {
-        "zh": "关于「Wait for the appointment conflict alert to become visible in」：给天天排期、约时间的人把这个老出错的环节做稳",
-        "en": "Re: \"Wait for the appointment conflict alert to becom\" — make this failing step reliable for people scheduling appointments"
-      },
-      "who": {
-        "zh": "天天排期、约时间的人",
-        "en": "people scheduling appointments"
-      },
-      "why": {
-        "zh": "公开讨论里有人在问「Wait for the appointment conflict alert to become visible in」，现有做法还不省心；具体价值需点开原帖判断。",
-        "en": "Someone raised \"Wait for the appointment conflict alert to become visible in\" in public Q&A; open the source to judge the value."
-      },
-      "step": {
-        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-      }
-    },
-    "idea-3-1vzdmp": {
-      "version": 3,
-      "origin": "template",
-      "persona": "support-team",
-      "brief": null,
-      "headline": {
-        "zh": "关于「How the European Commission rolled out Matrix to more than 4」：给客服团队把这个麻烦解决掉",
-        "en": "Re: \"How the European Commission rolled out Matrix to\" — remove this friction for support teams"
-      },
-      "who": {
-        "zh": "客服团队",
-        "en": "support teams"
-      },
-      "why": {
-        "zh": "公开讨论里有人在问「How the European Commission rolled out Matrix to more than 4」，现有做法还不省心；具体价值需点开原帖判断。",
-        "en": "Someone raised \"How the European Commission rolled out Matrix to more than 4\" in public Q&A; open the source to judge the value."
-      },
-      "step": {
-        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-      }
-    },
-    "idea-3-14fll5p": {
-      "version": 3,
-      "origin": "template",
-      "persona": "support-team",
-      "brief": null,
-      "headline": {
-        "zh": "关于「Role update: checkCanGrant checks every permission in the pa」：给客服团队把这个老出错的环节做稳",
-        "en": "Re: \"Role update: checkCanGrant checks every permissi\" — make this failing step reliable for support teams"
-      },
-      "who": {
-        "zh": "客服团队",
-        "en": "support teams"
-      },
-      "why": {
-        "zh": "公开讨论里有人在问「Role update: checkCanGrant checks every permission in the pa」，现有做法还不省心；具体价值需点开原帖判断。",
-        "en": "Someone raised \"Role update: checkCanGrant checks every permission in the pa\" in public Q&A; open the source to judge the value."
       },
       "step": {
         "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -835,7 +527,7 @@
       "persona": "budget-keeper",
       "brief": null,
       "headline": {
-        "zh": "关于「How are business travel expenses usually reported when using」：给管账、盯订阅的普通人把这件反复手动折腾的事一步做完",
+        "zh": "关于「荷兰公共交通费用报销方式」：给管账、盯订阅的普通人把这件反复手动折腾的事一步做完",
         "en": "Re: \"How are business travel expenses usually reporte\" — turn this repeated manual chore into one step for people tracking budgets and subscriptions"
       },
       "who": {
@@ -843,7 +535,7 @@
         "en": "people tracking budgets and subscriptions"
       },
       "why": {
-        "zh": "公开讨论里有人在问「How are business travel expenses usually reported when using」，现有做法还不省心；具体价值需点开原帖判断。",
+        "zh": "公开讨论里有人在问「荷兰公共交通费用报销方式」，现有做法还不省心；具体价值需点开原帖判断。",
         "en": "Someone raised \"How are business travel expenses usually reported when using\" in public Q&A; open the source to judge the value."
       },
       "step": {
@@ -857,7 +549,7 @@
       "persona": "service-owner",
       "brief": null,
       "headline": {
-        "zh": "关于「Can I get UK visa appointment fees refund before my appointm」：给要管预约和退改的小商家把这件反复手动折腾的事一步做完",
+        "zh": "关于「能否在预约日期前退还英国签证预约费」：给要管预约和退改的小商家把这件反复手动折腾的事一步做完",
         "en": "Re: \"Can I get UK visa appointment fees refund before\" — turn this repeated manual chore into one step for small businesses handling bookings"
       },
       "who": {
@@ -865,7 +557,7 @@
         "en": "small businesses handling bookings"
       },
       "why": {
-        "zh": "公开讨论里有人在问「Can I get UK visa appointment fees refund before my appointm」，现有做法还不省心；具体价值需点开原帖判断。",
+        "zh": "公开讨论里有人在问「能否在预约日期前退还英国签证预约费」，现有做法还不省心；具体价值需点开原帖判断。",
         "en": "Someone raised \"Can I get UK visa appointment fees refund before my appointm\" in public Q&A; open the source to judge the value."
       },
       "step": {
@@ -879,7 +571,7 @@
       "persona": "service-owner",
       "brief": null,
       "headline": {
-        "zh": "关于「Set specific date and time as reminder in Outlook for an app」：给要管预约和退改的小商家把这件反复手动折腾的事一步做完",
+        "zh": "关于「在Outlook中为约会设置特定提醒时间」：给要管预约和退改的小商家把这件反复手动折腾的事一步做完",
         "en": "Re: \"Set specific date and time as reminder in Outloo\" — turn this repeated manual chore into one step for small businesses handling bookings"
       },
       "who": {
@@ -887,7 +579,7 @@
         "en": "small businesses handling bookings"
       },
       "why": {
-        "zh": "公开讨论里有人在问「Set specific date and time as reminder in Outlook for an app」，现有做法还不省心；具体价值需点开原帖判断。",
+        "zh": "公开讨论里有人在问「在Outlook中为约会设置特定提醒时间」，现有做法还不省心；具体价值需点开原帖判断。",
         "en": "Someone raised \"Set specific date and time as reminder in Outlook for an app\" in public Q&A; open the source to judge the value."
       },
       "step": {
@@ -901,7 +593,7 @@
       "persona": "service-owner",
       "brief": null,
       "headline": {
-        "zh": "关于「What is the Cancellation fee for UK visa application?」：给要管预约和退改的小商家把这件反复手动折腾的事一步做完",
+        "zh": "关于「英国签证申请取消费用是多少」：给要管预约和退改的小商家把这件反复手动折腾的事一步做完",
         "en": "Re: \"What is the Cancellation fee for UK visa applica\" — turn this repeated manual chore into one step for small businesses handling bookings"
       },
       "who": {
@@ -909,7 +601,7 @@
         "en": "small businesses handling bookings"
       },
       "why": {
-        "zh": "公开讨论里有人在问「What is the Cancellation fee for UK visa application?」，现有做法还不省心；具体价值需点开原帖判断。",
+        "zh": "公开讨论里有人在问「英国签证申请取消费用是多少」，现有做法还不省心；具体价值需点开原帖判断。",
         "en": "Someone raised \"What is the Cancellation fee for UK visa application?\" in public Q&A; open the source to judge the value."
       },
       "step": {
@@ -937,226 +629,6 @@
       "step": {
         "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
         "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-      }
-    },
-    "idea-3-1ipb9ye": {
-      "version": 3,
-      "origin": "template",
-      "persona": "support-team",
-      "brief": null,
-      "headline": {
-        "zh": "关于「标准支持：AI智能体如何请求协助」：给客服团队把这个老出错的环节做稳",
-        "en": "Re: \"Standard Support: How AI agents ask for support\" — make this failing step reliable for support teams"
-      },
-      "who": {
-        "zh": "客服团队",
-        "en": "support teams"
-      },
-      "why": {
-        "zh": "公开讨论里有人在问「标准支持：AI智能体如何请求协助」，现有做法还不省心；具体价值需点开原帖判断。",
-        "en": "Someone raised \"Standard Support: How AI agents ask for support\" in public Q&A; open the source to judge the value."
-      },
-      "step": {
-        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-      }
-    },
-    "idea-3-1712uu": {
-      "version": 3,
-      "origin": "template",
-      "persona": "scheduler",
-      "brief": null,
-      "headline": {
-        "zh": "关于「预约预订」：给天天排期、约时间的人把这个老出错的环节做稳",
-        "en": "Re: \"Appointment booking\" — make this failing step reliable for people scheduling appointments"
-      },
-      "who": {
-        "zh": "天天排期、约时间的人",
-        "en": "people scheduling appointments"
-      },
-      "why": {
-        "zh": "公开讨论里有人在问「预约预订」，现有做法还不省心；具体价值需点开原帖判断。",
-        "en": "Someone raised \"Appointment booking\" in public Q&A; open the source to judge the value."
-      },
-      "step": {
-        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-      }
-    },
-    "idea-3-1p8ve64": {
-      "version": 3,
-      "origin": "template",
-      "persona": "scheduler",
-      "brief": null,
-      "headline": {
-        "zh": "关于「门店员工预约管理」：给天天排期、约时间的人把这个老出错的环节做稳",
-        "en": "Re: \"Appointment management for store staff\" — make this failing step reliable for people scheduling appointments"
-      },
-      "who": {
-        "zh": "天天排期、约时间的人",
-        "en": "people scheduling appointments"
-      },
-      "why": {
-        "zh": "公开讨论里有人在问「门店员工预约管理」，现有做法还不省心；具体价值需点开原帖判断。",
-        "en": "Someone raised \"Appointment management for store staff\" in public Q&A; open the source to judge the value."
-      },
-      "step": {
-        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-      }
-    },
-    "idea-3-2nybpe": {
-      "version": 3,
-      "origin": "template",
-      "persona": "scheduler",
-      "brief": null,
-      "headline": {
-        "zh": "关于「预约处理」：给天天排期、约时间的人把这个老出错的环节做稳",
-        "en": "Re: \"Appointments handling\" — make this failing step reliable for people scheduling appointments"
-      },
-      "who": {
-        "zh": "天天排期、约时间的人",
-        "en": "people scheduling appointments"
-      },
-      "why": {
-        "zh": "公开讨论里有人在问「预约处理」，现有做法还不省心；具体价值需点开原帖判断。",
-        "en": "Someone raised \"Appointments handling\" in public Q&A; open the source to judge the value."
-      },
-      "step": {
-        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-      }
-    },
-    "idea-3-1hpk55b": {
-      "version": 3,
-      "origin": "template",
-      "persona": "solo-founder",
-      "brief": null,
-      "headline": {
-        "zh": "关于「针对Salesforce的刷新失败问题：重复的scope参数被拒绝」：给一个人干全部活的独立创业者把这件反复手动折腾的事一步做完",
-        "en": "Re: \"Refresh fails against Salesforce: scope repeated\" — turn this repeated manual chore into one step for solo founders doing everything themselves"
-      },
-      "who": {
-        "zh": "一个人干全部活的独立创业者",
-        "en": "solo founders doing everything themselves"
-      },
-      "why": {
-        "zh": "公开讨论里有人在问「针对Salesforce的刷新失败问题：重复的scope参数被拒绝」，现有做法还不省心；具体价值需点开原帖判断。",
-        "en": "Someone raised \"Refresh fails against Salesforce: scope repeated on refresh_\" in public Q&A; open the source to judge the value."
-      },
-      "step": {
-        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-      }
-    },
-    "idea-3-a68vtn": {
-      "version": 3,
-      "origin": "llm",
-      "persona": "indie-dev",
-      "brief": {
-        "jobStory": {
-          "zh": "当需要向DEV服务器提交报告时，独立开发者希望直接通过统一接口完成操作，以便集中管理所有报告数据。",
-          "en": "When submitting reports to the DEV server, independent developers want to use a unified interface to complete operations directly, so as to centrally manage all"
-        },
-        "pain": {
-          "zh": "目前没有通用入口，约25个发送组需通过curl/fetch直接发送到约20个目标地址，导致操作分散且难以追踪。",
-          "en": "Currently there is no universal entry point; about 25 sending groups must send data directly to approximately 20 targets using curl/fetch, resulting in scattere"
-        },
-        "workaround": {
-          "zh": "假设他们目前手动复制粘贴请求或使用临时脚本处理发送任务。",
-          "en": "It is assumed they currently manually copy-paste requests or use temporary scripts to handle sending tasks."
-        },
-        "rootObstacle": {
-          "zh": "缺乏统一的接收端点，使得多个发送源无法集中处理和路由报告数据。",
-          "en": "The lack of a unified receiving endpoint prevents multiple sending sources from centrally processing and routing report data."
-        },
-        "build": {
-          "zh": "实现一个POST /api/meldung接口，用于接收并存储报告数据。",
-          "en": "Build a POST /api/meldung interface to receive and store report data."
-        },
-        "test": {
-          "zh": "编写一个简单的curl命令，向该接口发送测试报告内容，验证是否能成功存储。",
-          "en": "Write a simple curl command to send a test report to the interface and verify if it can be stored successfully."
-        },
-        "stopIf": {
-          "zh": "如果多次尝试后仍无法存储任何测试数据，则放弃该想法。",
-          "en": "Abandon the idea if no test data can be stored after multiple attempts."
-        },
-        "whyNow": {
-          "zh": "现有25个发送组已存在直接发送的需求，存在即时的使用场景。",
-          "en": "There is an immediate use case as 25 sending groups already have the need to send data directly."
-        }
-      },
-      "headline": {
-        "zh": "实现一个POST /api/meldung接口，用于接收并存储报告数据。",
-        "en": "Build a POST /api/meldung interface to receive and store report data."
-      },
-      "who": {
-        "zh": "当需要向DEV服务器提交报告时，独立开发者希望直接通过统一接口完成操作，以便集中管理所有报告数据。",
-        "en": "When submitting reports to the DEV server, independent developers want to use a unified interface to complete operations directly, so as to centrally manage all"
-      },
-      "why": {
-        "zh": "缺乏统一的接收端点，使得多个发送源无法集中处理和路由报告数据。",
-        "en": "The lack of a unified receiving endpoint prevents multiple sending sources from centrally processing and routing report data."
-      },
-      "step": {
-        "zh": "编写一个简单的curl命令，向该接口发送测试报告内容，验证是否能成功存储。",
-        "en": "Write a simple curl command to send a test report to the interface and verify if it can be stored successfully."
-      }
-    },
-    "idea-3-1s5jbm1": {
-      "version": 3,
-      "origin": "llm",
-      "persona": "indie-dev",
-      "brief": {
-        "jobStory": {
-          "zh": "当处理Xero发票的后期退款撤销操作时，独立开发者需要导出包含完整往返验证数据的清单，以便完成流程。",
-          "en": "When handling late refund reversal for Xero invoices, indie devs need to export manifests with full round-trip proof data to complete the process."
-        },
-        "pain": {
-          "zh": "当前导出功能无法生成要求的完整往返验证数据，导致他们无法满足规则要求。",
-          "en": "The current export feature cannot generate the required full round-trip proof data, preventing them from meeting rule requirements."
-        },
-        "workaround": {
-          "zh": "假设他们手动收集相关验证文件，但效率低且容易出错。",
-          "en": "They likely manually collect relevant verification files, which is inefficient and prone to errors."
-        },
-        "rootObstacle": {
-          "zh": "系统缺乏自动生成完整往返验证数据的核心功能。",
-          "en": "The system lacks a core function to automatically generate full round-trip proof data."
-        },
-        "build": {
-          "zh": "实现一个函数，针对指定类型的发票导出时自动附加完整的往返验证数据。",
-          "en": "Build a function that automatically attaches full round-trip proof data when exporting specified types of invoices."
-        },
-        "test": {
-          "zh": "编写一个测试用例，输入Xero发票信息后检查导出的文件是否包含预定义的验证字段。",
-          "en": "Create a test case to verify if exported files contain predefined proof fields after inputting Xero invoice details."
-        },
-        "stopIf": {
-          "zh": "若测试中导出的文件缺少任何预定义的验证字段，则放弃该想法。",
-          "en": "Abandon the idea if exported files lack any predefined proof fields in tests."
-        },
-        "whyNow": {
-          "zh": "现有规则明确要求该数据，且无证据表明已有解决方案。",
-          "en": "Current rules explicitly require this data, with no evidence indicating an existing solution."
-        }
-      },
-      "headline": {
-        "zh": "实现一个函数，针对指定类型的发票导出时自动附加完整的往返验证数据。",
-        "en": "Build a function that automatically attaches full round-trip proof data when exporting specified types of invoices."
-      },
-      "who": {
-        "zh": "当处理Xero发票的后期退款撤销操作时，独立开发者需要导出包含完整往返验证数据的清单，以便完成流程。",
-        "en": "When handling late refund reversal for Xero invoices, indie devs need to export manifests with full round-trip proof data to complete the process."
-      },
-      "why": {
-        "zh": "系统缺乏自动生成完整往返验证数据的核心功能。",
-        "en": "The system lacks a core function to automatically generate full round-trip proof data."
-      },
-      "step": {
-        "zh": "编写一个测试用例，输入Xero发票信息后检查导出的文件是否包含预定义的验证字段。",
-        "en": "Create a test case to verify if exported files contain predefined proof fields after inputting Xero invoice details."
       }
     },
     "idea-3-3srtq8": {
@@ -1267,215 +739,6 @@
       "step": {
         "zh": "让该用户提供其5年就诊记录中的任意一次预约编号，测试系统是否能正确调出对应的已存身份信息。",
         "en": "Have the user provide an appointment ID from his 5 years of records to see if the system correctly retrieves his stored identity data."
-      }
-    },
-    "idea-3-1qpjv3q": {
-      "version": 3,
-      "origin": "llm",
-      "persona": "indie-dev",
-      "brief": {
-        "jobStory": {
-          "zh": "当需要为2026年6月的日期选择器选择具体日期并完成预订时，希望一步操作即可完成，从而获得确认结果。",
-          "en": "When selecting a specific date for a date picker in June 2026 to complete a booking, wants to do it in one step to get a confirmation result."
-        },
-        "pain": {
-          "zh": "当前必须依次点击›箭头前进到2026年9月、再选择17日，最后点击确认，多步操作流程繁琐。",
-          "en": "Currently, they must click the › arrow step by step to go to September 2026, then select the 17th, and finally click Confirm, making the multi-step process cumb"
-        },
-        "workaround": {
-          "zh": "假设他们目前手动逐次点击导航箭头并选择日期，但未提及具体做法。",
-          "en": "It is assumed they currently manually click navigation arrows one by one to select dates, but the specific method is not described."
-        },
-        "rootObstacle": {
-          "zh": "缺乏直接跳转至目标日期并执行后续操作的单一控制机制。",
-          "en": "There is no single control mechanism to directly jump to the target date and perform subsequent actions."
-        },
-        "build": {
-          "zh": "开发一个可直接输入目标日期并自动触发后续步骤的输入控件。",
-          "en": "Build an input control that allows direct entry of the target date to automatically trigger subsequent steps."
-        },
-        "test": {
-          "zh": "创建一个包含2026年6月和9月的模拟日期选择器界面，测试能否直接输入日期后自动跳转并完成预订流程。",
-          "en": "Create a simulated date picker interface with June and September 2026 dates to test if entering a date directly allows automatic navigation and completion of th"
-        },
-        "stopIf": {
-          "zh": "若尝试输入日期后界面无任何变化或无法继续下一步操作，则说明该需求不成立。",
-          "en": "If entering a date results in no changes on the interface or inability to proceed to the next step, it indicates the requirement is invalid."
-        },
-        "whyNow": {
-          "zh": "无相关时间证据表明为何现在需要解决此问题。",
-          "en": "There is no timing evidence indicating why this problem needs to be solved now."
-        }
-      },
-      "headline": {
-        "zh": "开发一个可直接输入目标日期并自动触发后续步骤的输入控件。",
-        "en": "Build an input control that allows direct entry of the target date to automatically trigger subsequent steps."
-      },
-      "who": {
-        "zh": "当需要为2026年6月的日期选择器选择具体日期并完成预订时，希望一步操作即可完成，从而获得确认结果。",
-        "en": "When selecting a specific date for a date picker in June 2026 to complete a booking, wants to do it in one step to get a confirmation result."
-      },
-      "why": {
-        "zh": "缺乏直接跳转至目标日期并执行后续操作的单一控制机制。",
-        "en": "There is no single control mechanism to directly jump to the target date and perform subsequent actions."
-      },
-      "step": {
-        "zh": "创建一个包含2026年6月和9月的模拟日期选择器界面，测试能否直接输入日期后自动跳转并完成预订流程。",
-        "en": "Create a simulated date picker interface with June and September 2026 dates to test if entering a date directly allows automatic navigation and completion of th"
-      }
-    },
-    "idea-3-1xw6iy0": {
-      "version": 3,
-      "origin": "llm",
-      "persona": "indie-dev",
-      "brief": {
-        "jobStory": {
-          "zh": "当需要为理发店预约服务时，用户想要在预订页面清晰查看服务项目和价格信息，以便做出选择。",
-          "en": "When scheduling a haircut appointment, a user wants to clearly see service options and prices on the booking page to make a decision."
-        },
-        "pain": {
-          "zh": "由于页面色彩对比度不达标，用户无法区分文字与背景，导致无法准确读取关键信息。",
-          "en": "Due to substandard color contrast, users cannot distinguish text from background, preventing them from accurately reading critical information."
-        },
-        "workaround": {
-          "zh": "假设用户会尝试放大页面或等待页面加载完成，但问题依旧存在。",
-          "en": "It is assumed users will try zooming in or waiting for the page to load, but the issue persists."
-        },
-        "rootObstacle": {
-          "zh": "页面视觉元素的色彩组合未能满足最低可辨识度要求，导致信息传递失效。",
-          "en": "The color combination of visual elements on the page fails to meet minimum readability requirements, causing information failure."
-        },
-        "build": {
-          "zh": "实现一个自动检测指定页面文本与背景对比度的简单函数。",
-          "en": "Build a simple function that automatically checks text-background contrast on specified pages."
-        },
-        "test": {
-          "zh": "直接在浏览器中运行axe-core工具扫描该页面，确认违规项是否消失。",
-          "en": "Run the axe-core tool directly in a browser to scan the page and verify if violations disappear."
-        },
-        "stopIf": {
-          "zh": "扫描后仍显示严重级别的对比度违规。",
-          "en": "Serious contrast violations remain after scanning."
-        },
-        "whyNow": {
-          "zh": "现有证据直接指出具体缺陷及修复方向，无需额外调研。",
-          "en": ""
-        }
-      },
-      "headline": {
-        "zh": "实现一个自动检测指定页面文本与背景对比度的简单函数。",
-        "en": "Build a simple function that automatically checks text-background contrast on specified pages."
-      },
-      "who": {
-        "zh": "当需要为理发店预约服务时，用户想要在预订页面清晰查看服务项目和价格信息，以便做出选择。",
-        "en": "When scheduling a haircut appointment, a user wants to clearly see service options and prices on the booking page to make a decision."
-      },
-      "why": {
-        "zh": "页面视觉元素的色彩组合未能满足最低可辨识度要求，导致信息传递失效。",
-        "en": "The color combination of visual elements on the page fails to meet minimum readability requirements, causing information failure."
-      },
-      "step": {
-        "zh": "直接在浏览器中运行axe-core工具扫描该页面，确认违规项是否消失。",
-        "en": "Run the axe-core tool directly in a browser to scan the page and verify if violations disappear."
-      }
-    },
-    "idea-3-1rqq9hj": {
-      "version": 3,
-      "origin": "llm",
-      "persona": "solo-founder",
-      "brief": {
-        "jobStory": {
-          "zh": "当需要同时管理客户、项目时间记录以及生成一次性或周期性账单时，希望实现这些功能，以便完成工作。",
-          "en": "When needing to manage clients, project time tracking, and generate one-time or recurring invoices simultaneously, wants these features to com"
-        },
-        "pain": {
-          "zh": "当前无法直接在现有工具中整合客户管理、项目时间记录与账单生成功能，导致工作流程受阻。",
-          "en": "Currently unable to integrate client management, project time tracking, and invoice generation directly in existing tools, causing workflow disruption."
-        },
-        "workaround": {
-          "zh": "假设目前使用其他工具分别处理客户信息、时间记录和账单，但需手动同步数据，效率低下。",
-          "en": "Assumed currently uses separate tools for client info, time tracking, and invoices, requiring manual data synchronization which is inefficient"
-        },
-        "rootObstacle": {
-          "zh": "缺乏一个统一平台将客户、项目时间与账单数据关联存储与处理。",
-          "en": "Lack of a unified platform to store and process client, project time, and invoice data together."
-        },
-        "build": {
-          "zh": "开发一个可存储客户信息、项目时间记录，并能基于这些数据自动生成一次性或周期性账单的单一功能模块。",
-          "en": "Build a single functional module that stores client information and project time records, and automatically generates one-time or recurring invoices from them."
-        },
-        "test": {
-          "zh": "让输入一个客户名称、项目名称及开始时间，验证系统能否在24小时内输出对应账单模板。",
-          "en": "Have enter a client name, project name, and start time to verify if the system outputs a corresponding invoice template within 24 hours."
-        },
-        "stopIf": {
-          "zh": "若未在24小时内提供反馈或未要求进一步修改，说明需求不迫切。",
-          "en": "If provides no feedback or requests no modifications within 24 hours, it indicates low urgency."
-        },
-        "whyNow": {
-          "zh": "该需求明确针对独立创始人面临的CRM功能整合痛点，且有现成工具作为参考方向。",
-          "en": ""
-        }
-      },
-      "headline": {
-        "zh": "开发一个可存储客户信息、项目时间记录，并能基于这些数据自动生成一次性或周期性账单的单一功能模块。",
-        "en": "Build a single functional module that stores client information and project time records, and automatically generates one-time or recurring invoices from them."
-      },
-      "who": {
-        "zh": "当需要同时管理客户、项目时间记录以及生成一次性或周期性账单时，希望实现这些功能，以便完成工作。",
-        "en": "When needing to manage clients, project time tracking, and generate one-time or recurring invoices simultaneously, wants these features to com"
-      },
-      "why": {
-        "zh": "缺乏一个统一平台将客户、项目时间与账单数据关联存储与处理。",
-        "en": "Lack of a unified platform to store and process client, project time, and invoice data together."
-      },
-      "step": {
-        "zh": "让输入一个客户名称、项目名称及开始时间，验证系统能否在24小时内输出对应账单模板。",
-        "en": "Have enter a client name, project name, and start time to verify if the system outputs a corresponding invoice template within 24 hours."
-      }
-    },
-    "idea-3-2xdb6v": {
-      "version": 3,
-      "origin": "template",
-      "persona": "scheduler",
-      "brief": null,
-      "headline": {
-        "zh": "关于「微软将Monster邮箱中断归因于7月修复版本引入的软件缺陷」：给天天排期、约时间的人把这个老出错的环节做稳",
-        "en": "Re: \"Microsoft blames monster email outage on softwar\" — make this failing step reliable for people scheduling appointments"
-      },
-      "who": {
-        "zh": "天天排期、约时间的人",
-        "en": "people scheduling appointments"
-      },
-      "why": {
-        "zh": "公开讨论里有人在问「微软将Monster邮箱中断归因于7月修复版本引入的软件缺陷」，现有做法还不省心；具体价值需点开原帖判断。",
-        "en": "Someone raised \"Microsoft blames monster email outage on software defect int\" in public Q&A; open the source to judge the value."
-      },
-      "step": {
-        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-      }
-    },
-    "idea-3-gega1c": {
-      "version": 3,
-      "origin": "template",
-      "persona": "solo-founder",
-      "brief": null,
-      "headline": {
-        "zh": "关于「Microsoft 365服务性能下降问题」：给一个人干全部活的独立创业者把这个麻烦解决掉",
-        "en": "Re: \"Service degradation on Microsoft 365\" — remove this friction for solo founders doing everything themselves"
-      },
-      "who": {
-        "zh": "一个人干全部活的独立创业者",
-        "en": "solo founders doing everything themselves"
-      },
-      "why": {
-        "zh": "公开讨论里有人在问「Microsoft 365服务性能下降问题」，现有做法还不省心；具体价值需点开原帖判断。",
-        "en": "Someone raised \"Service degradation on Microsoft 365\" in public Q&A; open the source to judge the value."
-      },
-      "step": {
-        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
       }
     },
     "idea-3-1oi3aoe": {
@@ -1718,6 +981,677 @@
       "step": {
         "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
         "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+      }
+    },
+    "idea-3-uxeeip": {
+      "version": 3,
+      "origin": "template",
+      "persona": "bookkeeper",
+      "brief": null,
+      "headline": {
+        "zh": "关于「XLSX格式：带印度数字分组规则的货币格式无法正确输出」：给代账会计和管报销的财务把这个老出错的环节做稳",
+        "en": "Re: \"XLSX: currency formats with Indian digit groupin\" — make this failing step reliable for bookkeepers and finance staff"
+      },
+      "who": {
+        "zh": "代账会计和管报销的财务",
+        "en": "bookkeepers and finance staff"
+      },
+      "why": {
+        "zh": "公开讨论里有人在问「XLSX格式：带印度数字分组规则的货币格式无法正确输出」，现有做法还不省心；具体价值需点开原帖判断。",
+        "en": "Someone raised \"XLSX: currency formats with Indian digit grouping (#,##,##0.\" in public Q&A; open the source to judge the value."
+      },
+      "step": {
+        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+      }
+    },
+    "idea-3-phb1ta": {
+      "version": 3,
+      "origin": "template",
+      "persona": "scheduler",
+      "brief": null,
+      "headline": {
+        "zh": "关于「Twitter规划：确认可能已安排发布的帖子与X的预定列表是否一致」：给天天排期、约时间的人把这个老出错的环节做稳",
+        "en": "Re: \"Twitter planning: confirm a may-be-live post aga\" — make this failing step reliable for people scheduling appointments"
+      },
+      "who": {
+        "zh": "天天排期、约时间的人",
+        "en": "people scheduling appointments"
+      },
+      "why": {
+        "zh": "公开讨论里有人在问「Twitter规划：确认可能已安排发布的帖子与X的预定列表是否一致」，现有做法还不省心；具体价值需点开原帖判断。",
+        "en": "Someone raised \"Twitter planning: confirm a may-be-live post against X's sch\" in public Q&A; open the source to judge the value."
+      },
+      "step": {
+        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+      }
+    },
+    "idea-3-12pd2rh": {
+      "version": 3,
+      "origin": "template",
+      "persona": "solo-founder",
+      "brief": null,
+      "headline": {
+        "zh": "关于「data-machine-events: ticket-URL dedup key strips query strin」：给一个人干全部活的独立创业者把这个老出错的环节做稳",
+        "en": "Re: \"data-machine-events: ticket-URL dedup key strips\" — make this failing step reliable for solo founders doing everything themselves"
+      },
+      "who": {
+        "zh": "一个人干全部活的独立创业者",
+        "en": "solo founders doing everything themselves"
+      },
+      "why": {
+        "zh": "公开讨论里有人在问「data-machine-events: ticket-URL dedup key strips query strin」，现有做法还不省心；具体价值需点开原帖判断。",
+        "en": "Someone raised \"data-machine-events: ticket-URL dedup key strips query strin\" in public Q&A; open the source to judge the value."
+      },
+      "step": {
+        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+      }
+    },
+    "idea-3-63z0jp": {
+      "version": 3,
+      "origin": "template",
+      "persona": "solo-founder",
+      "brief": null,
+      "headline": {
+        "zh": "关于「Orders placed by the AUTHORISATION webhook are missing the p」：给一个人干全部活的独立创业者把这个老出错的环节做稳",
+        "en": "Re: \"Orders placed by the AUTHORISATION webhook are m\" — make this failing step reliable for solo founders doing everything themselves"
+      },
+      "who": {
+        "zh": "一个人干全部活的独立创业者",
+        "en": "solo founders doing everything themselves"
+      },
+      "why": {
+        "zh": "公开讨论里有人在问「Orders placed by the AUTHORISATION webhook are missing the p」，现有做法还不省心；具体价值需点开原帖判断。",
+        "en": "Someone raised \"Orders placed by the AUTHORISATION webhook are missing the p\" in public Q&A; open the source to judge the value."
+      },
+      "step": {
+        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+      }
+    },
+    "idea-3-1c7lgfj": {
+      "version": 3,
+      "origin": "template",
+      "persona": "support-team",
+      "brief": null,
+      "headline": {
+        "zh": "关于「DCR OAuth2 requests not using the configured HTTP proxy in G」：给客服团队把这个老出错的环节做稳",
+        "en": "Re: \"DCR OAuth2 requests not using the configured HTT\" — make this failing step reliable for support teams"
+      },
+      "who": {
+        "zh": "客服团队",
+        "en": "support teams"
+      },
+      "why": {
+        "zh": "公开讨论里有人在问「DCR OAuth2 requests not using the configured HTTP proxy in G」，现有做法还不省心；具体价值需点开原帖判断。",
+        "en": "Someone raised \"DCR OAuth2 requests not using the configured HTTP proxy in G\" in public Q&A; open the source to judge the value."
+      },
+      "step": {
+        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+      }
+    },
+    "idea-3-14n0qav": {
+      "version": 3,
+      "origin": "template",
+      "persona": "support-team",
+      "brief": null,
+      "headline": {
+        "zh": "关于「LLM Proxy: OpenAI-format usage from an Anthropic upstream le」：给客服团队把这个老出错的环节做稳",
+        "en": "Re: \"LLM Proxy: OpenAI-format usage from an Anthropic\" — make this failing step reliable for support teams"
+      },
+      "who": {
+        "zh": "客服团队",
+        "en": "support teams"
+      },
+      "why": {
+        "zh": "公开讨论里有人在问「LLM Proxy: OpenAI-format usage from an Anthropic upstream le」，现有做法还不省心；具体价值需点开原帖判断。",
+        "en": "Someone raised \"LLM Proxy: OpenAI-format usage from an Anthropic upstream le\" in public Q&A; open the source to judge the value."
+      },
+      "step": {
+        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+      }
+    },
+    "idea-3-k52jpy": {
+      "version": 3,
+      "origin": "template",
+      "persona": "support-team",
+      "brief": null,
+      "headline": {
+        "zh": "关于「SPF for jhtrt.org.uk fails with permerror: include:hover.com」：给客服团队把这个老出错的环节做稳",
+        "en": "Re: \"SPF for jhtrt.org.uk fails with permerror: inclu\" — make this failing step reliable for support teams"
+      },
+      "who": {
+        "zh": "客服团队",
+        "en": "support teams"
+      },
+      "why": {
+        "zh": "公开讨论里有人在问「SPF for jhtrt.org.uk fails with permerror: include:hover.com」，现有做法还不省心；具体价值需点开原帖判断。",
+        "en": "Someone raised \"SPF for jhtrt.org.uk fails with permerror: include:hover.com\" in public Q&A; open the source to judge the value."
+      },
+      "step": {
+        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+      }
+    },
+    "idea-3-y4hfcq": {
+      "version": 3,
+      "origin": "template",
+      "persona": "support-team",
+      "brief": null,
+      "headline": {
+        "zh": "关于「TLS 1.2 session resumption fails with internal_error on 4.13」：给客服团队把这个老出错的环节做稳",
+        "en": "Re: \"TLS 1.2 session resumption fails with internal_e\" — make this failing step reliable for support teams"
+      },
+      "who": {
+        "zh": "客服团队",
+        "en": "support teams"
+      },
+      "why": {
+        "zh": "公开讨论里有人在问「TLS 1.2 session resumption fails with internal_error on 4.13」，现有做法还不省心；具体价值需点开原帖判断。",
+        "en": "Someone raised \"TLS 1.2 session resumption fails with internal_error on 4.13\" in public Q&A; open the source to judge the value."
+      },
+      "step": {
+        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+      }
+    },
+    "idea-3-1jm13g9": {
+      "version": 3,
+      "origin": "template",
+      "persona": "support-team",
+      "brief": null,
+      "headline": {
+        "zh": "关于「Watchlist star: a failed API call rolls back the watch set b」：给客服团队把这个老出错的环节做稳",
+        "en": "Re: \"Watchlist star: a failed API call rolls back the\" — make this failing step reliable for support teams"
+      },
+      "who": {
+        "zh": "客服团队",
+        "en": "support teams"
+      },
+      "why": {
+        "zh": "公开讨论里有人在问「Watchlist star: a failed API call rolls back the watch set b」，现有做法还不省心；具体价值需点开原帖判断。",
+        "en": "Someone raised \"Watchlist star: a failed API call rolls back the watch set b\" in public Q&A; open the source to judge the value."
+      },
+      "step": {
+        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+      }
+    },
+    "idea-3-n2ekp9": {
+      "version": 3,
+      "origin": "template",
+      "persona": "support-team",
+      "brief": null,
+      "headline": {
+        "zh": "关于「Yoga Mom Talk links to review (December 2026)」：给客服团队把这个老出错的环节做稳",
+        "en": "Re: \"Yoga Mom Talk links to review (December 2026)\" — make this failing step reliable for support teams"
+      },
+      "who": {
+        "zh": "客服团队",
+        "en": "support teams"
+      },
+      "why": {
+        "zh": "公开讨论里有人在问「Yoga Mom Talk links to review (December 2026)」，现有做法还不省心；具体价值需点开原帖判断。",
+        "en": "Someone raised \"Yoga Mom Talk links to review (December 2026)\" in public Q&A; open the source to judge the value."
+      },
+      "step": {
+        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+      }
+    },
+    "idea-3-3t3e5n": {
+      "version": 3,
+      "origin": "template",
+      "persona": "bookkeeper",
+      "brief": null,
+      "headline": {
+        "zh": "关于「存储不含增值税率的ShopWired订单行」：给代账会计和管报销的财务把这个老出错的环节做稳",
+        "en": "Re: \"Store ShopWired order lines that come without a \" — make this failing step reliable for bookkeepers and finance staff"
+      },
+      "who": {
+        "zh": "代账会计和管报销的财务",
+        "en": "bookkeepers and finance staff"
+      },
+      "why": {
+        "zh": "公开讨论里有人在问「存储不含增值税率的ShopWired订单行」，现有做法还不省心；具体价值需点开原帖判断。",
+        "en": "Someone raised \"Store ShopWired order lines that come without a VAT rate\" in public Q&A; open the source to judge the value."
+      },
+      "step": {
+        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+      }
+    },
+    "idea-3-hvpjx": {
+      "version": 3,
+      "origin": "template",
+      "persona": "home-organizer",
+      "brief": null,
+      "headline": {
+        "zh": "关于「如何在Windows系统中查找文件的完整副本」：给要整理通讯录、照片、文件的人把这个麻烦解决掉",
+        "en": "Re: \"How to Find Exact Copies of Files on Windows?\" — remove this friction for people organizing contacts, photos and files"
+      },
+      "who": {
+        "zh": "要整理通讯录、照片、文件的人",
+        "en": "people organizing contacts, photos and files"
+      },
+      "why": {
+        "zh": "公开讨论里有人在问「如何在Windows系统中查找文件的完整副本」，现有做法还不省心；具体价值需点开原帖判断。",
+        "en": "Someone raised \"How to Find Exact Copies of Files on Windows?\" in public Q&A; open the source to judge the value."
+      },
+      "step": {
+        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+      }
+    },
+    "idea-3-17r2y1x": {
+      "version": 3,
+      "origin": "template",
+      "persona": "scheduler",
+      "brief": null,
+      "headline": {
+        "zh": "关于「日历弹窗中的取消链接会打开新标签页并跳转至首页」：给天天排期、约时间的人把这个老出错的环节做稳",
+        "en": "Re: \"Cancel link in the calendar popup opens a new ta\" — make this failing step reliable for people scheduling appointments"
+      },
+      "who": {
+        "zh": "天天排期、约时间的人",
+        "en": "people scheduling appointments"
+      },
+      "why": {
+        "zh": "公开讨论里有人在问「日历弹窗中的取消链接会打开新标签页并跳转至首页」，现有做法还不省心；具体价值需点开原帖判断。",
+        "en": "Someone raised \"Cancel link in the calendar popup opens a new tab and redire\" in public Q&A; open the source to judge the value."
+      },
+      "step": {
+        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+      }
+    },
+    "idea-3-11io5yc": {
+      "version": 3,
+      "origin": "template",
+      "persona": "scheduler",
+      "brief": null,
+      "headline": {
+        "zh": "关于「重新设计预订与纠纷处理对话框」：给天天排期、约时间的人把这个老出错的环节做稳",
+        "en": "Re: \"Redesign booking and dispute dialogs\" — make this failing step reliable for people scheduling appointments"
+      },
+      "who": {
+        "zh": "天天排期、约时间的人",
+        "en": "people scheduling appointments"
+      },
+      "why": {
+        "zh": "公开讨论里有人在问「重新设计预订与纠纷处理对话框」，现有做法还不省心；具体价值需点开原帖判断。",
+        "en": "Someone raised \"Redesign booking and dispute dialogs\" in public Q&A; open the source to judge the value."
+      },
+      "step": {
+        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+      }
+    },
+    "idea-3-12zhugm": {
+      "version": 3,
+      "origin": "template",
+      "persona": "scheduler",
+      "brief": null,
+      "headline": {
+        "zh": "关于「预订人标记谷歌日历预约为不去但未取消」：给天天排期、约时间的人把这个老出错的环节做稳",
+        "en": "Re: \"Reservation holder marks themselves as 'not goin\" — make this failing step reliable for people scheduling appointments"
+      },
+      "who": {
+        "zh": "天天排期、约时间的人",
+        "en": "people scheduling appointments"
+      },
+      "why": {
+        "zh": "公开讨论里有人在问「预订人标记谷歌日历预约为不去但未取消」，现有做法还不省心；具体价值需点开原帖判断。",
+        "en": "Someone raised \"Reservation holder marks themselves as 'not going' on google\" in public Q&A; open the source to judge the value."
+      },
+      "step": {
+        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+      }
+    },
+    "idea-3-1b26osm": {
+      "version": 3,
+      "origin": "template",
+      "persona": "solo-founder",
+      "brief": null,
+      "headline": {
+        "zh": "关于「Salesforce：将Freescale开发板转换为Macintosh系统」：给一个人干全部活的独立创业者把这个麻烦解决掉",
+        "en": "Re: \"Salesforce: Turning a Freescale Dev Board into a\" — remove this friction for solo founders doing everything themselves"
+      },
+      "who": {
+        "zh": "一个人干全部活的独立创业者",
+        "en": "solo founders doing everything themselves"
+      },
+      "why": {
+        "zh": "公开讨论里有人在问「Salesforce：将Freescale开发板转换为Macintosh系统」，现有做法还不省心；具体价值需点开原帖判断。",
+        "en": "Someone raised \"Salesforce: Turning a Freescale Dev Board into a Macintosh\" in public Q&A; open the source to judge the value."
+      },
+      "step": {
+        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+      }
+    },
+    "idea-3-1z0nhlg": {
+      "version": 3,
+      "origin": "template",
+      "persona": "support-team",
+      "brief": null,
+      "headline": {
+        "zh": "关于「Balatro时间线」：给客服团队把这个老出错的环节做稳",
+        "en": "Re: \"The Balatro Timeline\" — make this failing step reliable for support teams"
+      },
+      "who": {
+        "zh": "客服团队",
+        "en": "support teams"
+      },
+      "why": {
+        "zh": "公开讨论里有人在问「Balatro时间线」，现有做法还不省心；具体价值需点开原帖判断。",
+        "en": "Someone raised \"The Balatro Timeline\" in public Q&A; open the source to judge the value."
+      },
+      "step": {
+        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+      }
+    },
+    "idea-3-l26e63": {
+      "version": 3,
+      "origin": "template",
+      "persona": "home-organizer",
+      "brief": null,
+      "headline": {
+        "zh": "关于「用于旅行时存储照片备份的外置硬盘」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
+        "en": "Re: \"External hard drive for storing photo backups wh\" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
+      },
+      "who": {
+        "zh": "要整理通讯录、照片、文件的人",
+        "en": "people organizing contacts, photos and files"
+      },
+      "why": {
+        "zh": "公开讨论里有人在问「用于旅行时存储照片备份的外置硬盘」，现有做法还不省心；具体价值需点开原帖判断。",
+        "en": "Someone raised \"External hard drive for storing photo backups whilst travell\" in public Q&A; open the source to judge the value."
+      },
+      "step": {
+        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+      }
+    },
+    "idea-3-jvf5i8": {
+      "version": 3,
+      "origin": "llm",
+      "persona": "indie-dev",
+      "brief": {
+        "jobStory": {
+          "zh": "当进行标准30分钟预约的可用时段查询时，希望找到合适的空闲时间，以便完成预约，",
+          "en": "When searching for available times for a standard 30-minute appointment, wants to find a suitable slot to complete the booking."
+        },
+        "pain": {
+          "zh": "在可用时段查询中途结束时，系统会错误地显示与已确认的Google日历事件重叠的时段，导致无法继续完成预约。",
+          "en": "The system incorrectly shows an overlapping slot with a confirmed Google Calendar event at the end of the availability search, preventing the user from finishin"
+        },
+        "workaround": {
+          "zh": "假设该用户只能等待查询完成后再尝试，否则不得不放弃当前预约流程。",
+          "en": "The user must either wait for the search to finish or give up the appointment attempt."
+        },
+        "rootObstacle": {
+          "zh": "系统在处理可用时段查询的终止边界时，未能正确过滤已存在的已确认日历事件，导致错误匹配。",
+          "en": "The system fails to properly filter existing confirmed calendar events at the termination boundary of the availability search, causing incorrect matches."
+        },
+        "build": {
+          "zh": "实现一个在可用时段查询结束前自动校验并排除已确认日历事件的逻辑功能。",
+          "en": "Build a function that automatically validates and excludes confirmed calendar events before the availability search ends."
+        },
+        "test": {
+          "zh": "手动创建一个已确认的Google日历事件，然后在相同时间点发起可用时段查询，观察系统是否仍会显示重叠时段。",
+          "en": "Manually create a confirmed Google Calendar event and initiate an availability search at the same time to check if an overlapping slot is still displayed."
+        },
+        "stopIf": {
+          "zh": "若查询结束前系统未排除已确认的Google日历事件，则该机会不值得开发。",
+          "en": "If the system does not exclude confirmed Google Calendar events before the search ends, this idea is not worth developing."
+        },
+        "whyNow": {
+          "zh": "现有证据直接描述了该功能缺失导致的实际问题，无需额外假设。",
+          "en": "The evidence directly describes the practical problem caused by the missing feature, requiring no additional assumptions."
+        }
+      },
+      "headline": {
+        "zh": "实现一个在可用时段查询结束前自动校验并排除已确认日历事件的逻辑功能。",
+        "en": "Build a function that automatically validates and excludes confirmed calendar events before the availability search ends."
+      },
+      "who": {
+        "zh": "当进行标准30分钟预约的可用时段查询时，希望找到合适的空闲时间，以便完成预约，",
+        "en": "When searching for available times for a standard 30-minute appointment, wants to find a suitable slot to complete the booking."
+      },
+      "why": {
+        "zh": "系统在处理可用时段查询的终止边界时，未能正确过滤已存在的已确认日历事件，导致错误匹配。",
+        "en": "The system fails to properly filter existing confirmed calendar events at the termination boundary of the availability search, causing incorrect matches."
+      },
+      "step": {
+        "zh": "手动创建一个已确认的Google日历事件，然后在相同时间点发起可用时段查询，观察系统是否仍会显示重叠时段。",
+        "en": "Manually create a confirmed Google Calendar event and initiate an availability search at the same time to check if an overlapping slot is still displayed."
+      }
+    },
+    "idea-3-16jwtcm": {
+      "version": 3,
+      "origin": "llm",
+      "persona": "solo-founder",
+      "brief": {
+        "jobStory": {
+          "zh": "当独立开发者维护一个调度与预订工作流的代码仓库时，想要避免将Ed25519加密算法硬编码进计划中的桥接设计中，以便后续运行时锁定使用安全加密方案。",
+          "en": "When an indie-developer maintains a code repository for scheduling and booking workflows, they want to avoid hardcoding Ed25519 into the planned bridge design s"
+        },
+        "pain": {
+          "zh": "当前该仓库未上线任何受量子攻击影响的加密实现，若直接将Ed25519纳入桥接设计，后续运行时无法锁定安全加密方案，存在潜在安全风险。",
+          "en": "The repo currently has no live quantum-vulnerable crypto; including Ed25519 directly in the bridge design would prevent the runtime from locking to a secure cip"
+        },
+        "workaround": {
+          "zh": "假设开发者目前采用手动审查加密库依赖、或暂时跳过桥接设计相关功能的方式规避问题，但这会增加开发复杂度且无法保证长期安全性。",
+          "en": "Assuming devs currently avoid the issue by manually reviewing crypto library dependencies or temporarily skipping bridge-design features, this increases complex"
+        },
+        "rootObstacle": {
+          "zh": "缺乏在桥接设计阶段主动排除受量子攻击加密算法的明确约束机制，导致Ed25519可能被误纳入核心设计。",
+          "en": "Lack of a clear constraint mechanism to proactively exclude quantum-vulnerable ciphers during bridge design, causing Ed25519 to potentially be mistakenly includ"
+        },
+        "build": {
+          "zh": "添加一个桥接设计阶段的配置校验函数，当检测到Ed25519被提及时自动阻止其进入设计范围。",
+          "en": "Add a configuration validation function at the bridge design stage that automatically blocks Ed25519 from entering the design scope if detected."
+        },
+        "test": {
+          "zh": "编写该校验函数的单元测试用例，验证当Ed25519出现在桥接设计相关配置中时校验函数返回错误，耗时不超过2小时。",
+          "en": "Write unit tests for the validation function to confirm it returns an error when Ed25519 appears in bridge-design-related configs, within 2 hours."
+        },
+        "stopIf": {
+          "zh": "若校验函数编写完成后，没有任何开发者尝试将该函数集成到实际桥接设计流程中，则应放弃此想法。",
+          "en": "If no developer attempts to integrate the validation function into actual bridge design workflows after it's written, abandon the idea."
+        },
+        "whyNow": {
+          "zh": "当前该仓库尚未上线任何受量子攻击影响的加密实现，存在立即引入安全约束的必要性，无更晚行动的证据。",
+          "en": "The repo currently has no live quantum-vulnerable crypto, making immediate introduction of security constraints necessary; no evidence supports delaying action."
+        }
+      },
+      "headline": {
+        "zh": "添加一个桥接设计阶段的配置校验函数，当检测到Ed25519被提及时自动阻止其进入设计范围。",
+        "en": "Add a configuration validation function at the bridge design stage that automatically blocks Ed25519 from entering the design scope if detected."
+      },
+      "who": {
+        "zh": "当独立开发者维护一个调度与预订工作流的代码仓库时，想要避免将Ed25519加密算法硬编码进计划中的桥接设计中，以便后续运行时锁定使用安全加密方案。",
+        "en": "When an indie-developer maintains a code repository for scheduling and booking workflows, they want to avoid hardcoding Ed25519 into the planned bridge design s"
+      },
+      "why": {
+        "zh": "缺乏在桥接设计阶段主动排除受量子攻击加密算法的明确约束机制，导致Ed25519可能被误纳入核心设计。",
+        "en": "Lack of a clear constraint mechanism to proactively exclude quantum-vulnerable ciphers during bridge design, causing Ed25519 to potentially be mistakenly includ"
+      },
+      "step": {
+        "zh": "编写该校验函数的单元测试用例，验证当Ed25519出现在桥接设计相关配置中时校验函数返回错误，耗时不超过2小时。",
+        "en": "Write unit tests for the validation function to confirm it returns an error when Ed25519 appears in bridge-design-related configs, within 2 hours."
+      }
+    },
+    "idea-3-udtvb5": {
+      "version": 3,
+      "origin": "llm",
+      "persona": "indie-dev",
+      "brief": {
+        "jobStory": {
+          "zh": "当需要将扫描的收据转换为Beancount交易时，独立开发者希望直接生成符合要求的交易记录，以便在本地财务系统中使用。",
+          "en": "When needing to convert scanned receipts into Beancount transactions, an indie developer wants to directly generate compliant transaction records for use in loc"
+        },
+        "pain": {
+          "zh": "当前工具无法处理扫描后的收据图像，导致开发者无法完成交易转换流程。",
+          "en": "The current tool cannot process scanned receipt images, preventing developers from completing the transaction conversion process."
+        },
+        "workaround": {
+          "zh": "假设开发者需手动将收据文字内容复制到其他工具中处理。",
+          "en": "It is assumed the developer must manually copy receipt text content into other tools for processing."
+        },
+        "rootObstacle": {
+          "zh": "缺乏能够直接解析扫描收据图像并提取关键财务信息的输入处理能力。",
+          "en": "There is a lack of input processing capability to directly parse scanned receipt images and extract key financial information."
+        },
+        "build": {
+          "zh": "开发一个可识别收据图像中的金额、日期等字段并输出结构化数据的函数。",
+          "en": "Build a function that identifies fields such as amount and date in receipt images and outputs structured data."
+        },
+        "test": {
+          "zh": "用一张包含金额和日期的扫描收据测试该函数，验证是否能提取出正确格式的数据。",
+          "en": "Test the function using a scanned receipt containing amount and date to verify if correctly formatted data can be extracted."
+        },
+        "stopIf": {
+          "zh": "测试后函数无法从任何扫描收据中提取有效财务信息。",
+          "en": "After testing, the function fails to extract valid financial information from any scanned receipts."
+        },
+        "whyNow": {
+          "zh": "无相关时间证据表明现在必须立即行动。",
+          "en": "There is no timing evidence indicating immediate action is required."
+        }
+      },
+      "headline": {
+        "zh": "开发一个可识别收据图像中的金额、日期等字段并输出结构化数据的函数。",
+        "en": "Build a function that identifies fields such as amount and date in receipt images and outputs structured data."
+      },
+      "who": {
+        "zh": "当需要将扫描的收据转换为Beancount交易时，独立开发者希望直接生成符合要求的交易记录，以便在本地财务系统中使用。",
+        "en": "When needing to convert scanned receipts into Beancount transactions, an indie developer wants to directly generate compliant transaction records for use in loc"
+      },
+      "why": {
+        "zh": "缺乏能够直接解析扫描收据图像并提取关键财务信息的输入处理能力。",
+        "en": "There is a lack of input processing capability to directly parse scanned receipt images and extract key financial information."
+      },
+      "step": {
+        "zh": "用一张包含金额和日期的扫描收据测试该函数，验证是否能提取出正确格式的数据。",
+        "en": "Test the function using a scanned receipt containing amount and date to verify if correctly formatted data can be extracted."
+      }
+    },
+    "idea-3-qtedno": {
+      "version": 3,
+      "origin": "llm",
+      "persona": "indie-dev",
+      "brief": {
+        "jobStory": {
+          "zh": "当俱乐部成员需要查看所有会员的预订记录时，该成员希望使用共享日历功能，以便统一查看所有预订信息。",
+          "en": "When a club member needs to view all members' booking records, they want to use the shared calendar feature to see all booking information together."
+        },
+        "pain": {
+          "zh": "在当前版本中，仅能打开自己的预订记录，无法查看其他成员的预订，导致无法完成统一查看的需求。",
+          "en": "In the current version, only one's own booking records can be opened, preventing access to other members' bookings and failing to meet the need for unified view"
+        },
+        "workaround": {
+          "zh": "假设该成员目前只能手动复制其他成员的预订链接并单独查看，但效率低下且容易出错。",
+          "en": "It is assumed the member currently has to manually copy other members' booking links and view them separately, which is inefficient and prone to errors."
+        },
+        "rootObstacle": {
+          "zh": "系统未允许非当前记录所有者访问共享日历中的其他成员预订记录。",
+          "en": "The system does not allow non-current record owners to access other members' booking records in the shared calendar."
+        },
+        "build": {
+          "zh": "实现一个功能，允许指定角色（如管理员）直接查看共享日历中所有成员的预订记录。",
+          "en": "Build a function that allows specified roles, such as administrators, to directly view all members' booking records in the shared calendar."
+        },
+        "test": {
+          "zh": "创建一个测试账号，授予管理员权限，尝试查看其他成员的预订记录，确认能否成功显示。",
+          "en": "Create a test account with administrator privileges and attempt to view other members' booking records to confirm successful display."
+        },
+        "stopIf": {
+          "zh": "若尝试查看其他成员的预订记录时仍只能看到自己的记录，则说明该需求不存在。",
+          "en": "If attempting to view other members' booking records still only shows one's own records, it indicates the need does not exist."
+        },
+        "whyNow": {
+          "zh": "现有版本已存在相关功能实现，可直接基于现有代码进行开发。",
+          "en": "The relevant functionality already exists in current versions, allowing direct development using existing code."
+        }
+      },
+      "headline": {
+        "zh": "实现一个功能，允许指定角色（如管理员）直接查看共享日历中所有成员的预订记录。",
+        "en": "Build a function that allows specified roles, such as administrators, to directly view all members' booking records in the shared calendar."
+      },
+      "who": {
+        "zh": "当俱乐部成员需要查看所有会员的预订记录时，该成员希望使用共享日历功能，以便统一查看所有预订信息。",
+        "en": "When a club member needs to view all members' booking records, they want to use the shared calendar feature to see all booking information together."
+      },
+      "why": {
+        "zh": "系统未允许非当前记录所有者访问共享日历中的其他成员预订记录。",
+        "en": "The system does not allow non-current record owners to access other members' booking records in the shared calendar."
+      },
+      "step": {
+        "zh": "创建一个测试账号，授予管理员权限，尝试查看其他成员的预订记录，确认能否成功显示。",
+        "en": "Create a test account with administrator privileges and attempt to view other members' booking records to confirm successful display."
+      }
+    },
+    "idea-3-16n7z2b": {
+      "version": 3,
+      "origin": "llm",
+      "persona": "solo-founder",
+      "brief": {
+        "jobStory": {
+          "zh": "当Brian在带有手动填写信息的帖子上需要发送预订确认信息时，他希望系统自动发送该确认邮件，从而完成预订流程确认。",
+          "en": "When Brian needs to send a booking confirmation email on a thread with manually filled information, he wants the system to auto-send the confirmation so the boo"
+        },
+        "pain": {
+          "zh": "当前Brian无法通过现有系统代表自己发送邮件，因为api-proxy阻止了`messages/s`相关操作，导致他无法完成预订确认流程。",
+          "en": "Currently Brian cannot send emails on his behalf via the existing system because the api-proxy blocks `messages/s` operations, preventing him from completing th"
+        },
+        "workaround": {
+          "zh": "假设Brian目前手动执行邮件发送操作，或寻找其他人员代劳，但这会耗费他的时间且存在操作失误风险。",
+          "en": "Assuming Brian currently performs email sends manually, or seeks others to do so on his behalf, this consumes his time and carries risk of operational errors."
+        },
+        "rootObstacle": {
+          "zh": "api-proxy对`messages/s`操作的阻断，是阻碍Brian在指定帖子上发送预订确认邮件的唯一核心障碍。",
+          "en": "The api-proxy blocking of `messages/s` operations is the sole core obstacle preventing Brian from sending the booking confirmation email on the specified thread"
+        },
+        "build": {
+          "zh": "实现一个仅允许在带手动填写信息的帖子上触发、向Brian指定的收件人发送预订确认邮件的单一函数。",
+          "en": "Build a single function that triggers only on threads with manually filled information and sends the booking confirmation email to Brian's designated recipient."
+        },
+        "test": {
+          "zh": "编写该函数代码并保存为可运行的本地文件，验证其能正确接收帖子数据并生成符合规范的确认邮件内容。",
+          "en": "Write the function code and save it as a runnable local file, verifying it correctly receives thread data and generates confirmation email content compliant wit"
+        },
+        "stopIf": {
+          "zh": "若Brian未明确表示需要该功能，或api-proxy规则未被确认允许`messages/s`操作，则应放弃此想法。",
+          "en": "Abandon this idea if Brian does not explicitly state a need for this feature, or if the api-proxy rules are confirmed to disallow `messages/s` operations."
+        },
+        "whyNow": {
+          "zh": "无明确时机证据，但Brian已明确将该需求列为待决策规范，具备启动建设的合理性。",
+          "en": "No clear timing evidence, but Brian has explicitly listed this requirement as a pending decision spec, providing rationale to initiate development."
+        }
+      },
+      "headline": {
+        "zh": "实现一个仅允许在带手动填写信息的帖子上触发、向Brian指定的收件人发送预订确认邮件的单一函数。",
+        "en": "Build a single function that triggers only on threads with manually filled information and sends the booking confirmation email to Brian's designated recipient."
+      },
+      "who": {
+        "zh": "当Brian在带有手动填写信息的帖子上需要发送预订确认信息时，他希望系统自动发送该确认邮件，从而完成预订流程确认。",
+        "en": "When Brian needs to send a booking confirmation email on a thread with manually filled information, he wants the system to auto-send the confirmation so the boo"
+      },
+      "why": {
+        "zh": "api-proxy对`messages/s`操作的阻断，是阻碍Brian在指定帖子上发送预订确认邮件的唯一核心障碍。",
+        "en": "The api-proxy blocking of `messages/s` operations is the sole core obstacle preventing Brian from sending the booking confirmation email on the specified thread"
+      },
+      "step": {
+        "zh": "编写该函数代码并保存为可运行的本地文件，验证其能正确接收帖子数据并生成符合规范的确认邮件内容。",
+        "en": "Write the function code and save it as a runnable local file, verifying it correctly receives thread data and generates confirmation email content compliant wit"
       }
     }
   }

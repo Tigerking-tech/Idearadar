@@ -15,8 +15,12 @@ import { quoteOf, translationKey } from "./ingest-lib.mjs";
 /**
  * 版本升级时缓存自动失效重算。
  * v3：8 段结构化简报（brief）；旧 headline/who/why/step 从简报派生以保持全站兼容。
+ * v4 内容粒度重构：新增产品方向级 `direction` 字段作为卡片标题（为谁 + 解决什么
+ * 痛点 + 做什么），取代旧版把 `build`（最小可造物）当标题导致的「Build a function…」
+ * 函数级工程任务感。build 重定位为「最小可独立交付的工具/服务」，不再是 one function。
+ * 质量门新增新鲜度（相对快照 generatedAt），老帖/单薄条诚实降级为 lead。
  */
-export const IDEA_VERSION = 3;
+export const IDEA_VERSION = 4;
 
 /** 机会简报的 8 个字段顺序（前端渲染顺序、质量闸门、字典共用）。 */
 export const BRIEF_FIELDS = Object.freeze([
@@ -44,9 +48,30 @@ export const BRIEF_FIELDS = Object.freeze([
  * - willingnessToPay：原话出现付费意愿信号（最强证据，单列直通）。
  */
 export const TIER_MIN_MENTIONS = 2;
-export const TIER_MIN_SCORE = 30;
+export const TIER_MIN_SCORE = 28;
+/** 机会级新鲜度窗口：lastSeen 距快照 generatedAt 超过该天数即降级为 lead。 */
+export const TIER_RECENCY_DAYS = 1095;
 
-export function tierOf(item = {}) {
+/**
+ * 新鲜度判定：相对快照 generatedAt（不用墙钟，保证 SSR / 客户端 / 单测一致）。
+ * 缺 generatedAt 时不做新鲜度过滤（向后兼容：裸 tierOf(item) 只做证据强度分级）；
+ * 有基准但本条缺 lastSeen 时无法证明新鲜，降级。
+ */
+export function isFreshForTier(item = {}, generatedAt) {
+  const gen = Date.parse(generatedAt || "");
+  if (!Number.isFinite(gen)) return true;
+  const seen = Date.parse(item?.lastSeen || "");
+  if (!Number.isFinite(seen)) return false;
+  return gen - seen <= TIER_RECENCY_DAYS * 86_400_000;
+}
+
+/**
+ * @param {object} [item]
+ * @param {{ generatedAt?: string }} [opts] 传入快照时间以启用新鲜度门；缺省不判新鲜度。
+ */
+export function tierOf(item = {}, opts = {}) {
+  // 新鲜度门：老帖一律 lead（付费意愿也不例外——多年前的付费意愿对今天没意义）。
+  if (!isFreshForTier(item, opts?.generatedAt)) return "lead";
   if (item?.willingnessToPay) return "opportunity";
   const mentions = Number(item?.mentions) || 0;
   const score = Number(item?.score) || 0;
@@ -123,6 +148,7 @@ export function templateIdea(item = {}) {
     persona,
     // 模板不冒充结构化简报：没有 brief 时前端只显示证据并如实说明。
     brief: null,
+    direction: null,
     headline: {
       zh: `关于「${core}」：给${label.zh}${action.zh}`,
       en: `Re: "${String(item?.title || core).slice(0, 48)}" — ${action.en} for ${label.en}`,
@@ -160,27 +186,28 @@ export const IDEA_SYSTEM_PROMPT = `You are a senior product manager. Given ONE r
 
 HARD RULES — evidence-bound, never fabricate:
 - Everything MUST be grounded ONLY in the given title/quote/signals. Do NOT invent market size, revenue, user counts, competitors, funding, growth rates, percentages, timing, or any number not in the input. If the evidence does not support a claim, say plainly it is unknown / an assumption.
-- Think FIRST PRINCIPLES for rootObstacle and build: strip away the surface symptom, name the ONE underlying obstacle blocking the outcome, then name the SMALLEST single concrete thing that could be built to remove exactly that obstacle (one function, buildable & shippable — never a vague "platform", never "build an MVP and find 3 users").
+- Think FIRST PRINCIPLES for rootObstacle and build: strip away the surface symptom, name the ONE underlying obstacle blocking the outcome, then name the SMALLEST standalone shippable tool/service that removes exactly that obstacle (ONE concrete product that can ship on its own — it may contain several functions, but never a vague "platform", never "build an MVP and find 3 users").
 - FORBIDDEN generic filler anywhere: "做个最小版本找 3 个人试用" / "build an MVP" / "do user interviews" / "make a spreadsheet" / "look it up on the website" / "write a blog post" / any pure research with no concrete artifact.
 - For stopIf, describe an OBSERVABLE signal in plain words. NEVER invent a percentage, count or numeric threshold that is not in the input; the founder sets their own stop threshold, do not pick one for them.
 - Each of the 8 fields is ONE short sentence, in BOTH "zh" (Simplified Chinese) and "en" (English). Keep it concrete and specific to THIS complaint, not reusable boilerplate.
 
 Return ONLY a JSON object with EXACTLY this shape, one element per input, same order, same k, no extra keys, no prose, no markdown:
-{"items":[{"k":"p0","persona":"indie-dev","brief":{"jobStory":{"zh":"…","en":"…"},"pain":{"zh":"…","en":"…"},"workaround":{"zh":"…","en":"…"},"rootObstacle":{"zh":"…","en":"…"},"build":{"zh":"…","en":"…"},"test":{"zh":"…","en":"…"},"stopIf":{"zh":"…","en":"…"},"whyNow":{"zh":"…","en":"…"}}}]}
+{"items":[{"k":"p0","persona":"indie-dev","direction":{"zh":"…","en":"…"},"brief":{"jobStory":{"zh":"…","en":"…"},"pain":{"zh":"…","en":"…"},"workaround":{"zh":"…","en":"…"},"rootObstacle":{"zh":"…","en":"…"},"build":{"zh":"…","en":"…"},"test":{"zh":"…","en":"…"},"stopIf":{"zh":"…","en":"…"},"whyNow":{"zh":"…","en":"…"}}}]}
+- direction (TOP-LEVEL key, sibling of brief): ONE line = the PRODUCT DIRECTION — "for whom + what pain + what product to build". This is the card headline a founder reads first, so it must read as an opportunity ("An X for Y who struggle with Z"), NOT a function/engineering task and NOT a restatement of build. Never copy build into direction.
 
 Field meanings:
 - jobStory: "When <concrete situation>, <specific person> wants to <do X>, so that <outcome>" — a real scenario, not a demographic.
 - pain: the exact step where they get stuck and what it costs them (time/money/risk), from the quote.
 - workaround: what they likely do today instead and why that fails; if unknown, say it is an assumption.
 - rootObstacle: FIRST-PRINCIPLES — the single underlying obstacle that truly blocks the outcome, beneath the surface symptom.
-- build: therefore the smallest single concrete buildable thing that removes that obstacle (one function, not a platform).
+- build: therefore the smallest standalone shippable tool/service that removes that obstacle (one concrete product, may contain several functions, not a platform, not literally "one function").
 - test: the CHEAPEST action that could FALSIFY real demand — a concrete artifact someone could try, with a short time box.
 - stopIf: the observable signal that means you should DROP this idea.
 - whyNow: why this may be worth doing now; if the evidence gives no timing reason, say plainly there is no timing evidence.
 - "persona" MUST be one of: budget-keeper, pet-owner, service-owner, home-organizer, solo-founder, bookkeeper, support-team, scheduler, indie-dev, general.
 - Never truncate or alter any k. Copy it exactly (e.g. "p3").`;
 
-export const IDEA_USER_PREFIX = "Write an evidence-bound opportunity brief for each record. Return exactly one object per input, with all 8 bilingual brief fields:\n\n";
+export const IDEA_USER_PREFIX = "For each record write a product-direction line (top-level direction) plus an evidence-bound opportunity brief. Return exactly one object per input, with top-level direction and all 8 bilingual brief fields:\n\n";
 
 /**
  * 清理模型照抄 JTBD 模板留下的占位符痕迹：`<具体用户>` / `<specific user>` /
@@ -223,8 +250,33 @@ function briefPair(v) {
 const FILLER_RE = /(做个?最小(版本|MVP|可行性产品)|建个?MVP|build an MVP|minimum viable product|最小起步|找\s*[0-9３三]\s*(个|位|名)?人?\s*(试用|访谈)|find 3 (users|people)|[0-9５]\s*场?(用户)?访谈|user interviews|做市场调研|market research|查官网|写(篇)?博客|市场规模|TAM\b|\d+\s*(亿|万)\s*(美元|市场|用户|规模)|\d+\s*(million|billion)|\$\s?\d)/i;
 
 /**
+ * 半成品 JTBD 硬闸门：模型有时照抄模板却没填 wants/so-that，留下
+ * 「…时，希望，以便。」/ "wants to so that" / "so that" 后为空 / 省略号占位。
+ * 这种 jobStory 看似非空实则没信息，放行会让场景与派生标题变成残句。
+ * 对每种非空语言分别检查，避免一种合法语言掩盖另一种残句。
+ */
+function hasHalfBakedJtbd(jobStory) {
+  const reZh = /(希望|想要|期望)\s*[，,]?\s*以便/; // 「希望，以便」：wants 后没有实质动作
+  const reEnWants = /wants?\s+to\s*,?\s*so\s+that/i; // "wants to so that"
+  const reEnSoThatEnd = /so\s+that[\s.!?…]*$/i; // "so that" 后为空
+  const rePlaceholder = /(TBD|TODO|待填|待定|\.\.\.|…)/i;
+  for (const s of [jobStory?.zh, jobStory?.en]) {
+    const v = String(s || "").trim();
+    if (!v) continue;
+    if (rePlaceholder.test(v)) return true;
+    if (/[一-鿿]/.test(v)) {
+      if (reZh.test(v)) return true;
+    } else if (reEnWants.test(v) || reEnSoThatEnd.test(v)) {
+      return true;
+    }
+  }
+  return false;
+}
+
+/**
  * 归一化模型输出的简报。质量闸门：
  * - build 与 jobStory 至少各有一种语言有内容（这两个是「可决策」的核心）；
+ * - jobStory 不得是半成品 JTBD（空 wants/so-that / 占位符）；
  * - 任一段命中套话/编造数字 → 整条判不合格（宁可诚实留白，不拿废话充数）。
  * 返回 Brief 或 null。
  */
@@ -234,18 +286,30 @@ export function normalizeBrief(raw) {
   for (const f of BRIEF_FIELDS) brief[f] = briefPair(raw[f]);
   if (!brief.build.zh && !brief.build.en) return null;
   if (!brief.jobStory.zh && !brief.jobStory.en) return null;
+  if (hasHalfBakedJtbd(brief.jobStory)) return null;
   const all = BRIEF_FIELDS.map((f) => `${brief[f].zh} ${brief[f].en}`).join(" ");
   if (FILLER_RE.test(all)) return null;
   return brief;
 }
 
-/** 从简报派生旧四段，让首页 feed / 今日点子 / 同类线索等既有调用点自动获得实质内容。 */
-function deriveLegacy(brief) {
-  const headline = briefPair(brief.build);
+/** 从 direction + 简报派生旧四段：headline 用产品方向，who/why/step 取自简报。 */
+function deriveLegacy(directionPair, brief) {
   const who = briefPair(brief.jobStory);
   const why = briefPair(brief.rootObstacle);
   const step = briefPair(brief.test);
-  return { headline, who, why, step };
+  return { headline: directionPair, who, why, step };
+}
+
+/** 校验并清洗 direction；双语皆缺 / 过短 / 复述 build → null（整条回退模板）。 */
+function normalizeDirection(rawDirection, buildPair) {
+  const d = briefPair(rawDirection);
+  if (!d.zh && !d.en) return null;
+  if (d.zh.length < 6 && d.en.length < 12) return null;
+  if (buildPair) {
+    if (d.zh && d.zh === buildPair.zh) return null;
+    if (d.en && d.en === buildPair.en) return null;
+  }
+  return d;
 }
 
 /**
@@ -256,17 +320,20 @@ export function normalizeIdea(raw, item = {}) {
   const base = templateIdea(item);
   if (!raw || typeof raw !== "object" || Array.isArray(raw)) return base;
 
-  // v3：优先解析 8 段简报。
+  // v4：优先解析 direction + 8 段简报。
   const brief = normalizeBrief(raw.brief);
   if (brief) {
-    const legacy = deriveLegacy(brief);
+    const direction = normalizeDirection(raw.direction, brief.build);
+    if (!direction) return base; // direction 缺失/过短/复述 build → 不冒充机会，回退模板
+    const legacy = deriveLegacy(direction, brief);
     const persona = PERSONAS.includes(String(raw.persona)) ? String(raw.persona) : base.persona;
     return {
       version: IDEA_VERSION,
       origin: "llm",
       persona,
+      direction,
       brief,
-      // 旧字段从简报派生；某语言缺失时回退模板，保证 SSR 不出现空白。
+      // 旧字段从 direction + 简报派生；某语言缺失时回退模板，保证 SSR 不出现空白。
       headline: { zh: legacy.headline.zh || base.headline.zh, en: legacy.headline.en || base.headline.en },
       who: { zh: legacy.who.zh || base.who.zh, en: legacy.who.en || base.who.en },
       why: { zh: legacy.why.zh || base.why.zh, en: legacy.why.en || base.why.en },
@@ -298,6 +365,7 @@ export function normalizeIdea(raw, item = {}) {
     origin: "llm",
     persona,
     brief: null,
+    direction: null,
     headline,
     who: pick(raw.who, base.who),
     why: pick(raw.why, base.why),

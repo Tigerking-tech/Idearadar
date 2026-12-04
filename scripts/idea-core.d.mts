@@ -21,6 +21,8 @@ export interface IdeaData {
   persona: string;
   /** v3 结构化机会简报；模板/旧格式降级为 null。 */
   brief: BriefData | null;
+  /** v4 产品方向标题（为谁+痛点+做什么）；模板/旧格式为 null。 */
+  direction?: Localized | null;
   headline: Localized;
   who: Localized;
   why: Localized;
@@ -40,11 +42,15 @@ export interface IdeaRecord {
 
 export const IDEA_VERSION: number;
 export const BRIEF_FIELDS: readonly string[];
-/** 机会分级阈值：mentions >= TIER_MIN_MENTIONS 或 score >= TIER_MIN_SCORE 即机会级。 */
+/** 机会分级阈值：新鲜条内 mentions >= TIER_MIN_MENTIONS 或 score >= TIER_MIN_SCORE 即机会级。 */
 export const TIER_MIN_MENTIONS: number;
 export const TIER_MIN_SCORE: number;
-/** 判定一条信号是「已验证机会」还是「未验证线索」。 */
-export function tierOf(item?: IdeaRecord & { mentions?: number; score?: number; willingnessToPay?: boolean }): "opportunity" | "lead";
+/** 机会级新鲜度窗口（天）：lastSeen 距快照 generatedAt 超过则降级为 lead。 */
+export const TIER_RECENCY_DAYS: number;
+/** 新鲜度判定：缺 generatedAt 不判；有基准但缺 lastSeen 视为不新鲜。 */
+export function isFreshForTier(item?: IdeaRecord & { lastSeen?: string }, generatedAt?: string): boolean;
+/** 判定一条信号是「已验证机会」还是「未验证线索」。传 opts.generatedAt 启用新鲜度门。 */
+export function tierOf(item?: IdeaRecord & { mentions?: number; score?: number; willingnessToPay?: boolean; lastSeen?: string }, opts?: { generatedAt?: string }): "opportunity" | "lead";
 export const NICHE_PERSONA: Readonly<Record<string, string>>;
 export const PERSONAS: readonly string[];
 export const PERSONA_LABEL: Readonly<Record<string, Localized>>;

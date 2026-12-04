@@ -964,7 +964,7 @@ export function GuestScan({
                   const brief = hasBrief(idea);
                   const bDict = t.brief;
                   const build = brief ? briefText(idea, "build", locale) : "";
-                  const headline = build || displayTitle(it);
+                  const headline = ideaText(idea, "headline", locale) || build || displayTitle(it);
                   const persona = idea?.persona || "general";
                   const similar = signals
                     .filter((s) => s.id !== it.id && (s.idea?.persona || "general") === persona)

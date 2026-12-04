@@ -258,6 +258,7 @@ test("normalizeIdea：step 为纯中文字符串时保留中文、英文回退�
 
 const briefRec = (k, over = {}) => ({
   k, persona: "indie-dev",
+  direction: { zh: "给要报税的小老板做一个防公式注入的干净导出工具", en: "A formula-safe clean CSV export tool for small owners filing taxes" },
   brief: {
     jobStory: { zh: "当导出联系人给会计时，小老板想把名单存成干净表格以便直接报税", en: "When exporting contacts monthly, a small owner wants a clean sheet so they can file directly" },
     pain: { zh: "名为=1+1的收件人被原样导出，Excel 里当公式执行，得手动清理几十行", en: "A recipient named =1+1 is exported raw and evaluated as a formula in Excel, forcing manual cleanup" },
@@ -308,8 +309,8 @@ test("normalizeIdea：v3 简报采纳，旧四段从简报派生且不再有找3
   const n = normalizeIdea(briefRec("p0"), item());
   assert.equal(n.origin, "llm");
   assert.ok(n.brief, "v3 必须挂 brief");
-  // headline 来自 build、step 来自 test —— 首页/今日点子/同类线索自动获得实质内容。
-  assert.ok(n.headline.zh.includes("纯文本"), "headline 应派生自 build");
+  // headline 来自 direction、step 来自 test —— 首页/今日点子/同类线索自动获得实质内容。
+  assert.ok(n.headline.zh.includes("干净导出"), "headline 应派生自 direction");
   assert.ok(n.step.zh.includes("上传") || n.step.zh.includes("当天"), "step 应派生自 test");
   assert.ok(!/找\s*3\s*(个|位)人试用|最小起步|做个?最小(版本|MVP)/.test(JSON.stringify(n)), "不得残留万能套话");
 });
@@ -337,13 +338,13 @@ test("generateIdeas：v3 简报输出被采纳为 llm，brief 完整", async () 
   assert.equal(stats.generated, 1);
   assert.equal(items[0].idea.origin, "llm");
   assert.ok(items[0].idea.brief, "生成结果应带 8 段简报");
-  assert.ok(items[0].idea.headline.zh.includes("纯文本"));
+  assert.ok(items[0].idea.headline.zh.includes("干净导出"));
 });
 
 test("extractIdeaRecords：尾部漏引号毁掉外层结构时，按字段名逐段恢复简报", () => {
   // 复刻真实 hy-mt2-plus 畸形：最后一段 en 少一个 "，外层 }]}] 被吞进字符串。
   const seg = (f, zh, en) => `"${f}":{"zh":"${zh}","en":"${en}"}`;
-  const broken = '{"items":[{"k":"p0","persona":"indie-dev","brief":{'
+  const broken = '{"items":[{"k":"p0","persona":"indie-dev","direction":{"zh":"给要报税的小老板做一个防公式注入的干净导出工具","en":"A formula-safe clean CSV export tool for small owners"},"brief":{'
     + [seg("jobStory", "当导出联系人时想存成干净表格以便报税", "want a clean sheet to file taxes"),
        seg("pain", "公式被原样导出得手动清理", "formula exported raw, manual cleanup"),
        seg("workaround", "逐行删公式符号", "delete signs row by row"),
@@ -382,6 +383,7 @@ test("generateIdeas：命中历史缓存时清理 JTBD 占位符并把干净结�
   // 模拟 cleanBriefText 加入前写入的历史缓存：结构合法但文本带占位符。
   const dirty = {
     version: IDEA_VERSION, origin: "llm", persona: "general", brief,
+    direction: { zh: "给要报税的小老板做一个防公式注入的干净导出工具", en: "A formula-safe clean CSV export tool" },
     headline: { zh: "旧标题", en: "Old headline" },
     who: { zh: "", en: "" }, why: { zh: "", en: "" }, step: { zh: "", en: "" },
   };
@@ -396,7 +398,7 @@ test("generateIdeas：命中历史缓存时清理 JTBD 占位符并把干净结�
   assert.ok(!/具体用户|特定用户|specific user|specific persona/.test(text), "产物不得残留占位词");
   assert.ok(items[0].idea.brief.jobStory.zh.includes("希望手动录入"), "清理后正文仍完整");
   assert.ok(!/[<>]/.test(JSON.stringify(ideas[key])), "缓存本身也要自愈，不能下轮又带回来");
-  assert.ok(items[0].idea.headline.zh.includes("纯文本"), "旧四段应从清理后的简报重新派生");
+  assert.ok(items[0].idea.headline.zh.includes("干净导出"), "旧四段应从 direction 重新派生");
 });
 
 test("generateIdeas：缓存里不合格的简报不复用，重新生成而不是把套话带回前端", async () => {
@@ -481,10 +483,45 @@ test("数据产物：每条都有 tier，且线索级条目不携带简报", asy
   assert.ok(items.length > 0, "产物为空");
   const missingTier = items.filter((x) => !["opportunity", "lead"].includes(x?.tier)).map((x) => x.id);
   assert.deepEqual(missingTier, [], "每条都必须有 tier");
-  const drift = items.filter((x) => x.tier !== tierOf(x)).map((x) => x.id);
+  const drift = items.filter((x) => x.tier !== tierOf(x, { generatedAt: data.generatedAt })).map((x) => x.id);
   assert.deepEqual(drift, [], "tier 必须与分级规则一致");
   const leadWithBrief = items
     .filter((x) => x.tier === "lead" && x?.idea?.brief)
     .map((x) => x.id);
   assert.deepEqual(leadWithBrief, [], "线索不该有 8 段简报（单条提及写满简报=编造）");
+});
+
+/* ---------------- v4「产品方向 + 质量门」防回归 ---------------- */
+
+test("normalizeBrief：半成品 JTBD（空 wants/so-that / 占位符）判不合格", () => {
+  const a = briefRec("p0").brief;
+  a.jobStory = { zh: "当报告货币更改后，希望，以便。", en: "When currency changes, wants to so that" };
+  assert.equal(normalizeBrief(a), null, "空 wants/so-that 残句");
+  const b = briefRec("p0").brief;
+  b.jobStory = { zh: "当导出时想存表格以便报税", en: "When exporting, wants a sheet so that" };
+  assert.equal(normalizeBrief(b), null, "so that 后为空");
+  const c = briefRec("p0").brief;
+  c.jobStory = { zh: "当导出联系人时想存成干净表格以便报税", en: "When exporting, wants a clean sheet so that they can file directly" };
+  assert.ok(normalizeBrief(c), "完整 JTBD 不应被误杀");
+});
+
+test("normalizeIdea：direction 缺失 / 过短 / 复述 build → 回退模板", () => {
+  const noDir = briefRec("p0"); delete noDir.direction;
+  assert.equal(normalizeIdea(noDir, item()).origin, "template", "缺 direction");
+  const copyBuild = briefRec("p0");
+  copyBuild.direction = { ...copyBuild.brief.build };
+  assert.equal(normalizeIdea(copyBuild, item()).origin, "template", "direction 复述 build");
+  const shortDir = briefRec("p0");
+  shortDir.direction = { zh: "短", en: "x" };
+  assert.equal(normalizeIdea(shortDir, item()).origin, "template", "direction 过短");
+});
+
+test("tierOf：新鲜度门——老帖降级，无 generatedAt 时向后兼容", () => {
+  const gen = "2026-11-19T00:00:00.000Z";
+  const recent = new Date(Date.parse(gen) - 100 * 86400000).toISOString();
+  const stale = new Date(Date.parse(gen) - 4000 * 86400000).toISOString();
+  assert.equal(tierOf(item({ lastSeen: recent }), { generatedAt: gen }), "opportunity");
+  assert.equal(tierOf(item({ lastSeen: stale }), { generatedAt: gen }), "lead", "老帖即便多提及也降级");
+  assert.equal(tierOf(item({ lastSeen: stale, willingnessToPay: true }), { generatedAt: gen }), "lead", "老帖付费意愿也降级");
+  assert.equal(tierOf(item({ lastSeen: recent }), {}), "opportunity", "无 generatedAt 不判新鲜度（向后兼容）");
 });

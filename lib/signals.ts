@@ -139,6 +139,8 @@ export type Idea = {
   persona: string;
   /** v3 结构化机会简报；模板 / 旧格式降级为 null。 */
   brief?: Brief | null;
+  /** v4 产品方向标题（为谁 + 痛点 + 做什么），卡片主标题来源；模板/旧格式为 null。 */
+  direction?: { zh: string; en: string } | null;
   headline: { zh: string; en: string };
   who: { zh: string; en: string };
   why: { zh: string; en: string };
@@ -412,7 +414,7 @@ function norm(n: number | undefined, max = 20): number {
   return Math.max(0, Math.min(1, x / max));
 }
 
-function mapOpportunity(raw: RawOpportunity, history: SignalHistory | null, locale: "en" | "zh", heatDoc: ExternalHeatDoc | null = null, supplyDoc: SupplyDoc | null = null): Signal | null {
+function mapOpportunity(raw: RawOpportunity, history: SignalHistory | null, locale: "en" | "zh", heatDoc: ExternalHeatDoc | null = null, supplyDoc: SupplyDoc | null = null, generatedAt: string | null = null): Signal | null {
   const id = raw.id ?? raw.title ?? "";
   if (!id || typeof raw.title !== "string" || raw.title.length < 6) return null;
   const b = raw.breakdown ?? {};
@@ -467,7 +469,7 @@ function mapOpportunity(raw: RawOpportunity, history: SignalHistory | null, loca
       }
     : null;
   // 分级：采集端已写入则沿用，缺失时用同一套规则本地重算（单一真源在 idea-core）。
-  const tier = raw.tier === "opportunity" || raw.tier === "lead" ? raw.tier : tierOf(raw);
+  const tier = raw.tier === "opportunity" || raw.tier === "lead" ? raw.tier : tierOf(raw, { generatedAt: generatedAt ?? undefined });
   return {
     id,
     title: useZh && titleZh ? titleZh : titleEn,
@@ -514,7 +516,7 @@ export function tryParseLiveSignals(json: unknown, history: SignalHistory | null
     const items = (json as { items?: unknown }).items;
     if (!Array.isArray(items) || items.length === 0) return null;
     const mapped = (items as RawOpportunity[])
-      .map((raw) => mapOpportunity(raw, history, locale, heatDoc, supplyDoc))
+      .map((raw) => mapOpportunity(raw, history, locale, heatDoc, supplyDoc, (json as { generatedAt?: string }).generatedAt ?? null))
       .filter((x): x is Signal => x !== null)
       .filter((s) => s.score >= 20 && s.mentions >= 1);
     return mapped.length >= 3 ? mapped : null;

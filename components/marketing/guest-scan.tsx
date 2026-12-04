@@ -568,12 +568,24 @@ export function GuestScan({
 
   /** NEW 徽标：相对快照时间判断（不是相对今天），避免快照稍旧就永远不显示。 */
   const isNew = (s: Signal) => isFresh(s.lastSeen, generatedAt);
-  /** 「N 天前出现」：相对快照生成时间，诚实反映采集时的新鲜度。 */
+  /**
+   * 「最近出现」：相对快照生成时间，诚实反映采集时的新鲜度。
+   * 老帖子可能是几年前的原话，直接写「3750 天前」既难读又像 bug，按天/月/年分档。
+   */
   const seenAgo = (s: Signal) => {
     if (!s.lastSeen || !generatedAt) return "";
     const days = Math.round((Date.parse(generatedAt) - Date.parse(s.lastSeen)) / 86_400_000);
     if (!Number.isFinite(days) || days < 0) return "";
-    return t.lastSeenAgo.replace("{days}", String(days));
+    if (days <= 1) return t.lastSeenToday;
+    const value = zh
+      ? days < 30 ? `${days} 天` : days < 365 ? `${Math.round(days / 30)} 个月` : `${Math.round(days / 365)} 年`
+      : days < 30 ? `${days}d` : days < 365 ? `${Math.round(days / 30)}mo` : `${Math.round(days / 365)}y`;
+    return t.lastSeenAgo.replace("{value}", value);
+  };
+  /** 线索引语过长时截断并补省略号，避免读起来像内容被吞掉。 */
+  const clipQuote = (s: Signal) => {
+    const q = displayQuote(s);
+    return q.length > 180 ? `${q.slice(0, 180).trimEnd()}…` : q;
   };
   const runningSteps = scanMode === "live" ? t.liveRunningSteps : t.runningSteps;
 
@@ -745,7 +757,7 @@ export function GuestScan({
                           </div>
                           <h5 className="rr-lead-item-title">{displayTitle(s)}</h5>
                           <blockquote className="rr-lead-quote">
-                            {qMark[0]}{displayQuote(s).slice(0, 180)}{qMark[1]}
+                            {qMark[0]}{clipQuote(s)}{qMark[1]}
                           </blockquote>
                           <div className="rr-lead-item-meta">
                             <span>{s.mentions} {t.mentions}</span>
@@ -772,8 +784,12 @@ export function GuestScan({
                     </div>
                   </div>
                 )}
+                {/* 固定 UTC：服务端（容器时区）与浏览器时区不同会导致日期文本
+                    hydration 不一致（实测服务端 11/20、客户端 11/19）。 */}
                 {live && generatedAt && (
-                  <p className="rr-feed-live-note">{t.feedLiveNote} {new Date(generatedAt).toLocaleDateString(zh ? "zh-CN" : "en-US")}</p>
+                  <p className="rr-feed-live-note">
+                    {t.feedLiveNote} {new Date(generatedAt).toLocaleDateString(zh ? "zh-CN" : "en-US", { timeZone: "UTC", year: "numeric", month: "short", day: "numeric" })}
+                  </p>
                 )}
                 {/* 诚实标注：引导历史 / 样本不足 / 口径切换时不把演示趋势冒充真实趋势 */}
                 {live && historySeeded && <p className="rr-feed-seed-note">{t.feedSeedNote}</p>}

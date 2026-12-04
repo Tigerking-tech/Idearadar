@@ -323,7 +323,7 @@ const DEMO_PERSONA: Record<string, string> = {
   email: "home-organizer", form: "solo-founder", analytics: "indie-dev",
   knowledge: "home-organizer", checkout: "service-owner", ci: "indie-dev",
 };
-function demoSignals(locale: "en" | "zh"): Signal[] {
+export function demoSignals(locale: "en" | "zh"): Signal[] {
   const items = locale === "zh" ? GUEST_ITEMS_ZH : GUEST_ITEMS_EN;
   const catMap = locale === "zh" ? CATEGORY_ZH : CATEGORY_EN;
   return items.map((it) => {
@@ -524,81 +524,6 @@ export function tryParseLiveSignals(json: unknown, history: SignalHistory | null
 }
 
 /* ----------------------------- 顶层解析 ----------------------------- */
-
-export type ResolvedFeed = {
-  signals: Signal[];
-  live: boolean;
-  generatedAt: string | null;
-  sourceCount: number;
-  /** 历史快照数量（真实趋势的样本量），0 表示完全没有历史。 */
-  historyCount: number;
-  /** 趋势是否仍含冷启动引导数据（会随真实采集自动退役）。UI 需诚实标注。 */
-  historySeeded: boolean;
-  /** 趋势样本是否足够（>=3 个快照）。不足时全部显示「平稳（样本不足）」。 */
-  trendReady: boolean;
-  /** 历史序列里是否出现召回口径切换（趋势存在断点，需诚实标注）。 */
-  recallSwitch: boolean;
-};
-
-/**
- * 解析发现流数据：
- * - 开启 `IDEARADAR_LIVE_FEED` 且能解析出 >=3 条有效实时信号 → 走实时数据；
- * - 否则回退到本地化演示数据。
- * 两条路径返回完全相同的 `Signal[]` 形状，UI 无需感知差异。
- * 实时路径额外读取 data/history.json，用多快照时序驱动趋势与 sparkline。
- */
-export function resolveSignals(locale: "en" | "zh"): ResolvedFeed {
-  const liveOn = process.env.IDEARADAR_LIVE_FEED === "1" || process.env.IDEARADAR_LIVE_FEED === "true";
-  let live: Signal[] | null = null;
-  let generatedAt: string | null = null;
-  let history: SignalHistory | null = null;
-  if (liveOn) {
-    try {
-      // 运行时读取最新管线输出（try 页为 force-dynamic）
-      const fs = require("fs") as typeof import("fs");
-      const path = require("path") as typeof import("path");
-      const raw = JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "opportunities.json"), "utf8"));
-      let hist: SignalHistory | null = null;
-      try {
-        const parsed = JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "history.json"), "utf8"));
-        if (parsed && Array.isArray(parsed.snapshots)) hist = parsed as SignalHistory;
-      } catch {
-        hist = null; // 历史文件缺失/损坏时安全回退到单快照启发式
-      }
-      history = hist;
-      // 外部热度是可选增强：文件缺失/损坏时传 null，前端不显示，绝不回退到假数据。
-      let heatDoc: ExternalHeatDoc | null = null;
-      try {
-        const parsedHeat = JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "external-heat.json"), "utf8"));
-        if (parsedHeat && parsedHeat.status === "ok" && parsedHeat.byNiche) heatDoc = parsedHeat as ExternalHeatDoc;
-      } catch {
-        heatDoc = null;
-      }
-      // 供给侧参考同样是可选增强：文件缺失/损坏时传 null，前端不显示。
-      let supplyDoc: SupplyDoc | null = null;
-      try {
-        const parsedSupply = JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "supply.json"), "utf8"));
-        if (parsedSupply && parsedSupply.status === "ok" && parsedSupply.byNiche) supplyDoc = parsedSupply as SupplyDoc;
-      } catch {
-        supplyDoc = null;
-      }
-      live = tryParseLiveSignals(raw, hist, locale, heatDoc, supplyDoc);
-      generatedAt = raw?.generatedAt ?? null;
-    } catch {
-      live = null;
-    }
-  }
-  const historyCount = history?.snapshots?.length ?? 0;
-  const historySeeded = Boolean(history?.seeded);
-  // 未标注版本的旧快照视为 v1；序列里出现两个及以上版本即认为存在口径断点。
-  const versions = new Set((history?.snapshots ?? []).map((s) => s.methodVersion ?? 1));
-  const recallSwitch = versions.size > 1;
-  if (live) {
-    return { signals: live, live: true, generatedAt, sourceCount: live.length, historyCount, historySeeded, trendReady: historyCount >= 3, recallSwitch };
-  }
-  const demo = demoSignals(locale);
-  return { signals: demo, live: false, generatedAt: null, sourceCount: demo.length, historyCount: 0, historySeeded: false, trendReady: true, recallSwitch: false };
-}
 
 /* ----------------------------- 关键词检索 ----------------------------- */
 

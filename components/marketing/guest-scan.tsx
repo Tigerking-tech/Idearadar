@@ -5,7 +5,10 @@ import Link from "next/link";
 import { EN_DICT, type Dict, type Locale } from "@/lib/i18n";
 import {
   searchSignals,
-  groupByPersona,
+  topOpportunities,
+  groupByNiche,
+  leadSignals,
+  isFresh,
   ideaText,
   briefText,
   hasBrief,
@@ -55,6 +58,8 @@ const CARD_DIMS: (keyof OpportunityCard["dimensions"])[] = [
  * 属于演示环境的合理妥协；正式上线应换成服务端匿名 session + IP 限流 + 验签 token。
  */
 const STORAGE_KEY = "rr_guest_scans_v1";
+/** 本地收藏：访客不注册也能标记想回看的机会，刷新后仍在。 */
+const FAV_KEY = "rr_guest_favs_v1";
 const MAX_FREE = 3;
 
 type Phase = "idle" | "running" | "done";
@@ -275,6 +280,10 @@ export function GuestScan({
   const displayQuote = (s: Signal) => (showOriginal ? s.quoteOriginal : s.quote);
 
   const [used, setUsed] = useState(0);
+  /** 本地收藏的机会 id；刷新后从 localStorage 恢复，切语言共用。 */
+  const [favs, setFavs] = useState<Set<string>>(new Set());
+  /** 只看收藏：快速回看已标记的机会。 */
+  const [favOnly, setFavOnly] = useState(false);
   const [ready, setReady] = useState(false);
   const [query, setQuery] = useState("");
   const [lastQuery, setLastQuery] = useState("");
@@ -305,6 +314,12 @@ export function GuestScan({
       setUsed(Number.isFinite(raw) ? Math.min(Math.max(Math.trunc(raw), 0), MAX_FREE) : 0);
     } catch {
       setUsed(0);
+    }
+    try {
+      const saved = JSON.parse(window.localStorage.getItem(FAV_KEY) || "[]");
+      if (Array.isArray(saved)) setFavs(new Set(saved.filter((x): x is string => typeof x === "string")));
+    } catch {
+      /* 损坏的收藏记录按空处理，不影响主流程 */
     }
     setReady(true);
     return () => {
@@ -523,11 +538,43 @@ export function GuestScan({
   // 「查看译文」按钮——正是用户反馈「点不开」的那个按钮。
   const hasFeedTranslations = zh && signals.some((s) => s.translated);
   const hasResultTranslations = zh && (results ?? []).some((s) => s.translated);
-  // L2：零输入首屏按「人群 / 场景」分组展示一句话机会，而不是按分数排技术 bug 流。
-  const personaGroups = groupByPersona(signals, 4, 2);
-  const todayIdea = personaGroups[0]?.items[0] ?? null;
-  const personaName = (code: string) =>
-    t.idea.personaNames[code as keyof typeof t.idea.personaNames] ?? code;
+
+  /** 收藏切换：写入本机，刷新后保留。 */
+  function toggleFav(id: string) {
+    setFavs((prev) => {
+      const next = new Set(prev);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      try {
+        window.localStorage.setItem(FAV_KEY, JSON.stringify(Array.from(next)));
+      } catch {
+        /* 隐私模式无 storage 时仅本次会话生效 */
+      }
+      return next;
+    });
+  }
+
+  // 视野范围：只看收藏时收窄到已收藏的机会；否则全量。
+  const scope = favOnly ? signals.filter((s) => favs.has(s.id)) : signals;
+  // Featured 只收「已验证机会」：单条提及未验证的线索不进精选，不替它背书。
+  const featured = topOpportunities(scope, 5);
+  // 今日一个点子 = 全局最高分的已验证机会（不受收藏筛选影响）。
+  const todayIdea = topOpportunities(signals, 1)[0] ?? null;
+  // 按真实赛道（记账 / 宠物 / 预约…）分组，比抽象人群标签更好认。
+  // 已在 Featured 露出的条目不再在分组里重复出现。
+  const featuredIds = new Set(featured.map((s) => s.id));
+  const nicheGroups = groupByNiche(scope.filter((s) => !featuredIds.has(s.id)), 4, 3);
+  const leads = leadSignals(scope);
+
+  /** NEW 徽标：相对快照时间判断（不是相对今天），避免快照稍旧就永远不显示。 */
+  const isNew = (s: Signal) => isFresh(s.lastSeen, generatedAt);
+  /** 「N 天前出现」：相对快照生成时间，诚实反映采集时的新鲜度。 */
+  const seenAgo = (s: Signal) => {
+    if (!s.lastSeen || !generatedAt) return "";
+    const days = Math.round((Date.parse(generatedAt) - Date.parse(s.lastSeen)) / 86_400_000);
+    if (!Number.isFinite(days) || days < 0) return "";
+    return t.lastSeenAgo.replace("{days}", String(days));
+  };
   const runningSteps = scanMode === "live" ? t.liveRunningSteps : t.runningSteps;
 
   return (
@@ -550,15 +597,29 @@ export function GuestScan({
         <div className="rr-try-card-body">
           {!exhausted ? (
             <>
-              {/* 零输入发现流：对标 Exploding Topics 的首屏趋势信息流（结果出现后仍常驻） */}
-              <section className="rr-feed" aria-label={t.feedTitle}>
+              {/* 零输入发现流：Featured 已验证机会 → 按赛道分组 → 原始线索（诚实分层） */}
+              <section className="rr-feed" aria-label={t.featuredTitle}>
                 <div className="rr-feed-head">
-                  <span className="rr-feed-kicker">{t.feedKicker}</span>
-                  <h3 className="rr-feed-title">{t.feedTitle}</h3>
-                  <p className="rr-feed-text">{t.feedText}</p>
+                  <span className="rr-feed-kicker">{t.featuredKicker}</span>
+                  <h3 className="rr-feed-title">{t.featuredTitle}</h3>
+                  <p className="rr-feed-text">{t.featuredText}</p>
                 </div>
 
-                {/* 今日一点子：零输入时首屏 10 秒就能读懂一个「给谁 + 做什么」 */}
+                {/* 收藏条：有收藏时才出现，一键只看收藏 */}
+                {favs.size > 0 && (
+                  <div className="rr-feed-favbar">
+                    <button
+                      type="button"
+                      className={`rr-fav-toggle${favOnly ? " is-on" : ""}`}
+                      aria-pressed={favOnly}
+                      onClick={() => setFavOnly((v) => !v)}
+                    >
+                      {t.favOnly} · {favs.size}
+                    </button>
+                  </div>
+                )}
+
+                {/* 今日一点子：全局最高分的已验证机会，首屏 10 秒读懂一个「给谁 + 做什么」 */}
                 {todayIdea && (
                   <div className="rr-today-idea">
                     <span className="rr-today-kicker">{t.idea.kicker}</span>
@@ -575,10 +636,55 @@ export function GuestScan({
                   </div>
                 )}
 
-                {personaGroups.map((g) => (
-                  <div className="rr-persona-group" key={g.persona}>
+                {/* Featured 横卡：只放已验证机会，带证据分 / NEW / 最近出现 / 真实曲线 */}
+                {featured.length > 0 && (
+                  <div className="rr-featured-grid">
+                    {featured.map((s) => (
+                      <article className="rr-featured-card" key={s.id}>
+                        <div className="rr-featured-top">
+                          <span className="rr-cat-badge">{s.category}</span>
+                          {isNew(s) && <span className="rr-new-badge">{t.newBadge}</span>}
+                          <span className="rr-featured-score" title={t.scoreLabel}>
+                            {s.score}<small>{t.scoreLabel}</small>
+                          </span>
+                        </div>
+                        <h4 className="rr-featured-title">{ideaText(s.idea, "headline", locale) || displayTitle(s)}</h4>
+                        <p className="rr-featured-step">{ideaText(s.idea, "step", locale)}</p>
+                        <div className="rr-featured-bottom">
+                          <Sparkline points={s.spark} trend={s.trend} />
+                          <div className="rr-featured-meta">
+                            <span>{s.mentions} {t.mentions}</span>
+                            {seenAgo(s) && <span>· {seenAgo(s)}</span>}
+                          </div>
+                        </div>
+                        <div className="rr-featured-actions">
+                          <button
+                            type="button"
+                            className={`rr-fav-btn${favs.has(s.id) ? " is-on" : ""}`}
+                            aria-pressed={favs.has(s.id)}
+                            onClick={() => toggleFav(s.id)}
+                          >
+                            {favs.has(s.id) ? t.favRemove : t.favAdd}
+                          </button>
+                          <button
+                            type="button"
+                            className="rr-feed-explore"
+                            disabled={!ready || isRunning}
+                            onClick={() => runScan(s.title, ideaText(s.idea, "headline", locale) || s.title, { forceLocal: true })}
+                          >
+                            {t.exploreLabel} →
+                          </button>
+                        </div>
+                      </article>
+                    ))}
+                  </div>
+                )}
+
+                {/* 按赛道分组：主题是真实采集字段，比抽象人群好认 */}
+                {nicheGroups.map((g) => (
+                  <div className="rr-persona-group" key={g.category}>
                     <div className="rr-persona-head">
-                      <span className="rr-persona-name">{personaName(g.persona)}</span>
+                      <span className="rr-persona-name">{g.category}</span>
                       <span className="rr-persona-count">{g.items.length} {t.idea.groupUnit}</span>
                     </div>
                     <div className="rr-feed-grid">
@@ -597,19 +703,75 @@ export function GuestScan({
                             <span>{s.mentions} {t.mentions}</span>
                             <span>· {zh ? "来源 " : ""}{fmtSources(s.sources.slice(0, 2), zh)}</span>
                           </div>
-                          <button
-                            type="button"
-                            className="rr-feed-explore"
-                            disabled={!ready || isRunning}
-                            onClick={() => runScan(s.title, ideaText(s.idea, "headline", locale) || s.title, { forceLocal: true })}
-                          >
-                            {t.exploreLabel} →
-                          </button>
+                          <div className="rr-feed-item-actions">
+                            <button
+                              type="button"
+                              className={`rr-fav-btn${favs.has(s.id) ? " is-on" : ""}`}
+                              aria-pressed={favs.has(s.id)}
+                              onClick={() => toggleFav(s.id)}
+                            >
+                              {favs.has(s.id) ? t.favRemove : t.favAdd}
+                            </button>
+                            <button
+                              type="button"
+                              className="rr-feed-explore"
+                              disabled={!ready || isRunning}
+                              onClick={() => runScan(s.title, ideaText(s.idea, "headline", locale) || s.title, { forceLocal: true })}
+                            >
+                              {t.exploreLabel} →
+                            </button>
+                          </div>
                         </article>
                       ))}
                     </div>
                   </div>
                 ))}
+
+                {/* 原始线索：单条提及、未验证。不给它们写简报，只摆原话与来源 */}
+                {leads.length > 0 && (
+                  <div className="rr-lead-section">
+                    <div className="rr-lead-head">
+                      <span className="rr-lead-kicker">{t.leadKicker}</span>
+                      <h4 className="rr-lead-title">{t.leadTitle}</h4>
+                      <p className="rr-lead-text">{t.leadText}</p>
+                    </div>
+                    <div className="rr-lead-list">
+                      {leads.map((s) => (
+                        <article className="rr-lead-item" key={s.id}>
+                          <div className="rr-lead-item-top">
+                            <span className="rr-cat-badge">{s.category}</span>
+                            <span className="rr-lead-tier">{t.tierLead}</span>
+                            {isNew(s) && <span className="rr-new-badge">{t.newBadge}</span>}
+                          </div>
+                          <h5 className="rr-lead-item-title">{displayTitle(s)}</h5>
+                          <blockquote className="rr-lead-quote">
+                            {qMark[0]}{displayQuote(s).slice(0, 180)}{qMark[1]}
+                          </blockquote>
+                          <div className="rr-lead-item-meta">
+                            <span>{s.mentions} {t.mentions}</span>
+                            <span>· {fmtSources(s.sources.slice(0, 2), zh)}</span>
+                            {seenAgo(s) && <span>· {seenAgo(s)}</span>}
+                          </div>
+                          <div className="rr-lead-actions">
+                            {typeof s.sourceUrl === "string" && /^https?:\/\//.test(s.sourceUrl) && (
+                              <a className="rr-clue-open" href={s.sourceUrl} target="_blank" rel="noopener noreferrer">
+                                {t.clue.openSource} ↗
+                              </a>
+                            )}
+                            <button
+                              type="button"
+                              className={`rr-fav-btn${favs.has(s.id) ? " is-on" : ""}`}
+                              aria-pressed={favs.has(s.id)}
+                              onClick={() => toggleFav(s.id)}
+                            >
+                              {favs.has(s.id) ? t.favRemove : t.favAdd}
+                            </button>
+                          </div>
+                        </article>
+                      ))}
+                    </div>
+                  </div>
+                )}
                 {live && generatedAt && (
                   <p className="rr-feed-live-note">{t.feedLiveNote} {new Date(generatedAt).toLocaleDateString(zh ? "zh-CN" : "en-US")}</p>
                 )}
@@ -1010,6 +1172,15 @@ export function GuestScan({
                           e.preventDefault();
                           document.getElementById(evidenceId)?.scrollIntoView({ behavior: "smooth", block: "center" });
                         }}>{bDict.followUpItems.evidence}</a>
+                        {/* 更多同类：按该条所属赛道再扫一次，直接扩散到相邻机会 */}
+                        <button
+                          type="button"
+                          className="rr-idea-btn"
+                          disabled={!ready || exhausted || isRunning}
+                          onClick={() => runScan(it.category, it.category, { forceLocal: true })}
+                        >
+                          {t.moreLikeThis} →
+                        </button>
                         <button
                           type="button"
                           className="rr-idea-btn rr-idea-btn-scroll"

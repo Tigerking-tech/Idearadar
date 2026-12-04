@@ -40,6 +40,11 @@ export interface IdeaRecord {
 
 export const IDEA_VERSION: number;
 export const BRIEF_FIELDS: readonly string[];
+/** 机会分级阈值：mentions >= TIER_MIN_MENTIONS 或 score >= TIER_MIN_SCORE 即机会级。 */
+export const TIER_MIN_MENTIONS: number;
+export const TIER_MIN_SCORE: number;
+/** 判定一条信号是「已验证机会」还是「未验证线索」。 */
+export function tierOf(item?: IdeaRecord & { mentions?: number; score?: number; willingnessToPay?: boolean }): "opportunity" | "lead";
 export const NICHE_PERSONA: Readonly<Record<string, string>>;
 export const PERSONAS: readonly string[];
 export const PERSONA_LABEL: Readonly<Record<string, Localized>>;

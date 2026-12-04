@@ -10,7 +10,7 @@
 
 import { GUEST_ITEMS_EN, GUEST_ITEMS_ZH } from "./guest-scan-data";
 import { classifyTrend, localizeSignalLabels } from "../scripts/ingest-lib.mjs";
-import { templateIdea as buildTemplateIdea, personaOf } from "../scripts/idea-core.mjs";
+import { templateIdea as buildTemplateIdea, personaOf, tierOf } from "../scripts/idea-core.mjs";
 
 export type TrendKind = "rising" | "steady" | "peaked";
 
@@ -148,10 +148,17 @@ export type Idea = {
 export type Signal = {
   id: string;
   title: string;
+  /**
+   * 机会分级：opportunity = 已交叉验证（多源提及/高分/付费意愿），配完整简报；
+   * lead = 单条提及、未验证，只展示证据层并诚实标注。与采集端 tierOf 同一规则。
+   */
+  tier: "opportunity" | "lead";
   /** 0–100 证据分 / 信号强度 */
   score: number;
   /** 提及次数（真实采集）或近似计数（演示） */
   mentions: number;
+  /** 最后一次在来源中被看到的日期（ISO）。NEW 判定相对快照 generatedAt，不用今天。 */
+  lastSeen?: string | null;
   sources: string[];
   /** 已本地化的类目标签 */
   category: string;
@@ -300,10 +307,11 @@ export function sparkFromHistory(nicheId: string, history: SignalHistory | null)
 /** 单快照兜底（仅用于没有 nicheId 的条目）：沿用原 recency/frequency 启发式。 */
 function trendFromBreakdown(score: number, b: RawOpportunity["breakdown"]): TrendKind {
   const bd = b ?? {};
-  let trend: TrendKind = "steady";
-  if (norm(bd.recency) >= 0.5 && norm(bd.frequency) >= 0.1) trend = "rising";
-  else if (score < 30) trend = "peaked";
-  return trend;
+  // 没有历史时序佐证时，低分只能说明信号弱，不能谎称「已过峰」—— peaked
+  // 是趋势结论，只能来自真实历史序列（classifyTrend）。单快照一律诚实标 steady，
+  // 否则低分条目全被盖上红色 ▼ 已见顶，用户误以为「这些方向都不行了」。
+  if (norm(bd.recency) >= 0.5 && norm(bd.frequency) >= 0.1) return "rising";
+  return "steady";
 }
 
 /* ----------------------------- 演示数据映射 ----------------------------- */
@@ -330,6 +338,9 @@ function demoSignals(locale: "en" | "zh"): Signal[] {
     return {
       id: it.id,
       title: it.title,
+      // 演示数据是策展过的样本，全部按机会级展示（带完整模板简报）。
+      tier: "opportunity",
+      lastSeen: null,
       score: it.score,
       mentions: it.mentions,
       sources: it.sources,
@@ -369,6 +380,12 @@ type RawOpportunity = {
   opportunityCard?: OpportunityCard;
   /** L1 采集端 idea.mjs 写入的一句话机会（缺失时前端用模板兜底） */
   idea?: Idea;
+  /** 采集端 idea.mjs 写入的分级（缺失时前端用同一规则 tierOf 重算） */
+  tier?: "opportunity" | "lead";
+  /** 原话里出现付费意愿信号（分级直通证据之一） */
+  willingnessToPay?: boolean;
+  /** 最后一次在来源中被看到的日期（ISO），NEW 判定用 */
+  lastSeen?: string;
 };
 
 /** 外部热度产物（scripts/external-heat.mjs 写），按 niche id 索引。 */
@@ -449,10 +466,14 @@ function mapOpportunity(raw: RawOpportunity, history: SignalHistory | null, loca
         sampleSize: Number(supplyDoc?.sampleSize) || 0,
       }
     : null;
+  // 分级：采集端已写入则沿用，缺失时用同一套规则本地重算（单一真源在 idea-core）。
+  const tier = raw.tier === "opportunity" || raw.tier === "lead" ? raw.tier : tierOf(raw);
   return {
     id,
     title: useZh && titleZh ? titleZh : titleEn,
     titleOriginal: titleEn,
+    tier,
+    lastSeen: typeof raw.lastSeen === "string" && raw.lastSeen ? raw.lastSeen : null,
     score,
     mentions: typeof raw.mentions === "number" ? raw.mentions : 0,
     sources,
@@ -670,26 +691,56 @@ export function topSignals(signals: Signal[], n = 6): Signal[] {
 }
 
 /**
- * L2：把信号按「人群 / 场景」分组，供零输入首页的灵感流使用。
- * 分组键是 idea.persona（采集端已按赛道映射，缺失时归 general）。
- * 每组内按分数排序，组间按「该组最高分」排序，保证首屏先看到最强机会。
- * 目的：把「按技术赛道排序的 bug 流」改造成「给谁 + 做什么」的灵感卡。
+ * Featured 区数据源：只取机会级信号，按分数排序（提及量决胜）。
+ * 线索级不进 Featured —— 单条提及未验证，放进「编辑精选」等于替它背书。
  */
-export function groupByPersona(signals: Signal[], maxGroups = 4, perGroup = 2): { persona: string; items: Signal[] }[] {
+export function topOpportunities(signals: Signal[], n = 5): Signal[] {
+  return signals
+    .filter((s) => s.tier === "opportunity")
+    .sort((a, b) => b.score - a.score || b.mentions - a.mentions)
+    .slice(0, n);
+}
+
+/**
+ * 机会按赛道（niche / category）分组，组内按分数排序，组间按组内最高分排序。
+ * 取代按人群分组：人群是模板推断的（10 个枚举），赛道是采集产物的真实字段，
+ * 用户对「记账 / 宠物 / 预约」这类生活场景的辨识度远高于抽象人群标签。
+ */
+export function groupByNiche(signals: Signal[], maxGroups = 4, perGroup = 3): { category: string; items: Signal[] }[] {
   const buckets = new Map<string, Signal[]>();
-  for (const s of signals) {
-    const key = s.idea?.persona || "general";
+  for (const s of signals.filter((x) => x.tier === "opportunity")) {
+    const key = s.category || "Other";
     if (!buckets.has(key)) buckets.set(key, []);
     buckets.get(key)!.push(s);
   }
-  // 避免 Map 迭代器在低 target 下的 downlevelIteration 报错：先收集成数组再遍历。
-  const entries: { persona: string; items: Signal[] }[] = [];
-  buckets.forEach((items, persona) => entries.push({ persona, items }));
+  const entries: { category: string; items: Signal[] }[] = [];
+  buckets.forEach((items, category) => entries.push({ category, items }));
   return entries
-    .map((g) => ({ persona: g.persona, items: [...g.items].sort((a, b) => b.score - a.score || b.mentions - a.mentions) }))
+    .map((g) => ({ category: g.category, items: [...g.items].sort((a, b) => b.score - a.score || b.mentions - a.mentions) }))
     .sort((a, b) => (b.items[0]?.score ?? 0) - (a.items[0]?.score ?? 0) || b.items.length - a.items.length)
     .slice(0, maxGroups)
-    .map((g) => ({ persona: g.persona, items: g.items.slice(0, perGroup) }));
+    .map((g) => ({ category: g.category, items: g.items.slice(0, perGroup) }));
+}
+
+/** 线索区数据源：单条提及、未验证的信号，按分数排序（相对强弱仍有意义）。 */
+export function leadSignals(signals: Signal[]): Signal[] {
+  return signals
+    .filter((s) => s.tier === "lead")
+    .sort((a, b) => b.score - a.score || b.mentions - a.mentions);
+}
+
+/**
+ * NEW 判定：lastSeen 距快照生成时间 <= days 天。
+ * 必须相对 generatedAt（数据快照时间），绝不能用 Date.now() ——
+ * 快照是上周跑的话，相对「今天」所有条目都是旧的，NEW 标签永远不出现；
+ * 相对快照时间才能回答「这条信号是不是这轮采集新发现的」。
+ */
+export function isFresh(lastSeen: string | null | undefined, generatedAt: string | null | undefined, days = 7): boolean {
+  if (!lastSeen || !generatedAt) return false;
+  const seen = Date.parse(lastSeen);
+  const gen = Date.parse(generatedAt);
+  if (Number.isNaN(seen) || Number.isNaN(gen)) return false;
+  return gen - seen <= days * 86_400_000;
 }
 
 /** 一句话机会的本地化取值（SSR 与客户端共用）。 */

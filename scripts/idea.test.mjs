@@ -4,8 +4,11 @@ import {
   IDEA_VERSION, ideaKey, ideaInput, templateIdea, normalizeIdea, generateIdeas,
   NICHE_PERSONA, PERSONAS, extractIdeaRecords,
   BRIEF_FIELDS, normalizeBrief,
+  tierOf, TIER_MIN_MENTIONS, TIER_MIN_SCORE,
 } from "./idea.mjs";
 
+// 默认 fixture 是「机会」级（mentions>=2）：绝大多数用例走的是 LLM 生成路径。
+// 线索级行为用 item({ mentions: 1, score: 0 }) 显式构造。
 const item = (over = {}) => ({
   id: "everyday-money-subscription-tracking",
   nicheId: "everyday-money",
@@ -13,6 +16,8 @@ const item = (over = {}) => ({
   title: "What functions can I use to track subscriptions?",
   titleZh: "用什么功能可以追踪订阅？",
   signals: ["seeking", "manual", "question"],
+  mentions: 2,
+  score: 35,
   evidence: [{ excerpt: "I am struggling to make a spreadsheet to track members' subscriptions" }],
   ...over,
 });
@@ -427,4 +432,59 @@ test("数据产物：简报的停止条件不含凭空百分比阈值", async ()
     })
     .map((x) => x.id);
   assert.deepEqual(bad, [], "stopIf 不该出现无来源的百分比阈值");
+});
+
+test("tierOf：mentions / score / 付费意愿三条晋级规则的边界", () => {
+  assert.equal(tierOf(item({ mentions: TIER_MIN_MENTIONS, score: 0 })), "opportunity");
+  assert.equal(tierOf(item({ mentions: TIER_MIN_MENTIONS - 1, score: 0 })), "lead");
+  assert.equal(tierOf(item({ mentions: 0, score: TIER_MIN_SCORE })), "opportunity");
+  assert.equal(tierOf(item({ mentions: 0, score: TIER_MIN_SCORE - 1 })), "lead");
+  assert.equal(tierOf(item({ mentions: 0, score: 0, willingnessToPay: true })), "opportunity",
+    "付费意愿是最强证据，单条提及也晋级");
+  assert.equal(tierOf({}), "lead", "缺字段按线索处理（宁可降级不可拔高）");
+});
+
+test("generateIdeas：线索级条目零请求走模板，且覆写历史脏缓存自愈", async () => {
+  const lead = item({ mentions: 1, score: 0 });
+  const key = ideaKey(lead);
+  const dirty = { ...normalizeIdea(briefRec("p0"), lead), origin: "llm" };
+  assert.equal(dirty.origin, "llm", "前置：脏缓存确实是一条 llm 简报");
+  let requests = 0;
+  const fetchImpl = async () => { requests += 1; throw new Error("不该被调用"); };
+  const { items, ideas, stats } = await generateIdeas([lead], OPTS(fetchImpl, {
+    cache: { [key]: dirty },
+  }));
+  assert.equal(requests, 0, "线索不消耗 LLM 请求");
+  assert.equal(stats.leads, 1);
+  assert.equal(items[0].idea.origin, "template");
+  assert.equal(items[0].idea.brief, null, "线索只有证据层，没有简报");
+  assert.equal(ideas[key].origin, "template", "脏缓存被模板覆写，下轮不再回流");
+});
+
+test("generateIdeas：机会级条目仍走 LLM，不受线索闸门影响", async () => {
+  let requests = 0;
+  const fetchImpl = async (...a) => { requests += 1; return ideaFetch({ items: [briefRec("p0")] })(...a); };
+  const { items, stats } = await generateIdeas([item()], OPTS(fetchImpl));
+  assert.equal(requests, 1);
+  assert.equal(stats.leads, 0);
+  assert.equal(items[0].idea.origin, "llm");
+  assert.ok(items[0].idea.brief, "机会有完整简报");
+});
+
+// 客户视角：前端按 tier 分层展示。管线必须给每条写 tier，且线索的 brief 恒为
+// null —— 单条提及配 8 段简报等于把一句抱怨脑补成策划案，点开就露馅。
+test("数据产物：每条都有 tier，且线索级条目不携带简报", async () => {
+  const { readFileSync } = await import("node:fs");
+  const file = new URL("../data/opportunities.json", import.meta.url);
+  const data = JSON.parse(readFileSync(file, "utf8"));
+  const items = data.items || [];
+  assert.ok(items.length > 0, "产物为空");
+  const missingTier = items.filter((x) => !["opportunity", "lead"].includes(x?.tier)).map((x) => x.id);
+  assert.deepEqual(missingTier, [], "每条都必须有 tier");
+  const drift = items.filter((x) => x.tier !== tierOf(x)).map((x) => x.id);
+  assert.deepEqual(drift, [], "tier 必须与分级规则一致");
+  const leadWithBrief = items
+    .filter((x) => x.tier === "lead" && x?.idea?.brief)
+    .map((x) => x.id);
+  assert.deepEqual(leadWithBrief, [], "线索不该有 8 段简报（单条提及写满简报=编造）");
 });

@@ -30,6 +30,29 @@ export const BRIEF_FIELDS = Object.freeze([
   "whyNow",        // 为何现在（无证据则诚实留白）
 ]);
 
+/**
+ * 机会分级：把「值得消耗 LLM 生成简报、有资格进 Featured」的机会（opportunity）
+ * 与「只有单条提及、尚未交叉验证」的线索（lead）分开。
+ *
+ * 为什么必须分级：60 条数据里 48 条只有一条原话。给单条问答硬写 8 段简报，
+ * 模型只能把一句话脑补成一篇策划案 —— 用户点开一看全是推断，信任崩塌。
+ * 线索就该诚实展示证据层（原话 + 来源 + 翻译），简报留给验证过的机会。
+ *
+ * 判定只用采集产物里真实存在的字段，不引入新打分：
+ * - mentions >= 2：多个独立来源提到同一麻烦（已交叉验证）；
+ * - score >= 30：采集侧综合分认为值得注意；
+ * - willingnessToPay：原话出现付费意愿信号（最强证据，单列直通）。
+ */
+export const TIER_MIN_MENTIONS = 2;
+export const TIER_MIN_SCORE = 30;
+
+export function tierOf(item = {}) {
+  if (item?.willingnessToPay) return "opportunity";
+  const mentions = Number(item?.mentions) || 0;
+  const score = Number(item?.score) || 0;
+  return mentions >= TIER_MIN_MENTIONS || score >= TIER_MIN_SCORE ? "opportunity" : "lead";
+}
+
 /** 赛道 → 人群 / 场景的稳定映射（确定性模板与前端分组共用，语言无关）。 */
 export const NICHE_PERSONA = Object.freeze({
   "everyday-money": "budget-keeper",

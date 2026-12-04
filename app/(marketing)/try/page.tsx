@@ -2,7 +2,7 @@ import Link from "next/link";
 import { getSEOTags, renderBreadcrumbSchema } from "@/lib/seo";
 import { EN_DICT } from "@/lib/i18n";
 import { GuestScan } from "@/components/marketing/guest-scan";
-import { resolveSignals } from "@/lib/signals";
+import { resolveSignals } from "@/lib/feed";
 
 export const dynamic = "force-dynamic";
 

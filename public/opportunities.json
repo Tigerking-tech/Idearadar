@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T20:47:15.993Z",
+  "generatedAt": "2026-12-05T07:41:01.291Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
     "version": 2,
-    "rejected": 2,
+    "rejected": 1,
     "pinned": 0,
     "cards": 60,
-    "activeNiches": 9
+    "activeNiches": 10
   },
   "recall": {
-    "method": "legacy",
-    "methodVersion": 1,
-    "verdict": "fallback",
+    "method": "relevance",
+    "methodVersion": 2,
+    "verdict": "adopt",
     "topicScope": "any",
     "nicheMetrics": [
       {
         "niche": "everyday-money",
-        "method": "legacy",
+        "method": "relevance",
         "raw": 40,
         "itemCount": 36,
         "recallTitleRate": 0.25,
@@ -26,7 +26,7 @@
       },
       {
         "niche": "pet-and-home-care",
-        "method": "legacy",
+        "method": "relevance",
         "raw": 26,
         "itemCount": 21,
         "recallTitleRate": 0.34615384615384615,
@@ -34,7 +34,7 @@
       },
       {
         "niche": "local-service-booking",
-        "method": "legacy",
+        "method": "relevance",
         "raw": 41,
         "itemCount": 33,
         "recallTitleRate": 0.6341463414634146,
@@ -42,7 +42,7 @@
       },
       {
         "niche": "personal-admin",
-        "method": "legacy",
+        "method": "relevance",
         "raw": 42,
         "itemCount": 33,
         "recallTitleRate": 0.7619047619047619,
@@ -50,43 +50,51 @@
       },
       {
         "niche": "solo-crm",
-        "method": "legacy",
+        "method": "relevance",
         "raw": 246,
-        "itemCount": 11,
-        "recallTitleRate": 0.1016260162601626,
-        "finalTitleRate": 0.18181818181818182
+        "itemCount": 4,
+        "recallTitleRate": 0.556910569105691,
+        "finalTitleRate": 0.5
       },
       {
         "niche": "invoice-export",
-        "method": "legacy",
-        "raw": 220,
-        "itemCount": 24,
-        "recallTitleRate": 0.21363636363636362,
-        "finalTitleRate": 0.5416666666666666
+        "method": "relevance",
+        "raw": 223,
+        "itemCount": 9,
+        "recallTitleRate": 0.515695067264574,
+        "finalTitleRate": 0.8888888888888888
       },
       {
         "niche": "support-transcripts",
-        "method": "legacy",
-        "raw": 240,
-        "itemCount": 37,
-        "recallTitleRate": 0.07083333333333333,
-        "finalTitleRate": 0.07894736842105263
+        "method": "relevance",
+        "raw": 243,
+        "itemCount": 9,
+        "recallTitleRate": 0.448559670781893,
+        "finalTitleRate": 0.4444444444444444
       },
       {
         "niche": "scheduling",
-        "method": "legacy",
-        "raw": 243,
-        "itemCount": 31,
-        "recallTitleRate": 0.16872427983539096,
-        "finalTitleRate": 0.2903225806451613
+        "method": "relevance",
+        "raw": 248,
+        "itemCount": 8,
+        "recallTitleRate": 0.6612903225806451,
+        "finalTitleRate": 0.875
       },
       {
         "niche": "dev-workflow",
-        "method": "legacy",
-        "raw": 219,
-        "itemCount": 12,
-        "recallTitleRate": 0.0776255707762557,
-        "finalTitleRate": 0.08333333333333333
+        "method": "relevance",
+        "raw": 221,
+        "itemCount": 5,
+        "recallTitleRate": 0.4253393665158371,
+        "finalTitleRate": 0.2
+      },
+      {
+        "niche": "auto-6c3c0d95be",
+        "method": "relevance",
+        "raw": 106,
+        "itemCount": 1,
+        "recallTitleRate": 0.09433962264150944,
+        "finalTitleRate": 1
       }
     ]
   },
@@ -95,19 +103,19 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 554
+      "rows": 618
     },
     {
       "id": "so",
       "label": "Stack Exchange / Stack Overflow (official API)",
       "enabled": true,
-      "rows": 37
+      "rows": 35
     },
     {
       "id": "github",
       "label": "GitHub Issues (public REST API)",
       "enabled": true,
-      "rows": 625
+      "rows": 680
     },
     {
       "id": "consumerQa",
@@ -119,7 +127,7 @@
       "id": "rss",
       "label": "Configured RSS / Atom feeds",
       "enabled": true,
-      "rows": 2
+      "rows": 4
     },
     {
       "id": "firstParty",
@@ -135,8 +143,8 @@
     }
   ],
   "totals": {
-    "rawRecords": 1367,
-    "complaintRecords": 256,
+    "rawRecords": 1486,
+    "complaintRecords": 197,
     "opportunities": 60
   },
   "errors": [],
@@ -170,6 +178,9 @@
           "excerpt": "This is for a position in the US. The company is paying for the flight, cab, hotel expenses. The domestic flight is over 4 hours each way. Can I also claim the food expense during my travel and stay. The company provides"
         }
       ],
+      "titleZh": "出差报销是否包含餐费",
+      "quoteZh": "这是美国的一个职位。公司会承担机票、出租车和酒店费用。单程国内航班飞行时间超过4小时。我在旅行和住宿期间能否申请餐费报销？公司提供了",
+      "translationKey": "4kivcq",
       "opportunityCard": {
         "version": 1,
         "dimensions": {
@@ -195,9 +206,6 @@
         ]
       },
       "cardKey": "4kivcq:v1",
-      "titleZh": "出差报销是否包含餐费",
-      "quoteZh": "这是美国的一个职位。公司会承担机票、出租车和酒店费用。单程国内航班飞行时间超过4小时。我在旅行和住宿期间能否申请餐费报销？公司提供了",
-      "translationKey": "4kivcq",
       "idea": {
         "version": 3,
         "origin": "llm",
@@ -256,6 +264,142 @@
       "tier": "opportunity"
     },
     {
+      "id": "scheduling-appointment-booking",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Appointment Booking",
+      "score": 34,
+      "breakdown": {
+        "frequency": 12,
+        "intensity": 4,
+        "recency": 13.5,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 4,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-02T07:14:28.000Z",
+      "evidence": [
+        {
+          "title": "Appointment Booking",
+          "url": "https://github.com/Yalamurimonish/Hospital-Appointment-Booking-System/issues/3",
+          "source": "github",
+          "createdAt": "2026-12-01T11:43:21.000Z",
+          "excerpt": "Allow Patients to cancel appointments."
+        },
+        {
+          "title": "Appointment Booking",
+          "url": "https://github.com/AjayK-Yadav/Hospital-Management-System/issues/3",
+          "source": "github",
+          "createdAt": "2026-12-02T06:43:01.000Z",
+          "excerpt": "Develop a feature that allows patients to book, cancel and view appointments with doctors."
+        },
+        {
+          "title": "Appointment Booking",
+          "url": "https://github.com/umana200525/hospital-management-system/issues/3",
+          "source": "github",
+          "createdAt": "2026-12-02T07:14:28.000Z",
+          "excerpt": "Allow patients to book, view and cancel doctor appointments online."
+        },
+        {
+          "title": "Appointment Booking",
+          "url": "https://github.com/umana200525/hospital-management-system/issues/3",
+          "source": "github",
+          "createdAt": "2026-12-02T07:14:28.000Z",
+          "excerpt": "Allow patients to book, view and cancel doctor appointments online."
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 6,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 5,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 38,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "8v0t09:v1",
+      "titleZh": "预约预订",
+      "quoteZh": "允许患者取消预约。",
+      "translationKey": "8v0t09",
+      "idea": {
+        "version": 3,
+        "origin": "llm",
+        "persona": "solo-founder",
+        "brief": {
+          "jobStory": {
+            "zh": "当医院需要处理患者取消预约的情况时，医院工作人员希望允许患者直接取消预约，以便及时调整后续安排。",
+            "en": "When a hospital needs to handle patient cancellations, staff want to allow patients to directly cancel appointments so they can adjust future schedules promptly"
+          },
+          "pain": {
+            "zh": "当前系统不允许患者自行取消预约，导致工作人员必须手动干预，浪费时间且容易出错。",
+            "en": "The current system doesn’t let patients cancel appointments themselves, forcing staff to intervene manually, wasting time and increasing errors."
+          },
+          "workaround": {
+            "zh": "假设工作人员通过电话或邮件手动联系患者要求取消预约。",
+            "en": "Assuming staff manually contact patients via phone or email to request cancellations."
+          },
+          "rootObstacle": {
+            "zh": "缺乏让患者直接发起取消操作的能力，导致流程依赖人工干预。",
+            "en": "The lack of a capability for patients to directly initiate cancellation requests, forcing the process to rely on manual intervention."
+          },
+          "build": {
+            "zh": "开发一个患者端功能，让用户能够直接输入预约编号并提交取消请求。",
+            "en": "Build a patient-facing feature that lets users enter an appointment ID and submit a cancellation request."
+          },
+          "test": {
+            "zh": "让一名测试用户尝试输入预约编号并提交取消请求，观察是否成功触发系统通知。",
+            "en": "Have a test user enter an appointment ID and submit a cancellation request to see if it triggers a system notification."
+          },
+          "stopIf": {
+            "zh": "如果测试用户无法找到任何方式提交取消请求，则该需求不值得实现。",
+            "en": "If the test user cannot find any way to submit a cancellation request, the need isn’t worth building."
+          },
+          "whyNow": {
+            "zh": "现有系统存在患者无法自主取消的缺陷，亟需解决以提升运营效率。",
+            "en": ""
+          }
+        },
+        "headline": {
+          "zh": "开发一个患者端功能，让用户能够直接输入预约编号并提交取消请求。",
+          "en": "Build a patient-facing feature that lets users enter an appointment ID and submit a cancellation request."
+        },
+        "who": {
+          "zh": "当医院需要处理患者取消预约的情况时，医院工作人员希望允许患者直接取消预约，以便及时调整后续安排。",
+          "en": "When a hospital needs to handle patient cancellations, staff want to allow patients to directly cancel appointments so they can adjust future schedules promptly"
+        },
+        "why": {
+          "zh": "缺乏让患者直接发起取消操作的能力，导致流程依赖人工干预。",
+          "en": "The lack of a capability for patients to directly initiate cancellation requests, forcing the process to rely on manual intervention."
+        },
+        "step": {
+          "zh": "让一名测试用户尝试输入预约编号并提交取消请求，观察是否成功触发系统通知。",
+          "en": "Have a test user enter an appointment ID and submit a cancellation request to see if it triggers a system notification."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "everyday-money-how-do-you-verify-your-household-budget",
       "nicheId": "everyday-money",
       "nicheLabel": "Everyday money: subscriptions, expenses and reimbursements",
@@ -287,6 +431,9 @@
           "excerpt": "I have a monthly household budget where I track income and expenses broken down by category. It's just an Excel spreadsheet where I enter the amounts from all receipts into the appropriate category. It's quite easy to ma"
         }
       ],
+      "titleZh": "如何核实家庭预算",
+      "quoteZh": "我有一个按月制定的家庭预算表，按类别记录收入和支出。它只是一个Excel表格，我把所有收据上的金额填入对应的类别中。操作起来相当简单",
+      "translationKey": "tl2dfw",
       "opportunityCard": {
         "version": 1,
         "dimensions": {
@@ -313,9 +460,6 @@
         ]
       },
       "cardKey": "tl2dfw:v1",
-      "titleZh": "如何核实家庭预算",
-      "quoteZh": "我有一个按月制定的家庭预算表，按类别记录收入和支出。它只是一个Excel表格，我把所有收据上的金额填入对应的类别中。操作起来相当简单",
-      "translationKey": "tl2dfw",
       "idea": {
         "version": 3,
         "origin": "llm",
@@ -405,6 +549,9 @@
           "excerpt": "I am struggling to make a spreadsheet which will help me take control of member's subscription fees. Fees are paid per month. The spreadsheet has 12 horizontal cells, each one for a different month of the year. I created"
         }
       ],
+      "titleZh": "可用哪些功能追踪订阅费用",
+      "quoteZh": "我很难制作出一个能帮我管控会员订阅费的表格。费用是按月支付的。表格有12列横排单元格，每列对应一年中的不同月份。我已经创建了",
+      "translationKey": "6wy4be",
       "opportunityCard": {
         "version": 1,
         "dimensions": {
@@ -431,9 +578,6 @@
         ]
       },
       "cardKey": "6wy4be:v1",
-      "titleZh": "可用哪些功能追踪订阅费用",
-      "quoteZh": "我很难制作出一个能帮我管控会员订阅费的表格。费用是按月支付的。表格有12列横排单元格，每列对应一年中的不同月份。我已经创建了",
-      "translationKey": "6wy4be",
       "idea": {
         "version": 3,
         "origin": "llm",
@@ -492,269 +636,15 @@
       "tier": "opportunity"
     },
     {
-      "id": "scheduling-agenda-offers-an-overlapping-slot-when-the-avail",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Agenda offers an overlapping slot when the availability search ends mid-appointment",
-      "score": 29,
-      "breakdown": {
-        "frequency": 9,
-        "intensity": 0,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 3,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-04T20:19:47.000Z",
-      "evidence": [
-        {
-          "title": "Agenda offers an overlapping slot when the availability search ends mid-appointment",
-          "url": "https://github.com/melgarafael/DeskcommCRM/issues/5667",
-          "source": "github",
-          "createdAt": "2026-12-04T20:19:47.000Z",
-          "excerpt": "## What happened For a standard 30-minute appointment type, shortening an availability search caused it to offer a slot that overlaps a confirmed, opaque Google Calendar event. The same slot was correctly absent when the"
-        },
-        {
-          "title": "Agenda offers an overlapping slot when the availability search ends mid-appointment",
-          "url": "https://github.com/melgarafael/DeskcommCRM/issues/5667",
-          "source": "github",
-          "createdAt": "2026-12-04T20:19:47.000Z",
-          "excerpt": "## What happened For a standard 30-minute appointment type, shortening an availability search caused it to offer a slot that overlaps a confirmed, opaque Google Calendar event. The same slot was correctly absent when the"
-        },
-        {
-          "title": "Agenda offers an overlapping slot when the availability search ends mid-appointment",
-          "url": "https://github.com/melgarafael/DeskcommCRM/issues/5667",
-          "source": "github",
-          "createdAt": "2026-12-04T20:19:47.000Z",
-          "excerpt": "## What happened For a standard 30-minute appointment type, shortening an availability search caused it to offer a slot that overlaps a confirmed, opaque Google Calendar event. The same slot was correctly absent when the"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 3,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 5,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 26,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "jvf5i8:v1",
-      "titleZh": "可用时段查询在预约中途结束时出现重叠时段",
-      "quoteZh": "## 发生情况 对于标准的30分钟预约类型，缩短可用时段查询后，系统给出的时段与已确认的Google日历事件存在重叠。而当",
-      "translationKey": "jvf5i8",
-      "idea": {
-        "version": 3,
-        "origin": "llm",
-        "persona": "indie-dev",
-        "brief": {
-          "jobStory": {
-            "zh": "当进行标准30分钟预约的可用时段查询时，希望找到合适的空闲时间，以便完成预约，",
-            "en": "When searching for available times for a standard 30-minute appointment, wants to find a suitable slot to complete the booking."
-          },
-          "pain": {
-            "zh": "在可用时段查询中途结束时，系统会错误地显示与已确认的Google日历事件重叠的时段，导致无法继续完成预约。",
-            "en": "The system incorrectly shows an overlapping slot with a confirmed Google Calendar event at the end of the availability search, preventing the user from finishin"
-          },
-          "workaround": {
-            "zh": "假设该用户只能等待查询完成后再尝试，否则不得不放弃当前预约流程。",
-            "en": "The user must either wait for the search to finish or give up the appointment attempt."
-          },
-          "rootObstacle": {
-            "zh": "系统在处理可用时段查询的终止边界时，未能正确过滤已存在的已确认日历事件，导致错误匹配。",
-            "en": "The system fails to properly filter existing confirmed calendar events at the termination boundary of the availability search, causing incorrect matches."
-          },
-          "build": {
-            "zh": "实现一个在可用时段查询结束前自动校验并排除已确认日历事件的逻辑功能。",
-            "en": "Build a function that automatically validates and excludes confirmed calendar events before the availability search ends."
-          },
-          "test": {
-            "zh": "手动创建一个已确认的Google日历事件，然后在相同时间点发起可用时段查询，观察系统是否仍会显示重叠时段。",
-            "en": "Manually create a confirmed Google Calendar event and initiate an availability search at the same time to check if an overlapping slot is still displayed."
-          },
-          "stopIf": {
-            "zh": "若查询结束前系统未排除已确认的Google日历事件，则该机会不值得开发。",
-            "en": "If the system does not exclude confirmed Google Calendar events before the search ends, this idea is not worth developing."
-          },
-          "whyNow": {
-            "zh": "现有证据直接描述了该功能缺失导致的实际问题，无需额外假设。",
-            "en": "The evidence directly describes the practical problem caused by the missing feature, requiring no additional assumptions."
-          }
-        },
-        "headline": {
-          "zh": "实现一个在可用时段查询结束前自动校验并排除已确认日历事件的逻辑功能。",
-          "en": "Build a function that automatically validates and excludes confirmed calendar events before the availability search ends."
-        },
-        "who": {
-          "zh": "当进行标准30分钟预约的可用时段查询时，希望找到合适的空闲时间，以便完成预约，",
-          "en": "When searching for available times for a standard 30-minute appointment, wants to find a suitable slot to complete the booking."
-        },
-        "why": {
-          "zh": "系统在处理可用时段查询的终止边界时，未能正确过滤已存在的已确认日历事件，导致错误匹配。",
-          "en": "The system fails to properly filter existing confirmed calendar events at the termination boundary of the availability search, causing incorrect matches."
-        },
-        "step": {
-          "zh": "手动创建一个已确认的Google日历事件，然后在相同时间点发起可用时段查询，观察系统是否仍会显示重叠时段。",
-          "en": "Manually create a confirmed Google Calendar event and initiate an availability search at the same time to check if an overlapping slot is still displayed."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "scheduling-post-quantum-cryptology",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Post-Quantum Cryptology",
-      "score": 29,
-      "breakdown": {
-        "frequency": 9,
-        "intensity": 0,
-        "recency": 14.9,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 3,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-04T15:28:14.000Z",
-      "evidence": [
-        {
-          "title": "Post-Quantum Cryptology",
-          "url": "https://github.com/afaraha8403/balabot/issues/2",
-          "source": "github",
-          "createdAt": "2026-12-04T15:27:01.000Z",
-          "excerpt": "## Summary for this repo **PQC exposure: Low.** No quantum-vulnerable cryptography is live in this repo today. The relevant work is to avoid baking Ed25519 into the planned bridge design and to pin the runtime that does "
-        },
-        {
-          "title": "Post-Quantum Cryptology",
-          "url": "https://github.com/afaraha8403/mental/issues/96",
-          "source": "github",
-          "createdAt": "2026-12-04T15:27:27.000Z",
-          "excerpt": "## Summary for this repo **PQC exposure: Low.** The CLI has zero runtime dependencies and no asymmetric cryptography of its own. The post-quantum-relevant surface is its outbound TLS (via the Node version it runs on) and"
-        },
-        {
-          "title": "Post-Quantum Cryptology",
-          "url": "https://github.com/afaraha8403/balakit/issues/16",
-          "source": "github",
-          "createdAt": "2026-12-04T15:28:14.000Z",
-          "excerpt": "## Summary for this repo **PQC exposure: Low.** The CLI makes no network calls and has no asymmetric cryptography. The only integrity mechanism is npm provenance, which is Sigstore-based and classical today. ## Findings "
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 3,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 5,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 26,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "16jwtcm:v1",
-      "titleZh": "后量子密码学",
-      "quoteZh": "## 该代码库总结 **PQC风险：低。** 目前该代码库中没有使用易受量子攻击的加密算法。相关措施是避免在计划的桥接设计中嵌入Ed25519，并固定用于处理的运行时环境",
-      "translationKey": "16jwtcm",
-      "idea": {
-        "version": 3,
-        "origin": "llm",
-        "persona": "solo-founder",
-        "brief": {
-          "jobStory": {
-            "zh": "当独立开发者维护一个调度与预订工作流的代码仓库时，想要避免将Ed25519加密算法硬编码进计划中的桥接设计中，以便后续运行时锁定使用安全加密方案。",
-            "en": "When an indie-developer maintains a code repository for scheduling and booking workflows, they want to avoid hardcoding Ed25519 into the planned bridge design s"
-          },
-          "pain": {
-            "zh": "当前该仓库未上线任何受量子攻击影响的加密实现，若直接将Ed25519纳入桥接设计，后续运行时无法锁定安全加密方案，存在潜在安全风险。",
-            "en": "The repo currently has no live quantum-vulnerable crypto; including Ed25519 directly in the bridge design would prevent the runtime from locking to a secure cip"
-          },
-          "workaround": {
-            "zh": "假设开发者目前采用手动审查加密库依赖、或暂时跳过桥接设计相关功能的方式规避问题，但这会增加开发复杂度且无法保证长期安全性。",
-            "en": "Assuming devs currently avoid the issue by manually reviewing crypto library dependencies or temporarily skipping bridge-design features, this increases complex"
-          },
-          "rootObstacle": {
-            "zh": "缺乏在桥接设计阶段主动排除受量子攻击加密算法的明确约束机制，导致Ed25519可能被误纳入核心设计。",
-            "en": "Lack of a clear constraint mechanism to proactively exclude quantum-vulnerable ciphers during bridge design, causing Ed25519 to potentially be mistakenly includ"
-          },
-          "build": {
-            "zh": "添加一个桥接设计阶段的配置校验函数，当检测到Ed25519被提及时自动阻止其进入设计范围。",
-            "en": "Add a configuration validation function at the bridge design stage that automatically blocks Ed25519 from entering the design scope if detected."
-          },
-          "test": {
-            "zh": "编写该校验函数的单元测试用例，验证当Ed25519出现在桥接设计相关配置中时校验函数返回错误，耗时不超过2小时。",
-            "en": "Write unit tests for the validation function to confirm it returns an error when Ed25519 appears in bridge-design-related configs, within 2 hours."
-          },
-          "stopIf": {
-            "zh": "若校验函数编写完成后，没有任何开发者尝试将该函数集成到实际桥接设计流程中，则应放弃此想法。",
-            "en": "If no developer attempts to integrate the validation function into actual bridge design workflows after it's written, abandon the idea."
-          },
-          "whyNow": {
-            "zh": "当前该仓库尚未上线任何受量子攻击影响的加密实现，存在立即引入安全约束的必要性，无更晚行动的证据。",
-            "en": "The repo currently has no live quantum-vulnerable crypto, making immediate introduction of security constraints necessary; no evidence supports delaying action."
-          }
-        },
-        "headline": {
-          "zh": "添加一个桥接设计阶段的配置校验函数，当检测到Ed25519被提及时自动阻止其进入设计范围。",
-          "en": "Add a configuration validation function at the bridge design stage that automatically blocks Ed25519 from entering the design scope if detected."
-        },
-        "who": {
-          "zh": "当独立开发者维护一个调度与预订工作流的代码仓库时，想要避免将Ed25519加密算法硬编码进计划中的桥接设计中，以便后续运行时锁定使用安全加密方案。",
-          "en": "When an indie-developer maintains a code repository for scheduling and booking workflows, they want to avoid hardcoding Ed25519 into the planned bridge design s"
-        },
-        "why": {
-          "zh": "缺乏在桥接设计阶段主动排除受量子攻击加密算法的明确约束机制，导致Ed25519可能被误纳入核心设计。",
-          "en": "Lack of a clear constraint mechanism to proactively exclude quantum-vulnerable ciphers during bridge design, causing Ed25519 to potentially be mistakenly includ"
-        },
-        "step": {
-          "zh": "编写该校验函数的单元测试用例，验证当Ed25519出现在桥接设计相关配置中时校验函数返回错误，耗时不超过2小时。",
-          "en": "Write unit tests for the validation function to confirm it returns an error when Ed25519 appears in bridge-design-related configs, within 2 hours."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "invoice-export-xlsx-currency-formats-with-indian-digit-grouping",
+      "id": "invoice-export-xero-booking-invoice-a-run-that-fails-at-the-cre",
       "nicheId": "invoice-export",
       "nicheLabel": "Invoicing and expense export failures",
-      "title": "XLSX: currency formats with Indian digit grouping (#,##,##0.00) are output as raw numbers",
+      "title": "Xero booking invoice: a run that fails at the credit allocation and is retried leaves the card…",
       "score": 29,
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.9,
+        "recency": 14.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -766,14 +656,14 @@
         "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-04T15:39:32.000Z",
+      "lastSeen": "2026-12-04T23:01:02.000Z",
       "evidence": [
         {
-          "title": "XLSX: currency formats with Indian digit grouping (#,##,##0.00) are output as raw numbers",
-          "url": "https://github.com/docling-project/docling/issues/5740",
+          "title": "Xero booking invoice: a run that fails at the credit allocation and is retried leaves the card payment with no local link",
+          "url": "https://github.com/thatskiff33/AlpineClubBookingsNZ/issues/5721",
           "source": "github",
-          "createdAt": "2026-12-04T15:39:32.000Z",
-          "excerpt": "### Bug An XLSX cell whose currency format uses Indian (lakh) digit grouping, such as `[$₹-4009] #,##,##0.00`, converts to the raw value (`1234567.5`). The rupee sign and the two decimals are lost. The same value with `["
+          "createdAt": "2026-12-04T23:01:02.000Z",
+          "excerpt": "## What is wrong When a booking invoice is raised in Xero and its card payment is recorded there, but the step after that fails and the row is run again, the app ends up with no local link to the Xero payment, although X"
         }
       ],
       "opportunityCard": {
@@ -800,26 +690,26 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "uxeeip:v1",
-      "titleZh": "XLSX格式：带印度数字分组规则的货币格式无法正确输出",
-      "quoteZh": "### 漏洞 使用印度（万）数字分组规则的XLSX单元格，例如`[$₹-4009] #,##,##0.00`，会被转换为原始数值（1234567.5），卢比符号和两位小数都会丢失。使用其他格式时则不会出现此问题",
-      "translationKey": "uxeeip",
+      "cardKey": "mo5b6g:v1",
+      "titleZh": "Xero 预订发票：在贷方分配处失败的运行，重试后会使卡片…",
+      "quoteZh": "## 问题是什么 当在 Xero 中开具预订发票且其卡片付款已记录在那里时，但后续步骤失败并重新运行该行，应用最终没有指向 Xero 付款的本地链接，尽管 X",
+      "translationKey": "mo5b6g",
       "idea": {
         "version": 3,
         "origin": "template",
         "persona": "bookkeeper",
         "brief": null,
         "headline": {
-          "zh": "关于「XLSX格式：带印度数字分组规则的货币格式无法正确输出」：给代账会计和管报销的财务把这个老出错的环节做稳",
-          "en": "Re: \"XLSX: currency formats with Indian digit groupin\" — make this failing step reliable for bookkeepers and finance staff"
+          "zh": "关于「Xero 预订发票：在贷方分配处失败的运行，重试后会使卡片…」：给代账会计和管报销的财务把这个老出错的环节做稳",
+          "en": "Re: \"Xero booking invoice: a run that fails at the cr\" — make this failing step reliable for bookkeepers and finance staff"
         },
         "who": {
           "zh": "代账会计和管报销的财务",
           "en": "bookkeepers and finance staff"
         },
         "why": {
-          "zh": "公开讨论里有人在问「XLSX格式：带印度数字分组规则的货币格式无法正确输出」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"XLSX: currency formats with Indian digit grouping (#,##,##0.\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Xero 预订发票：在贷方分配处失败的运行，重试后会使卡片…」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Xero booking invoice: a run that fails at the credit allocat\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -860,6 +750,9 @@
           "excerpt": "In Outlook 2016, how do I export contacts from an outlook profile, while excluding contacts that appear on the global address list? I'm trying to include only contacts that have been added manually. I have access to exch"
         }
       ],
+      "titleZh": "导出Outlook 2016个人联系人，排除全局地址列表中的联系人",
+      "quoteZh": "在Outlook 2016中，如何从某个Outlook配置文件导出联系人，同时排除出现在全局地址列表中的联系人？我只想导入手动添加的联系人。我有访问Exchange的权限",
+      "translationKey": "1rl6xus",
       "opportunityCard": {
         "version": 1,
         "dimensions": {
@@ -886,9 +779,6 @@
         ]
       },
       "cardKey": "1rl6xus:v1",
-      "titleZh": "导出Outlook 2016个人联系人，排除全局地址列表中的联系人",
-      "quoteZh": "在Outlook 2016中，如何从某个Outlook配置文件导出联系人，同时排除出现在全局地址列表中的联系人？我只想导入手动添加的联系人。我有访问Exchange的权限",
-      "translationKey": "1rl6xus",
       "idea": {
         "version": 3,
         "origin": "template",
@@ -914,34 +804,41 @@
       "tier": "lead"
     },
     {
-      "id": "scheduling-twitter-planning-confirm-a-may-be-live-post-agai",
+      "id": "scheduling-appointment-cancellation",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
-      "title": "Twitter planning: confirm a may-be-live post against X's scheduled list",
-      "score": 29,
+      "title": "Appointment Cancellation",
+      "score": 28,
       "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 15,
+        "frequency": 6,
+        "intensity": 4,
+        "recency": 13.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
-      "mentions": 1,
+      "mentions": 2,
       "sources": [
         "github"
       ],
       "signals": [
-        "broken"
+        "churn"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-04T20:22:35.000Z",
+      "lastSeen": "2026-12-01T11:46:39.000Z",
       "evidence": [
         {
-          "title": "Twitter planning: confirm a may-be-live post against X's scheduled list",
-          "url": "https://github.com/ferraroroberto/content-management/issues/668",
+          "title": "Appointment Cancellation",
+          "url": "https://github.com/kazim110786/HA-Booking-System/issues/4",
           "source": "github",
-          "createdAt": "2026-12-04T20:22:35.000Z",
-          "excerpt": "## Symptom In the live planning run of 2026-12-04 19:31 (`results/planning/2026-12-04-193119-summary.md`), Twitter row 20261212 was reported as `FAIL (Composer did not clear …)`. X had in fact scheduled the post: it is i"
+          "createdAt": "2026-12-01T11:42:29.000Z",
+          "excerpt": "Allow patients to cancel their booked appointments."
+        },
+        {
+          "title": "Appointment Cancellation",
+          "url": "https://github.com/muskanmahajan037/hospital-appointment-booking-system/issues/5",
+          "source": "github",
+          "createdAt": "2026-12-01T11:46:39.000Z",
+          "excerpt": "Allow patients to cancel their appointments."
         }
       ],
       "opportunityCard": {
@@ -968,71 +865,104 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "phb1ta:v1",
-      "titleZh": "Twitter规划：确认可能已安排发布的帖子与X的预定列表是否一致",
-      "quoteZh": "## 症状 在2026-12-04 19:31的实时规划运行结果（`results/planning/2026-12-04-193119-summary.md`）中，Twitter编号为20261212的帖子被标记为FAIL（Composer未完成清理……）。但实际上X已经安排了该帖子的发布：它确实存在",
-      "translationKey": "phb1ta",
+      "cardKey": "coqzqv:v1",
+      "titleZh": "预约取消",
+      "quoteZh": "允许患者取消已预订的预约。",
+      "translationKey": "coqzqv",
       "idea": {
         "version": 3,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
+        "origin": "llm",
+        "persona": "service-owner",
+        "brief": {
+          "jobStory": {
+            "zh": "当患者已预订挂号时间时，服务提供者希望允许其取消预约，以便灵活调整服务排期，从而保障可用服务资源不被浪费。",
+            "en": "When patients have booked appointment slots, service providers want to allow them to cancel those bookings so they can flexibly adjust service schedules and avo"
+          },
+          "pain": {
+            "zh": "当前患者无法自行取消已预订的预约，服务提供者只能手动处理取消请求，这会消耗大量时间并增加人工出错风险。",
+            "en": "Currently patients cannot cancel their booked appointments themselves; service providers must manually handle cancellation requests, which consumes significant"
+          },
+          "workaround": {
+            "zh": "假设服务提供者目前通过电话或邮件手动联系患者要求取消，这种方式效率低且容易遗漏，属于临时替代方案。",
+            "en": "Assuming service providers currently manually contact patients via phone or email to request cancellations, this approach is inefficient and prone to omissions,"
+          },
+          "rootObstacle": {
+            "zh": "缺少患者端自助取消预约的功能入口，导致取消请求必须依赖人工流转，是阻碍取消流程落地的核心障碍。",
+            "en": "The lack of a patient-facing self-service cancellation feature prevents cancellation requests from flowing automatically; this is the core obstacle blocking the"
+          },
+          "build": {
+            "zh": "开发患者端预约详情页内的“取消预约”按钮，点击后弹出确认对话框，确认后更新预约状态为取消，并同步推送通知给服务提供者。",
+            "en": "Build a 'Cancel Appointment' button on the patient's appointment details page; clicking it opens a confirmation dialog, updates the appointment status to cancel"
+          },
+          "test": {
+            "zh": "在产品原型中添加该按钮功能，邀请1名服务提供者试用3个工作日，观察是否主动发起取消操作。",
+            "en": "Add the button functionality to a product prototype, invite 1 service provider to test it for 3 working days, and observe whether they initiate cancellation act"
+          },
+          "stopIf": {
+            "zh": "若1名服务提供者在3个工作日内未主动发起任何取消操作，则表明需求不足，应停止开发。",
+            "en": "If 1 service provider does not initiate any cancellation actions within 3 working days, demand is insufficient and development should be halted."
+          },
+          "whyNow": {
+            "zh": "现有证据显示该功能与流失相关，当前有明确改进空间，因此值得优先开发。",
+            "en": "Current evidence indicates this feature is linked to churn, so there is clear room for improvement and it warrants priority development."
+          }
+        },
         "headline": {
-          "zh": "关于「Twitter规划：确认可能已安排发布的帖子与X的预定列表是否一致」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Twitter planning: confirm a may-be-live post aga\" — make this failing step reliable for people scheduling appointments"
+          "zh": "开发患者端预约详情页内的“取消预约”按钮，点击后弹出确认对话框，确认后更新预约状态为取消，并同步推送通知给服务提供者。",
+          "en": "Build a 'Cancel Appointment' button on the patient's appointment details page; clicking it opens a confirmation dialog, updates the appointment status to cancel"
         },
         "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
+          "zh": "当患者已预订挂号时间时，服务提供者希望允许其取消预约，以便灵活调整服务排期，从而保障可用服务资源不被浪费。",
+          "en": "When patients have booked appointment slots, service providers want to allow them to cancel those bookings so they can flexibly adjust service schedules and avo"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Twitter规划：确认可能已安排发布的帖子与X的预定列表是否一致」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Twitter planning: confirm a may-be-live post against X's sch\" in public Q&A; open the source to judge the value."
+          "zh": "缺少患者端自助取消预约的功能入口，导致取消请求必须依赖人工流转，是阻碍取消流程落地的核心障碍。",
+          "en": "The lack of a patient-facing self-service cancellation feature prevents cancellation requests from flowing automatically; this is the core obstacle blocking the"
         },
         "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+          "zh": "在产品原型中添加该按钮功能，邀请1名服务提供者试用3个工作日，观察是否主动发起取消操作。",
+          "en": "Add the button functionality to a product prototype, invite 1 service provider to test it for 3 working days, and observe whether they initiate cancellation act"
         }
       },
-      "tier": "lead"
+      "tier": "opportunity"
     },
     {
-      "id": "solo-crm-data-machine-events-ticket-url-dedup-key-strips-",
-      "nicheId": "solo-crm",
-      "nicheLabel": "CRM complexity for solo founders",
-      "title": "data-machine-events: ticket-URL dedup key strips query strings, imports overwrite unrelated…",
-      "score": 29,
+      "id": "dev-workflow-us-banks-are-sharing-social-security-numbers-wit",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "score": 28,
       "breakdown": {
         "frequency": 3,
-        "intensity": 6,
-        "recency": 14.9,
+        "intensity": 5,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
       "mentions": 1,
       "sources": [
-        "github"
+        "hn"
       ],
       "signals": [
-        "broken"
+        "wish"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-04T18:10:27.000Z",
+      "lastSeen": "2026-12-04T18:12:02.000Z",
       "evidence": [
         {
-          "title": "data-machine-events: ticket-URL dedup key strips query strings, imports overwrite unrelated (incl. human-owned) events",
-          "url": "https://github.com/Extra-Chill/data-machine/issues/4264",
-          "source": "github",
-          "createdAt": "2026-12-04T18:10:27.000Z",
-          "excerpt": "## Bug: event imports overwrite unrelated events because the ticket-URL dedup key drops query strings **Plugin:** `plugins/data-machine-events` ### Evidence (events.extrachill.com, blog 7) `datamachine_normalize_ticket_u"
+          "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+          "url": "https://news.ycombinator.com/item?id=50764584",
+          "source": "hn",
+          "createdAt": "2026-12-04T18:12:02.000Z",
+          "excerpt": "How difficult would it be to devise an alternative to Social Security Numbers? Something more OAuth-y? Like I have a government account. Whenever I need to set up a bank account, apply for college, set up electrical serv"
         }
       ],
       "opportunityCard": {
         "version": 1,
         "dimensions": {
           "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
+          "urgency": 3,
+          "feasibility": 5,
           "monetization": 0,
           "confidence": 4,
           "competition": null,
@@ -1042,7 +972,7 @@
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
         "total": 32,
-        "audience": "solo",
+        "audience": "unknown",
         "validation": "interview",
         "riskFlags": [
           "single-source",
@@ -1051,583 +981,26 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "12pd2rh:v1",
+      "cardKey": "1cut0tl:v1",
+      "titleZh": "美国银行正与广告巨头 Reddit、X 共享社会安全号码",
+      "quoteZh": "设计一个替代社会安全号码的方案会有多困难？某种更偏向 OAuth 的方式？比如我有一个政府账户。每当我需要开设银行账户、申请大学、设置电气服",
+      "translationKey": "1cut0tl",
       "idea": {
         "version": 3,
         "origin": "template",
-        "persona": "solo-founder",
+        "persona": "indie-dev",
         "brief": null,
         "headline": {
-          "zh": "关于「data-machine-events: ticket-URL dedup key strips query strin」：给一个人干全部活的独立创业者把这个老出错的环节做稳",
-          "en": "Re: \"data-machine-events: ticket-URL dedup key strips\" — make this failing step reliable for solo founders doing everything themselves"
+          "zh": "关于「美国银行正与广告巨头 Reddit、X 共享社会安全号码」：给独立开发者补上现在缺的这个功能",
+          "en": "Re: \"US banks are sharing Social Security numbers wit\" — add the capability that is missing today for indie developers"
         },
         "who": {
-          "zh": "一个人干全部活的独立创业者",
-          "en": "solo founders doing everything themselves"
+          "zh": "独立开发者",
+          "en": "indie developers"
         },
         "why": {
-          "zh": "公开讨论里有人在问「data-machine-events: ticket-URL dedup key strips query strin」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"data-machine-events: ticket-URL dedup key strips query strin\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
-      "id": "solo-crm-orders-placed-by-the-authorisation-webhook-are-m",
-      "nicheId": "solo-crm",
-      "nicheLabel": "CRM complexity for solo founders",
-      "title": "Orders placed by the AUTHORISATION webhook are missing the payment details: savePaymentDetails…",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-04T19:30:29.000Z",
-      "evidence": [
-        {
-          "title": "Orders placed by the AUTHORISATION webhook are missing the payment details: savePaymentDetails only runs from storefront requests",
-          "url": "https://github.com/Adyen/adyen-salesforce-commerce-cloud/issues/1584",
-          "source": "github",
-          "createdAt": "2026-12-04T19:30:29.000Z",
-          "excerpt": "**Describe the bug** Unless `/payments` authorises the payment right at Place Order, the payment details are saved to the payment transaction only when the shopper's browser reaches the confirmation step (`Adyen-ShowConf"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "solo",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "63z0jp:v1",
-      "idea": {
-        "version": 3,
-        "origin": "template",
-        "persona": "solo-founder",
-        "brief": null,
-        "headline": {
-          "zh": "关于「Orders placed by the AUTHORISATION webhook are missing the p」：给一个人干全部活的独立创业者把这个老出错的环节做稳",
-          "en": "Re: \"Orders placed by the AUTHORISATION webhook are m\" — make this failing step reliable for solo founders doing everything themselves"
-        },
-        "who": {
-          "zh": "一个人干全部活的独立创业者",
-          "en": "solo founders doing everything themselves"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Orders placed by the AUTHORISATION webhook are missing the p」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Orders placed by the AUTHORISATION webhook are missing the p\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
-      "id": "support-transcripts-dcr-oauth2-requests-not-using-the-configured-htt",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "DCR OAuth2 requests not using the configured HTTP proxy in Gravitee APIM Management API",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.9,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-04T15:28:49.000Z",
-      "evidence": [
-        {
-          "title": "DCR OAuth2 requests not using the configured HTTP proxy in Gravitee APIM Management API",
-          "url": "https://github.com/gravitee-io/issues/issues/12157",
-          "source": "github",
-          "createdAt": "2026-12-04T15:28:49.000Z",
-          "excerpt": "## Describe the bug : The OAuth2 Dynamic Client Registration (DCR) client in the Management API builds its own Apache HttpClient 4 instance with no proxy configuration applied. All three DCR outbound calls therefore bypa"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1c7lgfj:v1",
-      "idea": {
-        "version": 3,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "headline": {
-          "zh": "关于「DCR OAuth2 requests not using the configured HTTP proxy in G」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"DCR OAuth2 requests not using the configured HTT\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「DCR OAuth2 requests not using the configured HTTP proxy in G」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"DCR OAuth2 requests not using the configured HTTP proxy in G\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
-      "id": "support-transcripts-llm-proxy-openai-format-usage-from-an-anthropic-",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "LLM Proxy: OpenAI-format usage from an Anthropic upstream leaves prompt-cache tokens out of…",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.9,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-04T16:42:22.000Z",
-      "evidence": [
-        {
-          "title": "LLM Proxy: OpenAI-format usage from an Anthropic upstream leaves prompt-cache tokens out of input_tokens / prompt_tokens",
-          "url": "https://github.com/gravitee-io/issues/issues/12158",
-          "source": "github",
-          "createdAt": "2026-12-04T16:42:22.000Z",
-          "excerpt": "Describe the bug : **------------------** When an LLM Proxy API receives an OpenAI Responses request (POST /responses) and forwards it to an Anthropic Messages upstream (ANTHROPIC provider, including Claude on AWS Bedroc"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "14n0qav:v1",
-      "idea": {
-        "version": 3,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "headline": {
-          "zh": "关于「LLM Proxy: OpenAI-format usage from an Anthropic upstream le」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"LLM Proxy: OpenAI-format usage from an Anthropic\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「LLM Proxy: OpenAI-format usage from an Anthropic upstream le」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"LLM Proxy: OpenAI-format usage from an Anthropic upstream le\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
-      "id": "support-transcripts-spf-for-jhtrt-org-uk-fails-with-permerror-includ",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "SPF for jhtrt.org.uk fails with permerror: include:hover.com is Hover's own company record",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-04T00:00:54.000Z",
-      "evidence": [
-        {
-          "title": "SPF for jhtrt.org.uk fails with permerror: include:hover.com is Hover's own company record",
-          "url": "https://github.com/hlbtyne/jhtrt/issues/43",
-          "source": "github",
-          "createdAt": "2026-12-04T00:00:54.000Z",
-          "excerpt": "SPF checks for mail from `@jhtrt.org.uk` currently end in **permerror**, so SPF fails for every message, including mail sent through your Hover mailbox. There's no DMARC record, so nothing is rejected outright, but Gmail"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "k52jpy:v1",
-      "idea": {
-        "version": 3,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "headline": {
-          "zh": "关于「SPF for jhtrt.org.uk fails with permerror: include:hover.com」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"SPF for jhtrt.org.uk fails with permerror: inclu\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「SPF for jhtrt.org.uk fails with permerror: include:hover.com」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"SPF for jhtrt.org.uk fails with permerror: include:hover.com\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
-      "id": "support-transcripts-tls-1-2-session-resumption-fails-with-internal-e",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "TLS 1.2 session resumption fails with internal_error on 4.13 (Java 25) when SNI is enabled",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-04T19:10:13.000Z",
-      "evidence": [
-        {
-          "title": "TLS 1.2 session resumption fails with internal_error on 4.13 (Java 25) when SNI is enabled",
-          "url": "https://github.com/gravitee-io/issues/issues/12159",
-          "source": "github",
-          "createdAt": "2026-12-04T19:10:13.000Z",
-          "excerpt": "Describe the bug : ------------------ On APIM 4.13 gateways, TLS connections start failing a few minutes after startup when SNI is enabled on the listener. A client that reconnects and tries to resume an earlier TLS 1.2 "
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "y4hfcq:v1",
-      "idea": {
-        "version": 3,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "headline": {
-          "zh": "关于「TLS 1.2 session resumption fails with internal_error on 4.13」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"TLS 1.2 session resumption fails with internal_e\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「TLS 1.2 session resumption fails with internal_error on 4.13」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"TLS 1.2 session resumption fails with internal_error on 4.13\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
-      "id": "support-transcripts-watchlist-star-a-failed-api-call-rolls-back-the-",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "Watchlist star: a failed API call rolls back the watch set but not the buttons' aria-pressed…",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.9,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-04T16:14:24.000Z",
-      "evidence": [
-        {
-          "title": "Watchlist star: a failed API call rolls back the watch set but not the buttons' aria-pressed state",
-          "url": "https://github.com/Trac-Systems/intercom-gator/issues/44",
-          "source": "github",
-          "createdAt": "2026-12-04T16:14:24.000Z",
-          "excerpt": "## Severity **Low — when a watchlist star API call fails, the handler rolls back the watch set but not the buttons' `aria-pressed` state, leaving the star visually (and to assistive tech) \"watched\" while the token is not"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1jm13g9:v1",
-      "idea": {
-        "version": 3,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "headline": {
-          "zh": "关于「Watchlist star: a failed API call rolls back the watch set b」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"Watchlist star: a failed API call rolls back the\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Watchlist star: a failed API call rolls back the watch set b」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Watchlist star: a failed API call rolls back the watch set b\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
-      "id": "support-transcripts-yoga-mom-talk-links-to-review-december-2026",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "Yoga Mom Talk links to review (December 2026)",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.9,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-04T18:11:31.000Z",
-      "evidence": [
-        {
-          "title": "Yoga Mom Talk links to review (December 2026)",
-          "url": "https://github.com/travisvought-byte/Ohiomom/issues/97",
-          "source": "github",
-          "createdAt": "2026-12-04T18:11:31.000Z",
-          "excerpt": "Checked 457 links. ## Links that are broken Open each one to be sure, then correct the listing. Fix `data/ymt/` and run `python3 scripts/ymt_build.py`. - https://www.aje-dc.org/ (HTTP 500), used by `dc-pti` ## Links a ro"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "n2ekp9:v1",
-      "idea": {
-        "version": 3,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "headline": {
-          "zh": "关于「Yoga Mom Talk links to review (December 2026)」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"Yoga Mom Talk links to review (December 2026)\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Yoga Mom Talk links to review (December 2026)」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Yoga Mom Talk links to review (December 2026)\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「美国银行正与广告巨头 Reddit、X 共享社会安全号码」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"US banks are sharing Social Security numbers with advertisin\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -1668,6 +1041,9 @@
           "excerpt": "What is the best way to get receipts of the actual trips when filing expense reports during business travel in the Netherlands? The specificity is the use of the OV-chipkaart with preloaded balance to pay for the trips. "
         }
       ],
+      "titleZh": "荷兰公共交通费用报销方式",
+      "quoteZh": "在荷兰出差报销时，获取实际出行凭证的最佳方法是什么？具体是指使用预充值余额的OV-chipkaart支付行程费用。",
+      "translationKey": "16yz8hb",
       "opportunityCard": {
         "version": 1,
         "dimensions": {
@@ -1694,9 +1070,6 @@
         ]
       },
       "cardKey": "16yz8hb:v1",
-      "titleZh": "荷兰公共交通费用报销方式",
-      "quoteZh": "在荷兰出差报销时，获取实际出行凭证的最佳方法是什么？具体是指使用预充值余额的OV-chipkaart支付行程费用。",
-      "translationKey": "16yz8hb",
       "idea": {
         "version": 3,
         "origin": "template",
@@ -1713,89 +1086,6 @@
         "why": {
           "zh": "公开讨论里有人在问「荷兰公共交通费用报销方式」，现有做法还不省心；具体价值需点开原帖判断。",
           "en": "Someone raised \"How are business travel expenses usually reported when using\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
-      "id": "invoice-export-store-shopwired-order-lines-that-come-without-a-",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "Store ShopWired order lines that come without a VAT rate",
-      "score": 28,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.4,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-03T17:26:46.000Z",
-      "evidence": [
-        {
-          "title": "Store ShopWired order lines that come without a VAT rate",
-          "url": "https://github.com/alzproducts/alz-core/issues/1384",
-          "source": "github",
-          "createdAt": "2026-12-03T17:26:46.000Z",
-          "excerpt": "Short name: shopwired-line-null-vat-rate ## Goal Store a ShopWired order line that the API returns without `vatRate`, so one such line no longer fails a whole page of orders. This unblocks the historical order backfill ("
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "3t3e5n:v1",
-      "titleZh": "存储不含增值税率的ShopWired订单行",
-      "quoteZh": "简写：shopwired-line-null-vat-rate ## 目标：存储API返回且不包含vatRate字段的ShopWired订单行，避免因某一行缺失导致整页订单处理失败，从而解决历史订单数据补全问题。",
-      "translationKey": "3t3e5n",
-      "idea": {
-        "version": 3,
-        "origin": "template",
-        "persona": "bookkeeper",
-        "brief": null,
-        "headline": {
-          "zh": "关于「存储不含增值税率的ShopWired订单行」：给代账会计和管报销的财务把这个老出错的环节做稳",
-          "en": "Re: \"Store ShopWired order lines that come without a \" — make this failing step reliable for bookkeepers and finance staff"
-        },
-        "who": {
-          "zh": "代账会计和管报销的财务",
-          "en": "bookkeepers and finance staff"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「存储不含增值税率的ShopWired订单行」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Store ShopWired order lines that come without a VAT rate\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -1836,6 +1126,9 @@
           "excerpt": "I have taken appointment for my UK travel visa one week from now. But I want to cancel my UK trip. Can I claim refund for appointment fees paid on appointment cancellation?"
         }
       ],
+      "titleZh": "能否在预约日期前退还英国签证预约费",
+      "quoteZh": "我已预约一周后的英国旅游签证办理。但现在想取消行程，是否可以申请退还已支付的预约费用？",
+      "translationKey": "h48wuj",
       "opportunityCard": {
         "version": 1,
         "dimensions": {
@@ -1862,9 +1155,6 @@
         ]
       },
       "cardKey": "h48wuj:v1",
-      "titleZh": "能否在预约日期前退还英国签证预约费",
-      "quoteZh": "我已预约一周后的英国旅游签证办理。但现在想取消行程，是否可以申请退还已支付的预约费用？",
-      "translationKey": "h48wuj",
       "idea": {
         "version": 3,
         "origin": "template",
@@ -1921,6 +1211,9 @@
           "excerpt": "How to set a specific reminder time, say Oct 21 2013 11:33 AM, for an appointment in MS Outlook 2010, which is scheduled for some different / arbitrary date? Certainly, I could just schedule the appointment to 11:43 AM a"
         }
       ],
+      "titleZh": "在Outlook中为约会设置特定提醒时间",
+      "quoteZh": "如何在MS Outlook 2010中为安排在非固定日期的约会设置特定提醒时间，例如2013年10月21日上午11:33？当然，也可以直接将约会安排在上午11:43。",
+      "translationKey": "1l86vk0",
       "opportunityCard": {
         "version": 1,
         "dimensions": {
@@ -1947,9 +1240,6 @@
         ]
       },
       "cardKey": "1l86vk0:v1",
-      "titleZh": "在Outlook中为约会设置特定提醒时间",
-      "quoteZh": "如何在MS Outlook 2010中为安排在非固定日期的约会设置特定提醒时间，例如2013年10月21日上午11:33？当然，也可以直接将约会安排在上午11:43。",
-      "translationKey": "1l86vk0",
       "idea": {
         "version": 3,
         "origin": "template",
@@ -2006,6 +1296,9 @@
           "excerpt": "What are the charges of cancelling the UK visa application? I haven't done the biometrics yet in fact not even booked the appointment, just submitted the application on gov.uk website and done the payment. So - Will I ge"
         }
       ],
+      "titleZh": "英国签证申请取消费用是多少",
+      "quoteZh": "取消英国签证申请需要支付哪些费用？我尚未进行生物特征采集，甚至还没预约，只是在gov.uk网站上提交了申请并完成了付款。那么我会被收取取消费用吗？",
+      "translationKey": "fu3oiv",
       "opportunityCard": {
         "version": 1,
         "dimensions": {
@@ -2032,9 +1325,6 @@
         ]
       },
       "cardKey": "fu3oiv:v1",
-      "titleZh": "英国签证申请取消费用是多少",
-      "quoteZh": "取消英国签证申请需要支付哪些费用？我尚未进行生物特征采集，甚至还没预约，只是在gov.uk网站上提交了申请并完成了付款。那么我会被收取取消费用吗？",
-      "translationKey": "fu3oiv",
       "idea": {
         "version": 3,
         "origin": "template",
@@ -2258,6 +1548,9 @@
           "excerpt": "I have a Windows computer with a lot of files, including documents, photos, videos, and backups. Over time, I have copied the same files into different folders, and now I am running out of storage space. I want to find e"
         }
       ],
+      "titleZh": "如何在Windows系统中查找文件的完整副本",
+      "quoteZh": "我的Windows电脑上存有大量文件，包括文档、照片、视频和备份文件。随着时间推移，我把相同的文件复制到了不同的文件夹中，现在存储空间快用完了。我想找到这些文件的完整副本。",
+      "translationKey": "hvpjx",
       "opportunityCard": {
         "version": 1,
         "dimensions": {
@@ -2283,9 +1576,6 @@
         ]
       },
       "cardKey": "hvpjx:v1",
-      "titleZh": "如何在Windows系统中查找文件的完整副本",
-      "quoteZh": "我的Windows电脑上存有大量文件，包括文档、照片、视频和备份文件。随着时间推移，我把相同的文件复制到了不同的文件夹中，现在存储空间快用完了。我想找到这些文件的完整副本。",
-      "translationKey": "hvpjx",
       "idea": {
         "version": 3,
         "origin": "template",
@@ -2394,376 +1684,6 @@
         }
       },
       "tier": "lead"
-    },
-    {
-      "id": "scheduling-cancel-link-in-the-calendar-popup-opens-a-new-ta",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Cancel link in the calendar popup opens a new tab and redirects to the home page",
-      "score": 27,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 4,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "churn"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-04T19:18:29.000Z",
-      "evidence": [
-        {
-          "title": "Cancel link in the calendar popup opens a new tab and redirects to the home page",
-          "url": "https://github.com/ahmedkaludi/easy-appointments/issues/397",
-          "source": "github",
-          "createdAt": "2026-12-04T19:18:29.000Z",
-          "excerpt": "**Version:** 3.12 – 4.0.6 The `link_cancel` element (`EAMail::generate_link_element()`) always has `target='_blank'` and the cancel action redirects to `get_home_url()` (or the per-service \"Advance Go to on Cancel\" URL)."
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 3,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "17r2y1x:v1",
-      "titleZh": "日历弹窗中的取消链接会打开新标签页并跳转至首页",
-      "quoteZh": "**版本：** 3.12 – 4.0.6 `link_cancel`元素（`EAMail::generate_link_element()`）的target属性始终设置为'_blank'，取消操作会跳转至get_home_url()（或各服务对应的“取消时提前跳转”地址）。",
-      "translationKey": "17r2y1x",
-      "idea": {
-        "version": 3,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "headline": {
-          "zh": "关于「日历弹窗中的取消链接会打开新标签页并跳转至首页」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Cancel link in the calendar popup opens a new ta\" — make this failing step reliable for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「日历弹窗中的取消链接会打开新标签页并跳转至首页」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Cancel link in the calendar popup opens a new tab and redire\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
-      "id": "scheduling-redesign-booking-and-dispute-dialogs",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Redesign booking and dispute dialogs",
-      "score": 27,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 4,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "churn"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-04T20:38:27.000Z",
-      "evidence": [
-        {
-          "title": "Redesign booking and dispute dialogs",
-          "url": "https://github.com/ahmed-al-hatem/skillloop-frontend/issues/367",
-          "source": "github",
-          "createdAt": "2026-12-04T20:38:27.000Z",
-          "excerpt": "Restyle the booking confirmation dialogs (accept, decline, cancel, deliver, confirm) and the form dialogs (request changes, schedule, review, open dispute, dispute response) to match the bookings/wallet redesign. UI only"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 3,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "11io5yc:v1",
-      "titleZh": "重新设计预订与纠纷处理对话框",
-      "quoteZh": "重新设计预订确认对话框（接受、拒绝、取消、交付、确认）以及表单对话框（请求更改、安排时间、审核、发起纠纷、回应纠纷），使其与预订/钱包界面 redesign保持一致，仅涉及界面调整。",
-      "translationKey": "11io5yc",
-      "idea": {
-        "version": 3,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "headline": {
-          "zh": "关于「重新设计预订与纠纷处理对话框」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Redesign booking and dispute dialogs\" — make this failing step reliable for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「重新设计预订与纠纷处理对话框」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Redesign booking and dispute dialogs\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
-      "id": "scheduling-reservation-holder-marks-themselves-as-not-going",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Reservation holder marks themselves as 'not going' on google calendar appointment but does not…",
-      "score": 27,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 4,
-        "recency": 14.9,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "churn"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-04T16:50:52.000Z",
-      "evidence": [
-        {
-          "title": "Reservation holder marks themselves as 'not going' on google calendar appointment but does not cancel it in the booking tool.",
-          "url": "https://github.com/ITPNYU/booking-app/issues/1729",
-          "source": "github",
-          "createdAt": "2026-12-04T16:50:52.000Z",
-          "excerpt": "Most recently happened today, 12/4/26. request# 8185. Some faculty are have a history of doing this. We often wind up asking them to confirm their intentions and then we'll cancel on their behalf. Extra work on our end."
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 3,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "12zhugm:v1",
-      "titleZh": "预订人标记谷歌日历预约为不去但未取消",
-      "quoteZh": "最近一次发生在今天，2026年12月4日。请求编号8185。部分教职员工有此类习惯。我们常常需要请他们确认意向后再代为取消，增加了我们的工作量。",
-      "translationKey": "12zhugm",
-      "idea": {
-        "version": 3,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "headline": {
-          "zh": "关于「预订人标记谷歌日历预约为不去但未取消」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Reservation holder marks themselves as 'not goin\" — make this failing step reliable for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「预订人标记谷歌日历预约为不去但未取消」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Reservation holder marks themselves as 'not going' on google\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
-      "id": "invoice-export-initial-spec",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "Initial Spec",
-      "score": 26,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-04T20:27:19.000Z",
-      "evidence": [
-        {
-          "title": "Initial Spec",
-          "url": "https://github.com/slimslickner/beanreceipt/issues/1",
-          "source": "github",
-          "createdAt": "2026-12-04T20:27:19.000Z",
-          "excerpt": "# beanreceipt v1: turn scanned receipts into pending Beancount transactions Beancount receipt transaction generator with LLM features · Local-first (Apple Silicon laptop, 18GB), bring-your-own model · v1 scope kept delib"
-        },
-        {
-          "title": "Initial Spec",
-          "url": "https://github.com/slimslickner/beanreceipt/issues/1",
-          "source": "github",
-          "createdAt": "2026-12-04T20:27:19.000Z",
-          "excerpt": "# beanreceipt v1: turn scanned receipts into pending Beancount transactions Beancount receipt transaction generator with LLM features · Local-first (Apple Silicon laptop, 18GB), bring-your-own model · v1 scope kept delib"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "udtvb5:v1",
-      "titleZh": "初始规格说明",
-      "quoteZh": "# beanreceipt v1：将扫描的收据转换为待处理的Beancount交易，具备大语言模型功能的Beancount收据交易生成器·本地优先（苹果芯片笔记本，18GB），可自行上传模型·v1版本范围暂未确定",
-      "translationKey": "udtvb5",
-      "idea": {
-        "version": 3,
-        "origin": "llm",
-        "persona": "indie-dev",
-        "brief": {
-          "jobStory": {
-            "zh": "当需要将扫描的收据转换为Beancount交易时，独立开发者希望直接生成符合要求的交易记录，以便在本地财务系统中使用。",
-            "en": "When needing to convert scanned receipts into Beancount transactions, an indie developer wants to directly generate compliant transaction records for use in loc"
-          },
-          "pain": {
-            "zh": "当前工具无法处理扫描后的收据图像，导致开发者无法完成交易转换流程。",
-            "en": "The current tool cannot process scanned receipt images, preventing developers from completing the transaction conversion process."
-          },
-          "workaround": {
-            "zh": "假设开发者需手动将收据文字内容复制到其他工具中处理。",
-            "en": "It is assumed the developer must manually copy receipt text content into other tools for processing."
-          },
-          "rootObstacle": {
-            "zh": "缺乏能够直接解析扫描收据图像并提取关键财务信息的输入处理能力。",
-            "en": "There is a lack of input processing capability to directly parse scanned receipt images and extract key financial information."
-          },
-          "build": {
-            "zh": "开发一个可识别收据图像中的金额、日期等字段并输出结构化数据的函数。",
-            "en": "Build a function that identifies fields such as amount and date in receipt images and outputs structured data."
-          },
-          "test": {
-            "zh": "用一张包含金额和日期的扫描收据测试该函数，验证是否能提取出正确格式的数据。",
-            "en": "Test the function using a scanned receipt containing amount and date to verify if correctly formatted data can be extracted."
-          },
-          "stopIf": {
-            "zh": "测试后函数无法从任何扫描收据中提取有效财务信息。",
-            "en": "After testing, the function fails to extract valid financial information from any scanned receipts."
-          },
-          "whyNow": {
-            "zh": "无相关时间证据表明现在必须立即行动。",
-            "en": "There is no timing evidence indicating immediate action is required."
-          }
-        },
-        "headline": {
-          "zh": "开发一个可识别收据图像中的金额、日期等字段并输出结构化数据的函数。",
-          "en": "Build a function that identifies fields such as amount and date in receipt images and outputs structured data."
-        },
-        "who": {
-          "zh": "当需要将扫描的收据转换为Beancount交易时，独立开发者希望直接生成符合要求的交易记录，以便在本地财务系统中使用。",
-          "en": "When needing to convert scanned receipts into Beancount transactions, an indie developer wants to directly generate compliant transaction records for use in loc"
-        },
-        "why": {
-          "zh": "缺乏能够直接解析扫描收据图像并提取关键财务信息的输入处理能力。",
-          "en": "There is a lack of input processing capability to directly parse scanned receipt images and extract key financial information."
-        },
-        "step": {
-          "zh": "用一张包含金额和日期的扫描收据测试该函数，验证是否能提取出正确格式的数据。",
-          "en": "Test the function using a scanned receipt containing amount and date to verify if correctly formatted data can be extracted."
-        }
-      },
-      "tier": "opportunity"
     },
     {
       "id": "pet-and-home-care-can-i-consider-pets-as-evidence-of-family-member",
@@ -3010,276 +1930,34 @@
       "tier": "opportunity"
     },
     {
-      "id": "scheduling-full-calendar-popup-can-only-be-opened-for-own-b",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Full calendar: popup can only be opened for own bookings, also by administrators",
-      "score": 26,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-04T19:18:28.000Z",
-      "evidence": [
-        {
-          "title": "Full calendar: popup can only be opened for own bookings, also by administrators",
-          "url": "https://github.com/ahmedkaludi/easy-appointments/issues/396",
-          "source": "github",
-          "createdAt": "2026-12-04T19:18:28.000Z",
-          "excerpt": "**Version:** 3.12 – 4.0.6, also on branch 4.0.7 We use `[ea_full_calendar]` as a shared booking calendar for club members. Thanks for `fullcalendar.visible_roles` in 4.0.7 (#372) – that solves seeing all bookings in the "
-        },
-        {
-          "title": "Full calendar: popup can only be opened for own bookings, also by administrators",
-          "url": "https://github.com/ahmedkaludi/easy-appointments/issues/396",
-          "source": "github",
-          "createdAt": "2026-12-04T19:18:28.000Z",
-          "excerpt": "**Version:** 3.12 – 4.0.6, also on branch 4.0.7 We use `[ea_full_calendar]` as a shared booking calendar for club members. Thanks for `fullcalendar.visible_roles` in 4.0.7 (#372) – that solves seeing all bookings in the "
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "qtedno:v1",
-      "titleZh": "完整日历：弹窗仅能打开自己的预订记录，管理员也可查看",
-      "quoteZh": "**版本**：3.12 – 4.0.6，也在4.0.7分支上。我们使用[ea_full_calendar]作为俱乐部成员共享的预订日历。感谢4.0.7中的fullcalendar.visible_roles功能（#372）——它解决了查看所有预订记录的问题。",
-      "translationKey": "qtedno",
-      "idea": {
-        "version": 3,
-        "origin": "llm",
-        "persona": "indie-dev",
-        "brief": {
-          "jobStory": {
-            "zh": "当俱乐部成员需要查看所有会员的预订记录时，该成员希望使用共享日历功能，以便统一查看所有预订信息。",
-            "en": "When a club member needs to view all members' booking records, they want to use the shared calendar feature to see all booking information together."
-          },
-          "pain": {
-            "zh": "在当前版本中，仅能打开自己的预订记录，无法查看其他成员的预订，导致无法完成统一查看的需求。",
-            "en": "In the current version, only one's own booking records can be opened, preventing access to other members' bookings and failing to meet the need for unified view"
-          },
-          "workaround": {
-            "zh": "假设该成员目前只能手动复制其他成员的预订链接并单独查看，但效率低下且容易出错。",
-            "en": "It is assumed the member currently has to manually copy other members' booking links and view them separately, which is inefficient and prone to errors."
-          },
-          "rootObstacle": {
-            "zh": "系统未允许非当前记录所有者访问共享日历中的其他成员预订记录。",
-            "en": "The system does not allow non-current record owners to access other members' booking records in the shared calendar."
-          },
-          "build": {
-            "zh": "实现一个功能，允许指定角色（如管理员）直接查看共享日历中所有成员的预订记录。",
-            "en": "Build a function that allows specified roles, such as administrators, to directly view all members' booking records in the shared calendar."
-          },
-          "test": {
-            "zh": "创建一个测试账号，授予管理员权限，尝试查看其他成员的预订记录，确认能否成功显示。",
-            "en": "Create a test account with administrator privileges and attempt to view other members' booking records to confirm successful display."
-          },
-          "stopIf": {
-            "zh": "若尝试查看其他成员的预订记录时仍只能看到自己的记录，则说明该需求不存在。",
-            "en": "If attempting to view other members' booking records still only shows one's own records, it indicates the need does not exist."
-          },
-          "whyNow": {
-            "zh": "现有版本已存在相关功能实现，可直接基于现有代码进行开发。",
-            "en": "The relevant functionality already exists in current versions, allowing direct development using existing code."
-          }
-        },
-        "headline": {
-          "zh": "实现一个功能，允许指定角色（如管理员）直接查看共享日历中所有成员的预订记录。",
-          "en": "Build a function that allows specified roles, such as administrators, to directly view all members' booking records in the shared calendar."
-        },
-        "who": {
-          "zh": "当俱乐部成员需要查看所有会员的预订记录时，该成员希望使用共享日历功能，以便统一查看所有预订信息。",
-          "en": "When a club member needs to view all members' booking records, they want to use the shared calendar feature to see all booking information together."
-        },
-        "why": {
-          "zh": "系统未允许非当前记录所有者访问共享日历中的其他成员预订记录。",
-          "en": "The system does not allow non-current record owners to access other members' booking records in the shared calendar."
-        },
-        "step": {
-          "zh": "创建一个测试账号，授予管理员权限，尝试查看其他成员的预订记录，确认能否成功显示。",
-          "en": "Create a test account with administrator privileges and attempt to view other members' booking records to confirm successful display."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "scheduling-specification-send-one-scheduling-confirmation-o",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Specification: send one scheduling confirmation on a thread that carries a hand-applied…",
-      "score": 26,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-04T20:35:14.000Z",
-      "evidence": [
-        {
-          "title": "Specification: send one scheduling confirmation on a thread that carries a hand-applied cleared-to-reply label",
-          "url": "https://github.com/brianroberg/email-agent/issues/23",
-          "source": "github",
-          "createdAt": "2026-12-04T20:35:14.000Z",
-          "excerpt": "**Status: specification only, for Brian's decision. Nothing here is built, and nothing should be until he has read it.** ## What this is for Today nothing can send mail on Brian's behalf: the api-proxy blocks `messages/s"
-        },
-        {
-          "title": "Specification: send one scheduling confirmation on a thread that carries a hand-applied cleared-to-reply label",
-          "url": "https://github.com/brianroberg/email-agent/issues/23",
-          "source": "github",
-          "createdAt": "2026-12-04T20:35:14.000Z",
-          "excerpt": "**Status: specification only, for Brian's decision. Nothing here is built, and nothing should be until he has read it.** ## What this is for Today nothing can send mail on Brian's behalf: the api-proxy blocks `messages/s"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "16n7z2b:v1",
-      "titleZh": "规范要求：在带有手动填写信息的帖子上发送一条预订确认信息",
-      "quoteZh": "**状态**：仅为规范要求，等待Brian决策。在他阅读之前没有任何内容会被实现，也不应有任何开发工作。## 用途目前没有人能代表Brian发送邮件：api-proxy阻止了messages/s接口的使用。",
-      "translationKey": "16n7z2b",
-      "idea": {
-        "version": 3,
-        "origin": "llm",
-        "persona": "solo-founder",
-        "brief": {
-          "jobStory": {
-            "zh": "当Brian在带有手动填写信息的帖子上需要发送预订确认信息时，他希望系统自动发送该确认邮件，从而完成预订流程确认。",
-            "en": "When Brian needs to send a booking confirmation email on a thread with manually filled information, he wants the system to auto-send the confirmation so the boo"
-          },
-          "pain": {
-            "zh": "当前Brian无法通过现有系统代表自己发送邮件，因为api-proxy阻止了`messages/s`相关操作，导致他无法完成预订确认流程。",
-            "en": "Currently Brian cannot send emails on his behalf via the existing system because the api-proxy blocks `messages/s` operations, preventing him from completing th"
-          },
-          "workaround": {
-            "zh": "假设Brian目前手动执行邮件发送操作，或寻找其他人员代劳，但这会耗费他的时间且存在操作失误风险。",
-            "en": "Assuming Brian currently performs email sends manually, or seeks others to do so on his behalf, this consumes his time and carries risk of operational errors."
-          },
-          "rootObstacle": {
-            "zh": "api-proxy对`messages/s`操作的阻断，是阻碍Brian在指定帖子上发送预订确认邮件的唯一核心障碍。",
-            "en": "The api-proxy blocking of `messages/s` operations is the sole core obstacle preventing Brian from sending the booking confirmation email on the specified thread"
-          },
-          "build": {
-            "zh": "实现一个仅允许在带手动填写信息的帖子上触发、向Brian指定的收件人发送预订确认邮件的单一函数。",
-            "en": "Build a single function that triggers only on threads with manually filled information and sends the booking confirmation email to Brian's designated recipient."
-          },
-          "test": {
-            "zh": "编写该函数代码并保存为可运行的本地文件，验证其能正确接收帖子数据并生成符合规范的确认邮件内容。",
-            "en": "Write the function code and save it as a runnable local file, verifying it correctly receives thread data and generates confirmation email content compliant wit"
-          },
-          "stopIf": {
-            "zh": "若Brian未明确表示需要该功能，或api-proxy规则未被确认允许`messages/s`操作，则应放弃此想法。",
-            "en": "Abandon this idea if Brian does not explicitly state a need for this feature, or if the api-proxy rules are confirmed to disallow `messages/s` operations."
-          },
-          "whyNow": {
-            "zh": "无明确时机证据，但Brian已明确将该需求列为待决策规范，具备启动建设的合理性。",
-            "en": "No clear timing evidence, but Brian has explicitly listed this requirement as a pending decision spec, providing rationale to initiate development."
-          }
-        },
-        "headline": {
-          "zh": "实现一个仅允许在带手动填写信息的帖子上触发、向Brian指定的收件人发送预订确认邮件的单一函数。",
-          "en": "Build a single function that triggers only on threads with manually filled information and sends the booking confirmation email to Brian's designated recipient."
-        },
-        "who": {
-          "zh": "当Brian在带有手动填写信息的帖子上需要发送预订确认信息时，他希望系统自动发送该确认邮件，从而完成预订流程确认。",
-          "en": "When Brian needs to send a booking confirmation email on a thread with manually filled information, he wants the system to auto-send the confirmation so the boo"
-        },
-        "why": {
-          "zh": "api-proxy对`messages/s`操作的阻断，是阻碍Brian在指定帖子上发送预订确认邮件的唯一核心障碍。",
-          "en": "The api-proxy blocking of `messages/s` operations is the sole core obstacle preventing Brian from sending the booking confirmation email on the specified thread"
-        },
-        "step": {
-          "zh": "编写该函数代码并保存为可运行的本地文件，验证其能正确接收帖子数据并生成符合规范的确认邮件内容。",
-          "en": "Write the function code and save it as a runnable local file, verifying it correctly receives thread data and generates confirmation email content compliant wit"
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "solo-crm-salesforce-turning-a-freescale-dev-board-into-a-",
-      "nicheId": "solo-crm",
-      "nicheLabel": "CRM complexity for solo founders",
-      "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+      "id": "invoice-export-accounting-profit-loss-shows-credits-on-expense-",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Accounting: Profit & Loss shows credits on expense accounts as extra expense",
       "score": 26,
       "breakdown": {
         "frequency": 3,
-        "intensity": 5,
-        "recency": 12.9,
+        "intensity": 6,
+        "recency": 11.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
       "mentions": 1,
       "sources": [
-        "hn"
+        "github"
       ],
       "signals": [
-        "pain"
+        "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-11-30T16:36:15.000Z",
+      "lastSeen": "2026-11-28T20:30:51.000Z",
       "evidence": [
         {
-          "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
-          "url": "https://news.ycombinator.com/item?id=50702032",
-          "source": "hn",
-          "createdAt": "2026-11-30T16:36:15.000Z",
-          "excerpt": "Legal headache? For what? The OP isn't selling these! \"Salesforce isn’t a product. It needs a specific twenty-year-old Freescale dev board with a 3.3 V PCI slot...\" Anyone can put whatever the fuck they want on a silkscr"
+          "title": "Accounting: Profit & Loss shows credits on expense accounts as extra expense",
+          "url": "https://github.com/aureuserp/aureuserp/issues/1727",
+          "source": "github",
+          "createdAt": "2026-11-28T20:30:51.000Z",
+          "excerpt": "## 🐞 Describe the Bug **Profit & Loss** drops the sign of every account balance. An expense account with a net credit, such as a refunded bank fee or a reversed expense, is shown as more expense instead of less. An inco"
         }
       ],
       "opportunityCard": {
@@ -3297,7 +1975,7 @@
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
         "total": 30,
-        "audience": "solo",
+        "audience": "ops",
         "validation": "interview",
         "riskFlags": [
           "single-source",
@@ -3306,26 +1984,109 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "1b26osm:v1",
-      "titleZh": "Salesforce：将Freescale开发板转换为Macintosh系统",
-      "quoteZh": "会有法律问题吗？为什么？原发帖人并没有出售这些设备！“Salesforce不是产品，它需要一款有3.3V PCI插槽的20年前的特定Freescale开发板……”任何人都可以随便在上面安装自己想用的东西。",
-      "translationKey": "1b26osm",
+      "cardKey": "iltg58:v1",
+      "titleZh": "会计：损益表将费用账户上的贷方金额显示为额外费用",
+      "quoteZh": "## 🐞 描述缺陷 **损益表** 会翻转每个账户余额的正负号。净贷方的费用账户，例如退还的银行手续费或冲销的费用，会被显示为更多费用而非更少费用。一个不",
+      "translationKey": "iltg58",
       "idea": {
         "version": 3,
         "origin": "template",
-        "persona": "solo-founder",
+        "persona": "bookkeeper",
         "brief": null,
         "headline": {
-          "zh": "关于「Salesforce：将Freescale开发板转换为Macintosh系统」：给一个人干全部活的独立创业者把这个麻烦解决掉",
-          "en": "Re: \"Salesforce: Turning a Freescale Dev Board into a\" — remove this friction for solo founders doing everything themselves"
+          "zh": "关于「会计：损益表将费用账户上的贷方金额显示为额外费用」：给代账会计和管报销的财务把这个老出错的环节做稳",
+          "en": "Re: \"Accounting: Profit & Loss shows credits on expen\" — make this failing step reliable for bookkeepers and finance staff"
         },
         "who": {
-          "zh": "一个人干全部活的独立创业者",
-          "en": "solo founders doing everything themselves"
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Salesforce：将Freescale开发板转换为Macintosh系统」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Salesforce: Turning a Freescale Dev Board into a Macintosh\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「会计：损益表将费用账户上的贷方金额显示为额外费用」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Accounting: Profit & Loss shows credits on expense accounts \" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "scheduling-appointment-scheduling",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Appointment Scheduling",
+      "score": 26,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 4,
+        "recency": 14.4,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-04T04:02:35.000Z",
+      "evidence": [
+        {
+          "title": "Appointment Scheduling",
+          "url": "https://github.com/kkundantech/CA-Portal/issues/5",
+          "source": "github",
+          "createdAt": "2026-12-04T04:02:35.000Z",
+          "excerpt": "Develop an appointment scheduling module. Requirements: - Schedule appointments - View upcoming appointments - Modify appointment dates - Cancel appointments"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1au8p86:v1",
+      "titleZh": "预约调度",
+      "quoteZh": "开发预约调度模块。需求：- 安排预约 - 查看即将到来的预约 - 修改预约日期 - 取消预约",
+      "translationKey": "1au8p86",
+      "idea": {
+        "version": 3,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "headline": {
+          "zh": "关于「预约调度」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Appointment Scheduling\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「预约调度」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Appointment Scheduling\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -3343,7 +2104,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 12,
+        "recency": 11.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3365,6 +2126,9 @@
           "excerpt": "Serious question : how to make proper bug reports? I've been reporting several bugs through their Zendesk, to no avail."
         }
       ],
+      "titleZh": "Balatro时间线",
+      "quoteZh": "严肃的问题：如何撰写规范的错误报告？我已通过他们的Zendesk提交了多个错误报告，但都没有得到解决。",
+      "translationKey": "1z0nhlg",
       "opportunityCard": {
         "version": 1,
         "dimensions": {
@@ -3390,9 +2154,6 @@
         ]
       },
       "cardKey": "1z0nhlg:v1",
-      "titleZh": "Balatro时间线",
-      "quoteZh": "严肃的问题：如何撰写规范的错误报告？我已通过他们的Zendesk提交了多个错误报告，但都没有得到解决。",
-      "translationKey": "1z0nhlg",
       "idea": {
         "version": 3,
         "origin": "template",
@@ -3416,6 +2177,127 @@
         }
       },
       "tier": "lead"
+    },
+    {
+      "id": "support-transcripts-the-end-of-freelance-web-development",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "The end of freelance web development",
+      "score": 25,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 0,
+        "recency": 13.9,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "hn"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-03T00:33:43.000Z",
+      "evidence": [
+        {
+          "title": "The end of freelance web development",
+          "url": "https://news.ycombinator.com/item?id=50738906",
+          "source": "hn",
+          "createdAt": "2026-12-03T00:33:43.000Z",
+          "excerpt": "We used to have PagerDuty, UptimeRobot, Zendesk/Intercom, Mailchimp, etc. Today, we have none of that; we have simple Go + HTMX + SQLite = zero cost. It's been running in production for close to a year, and everyone is h"
+        },
+        {
+          "title": "The end of freelance web development",
+          "url": "https://news.ycombinator.com/item?id=50738906",
+          "source": "hn",
+          "createdAt": "2026-12-03T00:33:43.000Z",
+          "excerpt": "We used to have PagerDuty, UptimeRobot, Zendesk/Intercom, Mailchimp, etc. Today, we have none of that; we have simple Go + HTMX + SQLite = zero cost. It's been running in production for close to a year, and everyone is h"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 2,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 22,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1ly4akb:v1",
+      "titleZh": "自由职业网页开发的终结",
+      "quoteZh": "我们过去使用过 PagerDuty、UptimeRobot、Zendesk/Intercom、Mailchimp 等。如今我们没有这些；我们有简单的 Go + HTMX + SQLite = 零成本。它已在生产环境中运行近一年，大家都很",
+      "translationKey": "1ly4akb",
+      "idea": {
+        "version": 3,
+        "origin": "llm",
+        "persona": "indie-dev",
+        "brief": {
+          "jobStory": {
+            "zh": "当独立开发人员需要为自建免费服务提供客户支持并导出对话记录时，希望高效处理用户咨询并获取沟通记录以便后续使用。",
+            "en": "When an independent developer needs to provide customer support for a self-built free service and export conversation records, they want to handle user inquirie"
+          },
+          "pain": {
+            "zh": "当前没有可用工具处理客户咨询，也无法导出对话记录，导致无法有效回应用户问题或留存沟通证据。",
+            "en": "There are currently no available tools to handle customer inquiries or export conversation records, preventing effective response to user questions or retention"
+          },
+          "workaround": {
+            "zh": "假设他们目前手动记录对话内容，但这会耗费大量时间且容易出错。",
+            "en": "It is assumed they currently manually record conversations, which is time-consuming and prone to errors."
+          },
+          "rootObstacle": {
+            "zh": "缺乏能够同时接收客户咨询并自动导出对话记录的集成工具。",
+            "en": "The lack of an integrated tool that can simultaneously receive customer inquiries and automatically export conversation records."
+          },
+          "build": {
+            "zh": "开发一个可接收简单查询并直接将对话内容写入SQLite数据库的命令行工具。",
+            "en": "Build a command-line tool that can receive simple queries and directly write conversation content into a SQLite database."
+          },
+          "test": {
+            "zh": "编写一个测试脚本，模拟用户发送查询并检查对话是否正确存储在SQLite文件中。",
+            "en": "Write a test script that simulates a user sending a query and checks whether the conversation is correctly stored in the SQLite file."
+          },
+          "stopIf": {
+            "zh": "如果测试后发现无法将查询结果正确写入数据库，则该需求不存在。",
+            "en": "If testing shows the query results cannot be correctly written to the database, then this need does not exist."
+          },
+          "whyNow": {
+            "zh": "无相关时间证据表明为何现在必须解决此问题。",
+            "en": ""
+          }
+        },
+        "headline": {
+          "zh": "开发一个可接收简单查询并直接将对话内容写入SQLite数据库的命令行工具。",
+          "en": "Build a command-line tool that can receive simple queries and directly write conversation content into a SQLite database."
+        },
+        "who": {
+          "zh": "当独立开发人员需要为自建免费服务提供客户支持并导出对话记录时，希望高效处理用户咨询并获取沟通记录以便后续使用。",
+          "en": "When an independent developer needs to provide customer support for a self-built free service and export conversation records, they want to handle user inquirie"
+        },
+        "why": {
+          "zh": "缺乏能够同时接收客户咨询并自动导出对话记录的集成工具。",
+          "en": "The lack of an integrated tool that can simultaneously receive customer inquiries and automatically export conversation records."
+        },
+        "step": {
+          "zh": "编写一个测试脚本，模拟用户发送查询并检查对话是否正确存储在SQLite文件中。",
+          "en": "Write a test script that simulates a user sending a query and checks whether the conversation is correctly stored in the SQLite file."
+        }
+      },
+      "tier": "opportunity"
     },
     {
       "id": "everyday-money-good-application-for-tracking-member-subscriptio",
@@ -5464,6 +4346,9 @@
           "excerpt": "Can anyone recommend a sturdy external hard drive specifically designed for travelling that I can back up photos and videos on?"
         }
       ],
+      "titleZh": "用于旅行时存储照片备份的外置硬盘",
+      "quoteZh": "有没有人能推荐一款专为旅行设计的坚固外置硬盘，我可以用它来备份照片和视频？",
+      "translationKey": "l26e63",
       "opportunityCard": {
         "version": 1,
         "dimensions": {
@@ -5490,9 +4375,6 @@
         ]
       },
       "cardKey": "l26e63:v1",
-      "titleZh": "用于旅行时存储照片备份的外置硬盘",
-      "quoteZh": "有没有人能推荐一款专为旅行设计的坚固外置硬盘，我可以用它来备份照片和视频？",
-      "translationKey": "l26e63",
       "idea": {
         "version": 3,
         "origin": "template",
@@ -5516,21 +4398,1073 @@
         }
       },
       "tier": "lead"
+    },
+    {
+      "id": "personal-admin-is-there-a-facility-in-outlook-2003-that-will-fi",
+      "nicheId": "personal-admin",
+      "nicheLabel": "Personal admin: documents, photos and contacts",
+      "title": "Is there a facility in OUTLOOK 2003 that will find and merge duplicate contacts?",
+      "score": 24,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 3,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [
+        "question"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2013-07-10T03:27:10.000Z",
+      "evidence": [
+        {
+          "title": "Is there a facility in OUTLOOK 2003 that will find and merge duplicate contacts?",
+          "url": "https://superuser.com/questions/121622/is-there-a-facility-in-outlook-2003-that-will-find-and-merge-duplicate-contacts",
+          "source": "consumerQa",
+          "createdAt": "2013-07-10T03:27:10.000Z",
+          "excerpt": "Is there a facility in OUTLOOK 2003 that will find and merge duplicate contacts? OS is Windows XP SP3."
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 2,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 22,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "1g9tf5t:v1",
+      "titleZh": "OUTLOOK 2003 中是否有可查找并合并重复联系人的功能？",
+      "quoteZh": "OUTLOOK 2003 中是否有可查找并合并重复联系人的功能？操作系统是 Windows XP SP3。",
+      "translationKey": "1g9tf5t",
+      "idea": {
+        "version": 3,
+        "origin": "template",
+        "persona": "home-organizer",
+        "brief": null,
+        "headline": {
+          "zh": "关于「OUTLOOK 2003 中是否有可查找并合并重复联系人的功能？」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
+          "en": "Re: \"Is there a facility in OUTLOOK 2003 that will fi\" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
+        },
+        "who": {
+          "zh": "要整理通讯录、照片、文件的人",
+          "en": "people organizing contacts, photos and files"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「OUTLOOK 2003 中是否有可查找并合并重复联系人的功能？」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Is there a facility in OUTLOOK 2003 that will find and merge\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "pet-and-home-care-can-these-vaccine-records-and-test-tool-kit-sati",
+      "nicheId": "pet-and-home-care",
+      "nicheLabel": "Pet and home care: records, reminders and care schedules",
+      "title": "Can these vaccine records and test tool kit satisfy the requirements for entering Hong Kong?",
+      "score": 24,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 3,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [
+        "question"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2023-01-28T17:44:05.000Z",
+      "evidence": [
+        {
+          "title": "Can these vaccine records and test tool kit satisfy the requirements for entering Hong Kong?",
+          "url": "https://travel.stackexchange.com/questions/179058/can-these-vaccine-records-and-test-tool-kit-satisfy-the-requirements-for-enterin",
+          "source": "consumerQa",
+          "createdAt": "2023-01-28T17:44:05.000Z",
+          "excerpt": "Do you have to meet any COVID-related requirements if you are arriving at Hong Kong International Airport and intend to take the high-speed train into mainland China? Non-Hong Kong residents aged 12 or above on the day o"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 2,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 22,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "gifeir:v1",
+      "titleZh": "疫苗记录与检测工具包能否满足入境香港的要求",
+      "quoteZh": "若从香港国际机场抵达并打算乘高铁前往中国大陆，是否需要满足任何与新冠相关的要求？12岁及以上的非香港居民在当日",
+      "translationKey": "gifeir",
+      "idea": {
+        "version": 3,
+        "origin": "template",
+        "persona": "pet-owner",
+        "brief": null,
+        "headline": {
+          "zh": "关于「疫苗记录与检测工具包能否满足入境香港的要求」：给养宠物、要记照护安排的人把这件反复手动折腾的事一步做完",
+          "en": "Re: \"Can these vaccine records and test tool kit sati\" — turn this repeated manual chore into one step for pet owners juggling care schedules"
+        },
+        "who": {
+          "zh": "养宠物、要记照护安排的人",
+          "en": "pet owners juggling care schedules"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「疫苗记录与检测工具包能否满足入境香港的要求」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Can these vaccine records and test tool kit satisfy the requ\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "pet-and-home-care-how-do-i-get-dynamic-images-to-show-up-on-each-m",
+      "nicheId": "pet-and-home-care",
+      "nicheLabel": "Pet and home care: records, reminders and care schedules",
+      "title": "How do I get Dynamic Images to show up on each Microsoft Access 2007 database for reporting?",
+      "score": 24,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 0,
+        "recency": 11,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-05-09T16:06:10.000Z",
+      "evidence": [
+        {
+          "title": "How do I get Dynamic Images to show up on each Microsoft Access 2007 database for reporting?",
+          "url": "https://superuser.com/questions/143729/how-do-i-get-dynamic-images-to-show-up-on-each-microsoft-access-2007-database-fo",
+          "source": "consumerQa",
+          "createdAt": "2026-05-09T16:06:10.000Z",
+          "excerpt": "I'm finding it difficult to get MS reporting working to what I'd like to show. What I'm trying to do is: a) In my database store a URL file (HTTP external file), that is a .jpeg. I'd like to use that URL to call the imag"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 2,
+          "urgency": 2,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 20,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "izbpgr:v1",
+      "titleZh": "如何让动态图片显示在每个Microsoft Access 2007数据库的报表中",
+      "quoteZh": "我很难让MS报表呈现我想要的内容。我的操作是：a）在数据库中存储一个URL文件（HTTP外部文件），即.jpeg格式，希望用该URL调用图片",
+      "translationKey": "izbpgr",
+      "idea": {
+        "version": 3,
+        "origin": "template",
+        "persona": "pet-owner",
+        "brief": null,
+        "headline": {
+          "zh": "关于「如何让动态图片显示在每个Microsoft Access 2007数据库的报表中」：给养宠物、要记照护安排的人把这个麻烦解决掉",
+          "en": "Re: \"How do I get Dynamic Images to show up on each M\" — remove this friction for pet owners juggling care schedules"
+        },
+        "who": {
+          "zh": "养宠物、要记照护安排的人",
+          "en": "pet owners juggling care schedules"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「如何让动态图片显示在每个Microsoft Access 2007数据库的报表中」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"How do I get Dynamic Images to show up on each Microsoft Acc\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "scheduling-automatic-tracking-of-linkedin-replies-and-calen",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Automatic tracking of LinkedIn replies and Calendly bookings",
+      "score": 24,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 4,
+        "recency": 11.6,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "manual"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-11-28T13:50:08.000Z",
+      "evidence": [
+        {
+          "title": "Automatic tracking of LinkedIn replies and Calendly bookings",
+          "url": "https://github.com/robin-biron/connectflow/issues/5",
+          "source": "github",
+          "createdAt": "2026-11-28T13:50:08.000Z",
+          "excerpt": "### Goal Detect replies and booked meetings without Robin checking manually, so no lead goes cold. ### Definition of Done - [ ] Scheduled task runs on working days (9:00, 13:00, 18:00) while the app is open - [ ] Checks "
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 2,
+          "feasibility": 6,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1rgskrp:v1",
+      "titleZh": "LinkedIn回复与Calendly预约的自动追踪",
+      "quoteZh": "### 目标 在Robin无需手动查看的情况下检测回复与已预约的会议，避免潜在客户流失。### 完成标准 - [ ] 定时任务在应用处于开启状态的工作日（9:00、13:00、18:00）运行 - [ ] 检查",
+      "translationKey": "1rgskrp",
+      "idea": {
+        "version": 3,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "headline": {
+          "zh": "关于「LinkedIn回复与Calendly预约的自动追踪」：给天天排期、约时间的人把这件反复手动折腾的事一步做完",
+          "en": "Re: \"Automatic tracking of LinkedIn replies and Calen\" — turn this repeated manual chore into one step for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「LinkedIn回复与Calendly预约的自动追踪」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Automatic tracking of LinkedIn replies and Calendly bookings\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "support-transcripts-the-new-york-times-warns-photographers-not-to-up",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "The New York Times warns photographers not to update Photoshop over AI features",
+      "score": 24,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 5,
+        "recency": 10.5,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "hn"
+      ],
+      "signals": [
+        "pain"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-11-26T09:09:01.000Z",
+      "evidence": [
+        {
+          "title": "The New York Times warns photographers not to update Photoshop over AI features",
+          "url": "https://news.ycombinator.com/item?id=50653237",
+          "source": "hn",
+          "createdAt": "2026-11-26T09:09:01.000Z",
+          "excerpt": "But there was struggle, you just don't see it in the chat. First off there was struggle for months before I got better results. I had to find the techniques and understand how the AI works in order to get these results. "
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 4,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 28,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1l4zf3k:v1",
+      "titleZh": "《纽约时报》警告摄影师勿因AI功能更新Photoshop",
+      "quoteZh": "但过程中存在困难，只是聊天记录里看不出来。最初几个月我都没得到理想效果，不得不摸索技巧并了解AI的工作原理才能获得这样的结果。",
+      "translationKey": "1l4zf3k",
+      "idea": {
+        "version": 3,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "headline": {
+          "zh": "关于「《纽约时报》警告摄影师勿因AI功能更新Photoshop」：给客服团队把这个麻烦解决掉",
+          "en": "Re: \"The New York Times warns photographers not to up\" — remove this friction for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「《纽约时报》警告摄影师勿因AI功能更新Photoshop」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"The New York Times warns photographers not to update Photosh\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "auto-6c3c0d95be-ui-redesign-complete-redesign-of-pet-care-servic",
+      "nicheId": "auto-6c3c0d95be",
+      "nicheLabel": "宠物寄养",
+      "title": "UI Redesign: Complete Redesign of Pet Care Services Page",
+      "score": 23,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 0,
+        "recency": 15,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-05T05:33:33.000Z",
+      "evidence": [
+        {
+          "title": "UI Redesign: Complete Redesign of Pet Care Services Page",
+          "url": "https://github.com/Riya-Kharade/PetSathi/issues/404",
+          "source": "github",
+          "createdAt": "2026-12-05T05:33:33.000Z",
+          "excerpt": "# Complete UI Redesign – Pet Care Services Page ## Page Reference **Page to Update:** `frontend/pages/services/pet-care.html` **Design Reference:** PetSathi Homepage and existing PetSathi service pages. ## Objective Comp"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 1,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 20,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1qmtzua:v1",
+      "titleZh": "界面重设计：宠物护理服务页面的整体重做",
+      "quoteZh": "# 完整界面重设计——宠物护理服务页面 ## 页面参考 **需更新的页面：** `frontend/pages/services/pet-care.html` **设计参考：** PetSathi首页及现有宠物护理服务页面。## 目标",
+      "translationKey": "1qmtzua",
+      "idea": {
+        "version": 3,
+        "origin": "template",
+        "persona": "general",
+        "brief": null,
+        "headline": {
+          "zh": "关于「界面重设计：宠物护理服务页面的整体重做」：给有这类麻烦的人把这个麻烦解决掉",
+          "en": "Re: \"UI Redesign: Complete Redesign of Pet Care Servi\" — remove this friction for people running into this"
+        },
+        "who": {
+          "zh": "有这类麻烦的人",
+          "en": "people running into this"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「界面重设计：宠物护理服务页面的整体重做」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"UI Redesign: Complete Redesign of Pet Care Services Page\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "dev-workflow-webhook-inbox",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "Webhook inbox",
+      "score": 23,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 0,
+        "recency": 14.7,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-04T17:46:06.000Z",
+      "evidence": [
+        {
+          "title": "Webhook inbox",
+          "url": "https://github.com/fubfrug/patron/issues/34",
+          "source": "github",
+          "createdAt": "2026-12-04T17:46:06.000Z",
+          "excerpt": "## Parent #1 ## What to build An Integration plugin that declares a Webhook inbox in its manifest gets one. The core authenticates the sender, stores every raw payload, and lets the plugin read its inbox through the API "
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 1,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 20,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1ijkxa9:v1",
+      "titleZh": "Webhook收件箱",
+      "quoteZh": "## 父项#1 ## 需要开发的内容 在其清单中声明Webhook收件箱的集成插件即可获得该功能。核心模块会验证发送方身份，存储所有原始数据，并允许插件通过API读取收件箱内容",
+      "translationKey": "1ijkxa9",
+      "idea": {
+        "version": 3,
+        "origin": "template",
+        "persona": "indie-dev",
+        "brief": null,
+        "headline": {
+          "zh": "关于「Webhook收件箱」：给独立开发者把这个麻烦解决掉",
+          "en": "Re: \"Webhook inbox\" — remove this friction for indie developers"
+        },
+        "who": {
+          "zh": "独立开发者",
+          "en": "indie developers"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Webhook收件箱」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Webhook inbox\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "invoice-export-expense-comment-title-in-empty-report-and-expens",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Expense - \"Comment\" title in empty report and expense report has different style",
+      "score": 23,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 0,
+        "recency": 14.7,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-04T19:18:58.000Z",
+      "evidence": [
+        {
+          "title": "Expense - \"Comment\" title in empty report and expense report has different style",
+          "url": "https://github.com/Expensify/App/issues/108936",
+          "source": "github",
+          "createdAt": "2026-12-04T19:18:58.000Z",
+          "excerpt": "___ **Version Number:** 9.5.59-2 **Reproducible in staging?:** Yes **Reproducible in production?:** N/A - new feature, doesn't exist in prod **If this was caught during regression testing, add the test name, ID and link "
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 1,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 20,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1sgxgt5:v1",
+      "titleZh": "费用报表——空报表与实际费用报表中“备注”标题的样式不同",
+      "quoteZh": "___ **版本号：** 9.5.59-2 **可在测试环境复现？：** 是 **可在生产环境复现？：** 否——为新功能，生产环境暂不存在 **若是在回归测试中发现此问题，请注明测试名称、编号及链接",
+      "translationKey": "1sgxgt5",
+      "idea": {
+        "version": 3,
+        "origin": "template",
+        "persona": "bookkeeper",
+        "brief": null,
+        "headline": {
+          "zh": "关于「费用报表——空报表与实际费用报表中“备注”标题的样式不同」：给代账会计和管报销的财务把这个麻烦解决掉",
+          "en": "Re: \"Expense - \"Comment\" title in empty report and ex\" — remove this friction for bookkeepers and finance staff"
+        },
+        "who": {
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「费用报表——空报表与实际费用报表中“备注”标题的样式不同」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Expense - \"Comment\" title in empty report and expense report\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "invoice-export-mweb-expense-keyboard-covers-fields-in-create-ex",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "mWeb - Expense - Keyboard Covers Fields in Create Expense Landscape Mode",
+      "score": 23,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 0,
+        "recency": 14.8,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-04T23:05:57.000Z",
+      "evidence": [
+        {
+          "title": "mWeb - Expense - Keyboard Covers Fields in Create Expense Landscape Mode",
+          "url": "https://github.com/Expensify/App/issues/108961",
+          "source": "github",
+          "createdAt": "2026-12-04T23:05:57.000Z",
+          "excerpt": "___ **Version Number:** 9.5.59-2 **Reproducible in staging?:** Yes **Reproducible in production?:** Yes **If this was caught during regression testing, add the test name, ID and link from BrowserStack:** https://github.c"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 1,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 20,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "wpo9xn:v1",
+      "titleZh": "mWeb——费用模块——横屏创建费用时键盘会覆盖输入字段",
+      "quoteZh": "___ **版本号：** 9.5.59-2 **可在测试环境复现？：** 是 **可在生产环境复现？：** 是 **若是在回归测试中发现此问题，请注明测试名称、编号及来自BrowserStack的链接：** https://github.c",
+      "translationKey": "wpo9xn",
+      "idea": {
+        "version": 3,
+        "origin": "template",
+        "persona": "bookkeeper",
+        "brief": null,
+        "headline": {
+          "zh": "关于「mWeb——费用模块——横屏创建费用时键盘会覆盖输入字段」：给代账会计和管报销的财务把这个麻烦解决掉",
+          "en": "Re: \"mWeb - Expense - Keyboard Covers Fields in Creat\" — remove this friction for bookkeepers and finance staff"
+        },
+        "who": {
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「mWeb——费用模块——横屏创建费用时键盘会覆盖输入字段」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"mWeb - Expense - Keyboard Covers Fields in Create Expense La\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "invoice-export-p3-04-staged-register-csv-quickbooks-payroll-reg",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "p3.04: Staged Register CSV & QuickBooks Payroll Register file importer & operator confirmation…",
+      "score": 23,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 0,
+        "recency": 14.9,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-05T02:09:14.000Z",
+      "evidence": [
+        {
+          "title": "p3.04: Staged Register CSV & QuickBooks Payroll Register file importer & operator confirmation flow",
+          "url": "https://github.com/Shimizu-Technology/cornerstone-payroll/issues/871",
+          "source": "github",
+          "createdAt": "2026-12-05T02:09:14.000Z",
+          "excerpt": "## Parent Cornerstone Payroll M4.5: Firm Operations (Corrected Filings & Notices First) (#818) **Spec reference:** #818 §8 (Staged Register CSV & QuickBooks File Parser) & J3.1 ## What to build Provide a downloadable sta"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 1,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 20,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "vzw86:v1",
+      "idea": {
+        "version": 3,
+        "origin": "template",
+        "persona": "bookkeeper",
+        "brief": null,
+        "headline": {
+          "zh": "关于「p3.04: Staged Register CSV & QuickBooks Payroll Register fil」：给代账会计和管报销的财务把这个麻烦解决掉",
+          "en": "Re: \"p3.04: Staged Register CSV & QuickBooks Payroll \" — remove this friction for bookkeepers and finance staff"
+        },
+        "who": {
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「p3.04: Staged Register CSV & QuickBooks Payroll Register fil」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"p3.04: Staged Register CSV & QuickBooks Payroll Register fil\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "invoice-export-per-diem-report-field-opens-report-rhp-instead-o",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Per diem - Report field opens Report RHP instead of report dropdown list",
+      "score": 23,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 0,
+        "recency": 14.8,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-04T21:15:58.000Z",
+      "evidence": [
+        {
+          "title": "Per diem - Report field opens Report RHP instead of report dropdown list",
+          "url": "https://github.com/Expensify/App/issues/108953",
+          "source": "github",
+          "createdAt": "2026-12-04T21:15:58.000Z",
+          "excerpt": "___ **Version Number:** 9.5.59-2 **Reproducible in staging?:** Yes **Reproducible in production?:** N/A - new feature, doesn't exist in prod **If this was caught during regression testing, add the test name, ID and link "
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 1,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 20,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1d56vsg:v1",
+      "idea": {
+        "version": 3,
+        "origin": "template",
+        "persona": "bookkeeper",
+        "brief": null,
+        "headline": {
+          "zh": "关于「Per diem - Report field opens Report RHP instead of report d」：给代账会计和管报销的财务把这个麻烦解决掉",
+          "en": "Re: \"Per diem - Report field opens Report RHP instead\" — remove this friction for bookkeepers and finance staff"
+        },
+        "who": {
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Per diem - Report field opens Report RHP instead of report d」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Per diem - Report field opens Report RHP instead of report d\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "scheduling-1-in-3-americans-skip-medical-care-in-recent-mon",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "1 in 3 Americans skip medical care in recent months due to cost, per Gallup poll",
+      "score": 23,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 0,
+        "recency": 14.6,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "hn"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-04T13:56:18.000Z",
+      "evidence": [
+        {
+          "title": "1 in 3 Americans skip medical care in recent months due to cost, per Gallup poll",
+          "url": "https://news.ycombinator.com/item?id=50760776",
+          "source": "hn",
+          "createdAt": "2026-12-04T13:56:18.000Z",
+          "excerpt": "But the vast, vast majority of new presentations don't fit into one of the urgent categories, so will get you sent down the path where you'll wait 1-2 weeks for a phone appointment with the GP, another week for a in-pers"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 1,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 20,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "4o39hx:v1",
+      "idea": {
+        "version": 3,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "headline": {
+          "zh": "关于「1 in 3 Americans skip medical care in recent months due to c」：给天天排期、约时间的人把这个麻烦解决掉",
+          "en": "Re: \"1 in 3 Americans skip medical care in recent mon\" — remove this friction for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「1 in 3 Americans skip medical care in recent months due to c」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"1 in 3 Americans skip medical care in recent months due to c\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "support-transcripts-main-is-red-helpdesk-qr-report-e2e-fails",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "main is red: helpdesk QR report e2e fails",
+      "score": 23,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 0,
+        "recency": 14.9,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-05T01:46:23.000Z",
+      "evidence": [
+        {
+          "title": "main is red: helpdesk QR report e2e fails",
+          "url": "https://github.com/rhysllwydlewis/CAFM/issues/265",
+          "source": "github",
+          "createdAt": "2026-12-05T01:46:23.000Z",
+          "excerpt": "Main has been red since the merge of #263 (commit 67dc56f, 2026-12-04T22:49Z). CI run 47441506851 failed in the \"Lint, test, build, e2e\" job, and it is still red after one re-run (attempt 2, finished 2026-12-05T00:36Z). "
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 1,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 20,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "ihkvpp:v1",
+      "idea": {
+        "version": 3,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "headline": {
+          "zh": "关于「main is red: helpdesk QR report e2e fails」：给客服团队把这个麻烦解决掉",
+          "en": "Re: \"main is red: helpdesk QR report e2e fails\" — remove this friction for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「main is red: helpdesk QR report e2e fails」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"main is red: helpdesk QR report e2e fails\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
     }
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2026-12-04T20:49:26.681Z",
+    "at": "2026-12-05T07:42:30.938Z",
     "status": "partial",
     "skippedReason": null,
     "errors": [
-      "invalid quote translation for solo-crm-data-machine-events-ticket-url-dedup-key-strips-"
+      "invalid quote translation for invoice-export-p3-04-staged-register-csv-quickbooks-payroll-reg"
     ],
     "total": 60,
-    "cached": 29,
-    "translated": 23,
-    "failed": 8,
-    "requests": 3
+    "cached": 40,
+    "translated": 16,
+    "failed": 4,
+    "requests": 2
   },
   "cardInsights": {
     "enabled": false,
@@ -5541,37 +5475,37 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2026-12-04T20:50:28.328Z",
+    "at": "2026-12-05T07:42:50.797Z",
     "model": "hy-mt2-plus",
     "status": "suspicious",
     "enabled": true,
     "total": 60,
-    "cached": 0,
-    "pending": 60,
-    "judged": 55,
+    "cached": 35,
+    "pending": 25,
+    "judged": 20,
     "kept": 60,
     "rejected": 0,
-    "requests": 11,
+    "requests": 4,
     "ratioGuard": true,
     "forceKeepIds": 2,
-    "forceKept": 0,
+    "forceKept": 1,
     "skippedReason": null,
     "errors": [
-      "verdict coverage 1/5 too low"
+      "unterminated JSON array in model output"
     ]
   },
   "ideaSummary": {
     "version": 3,
     "model": "hy-mt2-plus",
-    "at": "2026-12-04T20:51:19.587Z",
+    "at": "2026-12-05T07:43:06.296Z",
     "enabled": true,
     "status": "ok",
     "total": 60,
     "cached": 5,
-    "generated": 5,
+    "generated": 3,
     "templated": 0,
-    "leads": 50,
-    "requests": 5,
+    "leads": 52,
+    "requests": 3,
     "errors": []
   }
 }

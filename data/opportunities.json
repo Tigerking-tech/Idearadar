@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T07:28:02.458Z",
+  "generatedAt": "2026-12-06T20:28:37.551Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
@@ -52,40 +52,40 @@
         "niche": "solo-crm",
         "method": "relevance",
         "raw": 246,
-        "itemCount": 5,
-        "recallTitleRate": 0.5040650406504065,
-        "finalTitleRate": 0.4
+        "itemCount": 4,
+        "recallTitleRate": 0.5,
+        "finalTitleRate": 0.5
       },
       {
         "niche": "invoice-export",
         "method": "relevance",
-        "raw": 224,
+        "raw": 221,
         "itemCount": 8,
-        "recallTitleRate": 0.5089285714285714,
+        "recallTitleRate": 0.5158371040723982,
         "finalTitleRate": 0.875
       },
       {
         "niche": "support-transcripts",
         "method": "relevance",
         "raw": 244,
-        "itemCount": 9,
+        "itemCount": 10,
         "recallTitleRate": 0.45081967213114754,
-        "finalTitleRate": 0.3333333333333333
+        "finalTitleRate": 0.4
       },
       {
         "niche": "scheduling",
         "method": "relevance",
-        "raw": 248,
-        "itemCount": 11,
-        "recallTitleRate": 0.5967741935483871,
-        "finalTitleRate": 0.8181818181818182
+        "raw": 243,
+        "itemCount": 9,
+        "recallTitleRate": 0.6049382716049383,
+        "finalTitleRate": 0.8888888888888888
       },
       {
         "niche": "dev-workflow",
         "method": "relevance",
-        "raw": 219,
+        "raw": 218,
         "itemCount": 5,
-        "recallTitleRate": 0.4292237442922374,
+        "recallTitleRate": 0.42660550458715596,
         "finalTitleRate": 0.2
       },
       {
@@ -103,13 +103,13 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 620
+      "rows": 607
     },
     {
       "id": "so",
       "label": "Stack Exchange / Stack Overflow (official API)",
       "enabled": true,
-      "rows": 32
+      "rows": 33
     },
     {
       "id": "github",
@@ -127,7 +127,7 @@
       "id": "rss",
       "label": "Configured RSS / Atom feeds",
       "enabled": true,
-      "rows": 5
+      "rows": 4
     },
     {
       "id": "firstParty",
@@ -143,8 +143,8 @@
     }
   ],
   "totals": {
-    "rawRecords": 1484,
-    "complaintRecords": 201,
+    "rawRecords": 1471,
+    "complaintRecords": 197,
     "opportunities": 60
   },
   "errors": [],
@@ -272,7 +272,7 @@
       "breakdown": {
         "frequency": 12,
         "intensity": 4,
-        "recency": 13,
+        "recency": 12.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -636,6 +636,86 @@
       "tier": "opportunity"
     },
     {
+      "id": "invoice-export-engine-nightly-watch-and-xero-clients-pass-the-s",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "engine: nightly watch and Xero clients (pass the synced store), compare raw IBAN payee details",
+      "score": 29,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 14.9,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-06T14:02:45.000Z",
+      "evidence": [
+        {
+          "title": "engine: nightly watch and Xero clients (pass the synced store), compare raw IBAN payee details",
+          "url": "https://github.com/PersiaF04/countersign/issues/429",
+          "source": "github",
+          "createdAt": "2026-12-06T14:02:45.000Z",
+          "excerpt": "Follow-up to #405 (PRs #427, #428). - `engine/watch.py` runs each client on a fresh temp store, so a `source: xero` client fails there (\"holds no synced rows\"; on purpose, so it can't read as clean). Watch needs a `--sto"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "mjxeqv:v1",
+      "idea": {
+        "version": 3,
+        "origin": "template",
+        "persona": "bookkeeper",
+        "brief": null,
+        "headline": {
+          "zh": "关于「engine: nightly watch and Xero clients (pass the synced stor」：给代账会计和管报销的财务把这个老出错的环节做稳",
+          "en": "Re: \"engine: nightly watch and Xero clients (pass the\" — make this failing step reliable for bookkeepers and finance staff"
+        },
+        "who": {
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「engine: nightly watch and Xero clients (pass the synced stor」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"engine: nightly watch and Xero clients (pass the synced stor\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
       "id": "personal-admin-export-personal-outlook-2016-contacts-excluding-",
       "nicheId": "personal-admin",
       "nicheLabel": "Personal admin: documents, photos and contacts",
@@ -719,129 +799,6 @@
         }
       },
       "tier": "lead"
-    },
-    {
-      "id": "scheduling-appointment-cancellation",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Appointment Cancellation",
-      "score": 28,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 4,
-        "recency": 12.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "churn"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-01T11:46:39.000Z",
-      "evidence": [
-        {
-          "title": "Appointment Cancellation",
-          "url": "https://github.com/kazim110786/HA-Booking-System/issues/4",
-          "source": "github",
-          "createdAt": "2026-12-01T11:42:29.000Z",
-          "excerpt": "Allow patients to cancel their booked appointments."
-        },
-        {
-          "title": "Appointment Cancellation",
-          "url": "https://github.com/muskanmahajan037/hospital-appointment-booking-system/issues/5",
-          "source": "github",
-          "createdAt": "2026-12-01T11:46:39.000Z",
-          "excerpt": "Allow patients to cancel their appointments."
-        }
-      ],
-      "titleZh": "预约取消",
-      "quoteZh": "允许患者取消已预订的预约。",
-      "translationKey": "coqzqv",
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "coqzqv:v1",
-      "idea": {
-        "version": 3,
-        "origin": "llm",
-        "persona": "service-owner",
-        "brief": {
-          "jobStory": {
-            "zh": "当患者已预订挂号时间时，服务提供者希望允许其取消预约，以便灵活调整服务排期，从而保障可用服务资源不被浪费。",
-            "en": "When patients have booked appointment slots, service providers want to allow them to cancel those bookings so they can flexibly adjust service schedules and avo"
-          },
-          "pain": {
-            "zh": "当前患者无法自行取消已预订的预约，服务提供者只能手动处理取消请求，这会消耗大量时间并增加人工出错风险。",
-            "en": "Currently patients cannot cancel their booked appointments themselves; service providers must manually handle cancellation requests, which consumes significant"
-          },
-          "workaround": {
-            "zh": "假设服务提供者目前通过电话或邮件手动联系患者要求取消，这种方式效率低且容易遗漏，属于临时替代方案。",
-            "en": "Assuming service providers currently manually contact patients via phone or email to request cancellations, this approach is inefficient and prone to omissions,"
-          },
-          "rootObstacle": {
-            "zh": "缺少患者端自助取消预约的功能入口，导致取消请求必须依赖人工流转，是阻碍取消流程落地的核心障碍。",
-            "en": "The lack of a patient-facing self-service cancellation feature prevents cancellation requests from flowing automatically; this is the core obstacle blocking the"
-          },
-          "build": {
-            "zh": "开发患者端预约详情页内的“取消预约”按钮，点击后弹出确认对话框，确认后更新预约状态为取消，并同步推送通知给服务提供者。",
-            "en": "Build a 'Cancel Appointment' button on the patient's appointment details page; clicking it opens a confirmation dialog, updates the appointment status to cancel"
-          },
-          "test": {
-            "zh": "在产品原型中添加该按钮功能，邀请1名服务提供者试用3个工作日，观察是否主动发起取消操作。",
-            "en": "Add the button functionality to a product prototype, invite 1 service provider to test it for 3 working days, and observe whether they initiate cancellation act"
-          },
-          "stopIf": {
-            "zh": "若1名服务提供者在3个工作日内未主动发起任何取消操作，则表明需求不足，应停止开发。",
-            "en": "If 1 service provider does not initiate any cancellation actions within 3 working days, demand is insufficient and development should be halted."
-          },
-          "whyNow": {
-            "zh": "现有证据显示该功能与流失相关，当前有明确改进空间，因此值得优先开发。",
-            "en": "Current evidence indicates this feature is linked to churn, so there is clear room for improvement and it warrants priority development."
-          }
-        },
-        "headline": {
-          "zh": "开发患者端预约详情页内的“取消预约”按钮，点击后弹出确认对话框，确认后更新预约状态为取消，并同步推送通知给服务提供者。",
-          "en": "Build a 'Cancel Appointment' button on the patient's appointment details page; clicking it opens a confirmation dialog, updates the appointment status to cancel"
-        },
-        "who": {
-          "zh": "当患者已预订挂号时间时，服务提供者希望允许其取消预约，以便灵活调整服务排期，从而保障可用服务资源不被浪费。",
-          "en": "When patients have booked appointment slots, service providers want to allow them to cancel those bookings so they can flexibly adjust service schedules and avo"
-        },
-        "why": {
-          "zh": "缺少患者端自助取消预约的功能入口，导致取消请求必须依赖人工流转，是阻碍取消流程落地的核心障碍。",
-          "en": "The lack of a patient-facing self-service cancellation feature prevents cancellation requests from flowing automatically; this is the core obstacle blocking the"
-        },
-        "step": {
-          "zh": "在产品原型中添加该按钮功能，邀请1名服务提供者试用3个工作日，观察是否主动发起取消操作。",
-          "en": "Add the button functionality to a product prototype, invite 1 service provider to test it for 3 working days, and observe whether they initiate cancellation act"
-        }
-      },
-      "tier": "opportunity"
     },
     {
       "id": "everyday-money-how-are-business-travel-expenses-usually-reporte",
@@ -1439,6 +1396,129 @@
       "tier": "lead"
     },
     {
+      "id": "scheduling-appointment-cancellation",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Appointment Cancellation",
+      "score": 27,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 4,
+        "recency": 12.3,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-01T11:46:39.000Z",
+      "evidence": [
+        {
+          "title": "Appointment Cancellation",
+          "url": "https://github.com/kazim110786/HA-Booking-System/issues/4",
+          "source": "github",
+          "createdAt": "2026-12-01T11:42:29.000Z",
+          "excerpt": "Allow patients to cancel their booked appointments."
+        },
+        {
+          "title": "Appointment Cancellation",
+          "url": "https://github.com/muskanmahajan037/hospital-appointment-booking-system/issues/5",
+          "source": "github",
+          "createdAt": "2026-12-01T11:46:39.000Z",
+          "excerpt": "Allow patients to cancel their appointments."
+        }
+      ],
+      "titleZh": "预约取消",
+      "quoteZh": "允许患者取消已预订的预约。",
+      "translationKey": "coqzqv",
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "coqzqv:v1",
+      "idea": {
+        "version": 3,
+        "origin": "llm",
+        "persona": "service-owner",
+        "brief": {
+          "jobStory": {
+            "zh": "当患者已预订挂号时间时，服务提供者希望允许其取消预约，以便灵活调整服务排期，从而保障可用服务资源不被浪费。",
+            "en": "When patients have booked appointment slots, service providers want to allow them to cancel those bookings so they can flexibly adjust service schedules and avo"
+          },
+          "pain": {
+            "zh": "当前患者无法自行取消已预订的预约，服务提供者只能手动处理取消请求，这会消耗大量时间并增加人工出错风险。",
+            "en": "Currently patients cannot cancel their booked appointments themselves; service providers must manually handle cancellation requests, which consumes significant"
+          },
+          "workaround": {
+            "zh": "假设服务提供者目前通过电话或邮件手动联系患者要求取消，这种方式效率低且容易遗漏，属于临时替代方案。",
+            "en": "Assuming service providers currently manually contact patients via phone or email to request cancellations, this approach is inefficient and prone to omissions,"
+          },
+          "rootObstacle": {
+            "zh": "缺少患者端自助取消预约的功能入口，导致取消请求必须依赖人工流转，是阻碍取消流程落地的核心障碍。",
+            "en": "The lack of a patient-facing self-service cancellation feature prevents cancellation requests from flowing automatically; this is the core obstacle blocking the"
+          },
+          "build": {
+            "zh": "开发患者端预约详情页内的“取消预约”按钮，点击后弹出确认对话框，确认后更新预约状态为取消，并同步推送通知给服务提供者。",
+            "en": "Build a 'Cancel Appointment' button on the patient's appointment details page; clicking it opens a confirmation dialog, updates the appointment status to cancel"
+          },
+          "test": {
+            "zh": "在产品原型中添加该按钮功能，邀请1名服务提供者试用3个工作日，观察是否主动发起取消操作。",
+            "en": "Add the button functionality to a product prototype, invite 1 service provider to test it for 3 working days, and observe whether they initiate cancellation act"
+          },
+          "stopIf": {
+            "zh": "若1名服务提供者在3个工作日内未主动发起任何取消操作，则表明需求不足，应停止开发。",
+            "en": "If 1 service provider does not initiate any cancellation actions within 3 working days, demand is insufficient and development should be halted."
+          },
+          "whyNow": {
+            "zh": "现有证据显示该功能与流失相关，当前有明确改进空间，因此值得优先开发。",
+            "en": "Current evidence indicates this feature is linked to churn, so there is clear room for improvement and it warrants priority development."
+          }
+        },
+        "headline": {
+          "zh": "开发患者端预约详情页内的“取消预约”按钮，点击后弹出确认对话框，确认后更新预约状态为取消，并同步推送通知给服务提供者。",
+          "en": "Build a 'Cancel Appointment' button on the patient's appointment details page; clicking it opens a confirmation dialog, updates the appointment status to cancel"
+        },
+        "who": {
+          "zh": "当患者已预订挂号时间时，服务提供者希望允许其取消预约，以便灵活调整服务排期，从而保障可用服务资源不被浪费。",
+          "en": "When patients have booked appointment slots, service providers want to allow them to cancel those bookings so they can flexibly adjust service schedules and avo"
+        },
+        "why": {
+          "zh": "缺少患者端自助取消预约的功能入口，导致取消请求必须依赖人工流转，是阻碍取消流程落地的核心障碍。",
+          "en": "The lack of a patient-facing self-service cancellation feature prevents cancellation requests from flowing automatically; this is the core obstacle blocking the"
+        },
+        "step": {
+          "zh": "在产品原型中添加该按钮功能，邀请1名服务提供者试用3个工作日，观察是否主动发起取消操作。",
+          "en": "Add the button functionality to a product prototype, invite 1 service provider to test it for 3 working days, and observe whether they initiate cancellation act"
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "dev-workflow-us-banks-are-sharing-social-security-numbers-wit",
       "nicheId": "dev-workflow",
       "nicheLabel": "Developer workflow and integration friction",
@@ -1447,7 +1527,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 5,
-        "recency": 14.2,
+        "recency": 14,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1530,7 +1610,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 12.8,
+        "recency": 12.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1849,15 +1929,98 @@
       "tier": "opportunity"
     },
     {
+      "id": "scheduling-appointment-scheduling",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Appointment Scheduling",
+      "score": 26,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 4,
+        "recency": 13.7,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-04T04:02:35.000Z",
+      "evidence": [
+        {
+          "title": "Appointment Scheduling",
+          "url": "https://github.com/kkundantech/CA-Portal/issues/5",
+          "source": "github",
+          "createdAt": "2026-12-04T04:02:35.000Z",
+          "excerpt": "Develop an appointment scheduling module. Requirements: - Schedule appointments - View upcoming appointments - Modify appointment dates - Cancel appointments"
+        }
+      ],
+      "titleZh": "预约调度",
+      "quoteZh": "开发预约调度模块。需求：- 安排预约 - 查看即将到来的预约 - 修改预约日期 - 取消预约",
+      "translationKey": "1au8p86",
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1au8p86:v1",
+      "idea": {
+        "version": 3,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "headline": {
+          "zh": "关于「预约调度」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Appointment Scheduling\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「预约调度」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Appointment Scheduling\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
       "id": "support-transcripts-california-to-require-businesses-to-provide-cust",
       "nicheId": "support-transcripts",
       "nicheLabel": "Support tooling and transcript exports",
       "title": "California to require businesses to provide customers with human support",
-      "score": 26,
+      "score": 25,
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 14.7,
+        "recency": 14.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1935,89 +2098,6 @@
         }
       },
       "tier": "opportunity"
-    },
-    {
-      "id": "scheduling-appointment-scheduling",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Appointment Scheduling",
-      "score": 26,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 4,
-        "recency": 13.9,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "churn"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-04T04:02:35.000Z",
-      "evidence": [
-        {
-          "title": "Appointment Scheduling",
-          "url": "https://github.com/kkundantech/CA-Portal/issues/5",
-          "source": "github",
-          "createdAt": "2026-12-04T04:02:35.000Z",
-          "excerpt": "Develop an appointment scheduling module. Requirements: - Schedule appointments - View upcoming appointments - Modify appointment dates - Cancel appointments"
-        }
-      ],
-      "titleZh": "预约调度",
-      "quoteZh": "开发预约调度模块。需求：- 安排预约 - 查看即将到来的预约 - 修改预约日期 - 取消预约",
-      "translationKey": "1au8p86",
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 3,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1au8p86:v1",
-      "idea": {
-        "version": 3,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "headline": {
-          "zh": "关于「预约调度」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Appointment Scheduling\" — make this failing step reliable for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「预约调度」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Appointment Scheduling\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
     },
     {
       "id": "everyday-money-good-application-for-tracking-member-subscriptio",
@@ -2448,7 +2528,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 11.3,
+        "recency": 11,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3791,7 +3871,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 11.3,
+        "recency": 11,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3874,7 +3954,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 13.4,
+        "recency": 13.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -4583,7 +4663,7 @@
       "breakdown": {
         "frequency": 5,
         "intensity": 0,
-        "recency": 11,
+        "recency": 10.9,
         "corroboration": 8,
         "willingnessToPay": 0
       },
@@ -4657,87 +4737,6 @@
       "tier": "lead"
     },
     {
-      "id": "dev-workflow-pipedream-cybersecurity-incident",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "Pipedream Cybersecurity Incident",
-      "score": 23,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 0,
-        "recency": 14.7,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "hn"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-05T15:25:50.000Z",
-      "evidence": [
-        {
-          "title": "Pipedream Cybersecurity Incident",
-          "url": "https://news.ycombinator.com/item?id=50774451",
-          "source": "hn",
-          "createdAt": "2026-12-05T15:25:50.000Z",
-          "excerpt": "Pipedream is a pretty high value target because unlike platforms like 1password, they have to store customer credentials in a usable form (i.e. not hashed and at best encrypted with keys they also store). If you break in"
-        }
-      ],
-      "titleZh": "Pipedream网络安全事件",
-      "quoteZh": "Pipedream是价值相当高的目标，因为与1password等平台不同，他们必须以可用形式存储客户凭证（即未哈希，充其量是用他们也存储的密钥加密）。如果你闯入",
-      "translationKey": "1e0unhe",
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 1,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 20,
-        "audience": "unknown",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1e0unhe:v1",
-      "idea": {
-        "version": 3,
-        "origin": "template",
-        "persona": "indie-dev",
-        "brief": null,
-        "headline": {
-          "zh": "关于「Pipedream网络安全事件」：给独立开发者把这个麻烦解决掉",
-          "en": "Re: \"Pipedream Cybersecurity Incident\" — remove this friction for indie developers"
-        },
-        "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Pipedream网络安全事件」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Pipedream Cybersecurity Incident\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
       "id": "dev-workflow-why-did-we-not-use-rest-hateoas-instead-of-mcp",
       "nicheId": "dev-workflow",
       "nicheLabel": "Developer workflow and integration friction",
@@ -4746,7 +4745,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 0,
-        "recency": 14.9,
+        "recency": 14.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -4824,7 +4823,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 0,
-        "recency": 14.8,
+        "recency": 14.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -4902,7 +4901,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 11.1,
+        "recency": 10.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -4977,246 +4976,6 @@
       "tier": "lead"
     },
     {
-      "id": "scheduling-booking-api-with-double-booking-prevention",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Booking API with double-booking prevention",
-      "score": 23,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 0,
-        "recency": 14.5,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-05T09:45:02.000Z",
-      "evidence": [
-        {
-          "title": "Booking API with double-booking prevention",
-          "url": "https://github.com/SanduniHerath/bookeasy/issues/21",
-          "source": "github",
-          "createdAt": "2026-12-05T09:45:02.000Z",
-          "excerpt": "## Goal Let customers book a free slot as a guest, with double bookings made impossible by the database. ## User stories US-10, US-12, US-13 ## Tasks - [ ] `POST /api/bookings`: guest booking with a name and phone number"
-        }
-      ],
-      "titleZh": "带防重复预订功能的预订API",
-      "quoteZh": "## 目标 让客户作为访客预订免费时段，通过数据库使重复预订无法发生。 ## 用户故事 US-10, US-12, US-13 ## 任务 - [ ] `POST /api/bookings`：带有姓名和电话号码的访客预订",
-      "translationKey": "1vh97ay",
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 1,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 20,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1vh97ay:v1",
-      "idea": {
-        "version": 3,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "headline": {
-          "zh": "关于「带防重复预订功能的预订API」：给天天排期、约时间的人把这个麻烦解决掉",
-          "en": "Re: \"Booking API with double-booking prevention\" — remove this friction for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「带防重复预订功能的预订API」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Booking API with double-booking prevention\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
-      "id": "scheduling-my-openai-dot-made-a-discovery-without-me-asking",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "score": 23,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 0,
-        "recency": 14.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "hn"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-05T13:45:58.000Z",
-      "evidence": [
-        {
-          "title": "My OpenAI Dot made a discovery without me asking",
-          "url": "https://news.ycombinator.com/item?id=50773479",
-          "source": "hn",
-          "createdAt": "2026-12-05T13:45:58.000Z",
-          "excerpt": "I was considering giving Dot read-only access to my email but the Connector asks for permission to send emails, I see no way to disable write access. I wasn't even able to add just Google Calendar events. Apple calendar "
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 1,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 20,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "w4lodt:v1",
-      "idea": {
-        "version": 3,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "headline": {
-          "zh": "关于「My OpenAI Dot made a discovery without me asking」：给天天排期、约时间的人把这个麻烦解决掉",
-          "en": "Re: \"My OpenAI Dot made a discovery without me asking\" — remove this friction for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「My OpenAI Dot made a discovery without me asking」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"My OpenAI Dot made a discovery without me asking\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
-      "id": "scheduling-pm-scheduling-complete-exception-driven-scheduli",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "PM scheduling: complete exception-driven scheduling and planning release gates",
-      "score": 23,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 0,
-        "recency": 14.7,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-05T18:54:20.000Z",
-      "evidence": [
-        {
-          "title": "PM scheduling: complete exception-driven scheduling and planning release gates",
-          "url": "https://github.com/lodongo/manufusion-mems/issues/146",
-          "source": "github",
-          "createdAt": "2026-12-05T18:54:20.000Z",
-          "excerpt": "Development-only follow-up to PM lifecycle audit, 2026-12-05. Existing commits 39686fae66097011a8443821c76d2e399f3a0435 and 28a61904cb1ab32d101718946a906adca74229b0 implement bounded automatic continuation in the foregro"
-        }
-      ],
-      "titleZh": "PM调度：完成基于异常的调度与规划发布门禁",
-      "quoteZh": "仅开发端的PM生命周期审计后续工作，2026-12-05。现有提交39686fae66097011a8443821c76d2e399f3a0435和28a61904cb1ab32d101718946a906adca74229b0在foregro中实现了有界自动延续",
-      "translationKey": "g5fnvz",
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 1,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 20,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "g5fnvz:v1",
-      "idea": {
-        "version": 3,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "headline": {
-          "zh": "关于「PM调度：完成基于异常的调度与规划发布门禁」：给天天排期、约时间的人把这个麻烦解决掉",
-          "en": "Re: \"PM scheduling: complete exception-driven schedul\" — remove this friction for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「PM调度：完成基于异常的调度与规划发布门禁」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"PM scheduling: complete exception-driven scheduling and plan\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
       "id": "solo-crm-project-management-and-crm-jira-linear-hubspot",
       "nicheId": "solo-crm",
       "nicheLabel": "CRM complexity for solo founders",
@@ -5225,7 +4984,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 0,
-        "recency": 14.8,
+        "recency": 14.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -5242,7 +5001,7 @@
           "url": "https://github.com/krusta-ai/krusta/issues/182",
           "source": "github",
           "createdAt": "2026-12-05T23:18:54.000Z",
-          "excerpt": "## Summary Jira/Linear also as Dark Factory intake sources. ## References - Roadmap: [Phase 8](https://github.com/krusta-ai/krusta/blob/main/docs/roadmap.md#phase-8-voice-and-10) ## Docs - [ ] Page or section in krusta-s"
+          "excerpt": "## Summary Jira/Linear also as Dark Factory intake sources. ## Also covers - Attio and Clay through their hosted MCP servers with OAuth, documented as recipes on the MCP client. ## References - Roadmap: [Phase 8](https:/"
         }
       ],
       "opportunityCard": {
@@ -5269,7 +5028,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "28z21p:v1",
+      "cardKey": "1r5zd6f:v1",
       "idea": {
         "version": 3,
         "origin": "template",
@@ -5303,7 +5062,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 5,
-        "recency": 10,
+        "recency": 9.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -5383,7 +5142,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 0,
-        "recency": 14.5,
+        "recency": 14.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -5454,20 +5213,257 @@
         }
       },
       "tier": "lead"
+    },
+    {
+      "id": "dev-workflow-pipedream-cybersecurity-incident",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "Pipedream Cybersecurity Incident",
+      "score": 22,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 0,
+        "recency": 14.4,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "hn"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-05T15:25:50.000Z",
+      "evidence": [
+        {
+          "title": "Pipedream Cybersecurity Incident",
+          "url": "https://news.ycombinator.com/item?id=50774451",
+          "source": "hn",
+          "createdAt": "2026-12-05T15:25:50.000Z",
+          "excerpt": "Pipedream is a pretty high value target because unlike platforms like 1password, they have to store customer credentials in a usable form (i.e. not hashed and at best encrypted with keys they also store). If you break in"
+        }
+      ],
+      "titleZh": "Pipedream网络安全事件",
+      "quoteZh": "Pipedream是价值相当高的目标，因为与1password等平台不同，他们必须以可用形式存储客户凭证（即未哈希，充其量是用他们也存储的密钥加密）。如果你闯入",
+      "translationKey": "1e0unhe",
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 1,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 20,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1e0unhe:v1",
+      "idea": {
+        "version": 3,
+        "origin": "template",
+        "persona": "indie-dev",
+        "brief": null,
+        "headline": {
+          "zh": "关于「Pipedream网络安全事件」：给独立开发者把这个麻烦解决掉",
+          "en": "Re: \"Pipedream Cybersecurity Incident\" — remove this friction for indie developers"
+        },
+        "who": {
+          "zh": "独立开发者",
+          "en": "indie developers"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Pipedream网络安全事件」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Pipedream Cybersecurity Incident\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "dev-workflow-webhook-inbox",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "Webhook inbox",
+      "score": 22,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 0,
+        "recency": 13.9,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-04T17:46:06.000Z",
+      "evidence": [
+        {
+          "title": "Webhook inbox",
+          "url": "https://github.com/fubfrug/patron/issues/34",
+          "source": "github",
+          "createdAt": "2026-12-04T17:46:06.000Z",
+          "excerpt": "## Parent #1 ## What to build An Integration plugin that declares a Webhook inbox in its manifest gets one. The core authenticates the sender, stores every raw payload, and lets the plugin read its inbox through the API "
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 1,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 20,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1ijkxa9:v1",
+      "idea": {
+        "version": 3,
+        "origin": "template",
+        "persona": "indie-dev",
+        "brief": null,
+        "headline": {
+          "zh": "关于「Webhook inbox」：给独立开发者把这个麻烦解决掉",
+          "en": "Re: \"Webhook inbox\" — remove this friction for indie developers"
+        },
+        "who": {
+          "zh": "独立开发者",
+          "en": "indie developers"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Webhook inbox」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Webhook inbox\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "invoice-export-expense-comment-title-in-empty-report-and-expens",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Expense - \"Comment\" title in empty report and expense report has different style",
+      "score": 22,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 0,
+        "recency": 14,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-04T19:18:58.000Z",
+      "evidence": [
+        {
+          "title": "Expense - \"Comment\" title in empty report and expense report has different style",
+          "url": "https://github.com/Expensify/App/issues/108936",
+          "source": "github",
+          "createdAt": "2026-12-04T19:18:58.000Z",
+          "excerpt": "___ **Version Number:** 9.5.59-2 **Reproducible in staging?:** Yes **Reproducible in production?:** N/A - new feature, doesn't exist in prod **If this was caught during regression testing, add the test name, ID and link "
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 1,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 20,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1sgxgt5:v1",
+      "idea": {
+        "version": 3,
+        "origin": "template",
+        "persona": "bookkeeper",
+        "brief": null,
+        "headline": {
+          "zh": "关于「Expense - \"Comment\" title in empty report and expense report」：给代账会计和管报销的财务把这个麻烦解决掉",
+          "en": "Re: \"Expense - \"Comment\" title in empty report and ex\" — remove this friction for bookkeepers and finance staff"
+        },
+        "who": {
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Expense - \"Comment\" title in empty report and expense report」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Expense - \"Comment\" title in empty report and expense report\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
     }
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2026-12-06T07:29:12.341Z",
+    "at": "2026-12-06T20:29:47.920Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
       "HTTP 402"
     ],
     "total": 60,
-    "cached": 55,
+    "cached": 53,
     "translated": 0,
-    "failed": 5,
+    "failed": 7,
     "requests": 0
   },
   "cardInsights": {
@@ -5479,7 +5475,7 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2026-12-06T07:29:17.351Z",
+    "at": "2026-12-06T20:29:52.889Z",
     "model": "hy-mt2-plus",
     "status": "suspicious",
     "enabled": true,
@@ -5502,7 +5498,7 @@
   "ideaSummary": {
     "version": 3,
     "model": "hy-mt2-plus",
-    "at": "2026-12-06T07:29:18.441Z",
+    "at": "2026-12-06T20:29:53.847Z",
     "enabled": true,
     "status": "partial",
     "total": 60,

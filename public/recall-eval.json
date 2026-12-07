@@ -1,9 +1,11 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-12-06T20:25:58.052Z",
-  "verdict": "adopt",
-  "method": "relevance",
-  "reasons": [],
+  "evaluatedAt": "2026-12-07T07:58:56.358Z",
+  "verdict": "fallback",
+  "method": "legacy",
+  "reasons": [
+    "finalTitleRate 58% < 60%"
+  ],
   "thresholds": {
     "minFinalTitleRate": 0.6,
     "minItems": 24
@@ -15,20 +17,20 @@
   },
   "global": {
     "relevance": {
-      "raw": 1029,
+      "raw": 1050,
       "itemCount": 60,
       "recallHits": 420,
-      "finalHits": 36,
-      "recallTitleRate": 0.40816326530612246,
-      "finalTitleRate": 0.6
+      "finalHits": 35,
+      "recallTitleRate": 0.4,
+      "finalTitleRate": 0.5833333333333334
     },
     "legacy": {
-      "raw": 1048,
+      "raw": 1053,
       "itemCount": 60,
-      "recallHits": 149,
-      "finalHits": 27,
-      "recallTitleRate": 0.14217557251908397,
-      "finalTitleRate": 0.45
+      "recallHits": 144,
+      "finalHits": 29,
+      "recallTitleRate": 0.13675213675213677,
+      "finalTitleRate": 0.48333333333333334
     }
   },
   "perNiche": {
@@ -83,84 +85,84 @@
       },
       {
         "niche": "solo-crm",
-        "raw": 146,
+        "raw": 144,
         "itemCount": 2,
-        "recallTitleRate": 0.3561643835616438,
+        "recallTitleRate": 0.3541666666666667,
         "finalTitleRate": 0,
         "stats": {
-          "raw": 146,
-          "complaintRecords": 6,
+          "raw": 144,
+          "complaintRecords": 5,
           "items": 2
         }
       },
       {
         "niche": "invoice-export",
-        "raw": 115,
+        "raw": 125,
         "itemCount": 5,
-        "recallTitleRate": 0.5304347826086957,
+        "recallTitleRate": 0.488,
         "finalTitleRate": 0.8,
         "stats": {
-          "raw": 115,
-          "complaintRecords": 7,
+          "raw": 125,
+          "complaintRecords": 8,
           "items": 5
         }
       },
       {
         "niche": "support-transcripts",
-        "raw": 146,
+        "raw": 150,
         "itemCount": 7,
-        "recallTitleRate": 0.3972602739726027,
+        "recallTitleRate": 0.38,
         "finalTitleRate": 0.42857142857142855,
         "stats": {
-          "raw": 146,
+          "raw": 150,
           "complaintRecords": 10,
           "items": 7
         }
       },
       {
         "niche": "scheduling",
-        "raw": 164,
-        "itemCount": 8,
-        "recallTitleRate": 0.5914634146341463,
-        "finalTitleRate": 0.875,
+        "raw": 165,
+        "itemCount": 9,
+        "recallTitleRate": 0.5878787878787879,
+        "finalTitleRate": 0.8888888888888888,
         "stats": {
-          "raw": 164,
-          "complaintRecords": 11,
-          "items": 8
+          "raw": 165,
+          "complaintRecords": 12,
+          "items": 9
         }
       },
       {
         "niche": "dev-workflow",
-        "raw": 161,
-        "itemCount": 5,
-        "recallTitleRate": 0.4161490683229814,
-        "finalTitleRate": 0.2,
+        "raw": 162,
+        "itemCount": 6,
+        "recallTitleRate": 0.41975308641975306,
+        "finalTitleRate": 0.16666666666666666,
         "stats": {
-          "raw": 161,
-          "complaintRecords": 7,
-          "items": 5
+          "raw": 162,
+          "complaintRecords": 8,
+          "items": 6
         }
       },
       {
         "niche": "auto-pet-app-booking",
-        "raw": 44,
+        "raw": 50,
         "itemCount": 0,
         "recallTitleRate": 0,
         "finalTitleRate": 0,
         "stats": {
-          "raw": 44,
+          "raw": 50,
           "complaintRecords": 0,
           "items": 0
         }
       },
       {
         "niche": "auto-6c3c0d95be",
-        "raw": 105,
+        "raw": 106,
         "itemCount": 1,
-        "recallTitleRate": 0.08571428571428572,
+        "recallTitleRate": 0.09433962264150944,
         "finalTitleRate": 1,
         "stats": {
-          "raw": 105,
+          "raw": 106,
           "complaintRecords": 2,
           "items": 1
         }
@@ -217,84 +219,84 @@
       },
       {
         "niche": "solo-crm",
-        "raw": 146,
-        "itemCount": 3,
-        "recallTitleRate": 0.0684931506849315,
+        "raw": 144,
+        "itemCount": 2,
+        "recallTitleRate": 0.034722222222222224,
         "finalTitleRate": 0,
         "stats": {
-          "raw": 146,
-          "complaintRecords": 3,
-          "items": 3
+          "raw": 144,
+          "complaintRecords": 2,
+          "items": 2
         }
       },
       {
         "niche": "invoice-export",
         "raw": 125,
-        "itemCount": 4,
-        "recallTitleRate": 0.136,
-        "finalTitleRate": 0.25,
+        "itemCount": 14,
+        "recallTitleRate": 0.152,
+        "finalTitleRate": 0.2857142857142857,
         "stats": {
           "raw": 125,
-          "complaintRecords": 6,
-          "items": 4
+          "complaintRecords": 15,
+          "items": 14
         }
       },
       {
         "niche": "support-transcripts",
-        "raw": 151,
-        "itemCount": 12,
-        "recallTitleRate": 0.059602649006622516,
-        "finalTitleRate": 0,
+        "raw": 150,
+        "itemCount": 11,
+        "recallTitleRate": 0.06666666666666667,
+        "finalTitleRate": 0.18181818181818182,
         "stats": {
-          "raw": 151,
-          "complaintRecords": 13,
-          "items": 12
+          "raw": 150,
+          "complaintRecords": 12,
+          "items": 11
         }
       },
       {
         "niche": "scheduling",
-        "raw": 164,
-        "itemCount": 13,
-        "recallTitleRate": 0.1524390243902439,
-        "finalTitleRate": 0.38461538461538464,
+        "raw": 165,
+        "itemCount": 16,
+        "recallTitleRate": 0.09696969696969697,
+        "finalTitleRate": 0.0625,
         "stats": {
-          "raw": 164,
-          "complaintRecords": 22,
-          "items": 13
+          "raw": 165,
+          "complaintRecords": 17,
+          "items": 16
         }
       },
       {
         "niche": "dev-workflow",
-        "raw": 160,
+        "raw": 162,
         "itemCount": 12,
-        "recallTitleRate": 0.075,
-        "finalTitleRate": 0.08333333333333333,
+        "recallTitleRate": 0.1111111111111111,
+        "finalTitleRate": 0.16666666666666666,
         "stats": {
-          "raw": 160,
-          "complaintRecords": 15,
+          "raw": 162,
+          "complaintRecords": 14,
           "items": 12
         }
       },
       {
         "niche": "auto-pet-app-booking",
-        "raw": 46,
+        "raw": 50,
         "itemCount": 0,
         "recallTitleRate": 0,
         "finalTitleRate": 0,
         "stats": {
-          "raw": 46,
+          "raw": 50,
           "complaintRecords": 0,
           "items": 0
         }
       },
       {
         "niche": "auto-6c3c0d95be",
-        "raw": 108,
+        "raw": 109,
         "itemCount": 0,
         "recallTitleRate": 0,
         "finalTitleRate": 0,
         "stats": {
-          "raw": 108,
+          "raw": 109,
           "complaintRecords": 0,
           "items": 0
         }
@@ -346,11 +348,6 @@
     ],
     "legacy": [
       {
-        "title": "Audit qualification architecture and replace unnecessary high-level tests",
-        "niche": "scheduling",
-        "titleHit": false
-      },
-      {
         "title": "Does an expenses-paid interview cover meals as well?",
         "niche": "everyday-money",
         "titleHit": false
@@ -361,29 +358,34 @@
         "titleHit": true
       },
       {
-        "title": "Verify TAB-P0-06: booking, appointment/queue sync and guest receipt evidence record",
-        "niche": "scheduling",
-        "titleHit": true
-      },
-      {
         "title": "What functions can I use to track subscriptions?",
         "niche": "everyday-money",
         "titleHit": false
       },
       {
-        "title": "Codex WebSocket requests fail with \"proxy: unknown scheme: https\" when using an HTTPS proxy",
+        "title": "Code Mode store stays full for the rest of a long chat because guests cannot find keys to delete",
         "niche": "dev-workflow",
         "titleHit": false
       },
       {
-        "title": "Mid-conversation system instructions in the Gemini API",
+        "title": "Warn when the istiod behind a sidecar injector is not available",
         "niche": "dev-workflow",
         "titleHit": false
       },
       {
-        "title": "SDK boundary type drift fails every type-check and names the field",
-        "niche": "dev-workflow",
+        "title": "Export personal Outlook 2016 contacts, excluding the global address list",
+        "niche": "personal-admin",
         "titleHit": true
+      },
+      {
+        "title": "Bug: Study availability is not saved correctly",
+        "niche": "scheduling",
+        "titleHit": true
+      },
+      {
+        "title": "Cron step minutes with a fixed hour skip the spring-forward day and run the fall-back hour twice",
+        "niche": "scheduling",
+        "titleHit": false
       }
     ]
   },

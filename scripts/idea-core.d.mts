@@ -21,6 +21,8 @@ export interface IdeaData {
   persona: string;
   /** v3 结构化机会简报；模板/旧格式降级为 null。 */
   brief: BriefData | null;
+  /** v4 顶层产品方向（卡片标题）；模板/旧格式降级为 null。 */
+  direction?: Localized | null;
   headline: Localized;
   who: Localized;
   why: Localized;
@@ -43,8 +45,18 @@ export const BRIEF_FIELDS: readonly string[];
 /** 机会分级阈值：mentions >= TIER_MIN_MENTIONS 或 score >= TIER_MIN_SCORE 即机会级。 */
 export const TIER_MIN_MENTIONS: number;
 export const TIER_MIN_SCORE: number;
-/** 判定一条信号是「已验证机会」还是「未验证线索」。 */
-export function tierOf(item?: IdeaRecord & { mentions?: number; score?: number; willingnessToPay?: boolean }): "opportunity" | "lead";
+/** v4 分级新鲜度窗口（天）：lastSeen 距 generatedAt 超过此值即陈旧，降级为线索。 */
+export const TIER_RECENCY_DAYS: number;
+/** 这条信号对分级而言是否够新鲜（generatedAt 缺失时向后兼容返回 true）。 */
+export function isFreshForTier(
+  item?: IdeaRecord & { lastSeen?: string },
+  generatedAt?: string,
+): boolean;
+/** 判定一条信号是「已验证机会」还是「未验证线索」。opts.generatedAt 驱动 recency 门。 */
+export function tierOf(
+  item?: IdeaRecord & { mentions?: number; score?: number; willingnessToPay?: boolean; lastSeen?: string },
+  opts?: { generatedAt?: string },
+): "opportunity" | "lead";
 export const NICHE_PERSONA: Readonly<Record<string, string>>;
 export const PERSONAS: readonly string[];
 export const PERSONA_LABEL: Readonly<Record<string, Localized>>;

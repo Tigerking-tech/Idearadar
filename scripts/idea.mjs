@@ -40,7 +40,7 @@ export {
   IDEA_VERSION, NICHE_PERSONA, PERSONAS, PERSONA_LABEL,
   ideaKey, ideaInput, templateIdea, normalizeIdea,
   BRIEF_FIELDS, normalizeBrief,
-  tierOf, TIER_MIN_MENTIONS, TIER_MIN_SCORE,
+  tierOf, TIER_MIN_MENTIONS, TIER_MIN_SCORE, TIER_RECENCY_DAYS, isFreshForTier,
 } from "./idea-core.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -203,15 +203,33 @@ function recoverBriefRecord(t) {
   // 缺尾引号的最后一段可能连 } 都没有，用更宽松的方式补一次（只取 zh/en 值）。
   if (!brief.build || (!brief.build.zh && !brief.build.en)) return null;
   if (!brief.jobStory || (!brief.jobStory.zh && !brief.jobStory.en)) return null;
+  // v4：顶层 direction（卡片标题）同样按字段名恢复，不受外层结构损坏影响；
+  // 缺失时 normalizeIdea 会因 direction 为空回退模板，fail-open。
+  const dirSeg = /"direction"\s*:\s*\{([\s\S]*?)\}/.exec(t);
+  let direction;
+  if (dirSeg) {
+    const dz = /"zh"\s*:\s*"((?:[^"\\]|\\.)*)"/.exec(dirSeg[1]);
+    const de = /"en"\s*:\s*"((?:[^"\\]|\\.)*)"/.exec(dirSeg[1]);
+    direction = {
+      zh: (dz ? dz[1] : "").replace(/\\"/g, '"').slice(0, 120),
+      en: (de ? de[1] : "").replace(/\\"/g, '"').slice(0, 160),
+    };
+  }
   const kM = /"k"\s*:\s*"([^"]+)"/.exec(t);
   const pM = /"persona"\s*:\s*"([^"]+)"/.exec(t);
-  return { k: kM ? kM[1] : "p0", persona: pM ? pM[1] : "general", brief };
+  return {
+    k: kM ? kM[1] : "p0",
+    persona: pM ? pM[1] : "general",
+    ...(direction ? { direction } : {}),
+    brief,
+  };
 }
 
 /**
  * 给一批 items 生成「一句话机会」。
  * @param {object[]} items 采集产物条目
- * @param {object} opts 可注入 endpoint/model/token/fetchImpl/cache/enabled/batchSize
+ * @param {object} opts 可注入 endpoint/model/token/fetchImpl/cache/enabled/batchSize/generatedAt
+ * @param {string} [opts.generatedAt] 数据快照生成时间（ISO），传给 tierOf 做 recency 门
  * @returns {{items:object[], ideas:Record<string,object>, stats:object}}
  */
 export async function generateIdeas(items = [], opts = {}) {
@@ -255,7 +273,7 @@ export async function generateIdeas(items = [], opts = {}) {
     // 它们只有一条原话，简报写得越满越像编造。直接用确定性模板（brief=null，
     // 前端只展示证据层并诚实标注）；同时覆写缓存条目，历史脏缓存
     // （早期误给线索生成的简报）就此自愈，不再回流前端。
-    if (tierOf(it) === "lead") {
+    if (tierOf(it, { generatedAt: opts.generatedAt }) === "lead") {
       out[i].idea = templateIdea(it);
       ideas[key] = out[i].idea;
       stats.leads += 1;
@@ -332,11 +350,12 @@ export async function main() {
   }
   const cached = await loadJson(CACHE_PATH, {});
   const cache = cached && cached.verdicts ? cached.verdicts : {};
-  const { items, ideas, stats } = await generateIdeas(raw.items, { cache });
+  const { items, ideas, stats } = await generateIdeas(raw.items, { cache, generatedAt: raw.generatedAt });
   if (stats.skippedReason) console.log(`[idea] LLM 未启用（${stats.skippedReason}），全部用确定性模板`);
   for (const e of stats.errors.slice(0, 3)) console.warn(`[idea] 批次失败（该批回退模板）：${e}`);
   // 分级写入产物：前端据 tier 分层展示（机会=完整简报，线索=证据层）。
-  for (const it of items) it.tier = tierOf(it);
+  // generatedAt 传入 recency 门：陈旧信号降级为线索，不进 Featured、不消耗 LLM。
+  for (const it of items) it.tier = tierOf(it, { generatedAt: raw.generatedAt });
 
   // generated===0 不等于「全是模板」：机会全命中缓存（cached>0）同样是健康运行，
   // 旧判断会把缓存命中误报成 template，掩盖 LLM 真实故障。

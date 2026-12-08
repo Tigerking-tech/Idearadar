@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": 3,
-  "generatedAt": "2026-12-08T02:27:42.269Z",
+  "generatedAt": "2026-12-08T15:00:44.406Z",
   "totalVerdicts": 60,
   "verdicts": {
     "idea-3-1wns13r": {
@@ -1040,90 +1040,222 @@
     },
     "idea-3-16xorul": {
       "version": 3,
-      "origin": "template",
+      "origin": "llm",
       "persona": "bookkeeper",
-      "brief": null,
+      "brief": {
+        "jobStory": {
+          "zh": "当小企业主需要管理发票和费用时，她们想要一个快速且简单的工具，以避免浪费时间的烦恼和 QuickBooks 的订阅费用。",
+          "en": "When a small business owner needs to manage invoicing and expenses, they want a tool that is fast and simple, so they can avoid the time-wasting annoyances and "
+        },
+        "pain": {
+          "zh": "她们对 QuickBooks 的速度慢和持续的烦恼感到沮丧，这浪费了她们的时间并支付了月度订阅费。",
+          "en": "They were frustrated by QuickBooks' slow performance and nagging annoyances, costing them time and a monthly subscription."
+        },
+        "workaround": {
+          "zh": "她们用一个周末构建了自定义的会计软件包，但这需要大多数企业主没有的编码技能和时间。",
+          "en": "They built a custom accounting package in a weekend, but this requires coding skills and time that most business owners lack."
+        },
+        "rootObstacle": {
+          "zh": "根本障碍在于现成的会计工具强加了缓慢的性能和过于复杂的用户体验，阻碍了快速、无烦恼的记账。",
+          "en": "The root obstacle is that off-the-shelf accounting tools impose sluggish performance and over-complicated UX, blocking fast, frustration-free bookkeeping."
+        },
+        "build": {
+          "zh": "一个轻量级、单功能的桌面发票工具，响应即时且无订阅费，专注于速度和基本功能。",
+          "en": "A lightweight, single-function desktop invoicing tool with instant responsiveness and zero subscription fees, focused on speed and essential use."
+        },
+        "test": {
+          "zh": "发布一个包含几个核心功能的工作原型，并在小企业论坛中分享；观察两周内是否有人下载并使用。",
+          "en": "Release a working prototype with a few core actions and share it in a small business forum; see if anyone downloads and uses it within 2 weeks."
+        },
+        "stopIf": {
+          "zh": "如果在经常抱怨 QuickBooks 的论坛发布后，没有小企业主下载或参与，可能这个痛点不值得解决。",
+          "en": "If no small business owner downloads or engages after posting where QuickBooks complaints are common, the pain may not be worth solving."
+        },
+        "whyNow": {
+          "zh": "引文中没有具体时机证据；这种沮丧是持续的。",
+          "en": "There is no specific timing evidence in the quote; the frustration is ongoing."
+        }
+      },
       "headline": {
-        "zh": "关于「So all software is free as in money now?」：给代账会计和管报销的财务把这个老出错的环节做稳",
-        "en": "Re: \"So all software is free as in money now?\" — make this failing step reliable for bookkeepers and finance staff"
+        "zh": "一个轻量级、单功能的桌面发票工具，响应即时且无订阅费，专注于速度和基本功能。",
+        "en": "A lightweight, single-function desktop invoicing tool with instant responsiveness and zero subscription fees, focused on speed and essential use."
       },
       "who": {
-        "zh": "代账会计和管报销的财务",
-        "en": "bookkeepers and finance staff"
+        "zh": "当小企业主需要管理发票和费用时，她们想要一个快速且简单的工具，以避免浪费时间的烦恼和 QuickBooks 的订阅费用。",
+        "en": "When a small business owner needs to manage invoicing and expenses, they want a tool that is fast and simple, so they can avoid the time-wasting annoyances and"
       },
       "why": {
-        "zh": "公开讨论里有人在问「So all software is free as in money now?」，现有做法还不省心；具体价值需点开原帖判断。",
-        "en": "Someone raised \"So all software is free as in money now?\" in public Q&A; open the source to judge the value."
+        "zh": "根本障碍在于现成的会计工具强加了缓慢的性能和过于复杂的用户体验，阻碍了快速、无烦恼的记账。",
+        "en": "The root obstacle is that off-the-shelf accounting tools impose sluggish performance and over-complicated UX, blocking fast, frustration-free bookkeeping."
       },
       "step": {
-        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        "zh": "发布一个包含几个核心功能的工作原型，并在小企业论坛中分享；观察两周内是否有人下载并使用。",
+        "en": "Release a working prototype with a few core actions and share it in a small business forum; see if anyone downloads and uses it within 2 weeks."
       }
     },
     "idea-3-4kivcq": {
       "version": 3,
-      "origin": "template",
-      "persona": "budget-keeper",
-      "brief": null,
+      "origin": "llm",
+      "persona": "general",
+      "brief": {
+        "jobStory": {
+          "zh": "当求职者因公司支付费用的面试而长途旅行时，他想确认餐费是否可报销，以便避免自掏腰包。",
+          "en": "When a job candidate travels for a company-reimbursed interview, they want to confirm if meal expenses are covered, so that they can avoid paying out-of-pocket."
+        },
+        "pain": {
+          "zh": "他们卡在弄清政策这一步，因不确定而焦虑，并担心餐费无法报销。",
+          "en": "They get stuck at the step of clarifying the policy, wasting time on worry and risking unreimbursed meal costs."
+        },
+        "workaround": {
+          "zh": "他们可能发邮件问招聘人员，但担心显得要求过多，或者自己猜测并冒险（此为推测）。",
+          "en": "They likely email the recruiter but fear sounding demanding, or guess and take the risk (this is an assumption)."
+        },
+        "rootObstacle": {
+          "zh": "根本障碍是面试差旅沟通中缺乏对餐费报销的明确即时说明。",
+          "en": "The root obstacle is the absence of an explicit, immediate statement about meal coverage in interview travel communications."
+        },
+        "build": {
+          "zh": "一个极简网页工具，输入飞行时长后，输出“餐费通常可报销”的明确指引，并附带一封可自定义的确认邮件模板。",
+          "en": "A minimal web tool that takes flight duration as input and outputs a clear yes/no guidance on meal reimbursement along with a customizable confirmation email te"
+        },
+        "test": {
+          "zh": "将工具链接分享到求职者论坛，观察是否有人点击并使用邮件模板。",
+          "en": "Share the tool link in a job-seeker forum and observe if anyone clicks and uses the email template."
+        },
+        "stopIf": {
+          "zh": "如果在求职社区分享后没有任何人使用该工具（无点击、无模板复制）。",
+          "en": "If no one uses the tool (no clicks, no template copies) after it is shared in a job-seeking community."
+        },
+        "whyNow": {
+          "zh": "没有时机证据表明此刻比平时更紧迫。",
+          "en": "There is no timing evidence suggesting this is more urgent now than any other time."
+        }
+      },
       "headline": {
-        "zh": "关于「Does an expenses-paid interview cover meals as well?」：给管账、盯订阅的普通人把这个麻烦解决掉",
-        "en": "Re: \"Does an expenses-paid interview cover meals as w\" — remove this friction for people tracking budgets and subscriptions"
+        "zh": "一个极简网页工具，输入飞行时长后，输出“餐费通常可报销”的明确指引，并附带一封可自定义的确认邮件模板。",
+        "en": "A minimal web tool that takes flight duration as input and outputs a clear yes/no guidance on meal reimbursement along with a customizable confirmation email te"
       },
       "who": {
-        "zh": "管账、盯订阅的普通人",
-        "en": "people tracking budgets and subscriptions"
+        "zh": "当求职者因公司支付费用的面试而长途旅行时，他想确认餐费是否可报销，以便避免自掏腰包。",
+        "en": "When a job candidate travels for a company-reimbursed interview, they want to confirm if meal expenses are covered, so that they can avoid paying out-of-pocket."
       },
       "why": {
-        "zh": "公开讨论里有人在问「Does an expenses-paid interview cover meals as well?」，现有做法还不省心；具体价值需点开原帖判断。",
-        "en": "Someone raised \"Does an expenses-paid interview cover meals as well?\" in public Q&A; open the source to judge the value."
+        "zh": "根本障碍是面试差旅沟通中缺乏对餐费报销的明确即时说明。",
+        "en": "The root obstacle is the absence of an explicit, immediate statement about meal coverage in interview travel communications."
       },
       "step": {
-        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        "zh": "将工具链接分享到求职者论坛，观察是否有人点击并使用邮件模板。",
+        "en": "Share the tool link in a job-seeker forum and observe if anyone clicks and uses the email template."
       }
     },
     "idea-3-16w4h9b": {
       "version": 3,
-      "origin": "template",
-      "persona": "scheduler",
-      "brief": null,
+      "origin": "llm",
+      "persona": "indie-dev",
+      "brief": {
+        "jobStory": {
+          "zh": "当独立开发者在构建含最终幻想VII主题的排班预订界面时，他们希望使用一个不因点击日期而改变宽度的日历组件，以确保UI布局稳定。",
+          "en": "When an indie developer builds a Final Fantasy VII-themed scheduling UI, they want to use a calendar component that does not change width on date click, so that"
+        },
+        "pain": {
+          "zh": "点击日期导致日历宽度意外变化，扰乱界面一致性并需要额外时间调试修复。",
+          "en": "Clicking a date unexpectedly changes the calendar width, breaking UI consistency and costing extra time to debug."
+        },
+        "workaround": {
+          "zh": "可能尝试覆盖CSS或换用其他组件库，但这样会丢失最终幻想VII的主题风格。",
+          "en": "They likely override CSS or switch to another component library, but that sacrifices the Final Fantasy VII aesthetic."
+        },
+        "rootObstacle": {
+          "zh": "日历组件在日期选中时触发了不必要的重新布局或样式过渡，导致宽度变动。",
+          "en": "The calendar component triggers an unintended re-layout or style transition on date selection, causing width change."
+        },
+        "build": {
+          "zh": "一个独立的、主题一致的日历组件，修复了点击日期时宽度变化的问题。",
+          "en": "A single, theme-consistent calendar component that fixes the width change on date click."
+        },
+        "test": {
+          "zh": "在组件议题追踪器中分享一个包含修复的CodeSandbox演示，看是否有开发者表达兴趣。",
+          "en": "Share a CodeSandbox demo with the fix in the component's issue tracker and observe if any developer expresses interest."
+        },
+        "stopIf": {
+          "zh": "修复分享后在议题追踪器或社区中没有任何开发者互动（如星标、评论或使用）。",
+          "en": "The fix receives no engagement from developers (stars, comments, or usage) after being shared in the issue tracker."
+        },
+        "whyNow": {
+          "zh": "该缺陷正阻碍当前使用该主题库的开发者，无需等待即可低成本解决一个即时痛点。",
+          "en": "The bug is actively hindering developers now, and a low-cost fix can immediately address a current pain point."
+        }
+      },
       "headline": {
-        "zh": "关于「Materia-UI: A Final Fantasy VII UI component library」：给天天排期、约时间的人把这个老出错的环节做稳",
-        "en": "Re: \"Materia-UI: A Final Fantasy VII UI component lib\" — make this failing step reliable for people scheduling appointments"
+        "zh": "一个独立的、主题一致的日历组件，修复了点击日期时宽度变化的问题。",
+        "en": "A single, theme-consistent calendar component that fixes the width change on date click."
       },
       "who": {
-        "zh": "天天排期、约时间的人",
-        "en": "people scheduling appointments"
+        "zh": "当独立开发者在构建含最终幻想VII主题的排班预订界面时，他们希望使用一个不因点击日期而改变宽度的日历组件，以确保UI布局稳定。",
+        "en": "When an indie developer builds a Final Fantasy VII-themed scheduling UI, they want to use a calendar component that does not change width on date click, so that"
       },
       "why": {
-        "zh": "公开讨论里有人在问「Materia-UI: A Final Fantasy VII UI component library」，现有做法还不省心；具体价值需点开原帖判断。",
-        "en": "Someone raised \"Materia-UI: A Final Fantasy VII UI component library\" in public Q&A; open the source to judge the value."
+        "zh": "日历组件在日期选中时触发了不必要的重新布局或样式过渡，导致宽度变动。",
+        "en": "The calendar component triggers an unintended re-layout or style transition on date selection, causing width change."
       },
       "step": {
-        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        "zh": "在组件议题追踪器中分享一个包含修复的CodeSandbox演示，看是否有开发者表达兴趣。",
+        "en": "Share a CodeSandbox demo with the fix in the component's issue tracker and observe if any developer expresses interest."
       }
     },
     "idea-3-tl2dfw": {
       "version": 3,
-      "origin": "template",
+      "origin": "llm",
       "persona": "budget-keeper",
-      "brief": null,
+      "brief": {
+        "jobStory": {
+          "zh": "每月收到收据时，家庭预算管理者想自动将金额归类录入，以便预算实时更新且无需手动输入。",
+          "en": "When monthly receipts arrive, a budget-keeper wants to auto-categorize amounts, so the budget stays current without manual typing."
+        },
+        "pain": {
+          "zh": "必须逐张收据手动将金额录入Excel分类，耗时且易出错。",
+          "en": "Manually typing receipt amounts into Excel categories is time-consuming and error-prone."
+        },
+        "workaround": {
+          "zh": "目前用Excel手动输入，可能因繁琐导致延迟或放弃验证。",
+          "en": "They likely use Excel manual entry, delaying or abandoning verification due to tedium."
+        },
+        "rootObstacle": {
+          "zh": "收据信息是非结构化数据，无法自动匹配到电子表格的固定分类中。",
+          "en": "Receipt data is unstructured, so it can't automatically map into a spreadsheet's fixed categories."
+        },
+        "build": {
+          "zh": "一个收据扫描工具，用OCR提取金额并建议预算分类，直接将结果填入电子表格。",
+          "en": "A receipt scan tool that OCR's amounts and suggests budget categories, populating a spreadsheet row."
+        },
+        "test": {
+          "zh": "让用户将收据照片发邮件，几分钟内返回一个已填好的电子表格行，观察他们是否愿意付费或持续使用。",
+          "en": "Offer to fill a spreadsheet row from a receipt photo via email in minutes to see if users would pay or keep using it."
+        },
+        "stopIf": {
+          "zh": "试用一周后，用户仍觉得手动输入更快或不愿放弃纯Excel流程。",
+          "en": "If after a week, users still find manual entry faster or prefer Excel alone."
+        },
+        "whyNow": {
+          "zh": "无时间紧迫性证据。",
+          "en": "No timing evidence."
+        }
+      },
       "headline": {
-        "zh": "关于「how do you verify your household budget?」：给管账、盯订阅的普通人把这件反复手动折腾的事一步做完",
-        "en": "Re: \"how do you verify your household budget?\" — turn this repeated manual chore into one step for people tracking budgets and subscriptions"
+        "zh": "一个收据扫描工具，用OCR提取金额并建议预算分类，直接将结果填入电子表格。",
+        "en": "A receipt scan tool that OCR's amounts and suggests budget categories, populating a spreadsheet row."
       },
       "who": {
-        "zh": "管账、盯订阅的普通人",
-        "en": "people tracking budgets and subscriptions"
+        "zh": "每月收到收据时，家庭预算管理者想自动将金额归类录入，以便预算实时更新且无需手动输入。",
+        "en": "When monthly receipts arrive, a budget-keeper wants to auto-categorize amounts, so the budget stays current without manual typing."
       },
       "why": {
-        "zh": "公开讨论里有人在问「how do you verify your household budget?」，现有做法还不省心；具体价值需点开原帖判断。",
-        "en": "Someone raised \"how do you verify your household budget?\" in public Q&A; open the source to judge the value."
+        "zh": "收据信息是非结构化数据，无法自动匹配到电子表格的固定分类中。",
+        "en": "Receipt data is unstructured, so it can't automatically map into a spreadsheet's fixed categories."
       },
       "step": {
-        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        "zh": "让用户将收据照片发邮件，几分钟内返回一个已填好的电子表格行，观察他们是否愿意付费或持续使用。",
+        "en": "Offer to fill a spreadsheet row from a receipt photo via email in minutes to see if users would pay or keep using it."
       }
     },
     "idea-3-6wy4be": {
@@ -1150,178 +1282,442 @@
     },
     "idea-3-1rbwrqc": {
       "version": 3,
-      "origin": "template",
-      "persona": "bookkeeper",
-      "brief": null,
+      "origin": "llm",
+      "persona": "indie-dev",
+      "brief": {
+        "jobStory": {
+          "zh": "当备考MB-310认证时，考生希望学习与最新技能相符的材料，以便高效通过考试。",
+          "en": "When preparing for the MB-310 exam, a certification candidate wants to study from materials that match the current skills measured, so they can pass without was"
+        },
+        "pain": {
+          "zh": "hub 上的课程内容未与 2026 年 8 月 18 日生效的新学习指南技能对齐，导致无效学习并增加挂科风险。",
+          "en": "The hub's course content does not align with the new study guide skills effective August 18, 2026, leading to irrelevant study and increased exam failure risk."
+        },
+        "workaround": {
+          "zh": "用户可能手动对比学习指南和课程大纲，但这繁琐且容易遗漏差异（此为假设）。",
+          "en": "The user likely manually compares the study guide to the course outline, which is tedious and error-prone (assumption)."
+        },
+        "rootObstacle": {
+          "zh": "考试考生在投入学习时间之前，无法判断第三方课程是否反映了最新的官方技能。",
+          "en": "Exam candidates cannot tell whether a third-party course reflects the latest official skills until after they have invested study time."
+        },
+        "build": {
+          "zh": "一个一键工具，可比较任意认证课程大纲与实时考试技能列表，并高亮技能缺口。",
+          "en": "A one-click tool that compares any certification course outline with the live exam skills list and highlights skill gaps."
+        },
+        "test": {
+          "zh": "在认证 subreddit 发布 MB-310 的比较输出截图，询问人们是否愿意付费获取其他考试的更新提醒。",
+          "en": "Post a screenshot of the MB-310 comparison output in a certification subreddit and ask if people would pay for alerts for other exams."
+        },
+        "stopIf": {
+          "zh": "如果官方课程提供方在一周内更新了内容，且没有人对 MB-310 以外的考试表达兴趣，则应放弃。",
+          "en": "Stop if the official course provider updates their content within a week and no one expresses interest beyond MB-310."
+        },
+        "whyNow": {
+          "zh": "新技能刚刚生效，许多考生现在正遇到这种不匹配。",
+          "en": "The new skills just took effect, so many candidates are encountering this mismatch right now."
+        }
+      },
       "headline": {
-        "zh": "关于「Course MB-310: the study guide's skills changed」：给代账会计和管报销的财务把这个麻烦解决掉",
-        "en": "Re: \"Course MB-310: the study guide's skills changed\" — remove this friction for bookkeepers and finance staff"
+        "zh": "一个一键工具，可比较任意认证课程大纲与实时考试技能列表，并高亮技能缺口。",
+        "en": "A one-click tool that compares any certification course outline with the live exam skills list and highlights skill gaps."
       },
       "who": {
-        "zh": "代账会计和管报销的财务",
-        "en": "bookkeepers and finance staff"
+        "zh": "当备考MB-310认证时，考生希望学习与最新技能相符的材料，以便高效通过考试。",
+        "en": "When preparing for the MB-310 exam, a certification candidate wants to study from materials that match the current skills measured, so they can pass without was"
       },
       "why": {
-        "zh": "公开讨论里有人在问「Course MB-310: the study guide's skills changed」，现有做法还不省心；具体价值需点开原帖判断。",
-        "en": "Someone raised \"Course MB-310: the study guide's skills changed\" in public Q&A; open the source to judge the value."
+        "zh": "考试考生在投入学习时间之前，无法判断第三方课程是否反映了最新的官方技能。",
+        "en": "Exam candidates cannot tell whether a third-party course reflects the latest official skills until after they have invested study time."
       },
       "step": {
-        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        "zh": "在认证 subreddit 发布 MB-310 的比较输出截图，询问人们是否愿意付费获取其他考试的更新提醒。",
+        "en": "Post a screenshot of the MB-310 comparison output in a certification subreddit and ask if people would pay for alerts for other exams."
       }
     },
     "idea-3-7ncy8x": {
       "version": 3,
-      "origin": "template",
-      "persona": "bookkeeper",
-      "brief": null,
+      "origin": "llm",
+      "persona": "service-owner",
+      "brief": {
+        "jobStory": {
+          "zh": "当系统包的合规性检查发现漂移时，服务负责人希望立即收到通知并自动修复，以确保发票和费用导出保持准确。",
+          "en": "When a conformance drift is detected in system packages, a service owner wants to be immediately notified and have the drift automatically corrected, so that in"
+        },
+        "pain": {
+          "zh": "他们只能在手动运行脚本后才发现漂移，风险是发票和费用导出在未被察觉的情况下出错，导致账单错误和收入损失。",
+          "en": "They discover drift only after a manual run, risking undetected failures in invoicing and expense exports that cause billing errors and lost revenue."
+        },
+        "workaround": {
+          "zh": "目前他们手动运行合规性脚本，但这种方式是被动的，无法阻止漂移在察觉前就已破坏导出。",
+          "en": "They currently run conformance scripts manually, but that is reactive and does not prevent silent drift from corrupting exports before detection."
+        },
+        "rootObstacle": {
+          "zh": "缺少对包合规性漂移的自动检测和修复循环，导致漂移默默累积，直到手动检查才暴露。",
+          "en": "There is no automated detection and remediation loop for package conformance, so drift silently accumulates until a manual run reveals it."
+        },
+        "build": {
+          "zh": "一个定时触发的合规性检查，检测到漂移时发送警报（如Slack消息），并提供一键应用快照的选项。",
+          "en": "A cron-triggered conformance check that sends an alert (e.g., Slack message) when drift is detected, with an option to one-click apply the snapshot."
+        },
+        "test": {
+          "zh": "在24小时内，在一个演示环境中模拟漂移警报，看是否至少有一位服务负责人表示有意将其连接到自己的系统。",
+          "en": "Within 24 hours, mock a drift alert in a demo environment and see if at least one service owner expresses intent to connect it to their system."
+        },
+        "stopIf": {
+          "zh": "如果在展示了发票包合规性漂移检测的具体演示后，没有服务负责人对自动化警报表现出兴趣。",
+          "en": "If no service owner shows interest in automated conformance alerts after seeing a tangible demo of drift detection in an invoicing package."
+        },
+        "whyNow": {
+          "zh": "转向bun和基于快照的合规性检查意味着漂移可能更频繁；即时检测可防止导出错误累积。",
+          "en": "The shift to bun and snapshot-based conformance suggests drift is becoming more frequent; immediate detection prevents compounding export errors."
+        }
+      },
       "headline": {
-        "zh": "关于「System-package conformance drift detected」：给代账会计和管报销的财务把这个麻烦解决掉",
-        "en": "Re: \"System-package conformance drift detected\" — remove this friction for bookkeepers and finance staff"
+        "zh": "一个定时触发的合规性检查，检测到漂移时发送警报（如Slack消息），并提供一键应用快照的选项。",
+        "en": "A cron-triggered conformance check that sends an alert (e.g., Slack message) when drift is detected, with an option to one-click apply the snapshot."
       },
       "who": {
-        "zh": "代账会计和管报销的财务",
-        "en": "bookkeepers and finance staff"
+        "zh": "当系统包的合规性检查发现漂移时，服务负责人希望立即收到通知并自动修复，以确保发票和费用导出保持准确。",
+        "en": "When a conformance drift is detected in system packages, a service owner wants to be immediately notified and have the drift automatically corrected, so that in"
       },
       "why": {
-        "zh": "公开讨论里有人在问「System-package conformance drift detected」，现有做法还不省心；具体价值需点开原帖判断。",
-        "en": "Someone raised \"System-package conformance drift detected\" in public Q&A; open the source to judge the value."
+        "zh": "缺少对包合规性漂移的自动检测和修复循环，导致漂移默默累积，直到手动检查才暴露。",
+        "en": "There is no automated detection and remediation loop for package conformance, so drift silently accumulates until a manual run reveals it."
       },
       "step": {
-        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        "zh": "在24小时内，在一个演示环境中模拟漂移警报，看是否至少有一位服务负责人表示有意将其连接到自己的系统。",
+        "en": "Within 24 hours, mock a drift alert in a demo environment and see if at least one service owner expresses intent to connect it to their system."
       }
     },
     "idea-3-3srtq8": {
       "version": 3,
-      "origin": "template",
+      "origin": "llm",
       "persona": "pet-owner",
-      "brief": null,
+      "brief": {
+        "jobStory": {
+          "zh": "当申请英国访客签证时，一位需要证明家乡联系的旅行者想知道宠物能否作为家庭成员的替代证据，以增强签证申请的说服力。",
+          "en": "When applying for a UK visitor visa, a traveler needing to show home ties wants to know if pets can serve as evidence of family remaining, so that they can stre"
+        },
+        "pain": {
+          "zh": "不确定宠物是否被视为有效的家庭联系证明，可能导致签证申请被质疑或拒绝。",
+          "en": "Unsure if pets count as valid proof of family ties, risking a weaker visa application."
+        },
+        "workaround": {
+          "zh": "假设他们目前在论坛提问或依赖工作、财产等传统联系证明，但因无官方指导，不确定性依然存在。",
+          "en": "Likely ask in forums or rely on traditional ties like employment or property, but without official guidance the uncertainty persists (assumption)."
+        },
+        "rootObstacle": {
+          "zh": "签证申请中缺乏将宠物所有权作为家乡联系证明的明确、公认的标准。",
+          "en": "No clear, accepted standard for using pet ownership as evidence of home-country ties in visa applications."
+        },
+        "build": {
+          "zh": "一个单页网页表单，生成格式化的PDF信函，声明宠物所有权作为回国意图的证明，包含宠物详情和回国保证。",
+          "en": "A single-page web form that outputs a formatted PDF letter attesting to pet ownership as a home-country tie, with pet details and a statement of intent to retur"
+        },
+        "test": {
+          "zh": "将宠物信函概念发布到签证论坛，看看是否有人认可其价值并愿意试用，时限一天。",
+          "en": "Post the pet letter concept in a visa forum to see if anyone acknowledges its value and would try it, within one day."
+        },
+        "stopIf": {
+          "zh": "如果签证论坛的反馈一致认为宠物与签证决定无关，且无人感兴趣。",
+          "en": "If feedback in visa forums consistently says pets are irrelevant to visa decisions and no one shows interest."
+        },
+        "whyNow": {
+          "zh": "提供的信号中没有时机证据。",
+          "en": "There is no timing evidence in the given signals."
+        }
+      },
       "headline": {
-        "zh": "关于「Can I consider pets as \"evidence of family members remaining」：给养宠物、要记照护安排的人把这个麻烦解决掉",
-        "en": "Re: \"Can I consider pets as \"evidence of family membe\" — remove this friction for pet owners juggling care schedules"
+        "zh": "一个单页网页表单，生成格式化的PDF信函，声明宠物所有权作为回国意图的证明，包含宠物详情和回国保证。",
+        "en": "A single-page web form that outputs a formatted PDF letter attesting to pet ownership as a home-country tie, with pet details and a statement of intent to retur"
       },
       "who": {
-        "zh": "养宠物、要记照护安排的人",
-        "en": "pet owners juggling care schedules"
+        "zh": "当申请英国访客签证时，一位需要证明家乡联系的旅行者想知道宠物能否作为家庭成员的替代证据，以增强签证申请的说服力。",
+        "en": "When applying for a UK visitor visa, a traveler needing to show home ties wants to know if pets can serve as evidence of family remaining, so that they can stre"
       },
       "why": {
-        "zh": "公开讨论里有人在问「Can I consider pets as \"evidence of family members remaining」，现有做法还不省心；具体价值需点开原帖判断。",
-        "en": "Someone raised \"Can I consider pets as \"evidence of family members remaining\" in public Q&A; open the source to judge the value."
+        "zh": "签证申请中缺乏将宠物所有权作为家乡联系证明的明确、公认的标准。",
+        "en": "No clear, accepted standard for using pet ownership as evidence of home-country ties in visa applications."
       },
       "step": {
-        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        "zh": "将宠物信函概念发布到签证论坛，看看是否有人认可其价值并愿意试用，时限一天。",
+        "en": "Post the pet letter concept in a visa forum to see if anyone acknowledges its value and would try it, within one day."
       }
     },
     "idea-3-sfd8g1": {
       "version": 3,
-      "origin": "template",
+      "origin": "llm",
       "persona": "pet-owner",
-      "brief": null,
+      "brief": {
+        "jobStory": {
+          "zh": "当熟悉的兽医诊所突然要求提供驾照号码时，宠物主人希望先核实必要性，再交出敏感信息，从而保护身份并维持信任。",
+          "en": "When the familiar vet clinic suddenly asks for a driver’s license number, the pet owner wants to verify why it’s needed before handing over sensitive info, so t"
+        },
+        "pain": {
+          "zh": "他们在接待处卡住，被迫在无明确理由的情况下交出个人数据，浪费时间并面临隐私风险。",
+          "en": "They get stuck at the reception desk, forced to surrender personal data without a clear reason, wasting time and risking privacy."
+        },
+        "workaround": {
+          "zh": "他们很可能勉强交出驾照并事后担忧，或者询问前台却得不到满意答复——这无法消除信任裂痕。",
+          "en": "They probably hand over the license and worry later, or ask the receptionist who gives no satisfying answer—this fails to close the trust gap."
+        },
+        "rootObstacle": {
+          "zh": "诊所突然索要额外个人数据时没有任何可见的即时理由，导致主人无法验证该请求是否必需和安全。",
+          "en": "The clinic’s sudden demand for extra personal data has no visible, immediate justification, so the owner cannot verify that the request is necessary and safe."
+        },
+        "build": {
+          "zh": "一个一次点击“为什么需要这个？”的网页工具，生成礼貌的问询邮件发送给诊所并记录回复，让主人拿到书面解释。",
+          "en": "A one‑click “Why do you need this?” web tool that generates a polite inquiry email to the clinic and logs the response, giving the owner a written explanation."
+        },
+        "test": {
+          "zh": "将工具链接发到宠物相关子论坛，问是否有人愿意在兽医索要驾照时使用；观察一周内是否有人真正生成并发送问询邮件。",
+          "en": "Post the tool link in a pet-related subreddit asking if anyone would use it when their vet asks for a driver’s license; monitor how many people actually generat"
+        },
+        "stopIf": {
+          "zh": "测试期间无人生成一封问询邮件，说明宠物主人没有足够的行动意愿。",
+          "en": "No one generates a request email during the test week, signaling pet owners lack the willingness to act."
+        },
+        "whyNow": {
+          "zh": "投诉中无时机证据。",
+          "en": "No timing evidence is provided in the complaint."
+        }
+      },
       "headline": {
-        "zh": "关于「Is it normal for my vet to ask me for my driver's license nu」：给养宠物、要记照护安排的人把这个麻烦解决掉",
-        "en": "Re: \"Is it normal for my vet to ask me for my driver'\" — remove this friction for pet owners juggling care schedules"
+        "zh": "一个一次点击“为什么需要这个？”的网页工具，生成礼貌的问询邮件发送给诊所并记录回复，让主人拿到书面解释。",
+        "en": "A one‑click “Why do you need this?” web tool that generates a polite inquiry email to the clinic and logs the response, giving the owner a written explanation."
       },
       "who": {
-        "zh": "养宠物、要记照护安排的人",
-        "en": "pet owners juggling care schedules"
+        "zh": "当熟悉的兽医诊所突然要求提供驾照号码时，宠物主人希望先核实必要性，再交出敏感信息，从而保护身份并维持信任。",
+        "en": "When the familiar vet clinic suddenly asks for a driver’s license number, the pet owner wants to verify why it’s needed before handing over sensitive info, so t"
       },
       "why": {
-        "zh": "公开讨论里有人在问「Is it normal for my vet to ask me for my driver's license nu」，现有做法还不省心；具体价值需点开原帖判断。",
-        "en": "Someone raised \"Is it normal for my vet to ask me for my driver's license nu\" in public Q&A; open the source to judge the value."
+        "zh": "诊所突然索要额外个人数据时没有任何可见的即时理由，导致主人无法验证该请求是否必需和安全。",
+        "en": "The clinic’s sudden demand for extra personal data has no visible, immediate justification, so the owner cannot verify that the request is necessary and safe."
       },
       "step": {
-        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        "zh": "将工具链接发到宠物相关子论坛，问是否有人愿意在兽医索要驾照时使用；观察一周内是否有人真正生成并发送问询邮件。",
+        "en": "Post the tool link in a pet-related subreddit asking if anyone would use it when their vet asks for a driver’s license; monitor how many people actually generat"
       }
     },
     "idea-3-bhmfa3": {
       "version": 3,
-      "origin": "template",
-      "persona": "scheduler",
-      "brief": null,
+      "origin": "llm",
+      "persona": "solo-founder",
+      "brief": {
+        "jobStory": {
+          "zh": "当使用ChatGPT处理预订安排时，我希望智能体只引用与当前对话相关的记忆，以免无关历史信息干扰并导致预订错误。",
+          "en": "When using ChatGPT to handle scheduling bookings, I want the agent to only reference memory pertinent to the current conversation, so that irrelevant past detai"
+        },
+        "pain": {
+          "zh": "智能体频繁提起不相关的过往内容，让我烦躁，并污染上下文，导致智能体误入歧途，浪费我的时间并可能造成预订差错。",
+          "en": "The agent frequently brings up unrelated past details, which frustrates me and poisons the context, leading the agent down wrong paths, wasting my time and risk"
+        },
+        "workaround": {
+          "zh": "可能我不得不手动纠正或新建聊天来清除记忆，但这会丢失有用上下文并需重新解释当前任务，效率低下。",
+          "en": "Likely I manually correct the agent or start a new chat to clear memory, but that loses useful context and forces me to re-explain the current task, which is in"
+        },
+        "rootObstacle": {
+          "zh": "智能体的记忆系统无法区分过往信息与当前任务的相关性，缺乏过滤无关记忆的机制。",
+          "en": "The agent’s memory system cannot distinguish relevant past information from irrelevant, lacking a mechanism to filter out unrelated memories during a focused co"
+        },
+        "build": {
+          "zh": "一个简单的开关或指令，可在当前对话中暂时禁用智能体对长期记忆的访问，阻止它引用历史聊天。",
+          "en": "A simple toggle or command that temporarily disables the agent’s access to long-term memory for the current conversation, preventing it from referencing past ch"
+        },
+        "test": {
+          "zh": "在自定义GPT的系统提示中加入‘忽略所有历史记忆，仅使用本对话内容’，然后观察预订对话是否不再跑题。",
+          "en": "Add a system prompt instruction to a custom GPT saying ‘Ignore all past memory, only use this conversation,’ then observe if scheduling conversations stay on tr"
+        },
+        "stopIf": {
+          "zh": "如果即便用了忽略记忆指令，智能体在预订对话中仍引用无关信息，说明问题不在记忆访问控制，应放弃该方案。",
+          "en": "If, even with the ignore-memory command, the agent still references irrelevant past content in scheduling dialogues, the issue isn’t memory access control and y"
+        },
+        "whyNow": {
+          "zh": "ChatGPT的记忆功能刚推出，记忆导致上下文污染的新问题恰好出现在用户开始用于预订等复杂工作流时。",
+          "en": "The recent rollout of ChatGPT’s memory feature makes context pollution from memory a new issue, surfacing just as users adopt it for scheduling and other comple"
+        }
+      },
       "headline": {
-        "zh": "关于「The bitter lesson for agent memory」：给天天排期、约时间的人把这个麻烦解决掉",
-        "en": "Re: \"The bitter lesson for agent memory\" — remove this friction for people scheduling appointments"
+        "zh": "一个简单的开关或指令，可在当前对话中暂时禁用智能体对长期记忆的访问，阻止它引用历史聊天。",
+        "en": "A simple toggle or command that temporarily disables the agent’s access to long-term memory for the current conversation, preventing it from referencing past ch"
       },
       "who": {
-        "zh": "天天排期、约时间的人",
-        "en": "people scheduling appointments"
+        "zh": "当使用ChatGPT处理预订安排时，我希望智能体只引用与当前对话相关的记忆，以免无关历史信息干扰并导致预订错误。",
+        "en": "When using ChatGPT to handle scheduling bookings, I want the agent to only reference memory pertinent to the current conversation, so that irrelevant past detai"
       },
       "why": {
-        "zh": "公开讨论里有人在问「The bitter lesson for agent memory」，现有做法还不省心；具体价值需点开原帖判断。",
-        "en": "Someone raised \"The bitter lesson for agent memory\" in public Q&A; open the source to judge the value."
+        "zh": "智能体的记忆系统无法区分过往信息与当前任务的相关性，缺乏过滤无关记忆的机制。",
+        "en": "The agent’s memory system cannot distinguish relevant past information from irrelevant, lacking a mechanism to filter out unrelated memories during a focused co"
       },
       "step": {
-        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        "zh": "在自定义GPT的系统提示中加入‘忽略所有历史记忆，仅使用本对话内容’，然后观察预订对话是否不再跑题。",
+        "en": "Add a system prompt instruction to a custom GPT saying ‘Ignore all past memory, only use this conversation,’ then observe if scheduling conversations stay on tr"
       }
     },
     "idea-3-fwxkn": {
       "version": 3,
-      "origin": "template",
+      "origin": "llm",
       "persona": "support-team",
-      "brief": null,
+      "brief": {
+        "jobStory": {
+          "zh": "当支持人员在处理支持工具和对话转录导出时，他们需要一个只显示操作核心的紧凑后台面板，以便快速完成任务而不迷失在复杂的导航中。",
+          "en": "When managing support tooling and transcript exports, support staff want a dashboard that only surfaces operational controls, so they can complete tasks quickly"
+        },
+        "pain": {
+          "zh": "当前管理/员工控制台横跨大量页面、侧边栏和资金标签页，寻找支持工具和转录导出功能耗时长、干扰多。",
+          "en": "The current admin/staff console spans many pages, sidebars, and money tabs, making it slow and distracting to locate support tooling and transcript export featu"
+        },
+        "workaround": {
+          "zh": "他们可能靠书签或靠记忆跳转，但仍然要面对混杂了不相关信息的界面和多余点击。",
+          "en": "They likely bookmark specific URLs or navigate by memory, but still face an interface cluttered with irrelevant information and extra clicks."
+        },
+        "rootObstacle": {
+          "zh": "后台布局没有围绕支持人员的操作任务设计，所有功能平铺，没有突出高频使用的动作。",
+          "en": "The back-office layout is not designed around the support staff's operational tasks; all functions are laid out flat without highlighting the high-frequency act"
+        },
+        "build": {
+          "zh": "一个单页操作面板，仅放置转录导出按钮、支持工具状态卡、以及与支持相关的资金快速入口。",
+          "en": "A single-page ops dashboard containing only a transcript export button, a support tool status card, and a quick link to the support-relevant money tab."
+        },
+        "test": {
+          "zh": "向一位支持团队成员展示Figma原型，要求其无指导完成一次导出，看能否在30秒内完成。",
+          "en": "Show a Figma prototype to a support team member, ask them to complete an export without guidance, and see if they can finish within 30 seconds."
+        },
+        "stopIf": {
+          "zh": "如果没有员工对现有界面表达不满，或对简化面板没有任何兴趣。",
+          "en": "If no staff member expresses frustration with the current interface or shows genuine interest in adopting the simplified dashboard."
+        },
+        "whyNow": {
+          "zh": "输入中无时机证据；此问题被标记为可追踪/可实施，表明团队已意识到但未排期。",
+          "en": "No timing evidence in the input; the issue is labeled as tracking/implementable, meaning it’s recognized but unscheduled."
+        }
+      },
       "headline": {
-        "zh": "关于「Back-office redesign: turn the admin and staff console into 」：给客服团队把这个麻烦解决掉",
-        "en": "Re: \"Back-office redesign: turn the admin and staff c\" — remove this friction for support teams"
+        "zh": "一个单页操作面板，仅放置转录导出按钮、支持工具状态卡、以及与支持相关的资金快速入口。",
+        "en": "A single-page ops dashboard containing only a transcript export button, a support tool status card, and a quick link to the support-relevant money tab."
       },
       "who": {
-        "zh": "客服团队",
-        "en": "support teams"
+        "zh": "当支持人员在处理支持工具和对话转录导出时，他们需要一个只显示操作核心的紧凑后台面板，以便快速完成任务而不迷失在复杂的导航中。",
+        "en": "When managing support tooling and transcript exports, support staff want a dashboard that only surfaces operational controls, so they can complete tasks quickly"
       },
       "why": {
-        "zh": "公开讨论里有人在问「Back-office redesign: turn the admin and staff console into 」，现有做法还不省心；具体价值需点开原帖判断。",
-        "en": "Someone raised \"Back-office redesign: turn the admin and staff console into \" in public Q&A; open the source to judge the value."
+        "zh": "后台布局没有围绕支持人员的操作任务设计，所有功能平铺，没有突出高频使用的动作。",
+        "en": "The back-office layout is not designed around the support staff's operational tasks; all functions are laid out flat without highlighting the high-frequency act"
       },
       "step": {
-        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        "zh": "向一位支持团队成员展示Figma原型，要求其无指导完成一次导出，看能否在30秒内完成。",
+        "en": "Show a Figma prototype to a support team member, ask them to complete an export without guidance, and see if they can finish within 30 seconds."
       }
     },
     "idea-3-bdassc": {
       "version": 3,
-      "origin": "template",
-      "persona": "support-team",
-      "brief": null,
+      "origin": "llm",
+      "persona": "indie-dev",
+      "brief": {
+        "jobStory": {
+          "zh": "当 CI 中的一致性测试失败时，独立开发者希望在推送代码前检测包一致性漂移，以避免构建中断和调试时间浪费。",
+          "en": "When a conformance test fails in CI, the indie developer wants to detect package conformance drift before pushing code, so that they avoid broken builds and was"
+        },
+        "pain": {
+          "zh": "他们只能在 CI 运行失败后才得知漂移问题，必须停下工作去排查，导致时间损失。",
+          "en": "They only get alerted to drift after a CI run fails, forcing them to stop and investigate, costing time."
+        },
+        "workaround": {
+          "zh": "他们可能在 CI 失败后手动运行一致性脚本或对比快照，但这耗时且易出错（此为假设，原文未提及）。",
+          "en": "They likely run the conformance script manually after a CI failure or compare snapshots, which is time-consuming and error-prone (assumption, not stated)."
+        },
+        "rootObstacle": {
+          "zh": "一致性检查仅在 CI 触发时执行，代码编写阶段没有本地即时反馈。",
+          "en": "Conformance checks are only triggered by CI, with no local immediate feedback during code changes."
+        },
+        "build": {
+          "zh": "一个本地 pre-commit 钩子，在提交前运行一致性检查并与快照对比，发现漂移时即时警告。",
+          "en": "A local pre-commit hook that runs the conformance check against a snapshot and warns instantly when drift is detected."
+        },
+        "test": {
+          "zh": "提供脚本给一名开发者集成到仓库中，观察两周内是否安装，以及 CI 漂移告警是否减少。",
+          "en": "Give the script to one developer to integrate; observe if they install it and if CI drift alerts decrease within two weeks."
+        },
+        "stopIf": {
+          "zh": "开发者不安装该钩子，或者安装后 CI 中同样的漂移告警仍出现且未被理睬。",
+          "en": "Developers do not install the hook, or if installed, the same drift alerts still appear in CI and are ignored."
+        },
+        "whyNow": {
+          "zh": "最近的一次 GitHub Actions 运行失败直接表明一致性漂移正在破坏他们的工作流，痛苦迫切。",
+          "en": "A recent GitHub Actions run failure shows conformance drift is currently breaking their workflow, causing immediate pain."
+        }
+      },
       "headline": {
-        "zh": "关于「System-package conformance drift detected」：给客服团队把这个麻烦解决掉",
-        "en": "Re: \"System-package conformance drift detected\" — remove this friction for support teams"
+        "zh": "一个本地 pre-commit 钩子，在提交前运行一致性检查并与快照对比，发现漂移时即时警告。",
+        "en": "A local pre-commit hook that runs the conformance check against a snapshot and warns instantly when drift is detected."
       },
       "who": {
-        "zh": "客服团队",
-        "en": "support teams"
+        "zh": "当 CI 中的一致性测试失败时，独立开发者希望在推送代码前检测包一致性漂移，以避免构建中断和调试时间浪费。",
+        "en": "When a conformance test fails in CI, the indie developer wants to detect package conformance drift before pushing code, so that they avoid broken builds and was"
       },
       "why": {
-        "zh": "公开讨论里有人在问「System-package conformance drift detected」，现有做法还不省心；具体价值需点开原帖判断。",
-        "en": "Someone raised \"System-package conformance drift detected\" in public Q&A; open the source to judge the value."
+        "zh": "一致性检查仅在 CI 触发时执行，代码编写阶段没有本地即时反馈。",
+        "en": "Conformance checks are only triggered by CI, with no local immediate feedback during code changes."
       },
       "step": {
-        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        "zh": "提供脚本给一名开发者集成到仓库中，观察两周内是否安装，以及 CI 漂移告警是否减少。",
+        "en": "Give the script to one developer to integrate; observe if they install it and if CI drift alerts decrease within two weeks."
       }
     },
     "idea-3-1u61mux": {
       "version": 3,
-      "origin": "template",
+      "origin": "llm",
       "persona": "support-team",
-      "brief": null,
+      "brief": {
+        "jobStory": {
+          "zh": "当支持团队看到加州新规要求提供人工支持时，他们想要在自动化支持流程中强制加入人工升级路径，以避免客户被锁定和高额罚款。",
+          "en": "When a support team sees the new California regulation, they want to add a mandatory human escalation path to their automated support flow, so that they prevent"
+        },
+        "pain": {
+          "zh": "用户因无法联系到人工客服修复错误的 MFA 配置，被锁在管理员账户外长达 72 小时，耽误业务操作。",
+          "en": "The user is locked out of their admin account for 72 hours because they cannot reach a human to fix the misconfigured MFA, costing them business time and access"
+        },
+        "workaround": {
+          "zh": "他们很可能反复拨打客服电话、被困在自动循环中并搜索论坛，但仍无法联系到人工。",
+          "en": "They likely call support lines repeatedly, endure automated loops, and search forums, but still cannot reach a human."
+        },
+        "rootObstacle": {
+          "zh": "自动化系统无法处理账户恢复的例外情况，且没有标准方式强制切换到人工。",
+          "en": "Automated support systems cannot handle account recovery exceptions, and there is no standard way to force a human handoff."
+        },
+        "build": {
+          "zh": "一个可嵌入的按钮，在自动化解决失败三次后弹出“请求人工回电”选项，并将交互记录附加到客服通知中。",
+          "en": "An embeddable button that, after three failed automated resolutions, offers a 'Request Human Callback' and attaches the interaction transcript to a support agen"
+        },
+        "test": {
+          "zh": "在面向微软管理员锁定用户的论坛落地页上展示该按钮，观察是否有人点击请求人工帮助。",
+          "en": "Show the button on a landing page targeting Microsoft admin lockout forums and see if any click to request human help."
+        },
+        "stopIf": {
+          "zh": "曝光一周后，无任何被锁定影响的用户请求人工帮助。",
+          "en": "No lockout-affected user requests human help after a week of exposure."
+        },
+        "whyNow": {
+          "zh": "加州新规强制要求提供人工支持，促使企业急需添加此类升级工具。",
+          "en": "A new California regulation requiring human support makes it urgent for businesses to add such escalation tools."
+        }
+      },
       "headline": {
-        "zh": "关于「California to require businesses to provide customers with h」：给客服团队把这个麻烦解决掉",
-        "en": "Re: \"California to require businesses to provide cust\" — remove this friction for support teams"
+        "zh": "一个可嵌入的按钮，在自动化解决失败三次后弹出“请求人工回电”选项，并将交互记录附加到客服通知中。",
+        "en": "An embeddable button that, after three failed automated resolutions, offers a 'Request Human Callback' and attaches the interaction transcript to a support agen"
       },
       "who": {
-        "zh": "客服团队",
-        "en": "support teams"
+        "zh": "当支持团队看到加州新规要求提供人工支持时，他们想要在自动化支持流程中强制加入人工升级路径，以避免客户被锁定和高额罚款。",
+        "en": "When a support team sees the new California regulation, they want to add a mandatory human escalation path to their automated support flow, so that they prevent"
       },
       "why": {
-        "zh": "公开讨论里有人在问「California to require businesses to provide customers with h」，现有做法还不省心；具体价值需点开原帖判断。",
-        "en": "Someone raised \"California to require businesses to provide customers with h\" in public Q&A; open the source to judge the value."
+        "zh": "自动化系统无法处理账户恢复的例外情况，且没有标准方式强制切换到人工。",
+        "en": "Automated support systems cannot handle account recovery exceptions, and there is no standard way to force a human handoff."
       },
       "step": {
-        "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-        "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        "zh": "在面向微软管理员锁定用户的论坛落地页上展示该按钮，观察是否有人点击请求人工帮助。",
+        "en": "Show the button on a landing page targeting Microsoft admin lockout forums and see if any click to request human help."
       }
     }
   }

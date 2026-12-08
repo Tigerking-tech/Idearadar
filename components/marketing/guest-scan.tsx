@@ -964,7 +964,9 @@ export function GuestScan({
                   const brief = hasBrief(idea);
                   const bDict = t.brief;
                   const build = brief ? briefText(idea, "build", locale) : "";
-                  const headline = build || displayTitle(it);
+                  // v4：结果卡标题优先取 idea.headline（= 顶层 direction 产品方向），
+                  // 不再用 build（最小可造之物，读起来像工程任务）当标题。
+                  const headline = ideaText(idea, "headline", locale) || build || displayTitle(it);
                   const persona = idea?.persona || "general";
                   const similar = signals
                     .filter((s) => s.id !== it.id && (s.idea?.persona || "general") === persona)

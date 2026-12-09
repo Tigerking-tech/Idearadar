@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T03:46:24.401Z",
+  "generatedAt": "2026-12-09T20:49:59.831Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
@@ -53,47 +53,47 @@
         "method": "relevance",
         "raw": 248,
         "itemCount": 5,
-        "recallTitleRate": 0.5241935483870968,
+        "recallTitleRate": 0.5282258064516129,
         "finalTitleRate": 0.8
       },
       {
         "niche": "invoice-export",
         "method": "relevance",
-        "raw": 211,
+        "raw": 221,
         "itemCount": 10,
-        "recallTitleRate": 0.5402843601895735,
+        "recallTitleRate": 0.5113122171945701,
         "finalTitleRate": 0.8
       },
       {
         "niche": "support-transcripts",
         "method": "relevance",
-        "raw": 245,
-        "itemCount": 11,
-        "recallTitleRate": 0.4448979591836735,
-        "finalTitleRate": 0.36363636363636365
+        "raw": 240,
+        "itemCount": 10,
+        "recallTitleRate": 0.45,
+        "finalTitleRate": 0.3
       },
       {
         "niche": "scheduling",
         "method": "relevance",
         "raw": 254,
-        "itemCount": 11,
-        "recallTitleRate": 0.6220472440944882,
-        "finalTitleRate": 0.7272727272727273
+        "itemCount": 9,
+        "recallTitleRate": 0.6299212598425197,
+        "finalTitleRate": 0.6666666666666666
       },
       {
         "niche": "dev-workflow",
         "method": "relevance",
-        "raw": 221,
+        "raw": 222,
         "itemCount": 5,
-        "recallTitleRate": 0.42081447963800905,
+        "recallTitleRate": 0.4369369369369369,
         "finalTitleRate": 0.2
       },
       {
         "niche": "auto-6c3c0d95be",
         "method": "relevance",
-        "raw": 111,
+        "raw": 113,
         "itemCount": 1,
-        "recallTitleRate": 0.08108108108108109,
+        "recallTitleRate": 0.07964601769911504,
         "finalTitleRate": 1
       }
     ]
@@ -103,19 +103,19 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 615
+      "rows": 620
     },
     {
       "id": "so",
       "label": "Stack Exchange / Stack Overflow (official API)",
       "enabled": true,
-      "rows": 37
+      "rows": 40
     },
     {
       "id": "github",
       "label": "GitHub Issues (public REST API)",
       "enabled": true,
-      "rows": 685
+      "rows": 687
     },
     {
       "id": "consumerQa",
@@ -127,7 +127,7 @@
       "id": "rss",
       "label": "Configured RSS / Atom feeds",
       "enabled": true,
-      "rows": 3
+      "rows": 1
     },
     {
       "id": "firstParty",
@@ -143,8 +143,8 @@
     }
   ],
   "totals": {
-    "rawRecords": 1488,
-    "complaintRecords": 203,
+    "rawRecords": 1496,
+    "complaintRecords": 197,
     "opportunities": 60
   },
   "errors": [],
@@ -158,7 +158,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 14.4,
+        "recency": 14,
         "corroboration": 5,
         "willingnessToPay": 15
       },
@@ -356,11 +356,11 @@
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
       "title": "Appointment Booking",
-      "score": 33,
+      "score": 32,
       "breakdown": {
         "frequency": 12,
         "intensity": 4,
-        "recency": 11.6,
+        "recency": 11.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -739,6 +739,87 @@
         }
       },
       "tier": "lead"
+    },
+    {
+      "id": "support-transcripts-a-zendesk-host-that-can-t-be-reached-ends-zendes",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "A Zendesk host that can't be reached ends zendesk_auth_unavailable",
+      "score": 29,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 14.9,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-09T16:27:19.000Z",
+      "evidence": [
+        {
+          "title": "A Zendesk host that can't be reached ends zendesk_auth_unavailable",
+          "url": "https://github.com/hoangluongtran0309/ReleaseFlow/issues/182",
+          "source": "github",
+          "createdAt": "2026-12-09T16:27:19.000Z",
+          "excerpt": "An unreachable Zendesk host fails at the first call, the token request, and is recorded as `FAILED zendesk_auth_unavailable`. The status is right, since nothing was published. But the code reads like an authentication fa"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "wrwd1v:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「A Zendesk host that can't be reached ends zendesk_auth_unava」：给客服团队把这个老出错的环节做稳",
+          "en": "Re: \"A Zendesk host that can't be reached ends zendes\" — make this failing step reliable for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「A Zendesk host that can't be reached ends zendesk_auth_unava」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"A Zendesk host that can't be reached ends zendesk_auth_unava\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
     },
     {
       "id": "everyday-money-how-are-business-travel-expenses-usually-reporte",
@@ -1358,168 +1439,6 @@
       "tier": "opportunity"
     },
     {
-      "id": "scheduling-booking-cancel-bookings-when-a-room-is-deleted",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Booking: cancel bookings when a room is deleted",
-      "score": 27,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 4,
-        "recency": 14.7,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "churn"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-08T15:06:49.000Z",
-      "evidence": [
-        {
-          "title": "Booking: cancel bookings when a room is deleted",
-          "url": "https://github.com/slienau/lap-roomflow-hackflow/issues/20",
-          "source": "github",
-          "createdAt": "2026-12-08T15:06:49.000Z",
-          "excerpt": "**Scope:** On `ROOM_DELETED`: mark the replica deleted and cancel every `CONFIRMED` booking of the room with `end > event timestamp` (`reason = ROOM_DELETED`), in one transaction."
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 3,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "zr1zgv:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Booking: cancel bookings when a room is deleted」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Booking: cancel bookings when a room is deleted\" — make this failing step reliable for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Booking: cancel bookings when a room is deleted」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Booking: cancel bookings when a room is deleted\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
-      "id": "scheduling-list-upcoming-bookings-first-on-my-bookings",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "List upcoming bookings first on My bookings",
-      "score": 27,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 4,
-        "recency": 14.7,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "churn"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-08T11:37:26.000Z",
-      "evidence": [
-        {
-          "title": "List upcoming bookings first on My bookings",
-          "url": "https://github.com/polybazaar-project/polybazaar/issues/674",
-          "source": "github",
-          "createdAt": "2026-12-08T11:37:26.000Z",
-          "excerpt": "Today My bookings lists every booking by its first day, earliest first (`BOOKING_ORDER` in `BookingViewModel`). Past, cancelled and declined bookings therefore sit at the top, and a renter has to scroll past their histor"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 3,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "k5us9l:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「List upcoming bookings first on My bookings」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"List upcoming bookings first on My bookings\" — make this failing step reliable for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「List upcoming bookings first on My bookings」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"List upcoming bookings first on My bookings\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
       "id": "pet-and-home-care-can-i-consider-pets-as-evidence-of-family-member",
       "nicheId": "pet-and-home-care",
       "nicheLabel": "Pet and home care: records, reminders and care schedules",
@@ -1730,19 +1649,19 @@
       "tier": "opportunity"
     },
     {
-      "id": "scheduling-appointment-cancellation",
+      "id": "scheduling-list-upcoming-bookings-first-on-my-bookings",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
-      "title": "Appointment Cancellation",
+      "title": "List upcoming bookings first on My bookings",
       "score": 26,
       "breakdown": {
-        "frequency": 6,
+        "frequency": 3,
         "intensity": 4,
-        "recency": 11.2,
+        "recency": 14.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
-      "mentions": 2,
+      "mentions": 1,
       "sources": [
         "github"
       ],
@@ -1750,28 +1669,21 @@
         "churn"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-01T11:46:39.000Z",
+      "lastSeen": "2026-12-08T11:37:26.000Z",
       "evidence": [
         {
-          "title": "Appointment Cancellation",
-          "url": "https://github.com/kazim110786/HA-Booking-System/issues/4",
+          "title": "List upcoming bookings first on My bookings",
+          "url": "https://github.com/polybazaar-project/polybazaar/issues/674",
           "source": "github",
-          "createdAt": "2026-12-01T11:42:29.000Z",
-          "excerpt": "Allow patients to cancel their booked appointments."
-        },
-        {
-          "title": "Appointment Cancellation",
-          "url": "https://github.com/muskanmahajan037/hospital-appointment-booking-system/issues/5",
-          "source": "github",
-          "createdAt": "2026-12-01T11:46:39.000Z",
-          "excerpt": "Allow patients to cancel their appointments."
+          "createdAt": "2026-12-08T11:37:26.000Z",
+          "excerpt": "Today My bookings lists every booking by its first day, earliest first (`BOOKING_ORDER` in `BookingViewModel`). Past, cancelled and declined bookings therefore sit at the top, and a renter has to scroll past their histor"
         }
       ],
       "opportunityCard": {
         "version": 1,
         "dimensions": {
-          "demand": 4,
-          "urgency": 5,
+          "demand": 3,
+          "urgency": 6,
           "feasibility": 2,
           "monetization": 0,
           "confidence": 4,
@@ -1791,67 +1703,31 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "coqzqv:v1",
+      "cardKey": "k5us9l:v1",
       "idea": {
         "version": 4,
-        "origin": "llm",
-        "persona": "service-owner",
-        "brief": {
-          "jobStory": {
-            "zh": "当患者临时无法到诊时，他们希望能自己取消预约，以便诊所释放号源、避免爽约。",
-            "en": "When a patient cannot make their appointment, they want to cancel it themselves so that the clinic can free the slot and avoid a no-show."
-          },
-          "pain": {
-            "zh": "患者无法自助取消，只能电话联系，但电话常占线或非工作时间无人接听，导致前台耗时处理、患者直接爽约或流失。",
-            "en": "Patients cannot cancel themselves; they must call, but lines are busy or calls occur after hours, wasting staff time, causing no-shows, and risking patient chur"
-          },
-          "workaround": {
-            "zh": "患者当前只能打电话取消，若打不通或下班后则放弃，诊所只能被动面对爽约。",
-            "en": "Patients currently call the clinic to cancel, but if unreachable they give up, leaving the clinic to handle no-shows reactively."
-          },
-          "rootObstacle": {
-            "zh": "预约系统缺少面向患者的取消入口，强制依赖异步沟通，从而阻碍了号源实时释放。",
-            "en": "The booking system lacks a patient-facing cancellation endpoint, forcing reliance on asynchronous communication and blocking real-time slot release."
-          },
-          "build": {
-            "zh": "一个托管的自助取消页面，通过预约号或链接识别预约，调取日历API释放号源并发送确认通知。",
-            "en": "A hosted self-service cancellation page that accepts a booking ID/link, calls the calendar API to free the slot, and sends a confirmation notification."
-          },
-          "test": {
-            "zh": "用假数据做一个取消页面 Demo，向诊所经营者展示并询问是否愿意付费嵌入页面，观察购买意向。",
-            "en": "Create a mock cancellation page with demo bookings, show it to a clinic owner, and ask if they'd pay a small fee to embed it."
-          },
-          "stopIf": {
-            "zh": "诊所经营者对自助取消功能没有紧迫感，或连象征性的付费都不接受。",
-            "en": "Clinic owners show no urgency or refuse even a nominal payment for such self-service cancellation."
-          },
-          "whyNow": {
-            "zh": "输入中未包含时间性证据，因此没有特别的‘现在必须做’的时机理由。",
-            "en": "No timing evidence is provided, so there is no particular reason that now is the moment to act."
-          }
-        },
-        "direction": {
-          "zh": "为因患者无法自助取消预约而导致爽约和流失的诊所经营者，提供一个轻量级、可嵌入日历的自助取消页面。",
-          "en": "For clinic owners whose patients cannot cancel appointments on their own, leading to no-shows and churn, a lightweight self-service cancellation page that integ"
-        },
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
         "headline": {
-          "zh": "为因患者无法自助取消预约而导致爽约和流失的诊所经营者，提供一个轻量级、可嵌入日历的自助取消页面。",
-          "en": "For clinic owners whose patients cannot cancel appointments on their own, leading to no-shows and churn, a lightweight self-service cancellation page that integ"
+          "zh": "关于「List upcoming bookings first on My bookings」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"List upcoming bookings first on My bookings\" — make this failing step reliable for people scheduling appointments"
         },
         "who": {
-          "zh": "当患者临时无法到诊时，他们希望能自己取消预约，以便诊所释放号源、避免爽约。",
-          "en": "When a patient cannot make their appointment, they want to cancel it themselves so that the clinic can free the slot and avoid a no-show."
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
         },
         "why": {
-          "zh": "预约系统缺少面向患者的取消入口，强制依赖异步沟通，从而阻碍了号源实时释放。",
-          "en": "The booking system lacks a patient-facing cancellation endpoint, forcing reliance on asynchronous communication and blocking real-time slot release."
+          "zh": "公开讨论里有人在问「List upcoming bookings first on My bookings」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"List upcoming bookings first on My bookings\" in public Q&A; open the source to judge the value."
         },
         "step": {
-          "zh": "用假数据做一个取消页面 Demo，向诊所经营者展示并询问是否愿意付费嵌入页面，观察购买意向。",
-          "en": "Create a mock cancellation page with demo bookings, show it to a clinic owner, and ask if they'd pay a small fee to embed it."
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
         }
       },
-      "tier": "opportunity"
+      "tier": "lead"
     },
     {
       "id": "everyday-money-good-application-for-tracking-member-subscriptio",
@@ -2281,7 +2157,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 11.4,
+        "recency": 11.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3620,87 +3496,6 @@
       "tier": "lead"
     },
     {
-      "id": "scheduling-appointment-scheduling",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Appointment Scheduling",
-      "score": 25,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 4,
-        "recency": 12.5,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "churn"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-04T04:02:35.000Z",
-      "evidence": [
-        {
-          "title": "Appointment Scheduling",
-          "url": "https://github.com/kkundantech/CA-Portal/issues/5",
-          "source": "github",
-          "createdAt": "2026-12-04T04:02:35.000Z",
-          "excerpt": "Develop an appointment scheduling module. Requirements: - Schedule appointments - View upcoming appointments - Modify appointment dates - Cancel appointments"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 3,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1au8p86:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Appointment Scheduling」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Appointment Scheduling\" — make this failing step reliable for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Appointment Scheduling」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Appointment Scheduling\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
       "id": "support-transcripts-california-to-require-businesses-to-provide-cust",
       "nicheId": "support-transcripts",
       "nicheLabel": "Support tooling and transcript exports",
@@ -3709,7 +3504,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 13.3,
+        "recency": 13,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3821,87 +3616,6 @@
         }
       },
       "tier": "opportunity"
-    },
-    {
-      "id": "invoice-export-accounting-profit-loss-shows-credits-on-expense-",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "Accounting: Profit & Loss shows credits on expense accounts as extra expense",
-      "score": 24,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 9.8,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-11-28T20:30:51.000Z",
-      "evidence": [
-        {
-          "title": "Accounting: Profit & Loss shows credits on expense accounts as extra expense",
-          "url": "https://github.com/aureuserp/aureuserp/issues/1727",
-          "source": "github",
-          "createdAt": "2026-11-28T20:30:51.000Z",
-          "excerpt": "## 🐞 Describe the Bug **Profit & Loss** drops the sign of every account balance. An expense account with a net credit, such as a refunded bank fee or a reversed expense, is shown as more expense instead of less. An inco"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 5,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "iltg58:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "bookkeeper",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Accounting: Profit & Loss shows credits on expense accounts 」：给代账会计和管报销的财务把这个老出错的环节做稳",
-          "en": "Re: \"Accounting: Profit & Loss shows credits on expen\" — make this failing step reliable for bookkeepers and finance staff"
-        },
-        "who": {
-          "zh": "代账会计和管报销的财务",
-          "en": "bookkeepers and finance staff"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Accounting: Profit & Loss shows credits on expense accounts 」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Accounting: Profit & Loss shows credits on expense accounts \" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
     },
     {
       "id": "local-service-booking-making-up-for-having-accidentally-left-work-earl",
@@ -4558,6 +4272,87 @@
       "tier": "lead"
     },
     {
+      "id": "scheduling-appointment-scheduling",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Appointment Scheduling",
+      "score": 24,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 4,
+        "recency": 12.2,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-04T04:02:35.000Z",
+      "evidence": [
+        {
+          "title": "Appointment Scheduling",
+          "url": "https://github.com/kkundantech/CA-Portal/issues/5",
+          "source": "github",
+          "createdAt": "2026-12-04T04:02:35.000Z",
+          "excerpt": "Develop an appointment scheduling module. Requirements: - Schedule appointments - View upcoming appointments - Modify appointment dates - Cancel appointments"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 28,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1au8p86:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Appointment Scheduling」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Appointment Scheduling\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Appointment Scheduling」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Appointment Scheduling\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
       "id": "support-transcripts-the-balatro-timeline",
       "nicheId": "support-transcripts",
       "nicheLabel": "Support tooling and transcript exports",
@@ -4566,7 +4361,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 9.9,
+        "recency": 9.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -4647,7 +4442,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 11.9,
+        "recency": 11.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -4706,7 +4501,7 @@
         "brief": {
           "jobStory": {
             "zh": "当独立开发者的小型 SaaS 应用需要告警、运行时间监控、客户工单和邮件营销时，他想要一个统一的轻量工具，避免被多家供应商的月费压垮。",
-            "en": "When an indie developer’s small SaaS app needs alerting, uptime monitoring, customer tickets, and email marketing, they want a single lightweight tool to avoid "
+            "en": "When an indie developer’s small SaaS app needs alerting, uptime monitoring, customer tickets, and email marketing, they want a single lightweight tool to avoid"
           },
           "pain": {
             "zh": "支付 PagerDuty、UptimeRobot、Zendesk 和 Mailchimp 等工具的高昂费用让独立开发者难以承受，尤其是在项目收入微薄时。",
@@ -4761,10 +4556,249 @@
       "tier": "opportunity"
     },
     {
-      "id": "invoice-export-expense-create-a-rule-prompt-appears-in-expense-",
+      "id": "dev-workflow-ios-26-google-sign-in-hangs-after-typing-email-i",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "iOS 26: Google sign-in hangs after typing email in ASWebAuthenticationSession (expo-web-browser…",
+      "score": 23,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 0,
+        "recency": 14.9,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "so"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-09T18:18:25.000Z",
+      "evidence": [
+        {
+          "title": "iOS 26: Google sign-in hangs after typing email in ASWebAuthenticationSession (expo-web-browser openAuthSessionAsync)",
+          "url": "https://stackoverflow.com/questions/80021172/ios-26-google-sign-in-hangs-after-typing-email-in-aswebauthenticationsession-e",
+          "source": "so",
+          "createdAt": "2026-12-09T18:18:25.000Z",
+          "excerpt": "On iPhone, Google sign-in in our app's sign-in sheet hangs when the user types their email. Setup: Expo SDK 54, RN 0.81.5, expo-web-browser ~15.0.11, expo-auth-session ~7.0.11, iOS 26, TestFlight build. iPhone only. WebB"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 1,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 20,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1pd6n85:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "indie-dev",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「iOS 26: Google sign-in hangs after typing email in ASWebAuth」：给独立开发者把这个麻烦解决掉",
+          "en": "Re: \"iOS 26: Google sign-in hangs after typing email \" — remove this friction for indie developers"
+        },
+        "who": {
+          "zh": "独立开发者",
+          "en": "indie developers"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「iOS 26: Google sign-in hangs after typing email in ASWebAuth」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"iOS 26: Google sign-in hangs after typing email in ASWebAuth\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "dev-workflow-webhook-notify",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "Webhook notify",
+      "score": 23,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 0,
+        "recency": 14.9,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-09T16:01:56.000Z",
+      "evidence": [
+        {
+          "title": "Webhook notify",
+          "url": "https://github.com/getpaseo/plugins/issues/5127",
+          "source": "github",
+          "createdAt": "2026-12-09T16:01:56.000Z",
+          "excerpt": "### Source npm:paseo-webhook-notify@0.1.0 ### Categories - [ ] Daemon management - [ ] Themes - [ ] Providers - [ ] Orchestration - [ ] Git - [ ] Workspaces - [ ] Sidebar - [ ] Extras - [x] Utils Sends configurable HTTP "
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 1,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 20,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "3csadf:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "indie-dev",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Webhook notify」：给独立开发者把这个麻烦解决掉",
+          "en": "Re: \"Webhook notify\" — remove this friction for indie developers"
+        },
+        "who": {
+          "zh": "独立开发者",
+          "en": "indie developers"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Webhook notify」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Webhook notify\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "invoice-export-accounting-profit-loss-shows-credits-on-expense-",
       "nicheId": "invoice-export",
       "nicheLabel": "Invoicing and expense export failures",
-      "title": "Expense - Create a rule prompt appears in expense report when switched to table view",
+      "title": "Accounting: Profit & Loss shows credits on expense accounts as extra expense",
+      "score": 23,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 9.5,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-11-28T20:30:51.000Z",
+      "evidence": [
+        {
+          "title": "Accounting: Profit & Loss shows credits on expense accounts as extra expense",
+          "url": "https://github.com/aureuserp/aureuserp/issues/1727",
+          "source": "github",
+          "createdAt": "2026-11-28T20:30:51.000Z",
+          "excerpt": "## 🐞 Describe the Bug **Profit & Loss** drops the sign of every account balance. An expense account with a net credit, such as a refunded bank fee or a reversed expense, is shown as more expense instead of less. An inco"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "iltg58:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "bookkeeper",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Accounting: Profit & Loss shows credits on expense accounts 」：给代账会计和管报销的财务把这个老出错的环节做稳",
+          "en": "Re: \"Accounting: Profit & Loss shows credits on expen\" — make this failing step reliable for bookkeepers and finance staff"
+        },
+        "who": {
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Accounting: Profit & Loss shows credits on expense accounts 」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Accounting: Profit & Loss shows credits on expense accounts \" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "invoice-export-expense-report-after-an-administrator-reassigns-",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Expense report: after an administrator reassigns the approval, the report's and its expenses'…",
       "score": 23,
       "breakdown": {
         "frequency": 3,
@@ -4779,14 +4813,14 @@
       ],
       "signals": [],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-08T12:48:57.000Z",
+      "lastSeen": "2026-12-09T05:16:27.000Z",
       "evidence": [
         {
-          "title": "Expense - Create a rule prompt appears in expense report when switched to table view",
-          "url": "https://github.com/Expensify/App/issues/109283",
+          "title": "Expense report: after an administrator reassigns the approval, the report's and its expenses' Approver stay blank or stale, and sharing still follows the old Approver",
+          "url": "https://github.com/objectstack-ai/hotcrm/issues/2972",
           "source": "github",
-          "createdAt": "2026-12-08T12:48:57.000Z",
-          "excerpt": "___ **Version Number:** 9.5.60-0 **Reproducible in staging?:** Yes **Reproducible in production?:** N/A - new feature, doesn't exist in prod **If this was caught during regression testing, add the test name, ID and link "
+          "createdAt": "2026-12-09T05:16:27.000Z",
+          "excerpt": "repo:hotcrm#1 · huangyiirene · session_01J8VVAk8tegvAi1ECkgCFfc Filing gate ① (product defect with reach) · Source: maintainer — Irene, test thread 「测试标准版 HotCRM」: reported with ER-0003 / ER-0004 screenshots (2026-12-09T"
         }
       ],
       "opportunityCard": {
@@ -4813,7 +4847,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "wja7xa:v1",
+      "cardKey": "12d53ug:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -4821,16 +4855,16 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Expense - Create a rule prompt appears in expense report whe」：给代账会计和管报销的财务把这个麻烦解决掉",
-          "en": "Re: \"Expense - Create a rule prompt appears in expens\" — remove this friction for bookkeepers and finance staff"
+          "zh": "关于「Expense report: after an administrator reassigns the approva」：给代账会计和管报销的财务把这个麻烦解决掉",
+          "en": "Re: \"Expense report: after an administrator reassigns\" — remove this friction for bookkeepers and finance staff"
         },
         "who": {
           "zh": "代账会计和管报销的财务",
           "en": "bookkeepers and finance staff"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Expense - Create a rule prompt appears in expense report whe」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Expense - Create a rule prompt appears in expense report whe\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Expense report: after an administrator reassigns the approva」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Expense report: after an administrator reassigns the approva\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -4840,94 +4874,15 @@
       "tier": "lead"
     },
     {
-      "id": "invoice-export-manual-journals-imported-from-a-journal-report-a",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "Manual journals imported from a journal report are always labelled \"Posted in Xero\", even when…",
-      "score": 23,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 0,
-        "recency": 14.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-08T08:36:04.000Z",
-      "evidence": [
-        {
-          "title": "Manual journals imported from a journal report are always labelled \"Posted in Xero\", even when the books never used Xero",
-          "url": "https://github.com/hidicker/osabooks/issues/78",
-          "source": "github",
-          "createdAt": "2026-12-08T08:36:04.000Z",
-          "excerpt": "**What happens** When manual journals come in through the journal report import (Reports → journal report, `parseXeroJournalReport`), any row with a **Posted By** value is shown on the Manual journals page as \"Posted in "
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 1,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 20,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1i0oy7o:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "bookkeeper",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Manual journals imported from a journal report are always la」：给代账会计和管报销的财务把这个麻烦解决掉",
-          "en": "Re: \"Manual journals imported from a journal report a\" — remove this friction for bookkeepers and finance staff"
-        },
-        "who": {
-          "zh": "代账会计和管报销的财务",
-          "en": "bookkeepers and finance staff"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Manual journals imported from a journal report are always la」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Manual journals imported from a journal report are always la\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
-      "id": "scheduling-booking-booking-events-through-the-outbox",
+      "id": "scheduling-appointment-cancellation",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
-      "title": "Booking: booking events through the outbox",
+      "title": "Appointment Cancellation",
       "score": 23,
       "breakdown": {
         "frequency": 3,
-        "intensity": 0,
-        "recency": 14.7,
+        "intensity": 4,
+        "recency": 10.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -4935,23 +4890,25 @@
       "sources": [
         "github"
       ],
-      "signals": [],
+      "signals": [
+        "churn"
+      ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-08T15:06:47.000Z",
+      "lastSeen": "2026-12-01T11:42:29.000Z",
       "evidence": [
         {
-          "title": "Booking: booking events through the outbox",
-          "url": "https://github.com/slienau/lap-roomflow-hackflow/issues/19",
+          "title": "Appointment Cancellation",
+          "url": "https://github.com/kazim110786/HA-Booking-System/issues/4",
           "source": "github",
-          "createdAt": "2026-12-08T15:06:47.000Z",
-          "excerpt": "**Scope:** Publish `BOOKING_CREATED`, `BOOKING_UPDATED`, `BOOKING_CANCELLED` (with `reason`) on `bookings.events`, key = `roomId`, using the `outbox-producer` pattern."
+          "createdAt": "2026-12-01T11:42:29.000Z",
+          "excerpt": "Allow patients to cancel their booked appointments."
         }
       ],
       "opportunityCard": {
         "version": 1,
         "dimensions": {
-          "demand": 1,
-          "urgency": 3,
+          "demand": 3,
+          "urgency": 5,
           "feasibility": 2,
           "monetization": 0,
           "confidence": 4,
@@ -4961,7 +4918,7 @@
         },
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
-        "total": 20,
+        "total": 28,
         "audience": "ops",
         "validation": "interview",
         "riskFlags": [
@@ -4971,7 +4928,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "dc1ej2:v1",
+      "cardKey": "coqzqv:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -4979,16 +4936,16 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Booking: booking events through the outbox」：给天天排期、约时间的人把这个麻烦解决掉",
-          "en": "Re: \"Booking: booking events through the outbox\" — remove this friction for people scheduling appointments"
+          "zh": "关于「Appointment Cancellation」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Appointment Cancellation\" — make this failing step reliable for people scheduling appointments"
         },
         "who": {
           "zh": "天天排期、约时间的人",
           "en": "people scheduling appointments"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Booking: booking events through the outbox」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Booking: booking events through the outbox\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Appointment Cancellation」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Appointment Cancellation\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -4998,89 +4955,10 @@
       "tier": "lead"
     },
     {
-      "id": "solo-crm-salesforce-connector-loose-ends",
-      "nicheId": "solo-crm",
-      "nicheLabel": "CRM complexity for solo founders",
-      "title": "Salesforce connector loose ends",
-      "score": 23,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 0,
-        "recency": 14.7,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-08T11:41:23.000Z",
-      "evidence": [
-        {
-          "title": "Salesforce connector loose ends",
-          "url": "https://github.com/ValueRetail/vrsky/issues/955",
-          "source": "github",
-          "createdAt": "2026-12-08T11:41:23.000Z",
-          "excerpt": "Small gaps in the Salesforce producer and consumer."
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 1,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 20,
-        "audience": "solo",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1do0y9l:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "solo-founder",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Salesforce connector loose ends」：给一个人干全部活的独立创业者把这个麻烦解决掉",
-          "en": "Re: \"Salesforce connector loose ends\" — remove this friction for solo founders doing everything themselves"
-        },
-        "who": {
-          "zh": "一个人干全部活的独立创业者",
-          "en": "solo founders doing everything themselves"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Salesforce connector loose ends」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Salesforce connector loose ends\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
-      "id": "support-transcripts-chat-page-older-transcript-history-on-scroll",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "Chat: page older transcript history on scroll",
+      "id": "scheduling-solving-the-k8s-1m-problem",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Solving the K8s-1M Problem",
       "score": 23,
       "breakdown": {
         "frequency": 3,
@@ -5091,18 +4969,18 @@
       },
       "mentions": 1,
       "sources": [
-        "github"
+        "hn"
       ],
       "signals": [],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-09T03:20:21.000Z",
+      "lastSeen": "2026-12-09T19:02:43.000Z",
       "evidence": [
         {
-          "title": "Chat: page older transcript history on scroll",
-          "url": "https://github.com/gnoviawan/troupe/issues/2636",
-          "source": "github",
-          "createdAt": "2026-12-09T03:20:21.000Z",
-          "excerpt": "The live window already shows the recent tail, and `loadOlderMessages` only needs the next older chunk. The full read is slow and holds the entire history in the client. Closed work already pages inside a payload the cli"
+          "title": "Solving the K8s-1M Problem",
+          "url": "https://news.ycombinator.com/item?id=50827100",
+          "source": "hn",
+          "createdAt": "2026-12-09T19:02:43.000Z",
+          "excerpt": "(Disclaimer: I worked on HashiCorp Nomad for nearly a decade, lead for over half that) I love this post and can't help but see some interesting parallels with Nomad here: > In Karavel, because the pod is a first-class ob"
         }
       ],
       "opportunityCard": {
@@ -5120,7 +4998,7 @@
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
         "total": 20,
-        "audience": "support",
+        "audience": "ops",
         "validation": "interview",
         "riskFlags": [
           "single-source",
@@ -5129,103 +5007,24 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "1tiruye:v1",
+      "cardKey": "jv8ti9:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "support-team",
+        "persona": "scheduler",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Chat: page older transcript history on scroll」：给客服团队把这个麻烦解决掉",
-          "en": "Re: \"Chat: page older transcript history on scroll\" — remove this friction for support teams"
+          "zh": "关于「Solving the K8s-1M Problem」：给天天排期、约时间的人把这个麻烦解决掉",
+          "en": "Re: \"Solving the K8s-1M Problem\" — remove this friction for people scheduling appointments"
         },
         "who": {
-          "zh": "客服团队",
-          "en": "support teams"
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Chat: page older transcript history on scroll」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Chat: page older transcript history on scroll\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
-      "id": "support-transcripts-headsets-and-intercoms-ignore-vlevels-when-recei",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "Headsets and intercoms ignore vLevels when receiving radio",
-      "score": 23,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 0,
-        "recency": 14.8,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-08T16:09:48.000Z",
-      "evidence": [
-        {
-          "title": "Headsets and intercoms ignore vLevels when receiving radio",
-          "url": "https://github.com/vgstation-coders/vgstation13/issues/39808",
-          "source": "github",
-          "createdAt": "2026-12-08T16:09:48.000Z",
-          "excerpt": "#### Description of issue Headsets and intercoms hear radio broadcasts in vLevels that the telecomms network doesn't cover. Other radios (handheld, borg, mech) don't. When a broadcaster sends a message, it builds two lis"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 1,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 20,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "ykx0o3:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Headsets and intercoms ignore vLevels when receiving radio」：给客服团队把这个麻烦解决掉",
-          "en": "Re: \"Headsets and intercoms ignore vLevels when recei\" — remove this friction for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Headsets and intercoms ignore vLevels when receiving radio」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Headsets and intercoms ignore vLevels when receiving radio\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Solving the K8s-1M Problem」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Solving the K8s-1M Problem\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -5243,7 +5042,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 0,
-        "recency": 14.3,
+        "recency": 13.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -5314,6 +5113,85 @@
       "tier": "lead"
     },
     {
+      "id": "invoice-export-expense-create-a-rule-prompt-appears-in-expense-",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Expense - Create a rule prompt appears in expense report when switched to table view",
+      "score": 22,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 0,
+        "recency": 14.3,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-08T12:48:57.000Z",
+      "evidence": [
+        {
+          "title": "Expense - Create a rule prompt appears in expense report when switched to table view",
+          "url": "https://github.com/Expensify/App/issues/109283",
+          "source": "github",
+          "createdAt": "2026-12-08T12:48:57.000Z",
+          "excerpt": "___ **Version Number:** 9.5.60-0 **Reproducible in staging?:** Yes **Reproducible in production?:** N/A - new feature, doesn't exist in prod **If this was caught during regression testing, add the test name, ID and link "
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 1,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 20,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "wja7xa:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "bookkeeper",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Expense - Create a rule prompt appears in expense report whe」：给代账会计和管报销的财务把这个麻烦解决掉",
+          "en": "Re: \"Expense - Create a rule prompt appears in expens\" — remove this friction for bookkeepers and finance staff"
+        },
+        "who": {
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Expense - Create a rule prompt appears in expense report whe」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Expense - Create a rule prompt appears in expense report whe\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
       "id": "invoice-export-expense-missing-switch-to-table-expense-view-whe",
       "nicheId": "invoice-export",
       "nicheLabel": "Invoicing and expense export failures",
@@ -5322,7 +5200,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 0,
-        "recency": 14.3,
+        "recency": 13.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -5391,11 +5269,90 @@
         }
       },
       "tier": "lead"
+    },
+    {
+      "id": "invoice-export-manual-journals-imported-from-a-journal-report-a",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Manual journals imported from a journal report are always labelled \"Posted in Xero\", even when…",
+      "score": 22,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 0,
+        "recency": 14.2,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-08T08:36:04.000Z",
+      "evidence": [
+        {
+          "title": "Manual journals imported from a journal report are always labelled \"Posted in Xero\", even when the books never used Xero",
+          "url": "https://github.com/hidicker/osabooks/issues/78",
+          "source": "github",
+          "createdAt": "2026-12-08T08:36:04.000Z",
+          "excerpt": "**What happens** When manual journals come in through the journal report import (Reports → journal report, `parseXeroJournalReport`), any row with a **Posted By** value is shown on the Manual journals page as \"Posted in "
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 1,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 20,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1i0oy7o:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "bookkeeper",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Manual journals imported from a journal report are always la」：给代账会计和管报销的财务把这个麻烦解决掉",
+          "en": "Re: \"Manual journals imported from a journal report a\" — remove this friction for bookkeepers and finance staff"
+        },
+        "who": {
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Manual journals imported from a journal report are always la」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Manual journals imported from a journal report are always la\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
     }
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2026-12-09T03:47:45.653Z",
+    "at": "2026-12-09T20:51:22.389Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -5418,7 +5375,7 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2026-12-09T03:47:52.013Z",
+    "at": "2026-12-09T20:51:29.003Z",
     "model": "hy-mt2-plus",
     "status": "suspicious",
     "enabled": true,
@@ -5441,16 +5398,18 @@
   },
   "ideaSummary": {
     "version": 4,
-    "model": "deepseek-v4-pro",
-    "at": "2026-12-09T04:48:20.375Z",
+    "model": "hy-mt2-plus",
+    "at": "2026-12-09T20:51:29.785Z",
     "enabled": true,
-    "status": "ok",
+    "status": "partial",
     "total": 60,
     "cached": 6,
-    "generated": 1,
-    "templated": 0,
+    "generated": 0,
+    "templated": 1,
     "leads": 53,
-    "requests": 1,
-    "errors": []
+    "requests": 0,
+    "errors": [
+      "HTTP 402"
+    ]
   }
 }

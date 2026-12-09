@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:16:42.970Z",
+  "generatedAt": "2026-12-09T03:46:24.401Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
@@ -51,49 +51,49 @@
       {
         "niche": "solo-crm",
         "method": "relevance",
-        "raw": 245,
+        "raw": 248,
         "itemCount": 5,
-        "recallTitleRate": 0.5387755102040817,
+        "recallTitleRate": 0.5241935483870968,
         "finalTitleRate": 0.8
       },
       {
         "niche": "invoice-export",
         "method": "relevance",
-        "raw": 225,
-        "itemCount": 13,
-        "recallTitleRate": 0.5111111111111111,
-        "finalTitleRate": 0.8461538461538461
+        "raw": 211,
+        "itemCount": 10,
+        "recallTitleRate": 0.5402843601895735,
+        "finalTitleRate": 0.8
       },
       {
         "niche": "support-transcripts",
         "method": "relevance",
-        "raw": 244,
-        "itemCount": 10,
-        "recallTitleRate": 0.4426229508196721,
-        "finalTitleRate": 0.3
+        "raw": 245,
+        "itemCount": 11,
+        "recallTitleRate": 0.4448979591836735,
+        "finalTitleRate": 0.36363636363636365
       },
       {
         "niche": "scheduling",
         "method": "relevance",
-        "raw": 245,
-        "itemCount": 12,
-        "recallTitleRate": 0.5877551020408164,
-        "finalTitleRate": 0.75
+        "raw": 254,
+        "itemCount": 11,
+        "recallTitleRate": 0.6220472440944882,
+        "finalTitleRate": 0.7272727272727273
       },
       {
         "niche": "dev-workflow",
         "method": "relevance",
         "raw": 221,
         "itemCount": 5,
-        "recallTitleRate": 0.4253393665158371,
+        "recallTitleRate": 0.42081447963800905,
         "finalTitleRate": 0.2
       },
       {
         "niche": "auto-6c3c0d95be",
         "method": "relevance",
-        "raw": 112,
+        "raw": 111,
         "itemCount": 1,
-        "recallTitleRate": 0.08035714285714286,
+        "recallTitleRate": 0.08108108108108109,
         "finalTitleRate": 1
       }
     ]
@@ -109,13 +109,13 @@
       "id": "so",
       "label": "Stack Exchange / Stack Overflow (official API)",
       "enabled": true,
-      "rows": 38
+      "rows": 37
     },
     {
       "id": "github",
       "label": "GitHub Issues (public REST API)",
       "enabled": true,
-      "rows": 686
+      "rows": 685
     },
     {
       "id": "consumerQa",
@@ -143,8 +143,8 @@
     }
   ],
   "totals": {
-    "rawRecords": 1490,
-    "complaintRecords": 207,
+    "rawRecords": 1488,
+    "complaintRecords": 203,
     "opportunities": 60
   },
   "errors": [],
@@ -154,11 +154,11 @@
       "nicheId": "invoice-export",
       "nicheLabel": "Invoicing and expense export failures",
       "title": "So all software is free as in money now?",
-      "score": 45,
+      "score": 44,
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 14.6,
+        "recency": 14.4,
         "corroboration": 5,
         "willingnessToPay": 15
       },
@@ -322,7 +322,7 @@
       "breakdown": {
         "frequency": 12,
         "intensity": 4,
-        "recency": 11.8,
+        "recency": 11.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1245,7 +1245,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.9,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1325,7 +1325,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.9,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1577,7 +1577,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 11.4,
+        "recency": 11.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1647,171 +1647,6 @@
         "why": {
           "zh": "公开讨论里有人在问「Appointment Cancellation」，现有做法还不省心；具体价值需点开原帖判断。",
           "en": "Someone raised \"Appointment Cancellation\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "invoice-export-strange-bug-with-the-boss-xero-and-beast-crest",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "Strange bug with the boss Xero and beast crest",
-      "score": 26,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 11.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-01T23:40:10.000Z",
-      "evidence": [
-        {
-          "title": "Strange bug with the boss Xero and beast crest",
-          "url": "https://github.com/jakobhellermann/hkmod-HornetInHallownest/issues/189",
-          "source": "github",
-          "createdAt": "2026-12-01T23:40:10.000Z",
-          "excerpt": "### What happened? For some reason when you try to start the Xero fight will using the beast crest the fight bug. The boss doesn't spawn and you have your downslash attack on you stuck dealing infinite damage. Might want"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 5,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "18v5zzd:v1",
-      "idea": {
-        "version": 3,
-        "origin": "template",
-        "persona": "bookkeeper",
-        "brief": null,
-        "headline": {
-          "zh": "关于「Strange bug with the boss Xero and beast crest」：给代账会计和管报销的财务把这个老出错的环节做稳",
-          "en": "Re: \"Strange bug with the boss Xero and beast crest\" — make this failing step reliable for bookkeepers and finance staff"
-        },
-        "who": {
-          "zh": "代账会计和管报销的财务",
-          "en": "bookkeepers and finance staff"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Strange bug with the boss Xero and beast crest」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Strange bug with the boss Xero and beast crest\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
-      "id": "support-transcripts-california-to-require-businesses-to-provide-cust",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "California to require businesses to provide customers with human support",
-      "score": 25,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 13.5,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "hn"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-05T19:21:40.000Z",
-      "evidence": [
-        {
-          "title": "California to require businesses to provide customers with human support",
-          "url": "https://news.ycombinator.com/item?id=50772356",
-          "source": "hn",
-          "createdAt": "2026-12-05T11:18:45.000Z",
-          "excerpt": "I've been locked out of the admin account for one of my Microsoft 365 tenants for 72 hours now because I misconfigured MFA settings, and I've been unable to reach a human being to fix this problem. If you call Microsoft'"
-        },
-        {
-          "title": "California to require businesses to provide customers with human support",
-          "url": "https://news.ycombinator.com/item?id=50776884",
-          "source": "hn",
-          "createdAt": "2026-12-05T19:21:40.000Z",
-          "excerpt": "I had a bad experience with uber eats support. Something was spilled, I took pictures, I made a support ticket and literally 3 days later after no reponses, they said the photo wasn’t good enough. I don’t have the item a"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1u61mux:v1",
-      "idea": {
-        "version": 3,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "headline": {
-          "zh": "关于「California to require businesses to provide customers with h」：给客服团队把这个麻烦解决掉",
-          "en": "Re: \"California to require businesses to provide cust\" — remove this friction for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「California to require businesses to provide customers with h」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"California to require businesses to provide customers with h\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -2226,6 +2061,86 @@
         "why": {
           "zh": "公开讨论里有人在问「What To Use For Recording A Rental?」，现有做法还不省心；具体价值需点开原帖判断。",
           "en": "Someone raised \"What To Use For Recording A Rental?\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "invoice-export-strange-bug-with-the-boss-xero-and-beast-crest",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Strange bug with the boss Xero and beast crest",
+      "score": 25,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 11.4,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-01T23:40:10.000Z",
+      "evidence": [
+        {
+          "title": "Strange bug with the boss Xero and beast crest",
+          "url": "https://github.com/jakobhellermann/hkmod-HornetInHallownest/issues/189",
+          "source": "github",
+          "createdAt": "2026-12-01T23:40:10.000Z",
+          "excerpt": "### What happened? For some reason when you try to start the Xero fight will using the beast crest the fight bug. The boss doesn't spawn and you have your downslash attack on you stuck dealing infinite damage. Might want"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "18v5zzd:v1",
+      "idea": {
+        "version": 3,
+        "origin": "template",
+        "persona": "bookkeeper",
+        "brief": null,
+        "headline": {
+          "zh": "关于「Strange bug with the boss Xero and beast crest」：给代账会计和管报销的财务把这个老出错的环节做稳",
+          "en": "Re: \"Strange bug with the boss Xero and beast crest\" — make this failing step reliable for bookkeepers and finance staff"
+        },
+        "who": {
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Strange bug with the boss Xero and beast crest」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Strange bug with the boss Xero and beast crest\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -3494,7 +3409,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 12.7,
+        "recency": 12.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3566,6 +3481,91 @@
       "tier": "lead"
     },
     {
+      "id": "support-transcripts-california-to-require-businesses-to-provide-cust",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "California to require businesses to provide customers with human support",
+      "score": 24,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 0,
+        "recency": 13.3,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "hn"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-05T19:21:40.000Z",
+      "evidence": [
+        {
+          "title": "California to require businesses to provide customers with human support",
+          "url": "https://news.ycombinator.com/item?id=50772356",
+          "source": "hn",
+          "createdAt": "2026-12-05T11:18:45.000Z",
+          "excerpt": "I've been locked out of the admin account for one of my Microsoft 365 tenants for 72 hours now because I misconfigured MFA settings, and I've been unable to reach a human being to fix this problem. If you call Microsoft'"
+        },
+        {
+          "title": "California to require businesses to provide customers with human support",
+          "url": "https://news.ycombinator.com/item?id=50776884",
+          "source": "hn",
+          "createdAt": "2026-12-05T19:21:40.000Z",
+          "excerpt": "I had a bad experience with uber eats support. Something was spilled, I took pictures, I made a support ticket and literally 3 days later after no reponses, they said the photo wasn’t good enough. I don’t have the item a"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 2,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 22,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1u61mux:v1",
+      "idea": {
+        "version": 3,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "headline": {
+          "zh": "关于「California to require businesses to provide customers with h」：给客服团队把这个麻烦解决掉",
+          "en": "Re: \"California to require businesses to provide cust\" — remove this friction for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「California to require businesses to provide customers with h」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"California to require businesses to provide customers with h\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "invoice-export-accounting-profit-loss-shows-credits-on-expense-",
       "nicheId": "invoice-export",
       "nicheLabel": "Invoicing and expense export failures",
@@ -3574,7 +3574,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 10,
+        "recency": 9.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -4300,7 +4300,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 10.1,
+        "recency": 9.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -4380,7 +4380,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 12.1,
+        "recency": 11.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -4457,84 +4457,6 @@
       "tier": "opportunity"
     },
     {
-      "id": "invoice-export-android-ios-expense-expense-details-background-p",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "Android & iOS - Expense - Expense Details Background Picture Missing",
-      "score": 23,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 0,
-        "recency": 14.7,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-08T05:57:58.000Z",
-      "evidence": [
-        {
-          "title": "Android & iOS - Expense - Expense Details Background Picture Missing",
-          "url": "https://github.com/Expensify/App/issues/109219",
-          "source": "github",
-          "createdAt": "2026-12-08T05:57:58.000Z",
-          "excerpt": "___ **Version Number:** 9.5.60-0 **Reproducible in staging?:** Yes **Reproducible in production?:** No **If this was caught during regression testing, add the test name, ID and link from BrowserStack:** https://github.co"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 1,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 20,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1vgftov:v1",
-      "idea": {
-        "version": 3,
-        "origin": "template",
-        "persona": "bookkeeper",
-        "brief": null,
-        "headline": {
-          "zh": "关于「Android & iOS - Expense - Expense Details Background Picture」：给代账会计和管报销的财务把这个麻烦解决掉",
-          "en": "Re: \"Android & iOS - Expense - Expense Details Backgr\" — remove this friction for bookkeepers and finance staff"
-        },
-        "who": {
-          "zh": "代账会计和管报销的财务",
-          "en": "bookkeepers and finance staff"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Android & iOS - Expense - Expense Details Background Picture」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Android & iOS - Expense - Expense Details Background Picture\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
       "id": "invoice-export-expense-create-a-rule-prompt-appears-in-expense-",
       "nicheId": "invoice-export",
       "nicheLabel": "Invoicing and expense export failures",
@@ -4543,7 +4465,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 0,
-        "recency": 14.9,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -4621,7 +4543,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 0,
-        "recency": 14.8,
+        "recency": 14.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -4699,7 +4621,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 0,
-        "recency": 14.9,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -4769,84 +4691,6 @@
       "tier": "lead"
     },
     {
-      "id": "scheduling-the-bitter-lesson-for-agent-memory",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "The bitter lesson for agent memory",
-      "score": 23,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 0,
-        "recency": 14.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "hn"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-07T22:13:11.000Z",
-      "evidence": [
-        {
-          "title": "The bitter lesson for agent memory",
-          "url": "https://news.ycombinator.com/item?id=50801398",
-          "source": "hn",
-          "createdAt": "2026-12-07T22:13:11.000Z",
-          "excerpt": "Using ChatGPT as my primary workspace, agents often refer to things that are not that pertinent to our current conversation. I find it an annoyance. I also think it \"poisons\" the context, leading to the agent going down "
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 1,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 20,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "bhmfa3:v1",
-      "idea": {
-        "version": 3,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "headline": {
-          "zh": "关于「The bitter lesson for agent memory」：给天天排期、约时间的人把这个麻烦解决掉",
-          "en": "Re: \"The bitter lesson for agent memory\" — remove this friction for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「The bitter lesson for agent memory」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"The bitter lesson for agent memory\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
       "id": "solo-crm-salesforce-connector-loose-ends",
       "nicheId": "solo-crm",
       "nicheLabel": "CRM complexity for solo founders",
@@ -4855,7 +4699,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 0,
-        "recency": 14.9,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -4925,6 +4769,84 @@
       "tier": "lead"
     },
     {
+      "id": "support-transcripts-chat-page-older-transcript-history-on-scroll",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "Chat: page older transcript history on scroll",
+      "score": 23,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 0,
+        "recency": 15,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-09T03:20:21.000Z",
+      "evidence": [
+        {
+          "title": "Chat: page older transcript history on scroll",
+          "url": "https://github.com/gnoviawan/troupe/issues/2636",
+          "source": "github",
+          "createdAt": "2026-12-09T03:20:21.000Z",
+          "excerpt": "The live window already shows the recent tail, and `loadOlderMessages` only needs the next older chunk. The full read is slow and holds the entire history in the client. Closed work already pages inside a payload the cli"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 1,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 20,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1tiruye:v1",
+      "idea": {
+        "version": 3,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "headline": {
+          "zh": "关于「Chat: page older transcript history on scroll」：给客服团队把这个麻烦解决掉",
+          "en": "Re: \"Chat: page older transcript history on scroll\" — remove this friction for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Chat: page older transcript history on scroll」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Chat: page older transcript history on scroll\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
       "id": "support-transcripts-headsets-and-intercoms-ignore-vlevels-when-recei",
       "nicheId": "support-transcripts",
       "nicheLabel": "Support tooling and transcript exports",
@@ -4933,7 +4855,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 0,
-        "recency": 15,
+        "recency": 14.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -5011,7 +4933,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 0,
-        "recency": 14.5,
+        "recency": 14.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -5079,11 +5001,89 @@
         }
       },
       "tier": "lead"
+    },
+    {
+      "id": "invoice-export-expense-missing-switch-to-table-expense-view-whe",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Expense - Missing Switch to table/expense view when paid IOU report is moved to workspace",
+      "score": 22,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 0,
+        "recency": 14.3,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-07T16:27:57.000Z",
+      "evidence": [
+        {
+          "title": "Expense - Missing Switch to table/expense view when paid IOU report is moved to workspace",
+          "url": "https://github.com/Expensify/App/issues/109135",
+          "source": "github",
+          "createdAt": "2026-12-07T16:27:57.000Z",
+          "excerpt": "___ **Version Number:** 9.5.59-6 **Reproducible in staging?:** Yes **Reproducible in production?:** N/A - new feature, doesn't exist in prod **If this was caught during regression testing, add the test name, ID and link "
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 1,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 20,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "k8328n:v1",
+      "idea": {
+        "version": 3,
+        "origin": "template",
+        "persona": "bookkeeper",
+        "brief": null,
+        "headline": {
+          "zh": "关于「Expense - Missing Switch to table/expense view when paid IOU」：给代账会计和管报销的财务把这个麻烦解决掉",
+          "en": "Re: \"Expense - Missing Switch to table/expense view w\" — remove this friction for bookkeepers and finance staff"
+        },
+        "who": {
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Expense - Missing Switch to table/expense view when paid IOU」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Expense - Missing Switch to table/expense view when paid IOU\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
     }
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2026-12-08T18:18:18.810Z",
+    "at": "2026-12-09T03:47:45.653Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -5106,7 +5106,7 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2026-12-08T18:18:25.084Z",
+    "at": "2026-12-09T03:47:52.013Z",
     "model": "hy-mt2-plus",
     "status": "suspicious",
     "enabled": true,
@@ -5130,7 +5130,7 @@
   "ideaSummary": {
     "version": 3,
     "model": "hy-mt2-plus",
-    "at": "2026-12-08T18:18:42.624Z",
+    "at": "2026-12-09T03:48:09.142Z",
     "enabled": true,
     "status": "template",
     "total": 60,

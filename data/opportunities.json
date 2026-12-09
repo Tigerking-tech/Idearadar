@@ -212,25 +212,62 @@
       },
       "cardKey": "16xorul:v1",
       "idea": {
-        "version": 3,
-        "origin": "template",
-        "persona": "bookkeeper",
-        "brief": null,
+        "version": 4,
+        "origin": "llm",
+        "persona": "indie-dev",
+        "brief": {
+          "jobStory": {
+            "zh": "当独立开发者需要给客户开发票时，他想快速生成并发送，不要被复杂菜单和等待时间打断工作流。",
+            "en": "When an indie developer needs to invoice a client, he wants to generate and send it quickly without breaking his flow with complex menus and waiting."
+          },
+          "pain": {
+            "zh": "他在 QuickBooks 里受到各种烦人操作的困扰，做同样的事速度慢了 10 倍，最终浪费了时间并取消订阅。",
+            "en": "He is bothered by annoyances in QuickBooks, making the same tasks 10x slower, ultimately wasting time and churning."
+          },
+          "workaround": {
+            "zh": "他自己写了一个定制会计包，但大多数小团队可能继续忍受或者用 Excel 拼凑（假设）。",
+            "en": "He built his own custom accounting package; most small teams likely suffer through or cobble together Excel (assumption)."
+          },
+          "rootObstacle": {
+            "zh": "传统记账工具将简单操作包裹在臃肿流程中，导致微型业务的核心记账动作（开发票、记支出）变得极度缓慢。",
+            "en": "Legacy accounting tools wrap simple actions in bloated workflows, making core micro-business tasks (invoice, expense) extremely slow."
+          },
+          "build": {
+            "zh": "一个只做开发票和支出记录的极简桌面应用，一键导入 QuickBooks 数据，零菜单囤积，操作当即完成。",
+            "en": "A minimal desktop app for invoicing and expense tracking only, with one-click QuickBooks import and zero menu clutter, where actions finish instantly."
+          },
+          "test": {
+            "zh": "在快速建站工具里放一个交互原型，演示从打开到发票发出的秒级体验，并附上「放弃 QuickBooks 的 10 倍加速」按钮，观察点击。",
+            "en": "Put an interactive prototype in a quick site builder showing a sub-5-second invoice flow, with a '10x faster than QuickBooks' CTA; observe clicks."
+          },
+          "stopIf": {
+            "zh": "展示了加速概念后，小团队用户依然没有明显从 QuickBooks 迁离的兴趣，或没有人主动询问导入功能。",
+            "en": "After showing the speed concept, micro-business users show no clear desire to leave QuickBooks and no one asks about importing."
+          },
+          "whyNow": {
+            "zh": "已有用户因速度烦躁而主动退订，信号表明市场对轻量化记账替代品有真实需求。",
+            "en": "Real churn signals driven by speed frustration indicate a live demand for a lighter accounting alternative."
+          }
+        },
+        "direction": {
+          "zh": "为被慢速记账软件折磨的小团队，做一个极速开发票和记支出的轻量工具。",
+          "en": "For small teams annoyed by slow accounting software, build a blazing-fast invoicing and expense tracking tool."
+        },
         "headline": {
-          "zh": "关于「So all software is free as in money now?」：给代账会计和管报销的财务把这个老出错的环节做稳",
-          "en": "Re: \"So all software is free as in money now?\" — make this failing step reliable for bookkeepers and finance staff"
+          "zh": "为被慢速记账软件折磨的小团队，做一个极速开发票和记支出的轻量工具。",
+          "en": "For small teams annoyed by slow accounting software, build a blazing-fast invoicing and expense tracking tool."
         },
         "who": {
-          "zh": "代账会计和管报销的财务",
-          "en": "bookkeepers and finance staff"
+          "zh": "当独立开发者需要给客户开发票时，他想快速生成并发送，不要被复杂菜单和等待时间打断工作流。",
+          "en": "When an indie developer needs to invoice a client, he wants to generate and send it quickly without breaking his flow with complex menus and waiting."
         },
         "why": {
-          "zh": "公开讨论里有人在问「So all software is free as in money now?」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"So all software is free as in money now?\" in public Q&A; open the source to judge the value."
+          "zh": "传统记账工具将简单操作包裹在臃肿流程中，导致微型业务的核心记账动作（开发票、记支出）变得极度缓慢。",
+          "en": "Legacy accounting tools wrap simple actions in bloated workflows, making core micro-business tasks (invoice, expense) extremely slow."
         },
         "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+          "zh": "在快速建站工具里放一个交互原型，演示从打开到发票发出的秒级体验，并附上「放弃 QuickBooks 的 10 倍加速」按钮，观察点击。",
+          "en": "Put an interactive prototype in a quick site builder showing a sub-5-second invoice flow, with a '10x faster than QuickBooks' CTA; observe clicks."
         }
       },
       "tier": "opportunity"
@@ -290,10 +327,11 @@
       },
       "cardKey": "4kivcq:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "budget-keeper",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「Does an expenses-paid interview cover meals as well?」：给管账、盯订阅的普通人把这个麻烦解决掉",
           "en": "Re: \"Does an expenses-paid interview cover meals as w\" — remove this friction for people tracking budgets and subscriptions"
@@ -311,7 +349,7 @@
           "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
         }
       },
-      "tier": "opportunity"
+      "tier": "lead"
     },
     {
       "id": "scheduling-appointment-booking",
@@ -390,25 +428,62 @@
       },
       "cardKey": "8v0t09:v1",
       "idea": {
-        "version": 3,
-        "origin": "template",
+        "version": 4,
+        "origin": "llm",
         "persona": "scheduler",
-        "brief": null,
+        "brief": {
+          "jobStory": {
+            "zh": "当患者需要在非工作时间取消即将到来的预约时，调度者希望患者能够自行取消而无需来电，从而尽早释放时段并避免爽约。",
+            "en": "When a patient needs to cancel an upcoming appointment outside of business hours, the scheduler wants the patient to cancel by themselves without calling, so th"
+          },
+          "pain": {
+            "zh": "患者无法自助取消预约，只能通过电话或到场办理，直接导致客户流失（来自用户抱怨“允许患者取消预约”）。",
+            "en": "Patients cannot self-cancel appointments; they must call or visit in person, which directly causes client churn (from the quote “Allow Patients to cancel appoin"
+          },
+          "workaround": {
+            "zh": "当前患者可能通过电话留言或邮件请求取消，但这些方式不可靠，工作人员未必及时处理，体验差且浪费预约资源。",
+            "en": "Patients likely leave voicemails or send emails to request cancellation, but these channels are unreliable and often not processed in time, causing poor experie"
+          },
+          "rootObstacle": {
+            "zh": "缺乏患者可以直接点击操作的取消入口，导致取消这一关键动作无法实现自助化。",
+            "en": "There is no clickable cancellation action for patients, which blocks the essential action from being self-served."
+          },
+          "build": {
+            "zh": "一个生成带身份验证的取消链接并嵌入预约确认消息的小型服务，患者点击后自动取消并通知调度者。",
+            "en": "A tiny service that generates an authenticated cancellation link and embeds it in the confirmation message; the patient clicks to cancel instantly and the sched"
+          },
+          "test": {
+            "zh": "为一家诊所部署一个极简取消链接，用两周时间观察通过链接取消的次数，并与同期电话/邮件取消请求对比。",
+            "en": "Deploy a minimal cancellation link for one clinic and track for two weeks how many patients use it, then compare with phone/email cancellation requests in the s"
+          },
+          "stopIf": {
+            "zh": "如果两周内通过链接取消的次数极少，且诊所反馈患者仍主要打电话取消，则放弃该方向。",
+            "en": "If very few patients use the link in two weeks and the clinic reports that patients still prefer calling, drop the idea."
+          },
+          "whyNow": {
+            "zh": "用户明确抱怨缺少取消功能并提到客户流失，因缺乏此功能而离开的客户正在被竞争对手获得。",
+            "en": "The user explicitly complains about missing cancellation and churn; clients are being lost right now to competitors who offer self-service."
+          }
+        },
+        "direction": {
+          "zh": "为预约型服务提供患者自助取消预约功能，以减少客户因无法取消导致的流失。",
+          "en": "Add self-service cancellation for patients to prevent churn for appointment-based services."
+        },
         "headline": {
-          "zh": "关于「Appointment Booking」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Appointment Booking\" — make this failing step reliable for people scheduling appointments"
+          "zh": "为预约型服务提供患者自助取消预约功能，以减少客户因无法取消导致的流失。",
+          "en": "Add self-service cancellation for patients to prevent churn for appointment-based services."
         },
         "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
+          "zh": "当患者需要在非工作时间取消即将到来的预约时，调度者希望患者能够自行取消而无需来电，从而尽早释放时段并避免爽约。",
+          "en": "When a patient needs to cancel an upcoming appointment outside of business hours, the scheduler wants the patient to cancel by themselves without calling, so th"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Appointment Booking」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Appointment Booking\" in public Q&A; open the source to judge the value."
+          "zh": "缺乏患者可以直接点击操作的取消入口，导致取消这一关键动作无法实现自助化。",
+          "en": "There is no clickable cancellation action for patients, which blocks the essential action from being self-served."
         },
         "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+          "zh": "为一家诊所部署一个极简取消链接，用两周时间观察通过链接取消的次数，并与同期电话/邮件取消请求对比。",
+          "en": "Deploy a minimal cancellation link for one clinic and track for two weeks how many patients use it, then compare with phone/email cancellation requests in the s"
         }
       },
       "tier": "opportunity"
@@ -472,10 +547,11 @@
       },
       "cardKey": "tl2dfw:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "budget-keeper",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「how do you verify your household budget?」：给管账、盯订阅的普通人把这件反复手动折腾的事一步做完",
           "en": "Re: \"how do you verify your household budget?\" — turn this repeated manual chore into one step for people tracking budgets and subscriptions"
@@ -493,7 +569,7 @@
           "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
         }
       },
-      "tier": "opportunity"
+      "tier": "lead"
     },
     {
       "id": "everyday-money-what-functions-can-i-use-to-track-subscriptions",
@@ -554,10 +630,11 @@
       },
       "cardKey": "6wy4be:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "budget-keeper",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「What functions can I use to track subscriptions?」：给管账、盯订阅的普通人把这件反复手动折腾的事一步做完",
           "en": "Re: \"What functions can I use to track subscriptions?\" — turn this repeated manual chore into one step for people tracking budgets and subscriptions"
@@ -575,7 +652,7 @@
           "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
         }
       },
-      "tier": "opportunity"
+      "tier": "lead"
     },
     {
       "id": "personal-admin-export-personal-outlook-2016-contacts-excluding-",
@@ -639,10 +716,11 @@
       },
       "cardKey": "1rl6xus:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "home-organizer",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「导出Outlook 2016个人联系人，排除全局地址列表中的联系人」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
           "en": "Re: \"Export personal Outlook 2016 contacts, excluding\" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
@@ -721,10 +799,11 @@
       },
       "cardKey": "16yz8hb:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "budget-keeper",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「How are business travel expenses usually reported when using」：给管账、盯订阅的普通人把这件反复手动折腾的事一步做完",
           "en": "Re: \"How are business travel expenses usually reporte\" — turn this repeated manual chore into one step for people tracking budgets and subscriptions"
@@ -803,10 +882,11 @@
       },
       "cardKey": "h48wuj:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "service-owner",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「Can I get UK visa appointment fees refund before my appointm」：给要管预约和退改的小商家把这件反复手动折腾的事一步做完",
           "en": "Re: \"Can I get UK visa appointment fees refund before\" — turn this repeated manual chore into one step for small businesses handling bookings"
@@ -885,10 +965,11 @@
       },
       "cardKey": "1l86vk0:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "service-owner",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「Set specific date and time as reminder in Outlook for an app」：给要管预约和退改的小商家把这件反复手动折腾的事一步做完",
           "en": "Re: \"Set specific date and time as reminder in Outloo\" — turn this repeated manual chore into one step for small businesses handling bookings"
@@ -967,10 +1048,11 @@
       },
       "cardKey": "fu3oiv:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "service-owner",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「What is the Cancellation fee for UK visa application?」：给要管预约和退改的小商家把这件反复手动折腾的事一步做完",
           "en": "Re: \"What is the Cancellation fee for UK visa applica\" — turn this repeated manual chore into one step for small businesses handling bookings"
@@ -1049,10 +1131,11 @@
       },
       "cardKey": "1k43m2p:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "home-organizer",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「Export contacts from iTunes to Google」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
           "en": "Re: \"Export contacts from iTunes to Google\" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
@@ -1131,10 +1214,11 @@
       },
       "cardKey": "x31fc3:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "home-organizer",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「Export contacts from Yahoo! & Hotmail to Outlook 2007」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
           "en": "Re: \"Export contacts from Yahoo! & Hotmail to Outlook\" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
@@ -1213,28 +1297,65 @@
       },
       "cardKey": "19twsya:v1",
       "idea": {
-        "version": 3,
-        "origin": "template",
+        "version": 4,
+        "origin": "llm",
         "persona": "home-organizer",
-        "brief": null,
+        "brief": {
+          "jobStory": {
+            "zh": "当 Thunderbird 用户发现同一个人存在多个联系人条目时，他们想要合并而不必手动复制粘贴，以便得到一个不丢失任何信息的完整记录。",
+            "en": "When a Thunderbird user notices multiple contact entries for the same person, they want to merge them without manually copying and pasting, so that they get a s"
+          },
+          "pain": {
+            "zh": "手动合并联系人非常耗时且容易出错，可能丢失字段或产生重复劳动。",
+            "en": "Manually merging contacts is time-consuming and error-prone, risking lost fields or duplicate efforts."
+          },
+          "workaround": {
+            "zh": "他们很可能人工编辑每个重复项，将缺失的字段复制粘贴到主条目，再删除多余的副本；这种做法费时且容易遗漏。",
+            "en": "They likely manually edit each duplicate, copy-paste missing fields into a main entry, then delete the extras; this is tedious and easy to miss details."
+          },
+          "rootObstacle": {
+            "zh": "邮件客户端缺少一个能自动合并字段且允许用户监督的机制，导致用户无法信任自动化。",
+            "en": "The email client lacks an automated merge mechanism that preserves all data and allows user oversight, preventing trust in automation."
+          },
+          "build": {
+            "zh": "一款 Thunderbird 插件，可扫描重复联系人，建议合并，提供字段级冲突预览与手动调整，确认后执行合并。",
+            "en": "A Thunderbird add-on that scans for duplicates, suggests merges, shows a field-by-field conflict preview with manual adjustment, then applies the merge on confi"
+          },
+          "test": {
+            "zh": "制作一个简单的落地页，展示合并界面模拟图并放置“获取通知”按钮，然后分享到原提问所在的 Thunderbird 社区，观察是否有同类需求。",
+            "en": "Create a simple landing page with a mockup of the merge interface and a 'Get notified' button, then share it in the Thunderbird community where the question was"
+          },
+          "stopIf": {
+            "zh": "将该构想分享到 Thunderbird 用户社区后，无人表达兴趣或注册。",
+            "en": "No one expresses interest or signs up after sharing the concept in the Thunderbird user community."
+          },
+          "whyNow": {
+            "zh": "没有明确的时机信号；这是 Thunderbird 用户长期存在的需求。",
+            "en": "There is no specific timing signal; this is a persistent need for Thunderbird users."
+          }
+        },
+        "direction": {
+          "zh": "一款 Thunderbird 插件，智能合并重复联系人并允许手动审核，防止信息丢失。",
+          "en": "A Thunderbird add-on that intelligently merges duplicate contacts with a manual review step to prevent data loss."
+        },
         "headline": {
-          "zh": "关于「How to manage duplicate contacts in Thunderbird?」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
-          "en": "Re: \"How to manage duplicate contacts in Thunderbird?\" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
+          "zh": "一款 Thunderbird 插件，智能合并重复联系人并允许手动审核，防止信息丢失。",
+          "en": "A Thunderbird add-on that intelligently merges duplicate contacts with a manual review step to prevent data loss."
         },
         "who": {
-          "zh": "要整理通讯录、照片、文件的人",
-          "en": "people organizing contacts, photos and files"
+          "zh": "当 Thunderbird 用户发现同一个人存在多个联系人条目时，他们想要合并而不必手动复制粘贴，以便得到一个不丢失任何信息的完整记录。",
+          "en": "When a Thunderbird user notices multiple contact entries for the same person, they want to merge them without manually copying and pasting, so that they get a s"
         },
         "why": {
-          "zh": "公开讨论里有人在问「How to manage duplicate contacts in Thunderbird?」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"How to manage duplicate contacts in Thunderbird?\" in public Q&A; open the source to judge the value."
+          "zh": "邮件客户端缺少一个能自动合并字段且允许用户监督的机制，导致用户无法信任自动化。",
+          "en": "The email client lacks an automated merge mechanism that preserves all data and allows user oversight, preventing trust in automation."
         },
         "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+          "zh": "制作一个简单的落地页，展示合并界面模拟图并放置“获取通知”按钮，然后分享到原提问所在的 Thunderbird 社区，观察是否有同类需求。",
+          "en": "Create a simple landing page with a mockup of the merge interface and a 'Get notified' button, then share it in the Thunderbird community where the question was"
         }
       },
-      "tier": "lead"
+      "tier": "opportunity"
     },
     {
       "id": "scheduling-booking-cancel-bookings-when-a-room-is-deleted",
@@ -1293,10 +1414,11 @@
       },
       "cardKey": "zr1zgv:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "scheduler",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「Booking: cancel bookings when a room is deleted」：给天天排期、约时间的人把这个老出错的环节做稳",
           "en": "Re: \"Booking: cancel bookings when a room is deleted\" — make this failing step reliable for people scheduling appointments"
@@ -1373,10 +1495,11 @@
       },
       "cardKey": "k5us9l:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "scheduler",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「List upcoming bookings first on My bookings」：给天天排期、约时间的人把这个老出错的环节做稳",
           "en": "Re: \"List upcoming bookings first on My bookings\" — make this failing step reliable for people scheduling appointments"
@@ -1459,10 +1582,11 @@
       },
       "cardKey": "3srtq8:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "pet-owner",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「Can I consider pets as \"evidence of family members remaining」：给养宠物、要记照护安排的人把这个麻烦解决掉",
           "en": "Re: \"Can I consider pets as \"evidence of family membe\" — remove this friction for pet owners juggling care schedules"
@@ -1480,7 +1604,7 @@
           "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
         }
       },
-      "tier": "opportunity"
+      "tier": "lead"
     },
     {
       "id": "pet-and-home-care-is-it-normal-for-my-vet-to-ask-me-for-my-driver-",
@@ -1545,25 +1669,62 @@
       },
       "cardKey": "sfd8g1:v1",
       "idea": {
-        "version": 3,
-        "origin": "template",
+        "version": 4,
+        "origin": "llm",
         "persona": "pet-owner",
-        "brief": null,
+        "brief": {
+          "jobStory": {
+            "zh": "当我去看了五年的宠物诊所突然要求我出示驾照时，我想通过一个安全的数字身份一次性完成验证，以免反复泄露隐私。",
+            "en": "When my vet clinic of 5 years suddenly demands my driver's license, I want to authenticate once with a secure digital ID so that I can skip repeated privacy-inv"
+          },
+          "pain": {
+            "zh": "被迫交出敏感身份证件，而宠物记录并无变更，这让我觉得隐私被侵犯且浪费时间。",
+            "en": "Being forced to hand over sensitive ID when my pets' records are unchanged, costing me a sense of privacy violation and wasted time."
+          },
+          "workaround": {
+            "zh": "我勉强交出驾照，内心却对此感到不满；目前尚无其他替代方案。",
+            "en": "I reluctantly hand over my license and silently resent the process; no current alternative exists (this is an assumption based on the complaint)."
+          },
+          "rootObstacle": {
+            "zh": "兽医诊所缺少对宠物主人持久可信的身份标识，导致反复索要敏感文件。",
+            "en": "The vet clinic lacks a persistent trusted identity for the owner, leading to repeated arbitrary requests for sensitive documents."
+          },
+          "build": {
+            "zh": "一个轻量级手机应用，生成一张可扫描的、经过验证的“宠物主人身份证”卡，仅包含必要信息，诊所能立即接受以调取记录。",
+            "en": "A lightweight mobile app that generates a scannable, verified 'Pet Owner ID' card containing only necessary info, which clinics can accept to pull up records in"
+          },
+          "test": {
+            "zh": "制作一个可点击的身份卡流程原型，进行为期一周的线上广告投放，观察是否有宠物主人点击并注册体验。",
+            "en": "Mock up a clickable prototype of the ID card flow and run a 1-week online ad targeting pet owners to see if they click through and sign up for early access."
+          },
+          "stopIf": {
+            "zh": "在测试周期内，等待列表零注册或社交媒体零互动。",
+            "en": "Zero waitlist sign-ups or zero social media engagement during the test period."
+          },
+          "whyNow": {
+            "zh": "输入中无时机证据。",
+            "en": "No timing evidence in the input."
+          }
+        },
+        "direction": {
+          "zh": "为长期宠物主人打造一个可信的数字身份，让他们在兽医就诊时无需反复出示敏感证件。",
+          "en": "Build a trusted digital identity for long-time pet owners, so they never need to repeatedly hand over sensitive ID at the vet."
+        },
         "headline": {
-          "zh": "关于「Is it normal for my vet to ask me for my driver's license nu」：给养宠物、要记照护安排的人把这个麻烦解决掉",
-          "en": "Re: \"Is it normal for my vet to ask me for my driver'\" — remove this friction for pet owners juggling care schedules"
+          "zh": "为长期宠物主人打造一个可信的数字身份，让他们在兽医就诊时无需反复出示敏感证件。",
+          "en": "Build a trusted digital identity for long-time pet owners, so they never need to repeatedly hand over sensitive ID at the vet."
         },
         "who": {
-          "zh": "养宠物、要记照护安排的人",
-          "en": "pet owners juggling care schedules"
+          "zh": "当我去看了五年的宠物诊所突然要求我出示驾照时，我想通过一个安全的数字身份一次性完成验证，以免反复泄露隐私。",
+          "en": "When my vet clinic of 5 years suddenly demands my driver's license, I want to authenticate once with a secure digital ID so that I can skip repeated privacy-inv"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Is it normal for my vet to ask me for my driver's license nu」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Is it normal for my vet to ask me for my driver's license nu\" in public Q&A; open the source to judge the value."
+          "zh": "兽医诊所缺少对宠物主人持久可信的身份标识，导致反复索要敏感文件。",
+          "en": "The vet clinic lacks a persistent trusted identity for the owner, leading to repeated arbitrary requests for sensitive documents."
         },
         "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+          "zh": "制作一个可点击的身份卡流程原型，进行为期一周的线上广告投放，观察是否有宠物主人点击并注册体验。",
+          "en": "Mock up a clickable prototype of the ID card flow and run a 1-week online ad targeting pet owners to see if they click through and sign up for early access."
         }
       },
       "tier": "opportunity"
@@ -1632,25 +1793,62 @@
       },
       "cardKey": "coqzqv:v1",
       "idea": {
-        "version": 3,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
+        "version": 4,
+        "origin": "llm",
+        "persona": "service-owner",
+        "brief": {
+          "jobStory": {
+            "zh": "当患者临时无法到诊时，他们希望能自己取消预约，以便诊所释放号源、避免爽约。",
+            "en": "When a patient cannot make their appointment, they want to cancel it themselves so that the clinic can free the slot and avoid a no-show."
+          },
+          "pain": {
+            "zh": "患者无法自助取消，只能电话联系，但电话常占线或非工作时间无人接听，导致前台耗时处理、患者直接爽约或流失。",
+            "en": "Patients cannot cancel themselves; they must call, but lines are busy or calls occur after hours, wasting staff time, causing no-shows, and risking patient chur"
+          },
+          "workaround": {
+            "zh": "患者当前只能打电话取消，若打不通或下班后则放弃，诊所只能被动面对爽约。",
+            "en": "Patients currently call the clinic to cancel, but if unreachable they give up, leaving the clinic to handle no-shows reactively."
+          },
+          "rootObstacle": {
+            "zh": "预约系统缺少面向患者的取消入口，强制依赖异步沟通，从而阻碍了号源实时释放。",
+            "en": "The booking system lacks a patient-facing cancellation endpoint, forcing reliance on asynchronous communication and blocking real-time slot release."
+          },
+          "build": {
+            "zh": "一个托管的自助取消页面，通过预约号或链接识别预约，调取日历API释放号源并发送确认通知。",
+            "en": "A hosted self-service cancellation page that accepts a booking ID/link, calls the calendar API to free the slot, and sends a confirmation notification."
+          },
+          "test": {
+            "zh": "用假数据做一个取消页面 Demo，向诊所经营者展示并询问是否愿意付费嵌入页面，观察购买意向。",
+            "en": "Create a mock cancellation page with demo bookings, show it to a clinic owner, and ask if they'd pay a small fee to embed it."
+          },
+          "stopIf": {
+            "zh": "诊所经营者对自助取消功能没有紧迫感，或连象征性的付费都不接受。",
+            "en": "Clinic owners show no urgency or refuse even a nominal payment for such self-service cancellation."
+          },
+          "whyNow": {
+            "zh": "输入中未包含时间性证据，因此没有特别的‘现在必须做’的时机理由。",
+            "en": "No timing evidence is provided, so there is no particular reason that now is the moment to act."
+          }
+        },
+        "direction": {
+          "zh": "为因患者无法自助取消预约而导致爽约和流失的诊所经营者，提供一个轻量级、可嵌入日历的自助取消页面。",
+          "en": "For clinic owners whose patients cannot cancel appointments on their own, leading to no-shows and churn, a lightweight self-service cancellation page that integ"
+        },
         "headline": {
-          "zh": "关于「Appointment Cancellation」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Appointment Cancellation\" — make this failing step reliable for people scheduling appointments"
+          "zh": "为因患者无法自助取消预约而导致爽约和流失的诊所经营者，提供一个轻量级、可嵌入日历的自助取消页面。",
+          "en": "For clinic owners whose patients cannot cancel appointments on their own, leading to no-shows and churn, a lightweight self-service cancellation page that integ"
         },
         "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
+          "zh": "当患者临时无法到诊时，他们希望能自己取消预约，以便诊所释放号源、避免爽约。",
+          "en": "When a patient cannot make their appointment, they want to cancel it themselves so that the clinic can free the slot and avoid a no-show."
         },
         "why": {
-          "zh": "公开讨论里有人在问「Appointment Cancellation」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Appointment Cancellation\" in public Q&A; open the source to judge the value."
+          "zh": "预约系统缺少面向患者的取消入口，强制依赖异步沟通，从而阻碍了号源实时释放。",
+          "en": "The booking system lacks a patient-facing cancellation endpoint, forcing reliance on asynchronous communication and blocking real-time slot release."
         },
         "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+          "zh": "用假数据做一个取消页面 Demo，向诊所经营者展示并询问是否愿意付费嵌入页面，观察购买意向。",
+          "en": "Create a mock cancellation page with demo bookings, show it to a clinic owner, and ask if they'd pay a small fee to embed it."
         }
       },
       "tier": "opportunity"
@@ -1716,10 +1914,11 @@
       },
       "cardKey": "1wns13r:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "budget-keeper",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「适合追踪会员订阅的好应用？」：给管账、盯订阅的普通人把这件反复手动折腾的事一步做完",
           "en": "Re: \"Good application for tracking member subscriptio\" — turn this repeated manual chore into one step for people tracking budgets and subscriptions"
@@ -1800,10 +1999,11 @@
       },
       "cardKey": "1oi3aoe:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "budget-keeper",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「如何合法下载Google Play音乐播放列表中的歌曲」：给管账、盯订阅的普通人把这件反复手动折腾的事一步做完",
           "en": "Re: \"How do I legally download the songs from a Googl\" — turn this repeated manual chore into one step for people tracking budgets and subscriptions"
@@ -1884,10 +2084,11 @@
       },
       "cardKey": "yg1ci3:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "budget-keeper",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「如何在The Old Reader中合并RSS源？」：给管账、盯订阅的普通人把这件反复手动折腾的事一步做完",
           "en": "Re: \"How do I merge my RSS feeds in \"The Old Reader\"?\" — turn this repeated manual chore into one step for people tracking budgets and subscriptions"
@@ -1965,10 +2166,11 @@
       },
       "cardKey": "q0gj23:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "budget-keeper",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「Using OFFSET function across multiple sheets」：给管账、盯订阅的普通人把这件反复手动折腾的事一步做完",
           "en": "Re: \"Using OFFSET function across multiple sheets\" — turn this repeated manual chore into one step for people tracking budgets and subscriptions"
@@ -2046,10 +2248,11 @@
       },
       "cardKey": "fict93:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "budget-keeper",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「What To Use For Recording A Rental?」：给管账、盯订阅的普通人把这件反复手动折腾的事一步做完",
           "en": "Re: \"What To Use For Recording A Rental?\" — turn this repeated manual chore into one step for people tracking budgets and subscriptions"
@@ -2126,10 +2329,11 @@
       },
       "cardKey": "18v5zzd:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "bookkeeper",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「Strange bug with the boss Xero and beast crest」：给代账会计和管报销的财务把这个老出错的环节做稳",
           "en": "Re: \"Strange bug with the boss Xero and beast crest\" — make this failing step reliable for bookkeepers and finance staff"
@@ -2210,10 +2414,11 @@
       },
       "cardKey": "10t311i:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "service-owner",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「预订网站更改了我的航班部分信息，我能要求全额退款吗？」：给要管预约和退改的小商家把这个老出错的环节做稳",
           "en": "Re: \"Booking website has changed a part of my flight,\" — make this failing step reliable for small businesses handling bookings"
@@ -2294,10 +2499,11 @@
       },
       "cardKey": "1ajkdyw:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "service-owner",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「酒店退款相关的拒付申请」：给要管预约和退改的小商家把这个老出错的环节做稳",
           "en": "Re: \"Chargeback for hotel refund\" — make this failing step reliable for small businesses handling bookings"
@@ -2378,10 +2584,11 @@
       },
       "cardKey": "db44ps:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "service-owner",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「信用卡退款汇率收益」：给要管预约和退改的小商家把这个老出错的环节做稳",
           "en": "Re: \"Exchange gain on credit card refund\" — make this failing step reliable for small businesses handling bookings"
@@ -2462,10 +2669,11 @@
       },
       "cardKey": "h6goq1:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "service-owner",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「德国：签证面试被取消后该怎么办？」：给要管预约和退改的小商家把这个老出错的环节做稳",
           "en": "Re: \"Germany: What to do if my visa appointment has b\" — make this failing step reliable for small businesses handling bookings"
@@ -2546,10 +2754,11 @@
       },
       "cardKey": "11otogi:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "service-owner",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「因项目截止日期同意取消精心准备的度假行程」：给要管预约和退改的小商家把这个老出错的环节做稳",
           "en": "Re: \"I agreed to cancel a long-planned vacation (with\" — make this failing step reliable for small businesses handling bookings"
@@ -2627,10 +2836,11 @@
       },
       "cardKey": "1lrj0p:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "service-owner",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「Received dispute credit and refund」：给要管预约和退改的小商家把这个老出错的环节做稳",
           "en": "Re: \"Received dispute credit and refund\" — make this failing step reliable for small businesses handling bookings"
@@ -2708,10 +2918,11 @@
       },
       "cardKey": "1xkrkn1:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "service-owner",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「Selling a bike, they offered to buy it through a courier; ho」：给要管预约和退改的小商家把这个老出错的环节做稳",
           "en": "Re: \"Selling a bike, they offered to buy it through a\" — make this failing step reliable for small businesses handling bookings"
@@ -2792,10 +3003,11 @@
       },
       "cardKey": "nwv0kd:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "home-organizer",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「将照片和视频备份到Google Photos」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
           "en": "Re: \"Backup photos and videos to Google Photos\" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
@@ -2876,10 +3088,11 @@
       },
       "cardKey": "1v4j8ur:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "home-organizer",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「旅行时将照片备份到云端？」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
           "en": "Re: \"Backup photos to the cloud while traveling?\" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
@@ -2960,10 +3173,11 @@
       },
       "cardKey": "14is1mm:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "home-organizer",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「合并Outlook 2010联系人中的重复文件夹」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
           "en": "Re: \"Duplicate folders in contacts Outlook 2010 merge\" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
@@ -3044,10 +3258,11 @@
       },
       "cardKey": "1y5yfgb:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "home-organizer",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「提取/导出GoogleApps for Education目录中的联系人」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
           "en": "Re: \"Extracting/Exporting contacts in GoogleApps for \" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
@@ -3128,10 +3343,11 @@
       },
       "cardKey": "183nfrf:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "home-organizer",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「如何将Exchange/Outlook联系人完整保留照片地导出到iCloud？」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
           "en": "Re: \"How do I export my Exchange/Outlook contacts to \" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
@@ -3212,10 +3428,11 @@
       },
       "cardKey": "1osdnfj:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "home-organizer",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「如何强制合并Google联系人中的重复项？」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
           "en": "Re: \"How do I force merge contacts in Google Contacts\" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
@@ -3296,10 +3513,11 @@
       },
       "cardKey": "ea3lbj:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "home-organizer",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「如何在SugarCRM中合并联系人？」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
           "en": "Re: \"How to merge contacts in SugarCRM?\" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
@@ -3377,10 +3595,11 @@
       },
       "cardKey": "yn4qkf:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "pet-owner",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「My rabbit is hyperventilating and can't get comfortable. Wha」：给养宠物、要记照护安排的人把这件反复手动折腾的事一步做完",
           "en": "Re: \"My rabbit is hyperventilating and can't get comf\" — turn this repeated manual chore into one step for pet owners juggling care schedules"
@@ -3457,10 +3676,11 @@
       },
       "cardKey": "1au8p86:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "scheduler",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「Appointment Scheduling」：给天天排期、约时间的人把这个老出错的环节做稳",
           "en": "Re: \"Appointment Scheduling\" — make this failing step reliable for people scheduling appointments"
@@ -3542,21 +3762,58 @@
       },
       "cardKey": "1u61mux:v1",
       "idea": {
-        "version": 3,
-        "origin": "template",
+        "version": 4,
+        "origin": "llm",
         "persona": "support-team",
-        "brief": null,
+        "brief": {
+          "jobStory": {
+            "zh": "当支持经理想要避免客户锁死并合规时，想验证每条关键支持路径（如账户恢复）是否可联系到真人，这样就没有用户会被困数天。",
+            "en": "When a support manager wants to avoid customer lockouts and comply with regulations, they want to verify that every critical support path (e.g., account recover"
+          },
+          "pain": {
+            "zh": "在误配 MFA 后 72 小时内无法联系到真人，导致停机和可能的收入损失。",
+            "en": "Locked out for 72 hours after misconfiguring MFA, unable to reach a human, costing downtime and possibly revenue."
+          },
+          "workaround": {
+            "zh": "他们可能尝试拨打总机、发推、在论坛发帖，但这些不是专用支持渠道且无法解决问题。",
+            "en": "They likely try calling main lines, tweeting, posting on forums, but these are not dedicated support channels and fail to resolve. (assumption)"
+          },
+          "rootObstacle": {
+            "zh": "支持系统被优化为将客户导向自助服务，且没有外部力量强制其保留人工回退，因此当自动化失败时用户就被困住了。",
+            "en": "Support systems are optimized to deflect customers to self-service, and no external force compels them to maintain a human fallback for edge cases, so when auto"
+          },
+          "build": {
+            "zh": "一个“人工可达性审计器”服务，从模拟客户视角爬取公司的支持流程，并标记出账户恢复路径中在合理步骤内无法联系到真人客服的情况，生成合规差距报告。",
+            "en": "A 'Human Reachability Auditor' service that crawls a company's support flow from a simulated customer perspective and flags account recovery pathways where no h"
+          },
+          "test": {
+            "zh": "",
+            "en": ""
+          },
+          "stopIf": {
+            "zh": "",
+            "en": ""
+          },
+          "whyNow": {
+            "zh": "",
+            "en": ""
+          }
+        },
+        "direction": {
+          "zh": "为需要遵守加州新规的企业提供支持渠道人工审核工具，防止用户因自动化故障无法联系真人而陷入锁死。",
+          "en": "For businesses needing to comply with California's new human support requirement, a tool to audit their support channels and ensure a human escalation path exis"
+        },
         "headline": {
-          "zh": "关于「California to require businesses to provide customers with h」：给客服团队把这个麻烦解决掉",
-          "en": "Re: \"California to require businesses to provide cust\" — remove this friction for support teams"
+          "zh": "为需要遵守加州新规的企业提供支持渠道人工审核工具，防止用户因自动化故障无法联系真人而陷入锁死。",
+          "en": "For businesses needing to comply with California's new human support requirement, a tool to audit their support channels and ensure a human escalation path exis"
         },
         "who": {
-          "zh": "客服团队",
-          "en": "support teams"
+          "zh": "当支持经理想要避免客户锁死并合规时，想验证每条关键支持路径（如账户恢复）是否可联系到真人，这样就没有用户会被困数天。",
+          "en": "When a support manager wants to avoid customer lockouts and comply with regulations, they want to verify that every critical support path (e.g., account recover"
         },
         "why": {
-          "zh": "公开讨论里有人在问「California to require businesses to provide customers with h」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"California to require businesses to provide customers with h\" in public Q&A; open the source to judge the value."
+          "zh": "支持系统被优化为将客户导向自助服务，且没有外部力量强制其保留人工回退，因此当自动化失败时用户就被困住了。",
+          "en": "Support systems are optimized to deflect customers to self-service, and no external force compels them to maintain a human fallback for edge cases, so when auto"
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -3622,10 +3879,11 @@
       },
       "cardKey": "iltg58:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "bookkeeper",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「Accounting: Profit & Loss shows credits on expense accounts 」：给代账会计和管报销的财务把这个老出错的环节做稳",
           "en": "Re: \"Accounting: Profit & Loss shows credits on expen\" — make this failing step reliable for bookkeepers and finance staff"
@@ -3703,10 +3961,11 @@
       },
       "cardKey": "1jz8n1t:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "service-owner",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「Making up for having accidentally left work early」：给要管预约和退改的小商家把这件反复手动折腾的事一步做完",
           "en": "Re: \"Making up for having accidentally left work earl\" — turn this repeated manual chore into one step for small businesses handling bookings"
@@ -3784,10 +4043,11 @@
       },
       "cardKey": "qf2lb4:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "service-owner",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「Who's calendar reminder is in control?」：给要管预约和退改的小商家把这件反复手动折腾的事一步做完",
           "en": "Re: \"Who's calendar reminder is in control?\" — turn this repeated manual chore into one step for small businesses handling bookings"
@@ -3865,10 +4125,11 @@
       },
       "cardKey": "1rchuwc:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "home-organizer",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「Automatically run Find & Merge duplicates in Gmail contacts」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
           "en": "Re: \"Automatically run Find & Merge duplicates in Gma\" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
@@ -3946,10 +4207,11 @@
       },
       "cardKey": "ok4kae:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "home-organizer",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「Contacts export problems with Google Contacts Preview」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
           "en": "Re: \"Contacts export problems with Google Contacts Pr\" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
@@ -4027,10 +4289,11 @@
       },
       "cardKey": "l26e63:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "home-organizer",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「External hard drive for storing photo backups whilst travell」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
           "en": "Re: \"External hard drive for storing photo backups wh\" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
@@ -4108,10 +4371,11 @@
       },
       "cardKey": "1g9tf5t:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "home-organizer",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「Is there a facility in OUTLOOK 2003 that will find and merge」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
           "en": "Re: \"Is there a facility in OUTLOOK 2003 that will fi\" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
@@ -4189,10 +4453,11 @@
       },
       "cardKey": "gifeir:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "pet-owner",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「Can these vaccine records and test tool kit satisfy the requ」：给养宠物、要记照护安排的人把这件反复手动折腾的事一步做完",
           "en": "Re: \"Can these vaccine records and test tool kit sati\" — turn this repeated manual chore into one step for pet owners juggling care schedules"
@@ -4268,10 +4533,11 @@
       },
       "cardKey": "izbpgr:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "pet-owner",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「How do I get Dynamic Images to show up on each Microsoft Acc」：给养宠物、要记照护安排的人把这个麻烦解决掉",
           "en": "Re: \"How do I get Dynamic Images to show up on each M\" — remove this friction for pet owners juggling care schedules"
@@ -4348,10 +4614,11 @@
       },
       "cardKey": "1z0nhlg:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "support-team",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「The Balatro Timeline」：给客服团队把这个老出错的环节做稳",
           "en": "Re: \"The Balatro Timeline\" — make this failing step reliable for support teams"
@@ -4433,25 +4700,62 @@
       },
       "cardKey": "1ly4akb:v1",
       "idea": {
-        "version": 3,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
+        "version": 4,
+        "origin": "llm",
+        "persona": "indie-dev",
+        "brief": {
+          "jobStory": {
+            "zh": "当独立开发者的小型 SaaS 应用需要告警、运行时间监控、客户工单和邮件营销时，他想要一个统一的轻量工具，避免被多家供应商的月费压垮。",
+            "en": "When an indie developer’s small SaaS app needs alerting, uptime monitoring, customer tickets, and email marketing, they want a single lightweight tool to avoid "
+          },
+          "pain": {
+            "zh": "支付 PagerDuty、UptimeRobot、Zendesk 和 Mailchimp 等工具的高昂费用让独立开发者难以承受，尤其是在项目收入微薄时。",
+            "en": "Paying high fees for tools like PagerDuty, UptimeRobot, Zendesk, and Mailchimp is unsustainable for indie developers, especially when project revenue is small."
+          },
+          "workaround": {
+            "zh": "他们用 Go + HTMX + SQLite 从头搭建自己的支持系统，运行近一年且反馈良好，但这需要开发时间，并非所有人都愿意重复造轮子。",
+            "en": "They build their own support system from scratch using Go + HTMX + SQLite, which has been running for almost a year and works well, but it takes development tim"
+          },
+          "rootObstacle": {
+            "zh": "在几乎没有预算的情况下，获得专业级支持工具的成本是可及性的唯一真实障碍。",
+            "en": "At near-zero budget, the cost of professional support tooling is the only real barrier to access."
+          },
+          "build": {
+            "zh": "一个用 Go + HTMX + SQLite 编写的单一二进制自托管代理，打包了告警、运行时间检查、工单管理和邮件群发功能，可在一分钟内通过 Docker 或单个二进制文件部署。",
+            "en": "A single-binary self-hosted agent written in Go + HTMX + SQLite that bundles alerting, uptime checks, ticketing, and email blast, deployable in under a minute v"
+          },
+          "test": {
+            "zh": "发布一个公开的 Docker 镜像和极简部署脚本，在 Hacker News 和独立开发者社区宣传，看是否有人实际部署并使用。",
+            "en": "Publish a public Docker image and a minimal deploy script, share on Hacker News and indie dev communities, and see if anyone actually deploys and uses it."
+          },
+          "stopIf": {
+            "zh": "在社区宣传后没有任何公开部署实例出现。",
+            "en": "No public deploy instances appear after community announcement."
+          },
+          "whyNow": {
+            "zh": "没有特定时机证据，但原帖暗示许多独立开发者正在转向零成本架构，这可能意味着对精简工具的需求正在增长。",
+            "en": "No specific timing evidence, but the original post suggests many indie devs are shifting to zero-cost stacks, which may indicate a growing demand for stripped-d"
+          }
+        },
+        "direction": {
+          "zh": "为厌倦为多个 SaaS 工具付费的独立网页开发者，提供一个简单、自托管的集成支持工具包，以零成本替代 PagerDuty、UptimeRobot、Zendesk 和 Mailchimp。",
+          "en": "For indie web developers tired of paying for multiple SaaS tools, a simple, self-hosted integrated support toolkit that replaces PagerDuty, UptimeRobot, Zendesk"
+        },
         "headline": {
-          "zh": "关于「The end of freelance web development」：给客服团队把这个麻烦解决掉",
-          "en": "Re: \"The end of freelance web development\" — remove this friction for support teams"
+          "zh": "为厌倦为多个 SaaS 工具付费的独立网页开发者，提供一个简单、自托管的集成支持工具包，以零成本替代 PagerDuty、UptimeRobot、Zendesk 和 Mailchimp。",
+          "en": "For indie web developers tired of paying for multiple SaaS tools, a simple, self-hosted integrated support toolkit that replaces PagerDuty, UptimeRobot, Zendesk"
         },
         "who": {
-          "zh": "客服团队",
-          "en": "support teams"
+          "zh": "当独立开发者的小型 SaaS 应用需要告警、运行时间监控、客户工单和邮件营销时，他想要一个统一的轻量工具，避免被多家供应商的月费压垮。",
+          "en": "When an indie developer’s small SaaS app needs alerting, uptime monitoring, customer tickets, and email marketing, they want a single lightweight tool to avoid"
         },
         "why": {
-          "zh": "公开讨论里有人在问「The end of freelance web development」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"The end of freelance web development\" in public Q&A; open the source to judge the value."
+          "zh": "在几乎没有预算的情况下，获得专业级支持工具的成本是可及性的唯一真实障碍。",
+          "en": "At near-zero budget, the cost of professional support tooling is the only real barrier to access."
         },
         "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+          "zh": "发布一个公开的 Docker 镜像和极简部署脚本，在 Hacker News 和独立开发者社区宣传，看是否有人实际部署并使用。",
+          "en": "Publish a public Docker image and a minimal deploy script, share on Hacker News and indie dev communities, and see if anyone actually deploys and uses it."
         }
       },
       "tier": "opportunity"
@@ -4511,10 +4815,11 @@
       },
       "cardKey": "wja7xa:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "bookkeeper",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「Expense - Create a rule prompt appears in expense report whe」：给代账会计和管报销的财务把这个麻烦解决掉",
           "en": "Re: \"Expense - Create a rule prompt appears in expens\" — remove this friction for bookkeepers and finance staff"
@@ -4589,10 +4894,11 @@
       },
       "cardKey": "1i0oy7o:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "bookkeeper",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「Manual journals imported from a journal report are always la」：给代账会计和管报销的财务把这个麻烦解决掉",
           "en": "Re: \"Manual journals imported from a journal report a\" — remove this friction for bookkeepers and finance staff"
@@ -4667,10 +4973,11 @@
       },
       "cardKey": "dc1ej2:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "scheduler",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「Booking: booking events through the outbox」：给天天排期、约时间的人把这个麻烦解决掉",
           "en": "Re: \"Booking: booking events through the outbox\" — remove this friction for people scheduling appointments"
@@ -4745,10 +5052,11 @@
       },
       "cardKey": "1do0y9l:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "solo-founder",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「Salesforce connector loose ends」：给一个人干全部活的独立创业者把这个麻烦解决掉",
           "en": "Re: \"Salesforce connector loose ends\" — remove this friction for solo founders doing everything themselves"
@@ -4823,10 +5131,11 @@
       },
       "cardKey": "1tiruye:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "support-team",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「Chat: page older transcript history on scroll」：给客服团队把这个麻烦解决掉",
           "en": "Re: \"Chat: page older transcript history on scroll\" — remove this friction for support teams"
@@ -4901,10 +5210,11 @@
       },
       "cardKey": "ykx0o3:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "support-team",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「Headsets and intercoms ignore vLevels when receiving radio」：给客服团队把这个麻烦解决掉",
           "en": "Re: \"Headsets and intercoms ignore vLevels when recei\" — remove this friction for support teams"
@@ -4979,10 +5289,11 @@
       },
       "cardKey": "1qd8ia5:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "indie-dev",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「Does YouTube Shopping auto-tagging apply to Shorts uploaded 」：给独立开发者把这个麻烦解决掉",
           "en": "Re: \"Does YouTube Shopping auto-tagging apply to Shor\" — remove this friction for indie developers"
@@ -5057,10 +5368,11 @@
       },
       "cardKey": "k8328n:v1",
       "idea": {
-        "version": 3,
+        "version": 4,
         "origin": "template",
         "persona": "bookkeeper",
         "brief": null,
+        "direction": null,
         "headline": {
           "zh": "关于「Expense - Missing Switch to table/expense view when paid IOU」：给代账会计和管报销的财务把这个麻烦解决掉",
           "en": "Re: \"Expense - Missing Switch to table/expense view w\" — remove this friction for bookkeepers and finance staff"
@@ -5128,21 +5440,17 @@
     ]
   },
   "ideaSummary": {
-    "version": 3,
-    "model": "hy-mt2-plus",
-    "at": "2026-12-09T03:48:09.142Z",
+    "version": 4,
+    "model": "deepseek-v4-pro",
+    "at": "2026-12-09T04:48:20.375Z",
     "enabled": true,
-    "status": "template",
+    "status": "ok",
     "total": 60,
-    "cached": 0,
-    "generated": 0,
-    "templated": 10,
-    "leads": 50,
-    "requests": 0,
-    "errors": [
-      "HTTP 402",
-      "HTTP 402",
-      "HTTP 402"
-    ]
+    "cached": 6,
+    "generated": 1,
+    "templated": 0,
+    "leads": 53,
+    "requests": 1,
+    "errors": []
   }
 }

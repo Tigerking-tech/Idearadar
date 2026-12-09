@@ -258,6 +258,10 @@ test("normalizeIdea：step 为纯中文字符串时保留中文、英文回退�
 
 const briefRec = (k, over = {}) => ({
   k, persona: "indie-dev",
+  direction: {
+    zh: "给常导联系人的小商家做一个粘贴 CSV 就能自动净化公式的单页工具",
+    en: "A one-page tool for small businesses that cleans formula injection from pasted CSVs",
+  },
   brief: {
     jobStory: { zh: "当导出联系人给会计时，小老板想把名单存成干净表格以便直接报税", en: "When exporting contacts monthly, a small owner wants a clean sheet so they can file directly" },
     pain: { zh: "名为=1+1的收件人被原样导出，Excel 里当公式执行，得手动清理几十行", en: "A recipient named =1+1 is exported raw and evaluated as a formula in Excel, forcing manual cleanup" },
@@ -308,8 +312,9 @@ test("normalizeIdea：v3 简报采纳，旧四段从简报派生且不再有找3
   const n = normalizeIdea(briefRec("p0"), item());
   assert.equal(n.origin, "llm");
   assert.ok(n.brief, "v3 必须挂 brief");
-  // headline 来自 build、step 来自 test —— 首页/今日点子/同类线索自动获得实质内容。
-  assert.ok(n.headline.zh.includes("纯文本"), "headline 应派生自 build");
+  assert.ok(n.direction, "v4 必须挂 direction");
+  assert.ok(n.headline.zh.includes("净化公式"), "headline 应派生自 direction");
+  assert.notEqual(n.headline.zh, n.brief.build.zh);
   assert.ok(n.step.zh.includes("上传") || n.step.zh.includes("当天"), "step 应派生自 test");
   assert.ok(!/找\s*3\s*(个|位)人试用|最小起步|做个?最小(版本|MVP)/.test(JSON.stringify(n)), "不得残留万能套话");
 });
@@ -337,13 +342,16 @@ test("generateIdeas：v3 简报输出被采纳为 llm，brief 完整", async () 
   assert.equal(stats.generated, 1);
   assert.equal(items[0].idea.origin, "llm");
   assert.ok(items[0].idea.brief, "生成结果应带 8 段简报");
-  assert.ok(items[0].idea.headline.zh.includes("纯文本"));
+  assert.ok(items[0].idea.direction, "生成结果应带 direction");
+  assert.ok(items[0].idea.headline.zh.includes("净化公式"));
 });
 
 test("extractIdeaRecords：尾部漏引号毁掉外层结构时，按字段名逐段恢复简报", () => {
   // 复刻真实 hy-mt2-plus 畸形：最后一段 en 少一个 "，外层 }]}] 被吞进字符串。
   const seg = (f, zh, en) => `"${f}":{"zh":"${zh}","en":"${en}"}`;
-  const broken = '{"items":[{"k":"p0","persona":"indie-dev","brief":{'
+  const broken = '{"items":[{"k":"p0","persona":"indie-dev",'
+    + seg("direction", "给小商家做一个粘贴 CSV 自动净化公式的工具", "A tool that cleans formula injection from pasted CSVs")
+    + ',"brief":{'
     + [seg("jobStory", "当导出联系人时想存成干净表格以便报税", "want a clean sheet to file taxes"),
        seg("pain", "公式被原样导出得手动清理", "formula exported raw, manual cleanup"),
        seg("workaround", "逐行删公式符号", "delete signs row by row"),
@@ -381,7 +389,7 @@ test("generateIdeas：命中历史缓存时清理 JTBD 占位符并把干净结�
   };
   // 模拟 cleanBriefText 加入前写入的历史缓存：结构合法但文本带占位符。
   const dirty = {
-    version: IDEA_VERSION, origin: "llm", persona: "general", brief,
+    version: IDEA_VERSION, origin: "llm", persona: "general", brief, direction: briefRec("p0").direction,
     headline: { zh: "旧标题", en: "Old headline" },
     who: { zh: "", en: "" }, why: { zh: "", en: "" }, step: { zh: "", en: "" },
   };
@@ -396,7 +404,7 @@ test("generateIdeas：命中历史缓存时清理 JTBD 占位符并把干净结�
   assert.ok(!/具体用户|特定用户|specific user|specific persona/.test(text), "产物不得残留占位词");
   assert.ok(items[0].idea.brief.jobStory.zh.includes("希望手动录入"), "清理后正文仍完整");
   assert.ok(!/[<>]/.test(JSON.stringify(ideas[key])), "缓存本身也要自愈，不能下轮又带回来");
-  assert.ok(items[0].idea.headline.zh.includes("纯文本"), "旧四段应从清理后的简报重新派生");
+  assert.ok(items[0].idea.headline.zh.includes("净化公式"), "旧四段应从 direction 重新派生");
 });
 
 test("generateIdeas：缓存里不合格的简报不复用，重新生成而不是把套话带回前端", async () => {
@@ -405,7 +413,7 @@ test("generateIdeas：缓存里不合格的简报不复用，重新生成而不�
   const brief = JSON.parse(JSON.stringify(briefRec("p0").brief));
   brief.build = { zh: "做个最小版本找 3 个人试用", en: "build an MVP and find 3 users" };
   const dirty = {
-    version: IDEA_VERSION, origin: "llm", persona: "general", brief,
+    version: IDEA_VERSION, origin: "llm", persona: "general", brief, direction: briefRec("p0").direction,
     headline: { zh: "旧", en: "Old" },
     who: { zh: "", en: "" }, why: { zh: "", en: "" }, step: { zh: "", en: "" },
   };
@@ -481,10 +489,38 @@ test("数据产物：每条都有 tier，且线索级条目不携带简报", asy
   assert.ok(items.length > 0, "产物为空");
   const missingTier = items.filter((x) => !["opportunity", "lead"].includes(x?.tier)).map((x) => x.id);
   assert.deepEqual(missingTier, [], "每条都必须有 tier");
-  const drift = items.filter((x) => x.tier !== tierOf(x)).map((x) => x.id);
+  const drift = items.filter((x) => x.tier !== tierOf(x, { generatedAt: data.generatedAt })).map((x) => x.id);
   assert.deepEqual(drift, [], "tier 必须与分级规则一致");
   const leadWithBrief = items
     .filter((x) => x.tier === "lead" && x?.idea?.brief)
     .map((x) => x.id);
   assert.deepEqual(leadWithBrief, [], "线索不该有 8 段简报（单条提及写满简报=编造）");
+});
+
+test("normalizeBrief：半成品 JTBD 与占位符判不合格", () => {
+  const base = briefRec("p0").brief;
+  assert.equal(normalizeBrief({ ...base, jobStory: { zh: "希望以便", en: "wants to so that" } }), null);
+  assert.equal(normalizeBrief({ ...base, jobStory: { zh: "当用户想 TBD 以便 XXX", en: "When user wants TODO so that ..." } }), null);
+  assert.ok(normalizeBrief({ ...base, jobStory: { zh: "希望以便", en: "When exporting, a small owner wants a clean sheet so they can file taxes" } }));
+});
+
+test("normalizeIdea：direction 缺失、太短或照抄 build 时回退模板", () => {
+  const b = briefRec("p0");
+  const { direction: _direction, ...noDir } = b;
+  assert.equal(normalizeIdea(noDir, item()).origin, "template");
+  assert.equal(normalizeIdea({ ...b, direction: { zh: "短", en: "short" } }, item()).origin, "template");
+  assert.equal(normalizeIdea({ ...b, direction: { ...b.brief.build } }, item()).origin, "template");
+  const n = normalizeIdea(b, item());
+  assert.equal(n.origin, "llm");
+  assert.equal(n.headline.zh, n.direction.zh);
+  assert.notEqual(n.headline.zh, n.brief.build.zh);
+});
+
+test("tierOf：recency 门降级陈旧信号，无 generatedAt 时向后兼容", () => {
+  const generatedAt = "2026-12-08T00:00:00.000Z";
+  assert.equal(tierOf({ willingnessToPay: true, mentions: 5, score: 99, lastSeen: "2013-05-01" }, { generatedAt }), "lead");
+  assert.equal(tierOf({ willingnessToPay: true, lastSeen: "2026-11-01" }, { generatedAt }), "opportunity");
+  assert.equal(tierOf({ score: TIER_MIN_SCORE, lastSeen: "2026-06-01" }, { generatedAt }), "opportunity");
+  assert.equal(tierOf({ willingnessToPay: true, score: 99 }, { generatedAt }), "lead");
+  assert.equal(tierOf({ willingnessToPay: true, lastSeen: "2013-05-01" }), "opportunity");
 });

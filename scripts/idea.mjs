@@ -32,7 +32,7 @@ import { fileURLToPath } from "node:url";
 import {
   IDEA_VERSION, ideaKey, ideaInput, templateIdea, normalizeIdea,
   IDEA_SYSTEM_PROMPT, IDEA_USER_PREFIX, BRIEF_FIELDS,
-  tierOf, TIER_MIN_MENTIONS, TIER_MIN_SCORE,
+  tierOf, TIER_MIN_MENTIONS, TIER_MIN_SCORE, TIER_RECENCY_DAYS, isFreshForTier,
 } from "./idea-core.mjs";
 
 // 纯逻辑统一从 idea-core re-export，保持既有 import "./idea.mjs" 的单测兼容。
@@ -40,7 +40,7 @@ export {
   IDEA_VERSION, NICHE_PERSONA, PERSONAS, PERSONA_LABEL,
   ideaKey, ideaInput, templateIdea, normalizeIdea,
   BRIEF_FIELDS, normalizeBrief,
-  tierOf, TIER_MIN_MENTIONS, TIER_MIN_SCORE,
+  tierOf, TIER_MIN_MENTIONS, TIER_MIN_SCORE, TIER_RECENCY_DAYS, isFreshForTier,
 } from "./idea-core.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -49,15 +49,15 @@ const PUBLIC_PATH = path.join(ROOT, "public", "opportunities.json");
 const CACHE_PATH = path.join(ROOT, "data", "idea.json");
 
 const DEFAULT_ENDPOINT = "https://tokenhub.tencentmaas.com/v1/chat/completions";
-const DEFAULT_MODEL = "hy-mt2-plus";
+const DEFAULT_MODEL = "deepseek-v4-pro";
 // hy-mt2-plus 是翻译专用模型，一批多条时几乎必然把 items 数组只包第一条就
 // 提前闭合，其余记录被摊平成外层对象字段（实测 15 批只采纳 15 条 LLM）。
 // 一批一条时模型只生成单个对象，结构稳定、覆盖率接近 100%，代价只是请求数
 // 变多（每批间隔节流 + 429 退避重试已在 generateIdeas/callIdeaBatch 内处理）。
 const DEFAULT_BATCH_SIZE = 1;
 const TIMEOUT_MS = 90_000;
-// v3 简报是 8 段 × 双语，比旧 4 段长不少；1800 会被截断导致 brief 不完整。
-const MAX_TOKENS = 2600;
+// v4 增加 direction，且推理模型需要额外输出空间；截断会造成空 content/残缺 JSON。
+const MAX_TOKENS = 3600;
 
 async function callIdeaBatch(batch, ctx, signal) {
   const body = {
@@ -203,9 +203,25 @@ function recoverBriefRecord(t) {
   // 缺尾引号的最后一段可能连 } 都没有，用更宽松的方式补一次（只取 zh/en 值）。
   if (!brief.build || (!brief.build.zh && !brief.build.en)) return null;
   if (!brief.jobStory || (!brief.jobStory.zh && !brief.jobStory.en)) return null;
+  // 顶层 direction 同样按字段名恢复；缺失时由 normalizeIdea 回退模板。
+  const dirSeg = /"direction"\s*:\s*\{([\s\S]*?)\}/.exec(t);
+  let direction;
+  if (dirSeg) {
+    const dz = /"zh"\s*:\s*"((?:[^"\\]|\\.)*)"/.exec(dirSeg[1]);
+    const de = /"en"\s*:\s*"((?:[^"\\]|\\.)*)"/.exec(dirSeg[1]);
+    direction = {
+      zh: (dz ? dz[1] : "").replace(/\\"/g, '"').slice(0, 120),
+      en: (de ? de[1] : "").replace(/\\"/g, '"').slice(0, 160),
+    };
+  }
   const kM = /"k"\s*:\s*"([^"]+)"/.exec(t);
   const pM = /"persona"\s*:\s*"([^"]+)"/.exec(t);
-  return { k: kM ? kM[1] : "p0", persona: pM ? pM[1] : "general", brief };
+  return {
+    k: kM ? kM[1] : "p0",
+    persona: pM ? pM[1] : "general",
+    ...(direction ? { direction } : {}),
+    brief,
+  };
 }
 
 /**
@@ -255,7 +271,7 @@ export async function generateIdeas(items = [], opts = {}) {
     // 它们只有一条原话，简报写得越满越像编造。直接用确定性模板（brief=null，
     // 前端只展示证据层并诚实标注）；同时覆写缓存条目，历史脏缓存
     // （早期误给线索生成的简报）就此自愈，不再回流前端。
-    if (tierOf(it) === "lead") {
+    if (tierOf(it, { generatedAt: opts.generatedAt }) === "lead") {
       out[i].idea = templateIdea(it);
       ideas[key] = out[i].idea;
       stats.leads += 1;
@@ -332,11 +348,11 @@ export async function main() {
   }
   const cached = await loadJson(CACHE_PATH, {});
   const cache = cached && cached.verdicts ? cached.verdicts : {};
-  const { items, ideas, stats } = await generateIdeas(raw.items, { cache });
+  const { items, ideas, stats } = await generateIdeas(raw.items, { cache, generatedAt: raw.generatedAt });
   if (stats.skippedReason) console.log(`[idea] LLM 未启用（${stats.skippedReason}），全部用确定性模板`);
   for (const e of stats.errors.slice(0, 3)) console.warn(`[idea] 批次失败（该批回退模板）：${e}`);
   // 分级写入产物：前端据 tier 分层展示（机会=完整简报，线索=证据层）。
-  for (const it of items) it.tier = tierOf(it);
+  for (const it of items) it.tier = tierOf(it, { generatedAt: raw.generatedAt });
 
   // generated===0 不等于「全是模板」：机会全命中缓存（cached>0）同样是健康运行，
   // 旧判断会把缓存命中误报成 template，掩盖 LLM 真实故障。

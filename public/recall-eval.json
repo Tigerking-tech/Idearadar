@@ -1,9 +1,11 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-12-09T20:47:13.288Z",
-  "verdict": "adopt",
-  "method": "relevance",
-  "reasons": [],
+  "evaluatedAt": "2026-12-10T14:23:24.706Z",
+  "verdict": "fallback",
+  "method": "legacy",
+  "reasons": [
+    "finalTitleRate 57% < 60%"
+  ],
   "thresholds": {
     "minFinalTitleRate": 0.6,
     "minItems": 24
@@ -15,20 +17,20 @@
   },
   "global": {
     "relevance": {
-      "raw": 1050,
+      "raw": 1034,
       "itemCount": 60,
-      "recallHits": 421,
-      "finalHits": 36,
-      "recallTitleRate": 0.40095238095238095,
-      "finalTitleRate": 0.6
+      "recallHits": 426,
+      "finalHits": 34,
+      "recallTitleRate": 0.4119922630560928,
+      "finalTitleRate": 0.5666666666666667
     },
     "legacy": {
-      "raw": 1066,
+      "raw": 1062,
       "itemCount": 60,
-      "recallHits": 139,
-      "finalHits": 28,
-      "recallTitleRate": 0.1303939962476548,
-      "finalTitleRate": 0.4666666666666667
+      "recallHits": 148,
+      "finalHits": 27,
+      "recallTitleRate": 0.1393596986817326,
+      "finalTitleRate": 0.45
     }
   },
   "perNiche": {
@@ -83,84 +85,84 @@
       },
       {
         "niche": "solo-crm",
-        "raw": 147,
-        "itemCount": 2,
-        "recallTitleRate": 0.3945578231292517,
-        "finalTitleRate": 0.5,
+        "raw": 144,
+        "itemCount": 1,
+        "recallTitleRate": 0.4097222222222222,
+        "finalTitleRate": 1,
         "stats": {
-          "raw": 147,
-          "complaintRecords": 4,
-          "items": 2
+          "raw": 144,
+          "complaintRecords": 3,
+          "items": 1
         }
       },
       {
         "niche": "invoice-export",
-        "raw": 112,
-        "itemCount": 6,
-        "recallTitleRate": 0.5267857142857143,
-        "finalTitleRate": 0.8333333333333334,
-        "stats": {
-          "raw": 112,
-          "complaintRecords": 7,
-          "items": 6
-        }
-      },
-      {
-        "niche": "support-transcripts",
-        "raw": 150,
-        "itemCount": 6,
-        "recallTitleRate": 0.37333333333333335,
-        "finalTitleRate": 0.3333333333333333,
-        "stats": {
-          "raw": 150,
-          "complaintRecords": 9,
-          "items": 6
-        }
-      },
-      {
-        "niche": "scheduling",
-        "raw": 165,
-        "itemCount": 8,
-        "recallTitleRate": 0.5696969696969697,
-        "finalTitleRate": 0.625,
-        "stats": {
-          "raw": 165,
-          "complaintRecords": 11,
-          "items": 8
-        }
-      },
-      {
-        "niche": "dev-workflow",
-        "raw": 165,
+        "raw": 116,
         "itemCount": 5,
-        "recallTitleRate": 0.41818181818181815,
-        "finalTitleRate": 0.2,
+        "recallTitleRate": 0.49137931034482757,
+        "finalTitleRate": 0.8,
         "stats": {
-          "raw": 165,
+          "raw": 116,
           "complaintRecords": 7,
           "items": 5
         }
       },
       {
+        "niche": "support-transcripts",
+        "raw": 148,
+        "itemCount": 5,
+        "recallTitleRate": 0.3918918918918919,
+        "finalTitleRate": 0.4,
+        "stats": {
+          "raw": 148,
+          "complaintRecords": 8,
+          "items": 5
+        }
+      },
+      {
+        "niche": "scheduling",
+        "raw": 165,
+        "itemCount": 7,
+        "recallTitleRate": 0.5696969696969697,
+        "finalTitleRate": 0.8571428571428571,
+        "stats": {
+          "raw": 165,
+          "complaintRecords": 8,
+          "items": 7
+        }
+      },
+      {
+        "niche": "dev-workflow",
+        "raw": 167,
+        "itemCount": 3,
+        "recallTitleRate": 0.437125748502994,
+        "finalTitleRate": 0.3333333333333333,
+        "stats": {
+          "raw": 167,
+          "complaintRecords": 5,
+          "items": 3
+        }
+      },
+      {
         "niche": "auto-pet-app-booking",
-        "raw": 50,
+        "raw": 32,
         "itemCount": 0,
         "recallTitleRate": 0,
         "finalTitleRate": 0,
         "stats": {
-          "raw": 50,
+          "raw": 32,
           "complaintRecords": 0,
           "items": 0
         }
       },
       {
         "niche": "auto-6c3c0d95be",
-        "raw": 113,
+        "raw": 114,
         "itemCount": 1,
-        "recallTitleRate": 0.07964601769911504,
+        "recallTitleRate": 0.07894736842105263,
         "finalTitleRate": 1,
         "stats": {
-          "raw": 113,
+          "raw": 114,
           "complaintRecords": 1,
           "items": 1
         }
@@ -217,84 +219,84 @@
       },
       {
         "niche": "solo-crm",
-        "raw": 147,
-        "itemCount": 4,
-        "recallTitleRate": 0.061224489795918366,
-        "finalTitleRate": 0,
+        "raw": 144,
+        "itemCount": 6,
+        "recallTitleRate": 0.06944444444444445,
+        "finalTitleRate": 0.16666666666666666,
         "stats": {
-          "raw": 147,
-          "complaintRecords": 4,
-          "items": 4
+          "raw": 144,
+          "complaintRecords": 7,
+          "items": 6
         }
       },
       {
         "niche": "invoice-export",
-        "raw": 125,
-        "itemCount": 9,
-        "recallTitleRate": 0.096,
-        "finalTitleRate": 0,
+        "raw": 124,
+        "itemCount": 11,
+        "recallTitleRate": 0.1693548387096774,
+        "finalTitleRate": 0.45454545454545453,
         "stats": {
-          "raw": 125,
-          "complaintRecords": 10,
-          "items": 9
+          "raw": 124,
+          "complaintRecords": 13,
+          "items": 11
         }
       },
       {
         "niche": "support-transcripts",
-        "raw": 150,
-        "itemCount": 5,
-        "recallTitleRate": 0.07333333333333333,
-        "finalTitleRate": 0,
+        "raw": 151,
+        "itemCount": 13,
+        "recallTitleRate": 0.059602649006622516,
+        "finalTitleRate": 0.07692307692307693,
         "stats": {
-          "raw": 150,
-          "complaintRecords": 6,
-          "items": 5
+          "raw": 151,
+          "complaintRecords": 15,
+          "items": 13
         }
       },
       {
         "niche": "scheduling",
         "raw": 165,
-        "itemCount": 17,
+        "itemCount": 9,
         "recallTitleRate": 0.11515151515151516,
-        "finalTitleRate": 0.29411764705882354,
+        "finalTitleRate": 0.1111111111111111,
         "stats": {
           "raw": 165,
-          "complaintRecords": 17,
-          "items": 17
+          "complaintRecords": 9,
+          "items": 9
         }
       },
       {
         "niche": "dev-workflow",
-        "raw": 165,
-        "itemCount": 25,
-        "recallTitleRate": 0.07272727272727272,
-        "finalTitleRate": 0.08,
+        "raw": 167,
+        "itemCount": 8,
+        "recallTitleRate": 0.07784431137724551,
+        "finalTitleRate": 0,
         "stats": {
-          "raw": 165,
-          "complaintRecords": 28,
-          "items": 25
+          "raw": 167,
+          "complaintRecords": 10,
+          "items": 8
         }
       },
       {
         "niche": "auto-pet-app-booking",
-        "raw": 50,
+        "raw": 46,
         "itemCount": 0,
         "recallTitleRate": 0,
         "finalTitleRate": 0,
         "stats": {
-          "raw": 50,
+          "raw": 46,
           "complaintRecords": 0,
           "items": 0
         }
       },
       {
         "niche": "auto-6c3c0d95be",
-        "raw": 116,
+        "raw": 117,
         "itemCount": 1,
         "recallTitleRate": 0,
         "finalTitleRate": 0,
         "stats": {
-          "raw": 116,
+          "raw": 117,
           "complaintRecords": 1,
           "items": 1
         }
@@ -324,6 +326,11 @@
         "titleHit": true
       },
       {
+        "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+        "niche": "support-transcripts",
+        "titleHit": false
+      },
+      {
         "title": "How are business travel expenses usually reported when using the Dutch public transport system?",
         "niche": "everyday-money",
         "titleHit": false
@@ -337,17 +344,17 @@
         "title": "Set specific date and time as reminder in Outlook for an appointment",
         "niche": "local-service-booking",
         "titleHit": true
-      },
-      {
-        "title": "What is the Cancellation fee for UK visa application?",
-        "niche": "local-service-booking",
-        "titleHit": false
       }
     ],
     "legacy": [
       {
         "title": "Does an expenses-paid interview cover meals as well?",
         "niche": "everyday-money",
+        "titleHit": false
+      },
+      {
+        "title": "Salary Slips having Salary Structures with one of the component calculated based on Timesheet…",
+        "niche": "invoice-export",
         "titleHit": false
       },
       {
@@ -361,14 +368,14 @@
         "titleHit": false
       },
       {
-        "title": "Authentication problem on self hosted instance with Simkl e Anilist",
-        "niche": "dev-workflow",
-        "titleHit": true
-      },
-      {
-        "title": "Flaky test: TestLateClient late-claim link",
+        "title": "WhatsApp Cloud API: outgoing messages fail when Meta requires appsecret_proof (self-hosted)",
         "niche": "dev-workflow",
         "titleHit": false
+      },
+      {
+        "title": "Expense claim Submit issue",
+        "niche": "invoice-export",
+        "titleHit": true
       },
       {
         "title": "Export personal Outlook 2016 contacts, excluding the global address list",
@@ -376,13 +383,8 @@
         "titleHit": true
       },
       {
-        "title": "Feature: Serve animation GIF for each event. Include URL in webhook payload.",
-        "niche": "dev-workflow",
-        "titleHit": true
-      },
-      {
-        "title": "How are business travel expenses usually reported when using the Dutch public transport system?",
-        "niche": "everyday-money",
+        "title": "Can't select automatic backup directory",
+        "niche": "scheduling",
         "titleHit": false
       }
     ]

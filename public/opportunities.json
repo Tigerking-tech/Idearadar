@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T09:14:05.933Z",
+  "generatedAt": "2026-12-12T05:52:22.470Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
     "version": 2,
     "rejected": 1,
     "pinned": 0,
-    "cards": 45,
+    "cards": 44,
     "activeNiches": 9
   },
   "recall": {
@@ -51,42 +51,42 @@
       {
         "niche": "solo-crm",
         "method": "legacy",
-        "raw": 245,
-        "itemCount": 11,
-        "recallTitleRate": 0.09795918367346938,
-        "finalTitleRate": 0.18181818181818182
+        "raw": 246,
+        "itemCount": 4,
+        "recallTitleRate": 0.08943089430894309,
+        "finalTitleRate": 0
       },
       {
         "niche": "invoice-export",
         "method": "legacy",
         "raw": 224,
-        "itemCount": 26,
-        "recallTitleRate": 0.17410714285714285,
-        "finalTitleRate": 0.11538461538461539
+        "itemCount": 22,
+        "recallTitleRate": 0.16964285714285715,
+        "finalTitleRate": 0.22727272727272727
       },
       {
         "niche": "support-transcripts",
         "method": "legacy",
-        "raw": 242,
-        "itemCount": 31,
-        "recallTitleRate": 0.05371900826446281,
-        "finalTitleRate": 0.0967741935483871
+        "raw": 238,
+        "itemCount": 22,
+        "recallTitleRate": 0.06722689075630252,
+        "finalTitleRate": 0.045454545454545456
       },
       {
         "niche": "scheduling",
         "method": "legacy",
-        "raw": 249,
-        "itemCount": 21,
-        "recallTitleRate": 0.13654618473895583,
-        "finalTitleRate": 0.09523809523809523
+        "raw": 253,
+        "itemCount": 30,
+        "recallTitleRate": 0.13438735177865613,
+        "finalTitleRate": 0.23333333333333334
       },
       {
         "niche": "dev-workflow",
         "method": "legacy",
-        "raw": 224,
-        "itemCount": 23,
-        "recallTitleRate": 0.13839285714285715,
-        "finalTitleRate": 0.17391304347826086
+        "raw": 225,
+        "itemCount": 21,
+        "recallTitleRate": 0.09333333333333334,
+        "finalTitleRate": 0.047619047619047616
       }
     ]
   },
@@ -95,7 +95,7 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 617
+      "rows": 618
     },
     {
       "id": "so",
@@ -119,7 +119,7 @@
       "id": "rss",
       "label": "Configured RSS / Atom feeds",
       "enabled": true,
-      "rows": 3
+      "rows": 4
     },
     {
       "id": "firstParty",
@@ -135,9 +135,9 @@
     }
   ],
   "totals": {
-    "rawRecords": 1499,
-    "complaintRecords": 257,
-    "opportunities": 45
+    "rawRecords": 1501,
+    "complaintRecords": 243,
+    "opportunities": 44
   },
   "errors": [],
   "items": [
@@ -150,7 +150,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 13.3,
+        "recency": 12.8,
         "corroboration": 5,
         "willingnessToPay": 15
       },
@@ -269,11 +269,11 @@
       "nicheId": "support-transcripts",
       "nicheLabel": "Support tooling and transcript exports",
       "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-      "score": 39,
+      "score": 38,
       "breakdown": {
         "frequency": 9,
         "intensity": 10,
-        "recency": 14.8,
+        "recency": 14.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -360,85 +360,96 @@
       "tier": "opportunity"
     },
     {
-      "id": "dev-workflow-langchain-anthropic-removing-a-tool-loaded-by-to",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "langchain-anthropic: removing a tool loaded by tool search makes every later request fail with…",
+      "id": "solo-crm-libfile-skills-json-4",
+      "nicheId": "solo-crm",
+      "nicheLabel": "CRM complexity for solo founders",
+      "title": "LIBFILE:skills.json:4",
       "score": 32,
       "breakdown": {
-        "frequency": 6,
-        "intensity": 6,
+        "frequency": 12,
+        "intensity": 0,
         "recency": 15,
         "corroboration": 5,
         "willingnessToPay": 0
       },
-      "mentions": 2,
+      "mentions": 4,
       "sources": [
         "github"
       ],
-      "signals": [
-        "broken"
-      ],
+      "signals": [],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-11T09:11:04.000Z",
+      "lastSeen": "2026-12-12T05:30:14.000Z",
       "evidence": [
         {
-          "title": "langchain-anthropic: removing a tool loaded by tool search makes every later request fail with 400",
-          "url": "https://github.com/langchain-ai/langchain/issues/42396",
+          "title": "LIBFILE:skills.json:4",
+          "url": "https://github.com/Alambrator100k/Skills-Library/issues/11",
           "source": "github",
-          "createdAt": "2026-12-11T09:11:04.000Z",
-          "excerpt": "### Submission checklist - [x] This is a bug, not a usage question. - [x] I added a clear and descriptive title that summarizes this issue. - [x] I used the GitHub search to find a similar question and didn't find it. - "
+          "createdAt": "2026-12-12T05:30:14.000Z",
+          "excerpt": "er handling.\", \"cat\": \"بحث وكتابة\", \"src\": \"BehiSecc\", \"install\": \"git clone https://github.com/geekjourneyx/md2wechat-skill.git\", \"featured\": false, \"repoShort\": \"geekjourneyx/md2wechat-skill\", \"repoPath\": \"geekjourneyx"
         },
         {
-          "title": "langchain-anthropic: removing a tool loaded by tool search makes every later request fail with 400",
-          "url": "https://github.com/langchain-ai/langchain/issues/42396",
+          "title": "LIBFILE:skills.json:4",
+          "url": "https://github.com/Alambrator100k/Skills-Library/issues/11",
           "source": "github",
-          "createdAt": "2026-12-11T09:11:04.000Z",
-          "excerpt": "### Submission checklist - [x] This is a bug, not a usage question. - [x] I added a clear and descriptive title that summarizes this issue. - [x] I used the GitHub search to find a similar question and didn't find it. - "
+          "createdAt": "2026-12-12T05:30:14.000Z",
+          "excerpt": "er handling.\", \"cat\": \"بحث وكتابة\", \"src\": \"BehiSecc\", \"install\": \"git clone https://github.com/geekjourneyx/md2wechat-skill.git\", \"featured\": false, \"repoShort\": \"geekjourneyx/md2wechat-skill\", \"repoPath\": \"geekjourneyx"
+        },
+        {
+          "title": "LIBFILE:skills.json:4",
+          "url": "https://github.com/Alambrator100k/Skills-Library/issues/11",
+          "source": "github",
+          "createdAt": "2026-12-12T05:30:14.000Z",
+          "excerpt": "er handling.\", \"cat\": \"بحث وكتابة\", \"src\": \"BehiSecc\", \"install\": \"git clone https://github.com/geekjourneyx/md2wechat-skill.git\", \"featured\": false, \"repoShort\": \"geekjourneyx/md2wechat-skill\", \"repoPath\": \"geekjourneyx"
+        },
+        {
+          "title": "LIBFILE:skills.json:4",
+          "url": "https://github.com/Alambrator100k/Skills-Library/issues/11",
+          "source": "github",
+          "createdAt": "2026-12-12T05:30:14.000Z",
+          "excerpt": "er handling.\", \"cat\": \"بحث وكتابة\", \"src\": \"BehiSecc\", \"install\": \"git clone https://github.com/geekjourneyx/md2wechat-skill.git\", \"featured\": false, \"repoShort\": \"geekjourneyx/md2wechat-skill\", \"repoPath\": \"geekjourneyx"
         }
       ],
       "opportunityCard": {
         "version": 1,
         "dimensions": {
-          "demand": 5,
-          "urgency": 6,
+          "demand": 4,
+          "urgency": 3,
           "feasibility": 2,
           "monetization": 0,
-          "confidence": 4,
+          "confidence": 5,
           "competition": null,
           "marketSize": null,
           "retention": null
         },
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
-        "total": 34,
-        "audience": "unknown",
+        "total": 28,
+        "audience": "solo",
         "validation": "interview",
         "riskFlags": [
           "single-source",
-          "thin-evidence",
           "no-wtp",
           "unverified-competition"
         ]
       },
-      "cardKey": "1sljuzg:v1",
+      "cardKey": "1ukuq5v:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "indie-dev",
+        "persona": "solo-founder",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「langchain-anthropic: removing a tool loaded by tool search m」：给独立开发者把这个老出错的环节做稳",
-          "en": "Re: \"langchain-anthropic: removing a tool loaded by t\" — make this failing step reliable for indie developers"
+          "zh": "关于「LIBFILE:skills.json:4」：给一个人干全部活的独立创业者把这个麻烦解决掉",
+          "en": "Re: \"LIBFILE:skills.json:4\" — remove this friction for solo founders doing everything themselves"
         },
         "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
+          "zh": "一个人干全部活的独立创业者",
+          "en": "solo founders doing everything themselves"
         },
         "why": {
-          "zh": "公开讨论里有人在问「langchain-anthropic: removing a tool loaded by tool search m」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"langchain-anthropic: removing a tool loaded by tool search m\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「LIBFILE:skills.json:4」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"LIBFILE:skills.json:4\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -448,10 +459,10 @@
       "tier": "opportunity"
     },
     {
-      "id": "invoice-export-misme-business-reporting-and-analytics-16",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "MiSME Business Reporting and Analytics 16",
+      "id": "dev-workflow-zoom-integration-a-zoom-meeting-for-every-bookin",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "Zoom integration: a Zoom meeting for every booking, then Zoom across the suite",
       "score": 29,
       "breakdown": {
         "frequency": 9,
@@ -466,28 +477,28 @@
       ],
       "signals": [],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-11T09:00:18.000Z",
+      "lastSeen": "2026-12-12T05:50:54.000Z",
       "evidence": [
         {
-          "title": "MiSME Business Reporting and Analytics 16",
-          "url": "https://github.com/arunsoman/FinancialServicesPlatform/issues/35",
+          "title": "Zoom integration: a Zoom meeting for every booking, then Zoom across the suite",
+          "url": "https://github.com/VisiOffice/visical/issues/27",
           "source": "github",
-          "createdAt": "2026-12-11T09:00:18.000Z",
-          "excerpt": "# MiSME Business Reporting and Analytics ## Requirements discovery brief — clickable UI, simulated data, no backend ## 1. Scope and shared reporting rules Section 16 contains four subsections: > “16.1 Financial dashboard"
+          "createdAt": "2026-12-12T05:50:54.000Z",
+          "excerpt": "## Why Most of the people we sell to already meet on Zoom. Rather than build a meetings product, VisiOffice makes Zoom work everywhere in the suite: Zoom hosts the video, and we handle everything around the meeting (book"
         },
         {
-          "title": "MiSME Business Reporting and Analytics 16",
-          "url": "https://github.com/arunsoman/FinancialServicesPlatform/issues/35",
+          "title": "Zoom integration: a Zoom meeting for every booking, then Zoom across the suite",
+          "url": "https://github.com/VisiOffice/visical/issues/27",
           "source": "github",
-          "createdAt": "2026-12-11T09:00:18.000Z",
-          "excerpt": "# MiSME Business Reporting and Analytics ## Requirements discovery brief — clickable UI, simulated data, no backend ## 1. Scope and shared reporting rules Section 16 contains four subsections: > “16.1 Financial dashboard"
+          "createdAt": "2026-12-12T05:50:54.000Z",
+          "excerpt": "## Why Most of the people we sell to already meet on Zoom. Rather than build a meetings product, VisiOffice makes Zoom work everywhere in the suite: Zoom hosts the video, and we handle everything around the meeting (book"
         },
         {
-          "title": "MiSME Business Reporting and Analytics 16",
-          "url": "https://github.com/arunsoman/FinancialServicesPlatform/issues/35",
+          "title": "Zoom integration: a Zoom meeting for every booking, then Zoom across the suite",
+          "url": "https://github.com/VisiOffice/visical/issues/27",
           "source": "github",
-          "createdAt": "2026-12-11T09:00:18.000Z",
-          "excerpt": "# MiSME Business Reporting and Analytics ## Requirements discovery brief — clickable UI, simulated data, no backend ## 1. Scope and shared reporting rules Section 16 contains four subsections: > “16.1 Financial dashboard"
+          "createdAt": "2026-12-12T05:50:54.000Z",
+          "excerpt": "## Why Most of the people we sell to already meet on Zoom. Rather than build a meetings product, VisiOffice makes Zoom work everywhere in the suite: Zoom hosts the video, and we handle everything around the meeting (book"
         }
       ],
       "opportunityCard": {
@@ -505,7 +516,7 @@
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
         "total": 26,
-        "audience": "ops",
+        "audience": "unknown",
         "validation": "interview",
         "riskFlags": [
           "single-source",
@@ -513,24 +524,24 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "1vz4t01:v1",
+      "cardKey": "doqq8c:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "bookkeeper",
+        "persona": "indie-dev",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「MiSME Business Reporting and Analytics 16」：给代账会计和管报销的财务把这个麻烦解决掉",
-          "en": "Re: \"MiSME Business Reporting and Analytics 16\" — remove this friction for bookkeepers and finance staff"
+          "zh": "关于「Zoom integration: a Zoom meeting for every booking, then Zoo」：给独立开发者把这个麻烦解决掉",
+          "en": "Re: \"Zoom integration: a Zoom meeting for every booki\" — remove this friction for indie developers"
         },
         "who": {
-          "zh": "代账会计和管报销的财务",
-          "en": "bookkeepers and finance staff"
+          "zh": "独立开发者",
+          "en": "indie developers"
         },
         "why": {
-          "zh": "公开讨论里有人在问「MiSME Business Reporting and Analytics 16」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"MiSME Business Reporting and Analytics 16\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Zoom integration: a Zoom meeting for every booking, then Zoo」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Zoom integration: a Zoom meeting for every booking, then Zoo\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -540,10 +551,10 @@
       "tier": "opportunity"
     },
     {
-      "id": "dev-workflow-bug-mcp-oauth-discovery-fails-on-a-same-origin-r",
+      "id": "dev-workflow-a-hypernode-with-a-second-parent-or-a-membership",
       "nicheId": "dev-workflow",
       "nicheLabel": "Developer workflow and integration friction",
-      "title": "Bug: MCP OAuth discovery fails on a same-origin redirect to authorization server metadata",
+      "title": "A HyperNode with a second parent or a membership cycle blocks all topology-aware jobs…",
       "score": 29,
       "breakdown": {
         "frequency": 3,
@@ -560,14 +571,14 @@
         "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-11T09:14:20.000Z",
+      "lastSeen": "2026-12-12T05:37:31.000Z",
       "evidence": [
         {
-          "title": "Bug: MCP OAuth discovery fails on a same-origin redirect to authorization server metadata",
-          "url": "https://github.com/vercel-labs/fx/issues/5568",
+          "title": "A HyperNode with a second parent or a membership cycle blocks all topology-aware jobs cluster-wide",
+          "url": "https://github.com/volcano-sh/volcano/issues/6511",
           "source": "github",
-          "createdAt": "2026-12-11T09:14:20.000Z",
-          "excerpt": "### Issue details ### What happened `fx mcp login example-mcp` fails before opening the browser (server alias anonymized): ```text Couldn't sign in to example-mcp: its sign-in metadata isn't JSON (text/html). ``` ### Rep"
+          "createdAt": "2026-12-12T05:37:31.000Z",
+          "excerpt": "### Description If a HyperNode's membership is invalid for the scheduler's tree (a second parent for a child HyperNode, or a membership cycle), the scheduler fails to sync it and sets `HyperNodesReadyToSchedule` to `fals"
         }
       ],
       "opportunityCard": {
@@ -594,7 +605,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "iq0o1a:v1",
+      "cardKey": "18m463c:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -602,16 +613,16 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Bug: MCP OAuth discovery fails on a same-origin redirect to 」：给独立开发者把这个老出错的环节做稳",
-          "en": "Re: \"Bug: MCP OAuth discovery fails on a same-origin \" — make this failing step reliable for indie developers"
+          "zh": "关于「A HyperNode with a second parent or a membership cycle block」：给独立开发者把这个老出错的环节做稳",
+          "en": "Re: \"A HyperNode with a second parent or a membership\" — make this failing step reliable for indie developers"
         },
         "who": {
           "zh": "独立开发者",
           "en": "indie developers"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Bug: MCP OAuth discovery fails on a same-origin redirect to 」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Bug: MCP OAuth discovery fails on a same-origin redirect to \" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「A HyperNode with a second parent or a membership cycle block」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"A HyperNode with a second parent or a membership cycle block\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -621,10 +632,10 @@
       "tier": "opportunity"
     },
     {
-      "id": "dev-workflow-can-t-move-a-github-login-from-one-veerify-accou",
+      "id": "dev-workflow-read-the-architecture-figure-s-badge-terms-from-",
       "nicheId": "dev-workflow",
       "nicheLabel": "Developer workflow and integration friction",
-      "title": "Can't move a GitHub login from one Veerify account to another",
+      "title": "Read the architecture figure's badge terms from the How it works Security page",
       "score": 29,
       "breakdown": {
         "frequency": 3,
@@ -641,14 +652,14 @@
         "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-11T09:05:20.000Z",
+      "lastSeen": "2026-12-12T05:39:47.000Z",
       "evidence": [
         {
-          "title": "Can't move a GitHub login from one Veerify account to another",
-          "url": "https://github.com/Frogbyte-io/veerify/issues/227",
+          "title": "Read the architecture figure's badge terms from the How it works Security page",
+          "url": "https://github.com/taco3064/gh-nibfin/issues/716",
           "source": "github",
-          "createdAt": "2026-12-11T09:05:20.000Z",
-          "excerpt": "**Steps** 1. Account A was created with GitHub sign-in. Account B is a work account. 2. On B: Settings → Integrations → **Connect GitHub**. It fails: \"Is that GitHub account already used by another Veerify user?\" 3. On A"
+          "createdAt": "2026-12-12T05:39:47.000Z",
+          "excerpt": "## Outcome and ownership Gap: the `test` stage of `ci.yml` fails on 0becc8b in one Dashboard unit test: `dashboard/src/app/lib/architecture.test.ts` > architecture > \"uses only badge terms the page states\". The test read"
         }
       ],
       "opportunityCard": {
@@ -675,7 +686,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "1jrj448:v1",
+      "cardKey": "gsc952:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -683,16 +694,16 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Can't move a GitHub login from one Veerify account to anothe」：给独立开发者把这个老出错的环节做稳",
-          "en": "Re: \"Can't move a GitHub login from one Veerify accou\" — make this failing step reliable for indie developers"
+          "zh": "关于「Read the architecture figure's badge terms from the How it w」：给独立开发者把这个老出错的环节做稳",
+          "en": "Re: \"Read the architecture figure's badge terms from \" — make this failing step reliable for indie developers"
         },
         "who": {
           "zh": "独立开发者",
           "en": "indie developers"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Can't move a GitHub login from one Veerify account to anothe」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Can't move a GitHub login from one Veerify account to anothe\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Read the architecture figure's badge terms from the How it w」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Read the architecture figure's badge terms from the How it w\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -702,258 +713,15 @@
       "tier": "opportunity"
     },
     {
-      "id": "dev-workflow-horizontal-line-tags-short-cut-key-price-notific",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "HORIZONTAL LINE, TAGS, SHORT CUT KEY, PRICE NOTIFICATION ISSUE AND WEBHOOK COMMAND ISSUES.",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-11T09:02:40.000Z",
-      "evidence": [
-        {
-          "title": "HORIZONTAL LINE, TAGS, SHORT CUT KEY, PRICE NOTIFICATION ISSUE AND WEBHOOK COMMAND ISSUES.",
-          "url": "https://github.com/degenview/degenview/issues/1321",
-          "source": "github",
-          "createdAt": "2026-12-11T09:02:40.000Z",
-          "excerpt": "1. EVERYTHING IS FINE BUT HORIZONTAL AND VERTICAL LINE TAGS PRICES ARE NOT VISIBLE IN PRICE BAR. IT MESHED UP WITH THE LINE COLOR MAYBE IT'S A BUG. 2. WHEN I PRESS SHORT CUT KEYS FOR THE LINES OR ANY OTHER TOOLS IT CAN'T"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "unknown",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1pg5lkf:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "indie-dev",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「HORIZONTAL LINE, TAGS, SHORT CUT KEY, PRICE NOTIFICATION ISS」：给独立开发者把这个老出错的环节做稳",
-          "en": "Re: \"HORIZONTAL LINE, TAGS, SHORT CUT KEY, PRICE NOTI\" — make this failing step reliable for indie developers"
-        },
-        "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「HORIZONTAL LINE, TAGS, SHORT CUT KEY, PRICE NOTIFICATION ISS」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"HORIZONTAL LINE, TAGS, SHORT CUT KEY, PRICE NOTIFICATION ISS\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "dev-workflow-scrubber-deep-run-seeds-still-find-a-glued-vendo",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "Scrubber: deep-run seeds still find a glued vendor key leak and an unstable OAuth code/state…",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-11T09:03:47.000Z",
-      "evidence": [
-        {
-          "title": "Scrubber: deep-run seeds still find a glued vendor key leak and an unstable OAuth code/state rescrub",
-          "url": "https://github.com/Useful-Build/inhouse/issues/1498",
-          "source": "github",
-          "createdAt": "2026-12-11T09:03:47.000Z",
-          "excerpt": "Found by the #1497 builder (Bug fixes 1) in the deep seed sweep; each fails the same way on `fleet/bug-fixes-1` before #1497, so they're not regressions. Keeps #977 open. - Seeds -1274063213 and 653279180: part of a vend"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "unknown",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1dmfxt6:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "indie-dev",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Scrubber: deep-run seeds still find a glued vendor key leak 」：给独立开发者把这个老出错的环节做稳",
-          "en": "Re: \"Scrubber: deep-run seeds still find a glued vend\" — make this failing step reliable for indie developers"
-        },
-        "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Scrubber: deep-run seeds still find a glued vendor key leak 」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Scrubber: deep-run seeds still find a glued vendor key leak \" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "dev-workflow-setup-fails-with-decodeerror-when-a-light-projec",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "Setup fails with DecodeError when a LIGHT_PROJECTOR appliance exists (layout.templates missing…",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-11T09:11:50.000Z",
-      "evidence": [
-        {
-          "title": "Setup fails with DecodeError when a LIGHT_PROJECTOR appliance exists (layout.templates missing image/text)",
-          "url": "https://github.com/Haoyu-UT/HomeAssistantNatureRemo/issues/12",
-          "source": "github",
-          "createdAt": "2026-12-11T09:11:50.000Z",
-          "excerpt": "Integration version: 2.0.0 Home Assistant: 2026.11.3 Since 2026-11-29, setup fails completely and all entities stay unavailable: ``` Error setting up entry Nature Remo for nature_remo DecodeError: /1/appliances served a "
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "unknown",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "10pb5cu:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "indie-dev",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Setup fails with DecodeError when a LIGHT_PROJECTOR applianc」：给独立开发者把这个老出错的环节做稳",
-          "en": "Re: \"Setup fails with DecodeError when a LIGHT_PROJEC\" — make this failing step reliable for indie developers"
-        },
-        "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Setup fails with DecodeError when a LIGHT_PROJECTOR applianc」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Setup fails with DecodeError when a LIGHT_PROJECTOR applianc\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "invoice-export-creating-a-quote-with-lineamounttypes-quotelinea",
+      "id": "invoice-export-catalog-metadata-moved",
       "nicheId": "invoice-export",
       "nicheLabel": "Invoicing and expense export failures",
-      "title": "Creating a Quote with LineAmountTypes = QuoteLineAmountTypes.NOTAX response returns…",
+      "title": "Catalog metadata moved",
       "score": 29,
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.5,
+        "recency": 14.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -965,14 +733,14 @@
         "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-10T11:27:56.000Z",
+      "lastSeen": "2026-12-11T21:28:25.000Z",
       "evidence": [
         {
-          "title": "Creating a Quote with LineAmountTypes = QuoteLineAmountTypes.NOTAX response returns LineAmountTypes = NONE",
-          "url": "https://github.com/XeroAPI/Xero-NetStandard/issues/687",
+          "title": "Catalog metadata moved",
+          "url": "https://github.com/Useful-Build/inhouse/issues/1613",
           "source": "github",
-          "createdAt": "2026-12-10T11:27:56.000Z",
-          "excerpt": "**SDK you're using** - Version 12.4.0 **Describe the bug** Creating a Quote with LineAmountTypes = QuoteLineAmountTypes.NOTAX response returns LineAmountTypes = NONE **To Reproduce** We are using the Xero.NetStandard.OAu"
+          "createdAt": "2026-12-11T21:28:25.000Z",
+          "excerpt": "Failed at 2026-12-11 21:28 UTC. ``` ok klaviyo FAIL notion resource is \"https://mcp.notion.com\", the catalog says https://mcp.notion.com/mcp ok linear ok airtable ok xero ok canva ok mailchimp ok gorgias ok stripe ok pay"
         }
       ],
       "opportunityCard": {
@@ -999,7 +767,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "jbiyus:v1",
+      "cardKey": "1aedlez:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -1007,16 +775,16 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Creating a Quote with LineAmountTypes = QuoteLineAmountTypes」：给代账会计和管报销的财务把这个老出错的环节做稳",
-          "en": "Re: \"Creating a Quote with LineAmountTypes = QuoteLin\" — make this failing step reliable for bookkeepers and finance staff"
+          "zh": "关于「Catalog metadata moved」：给代账会计和管报销的财务把这个老出错的环节做稳",
+          "en": "Re: \"Catalog metadata moved\" — make this failing step reliable for bookkeepers and finance staff"
         },
         "who": {
           "zh": "代账会计和管报销的财务",
           "en": "bookkeepers and finance staff"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Creating a Quote with LineAmountTypes = QuoteLineAmountTypes」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Creating a Quote with LineAmountTypes = QuoteLineAmountTypes\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Catalog metadata moved」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Catalog metadata moved\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -1026,15 +794,15 @@
       "tier": "opportunity"
     },
     {
-      "id": "invoice-export-main-red-xero-contact-id-attack-r3b-tests-fail-w",
+      "id": "invoice-export-renaming-an-account-the-app-posts-to-by-name-mak",
       "nicheId": "invoice-export",
       "nicheLabel": "Invoicing and expense export failures",
-      "title": "Main red: xero-contact-id-attack R3b tests fail with 42501 permission denied on record_links",
+      "title": "Renaming an account the app posts to by name makes it create a second one",
       "score": 29,
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.5,
+        "recency": 15,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1046,14 +814,14 @@
         "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-10T09:37:39.000Z",
+      "lastSeen": "2026-12-12T05:16:54.000Z",
       "evidence": [
         {
-          "title": "Main red: xero-contact-id-attack R3b tests fail with 42501 permission denied on record_links",
-          "url": "https://github.com/LaunchAstro/ops-astro/issues/2991",
+          "title": "Renaming an account the app posts to by name makes it create a second one",
+          "url": "https://github.com/VonHoltenCodes/SlowBooks-Pro-2026/issues/1432",
           "source": "github",
-          "createdAt": "2026-12-10T09:37:39.000Z",
-          "excerpt": "On main a340ac4, tests/records/xero-contact-id-attack.test.ts 'R3b' and 'R3b reversed' fail alone on a fresh Postgres with kit roles: THREW 42501 permission denied for table record_links. Found by OA-GateJ-2575 while lan"
+          "createdAt": "2026-12-12T05:16:54.000Z",
+          "excerpt": "**What happens** Several accounts that SlowBooks Pro posts to on its own are found by their display name. When one of them is renamed in the Chart of Accounts (or by a chart import), nothing fails at once. The next time "
         }
       ],
       "opportunityCard": {
@@ -1080,7 +848,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "1aqouad:v1",
+      "cardKey": "ie6v66:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -1088,16 +856,16 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Main red: xero-contact-id-attack R3b tests fail with 42501 p」：给代账会计和管报销的财务把这个老出错的环节做稳",
-          "en": "Re: \"Main red: xero-contact-id-attack R3b tests fail \" — make this failing step reliable for bookkeepers and finance staff"
+          "zh": "关于「Renaming an account the app posts to by name makes it create」：给代账会计和管报销的财务把这个老出错的环节做稳",
+          "en": "Re: \"Renaming an account the app posts to by name mak\" — make this failing step reliable for bookkeepers and finance staff"
         },
         "who": {
           "zh": "代账会计和管报销的财务",
           "en": "bookkeepers and finance staff"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Main red: xero-contact-id-attack R3b tests fail with 42501 p」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Main red: xero-contact-id-attack R3b tests fail with 42501 p\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Renaming an account the app posts to by name makes it create」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Renaming an account the app posts to by name makes it create\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -1193,10 +961,10 @@
       "tier": "lead"
     },
     {
-      "id": "scheduling-qa-round-2-on-staging-10-dec-19-issues-to-fix",
+      "id": "scheduling-a-hypernode-with-a-second-parent-or-a-membership",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
-      "title": "QA round 2 on staging (10 Dec): 19 issues to fix",
+      "title": "A HyperNode with a second parent or a membership cycle blocks all topology-aware jobs…",
       "score": 29,
       "breakdown": {
         "frequency": 3,
@@ -1213,14 +981,14 @@
         "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-11T08:52:06.000Z",
+      "lastSeen": "2026-12-12T05:37:31.000Z",
       "evidence": [
         {
-          "title": "QA round 2 on staging (10 Dec): 19 issues to fix",
-          "url": "https://github.com/HiCoach-Pte-Ltd/HiCoach-v2/issues/266",
+          "title": "A HyperNode with a second parent or a membership cycle blocks all topology-aware jobs cluster-wide",
+          "url": "https://github.com/volcano-sh/volcano/issues/6511",
           "source": "github",
-          "createdAt": "2026-12-11T08:52:06.000Z",
-          "excerpt": "QA of the coach web app on staging (coach.hicoach.app and the staging student pages), 9–10 Dec 2026, at desktop (1440×900) and phone (390×844) widths. Each bug has its own issue with steps, what was expected, and API res"
+          "createdAt": "2026-12-12T05:37:31.000Z",
+          "excerpt": "### Description If a HyperNode's membership is invalid for the scheduler's tree (a second parent for a child HyperNode, or a membership cycle), the scheduler fails to sync it and sets `HyperNodesReadyToSchedule` to `fals"
         }
       ],
       "opportunityCard": {
@@ -1247,7 +1015,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "vwuasw:v1",
+      "cardKey": "lt9pej:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -1255,16 +1023,16 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「QA round 2 on staging (10 Dec): 19 issues to fix」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"QA round 2 on staging (10 Dec): 19 issues to fix\" — make this failing step reliable for people scheduling appointments"
+          "zh": "关于「A HyperNode with a second parent or a membership cycle block」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"A HyperNode with a second parent or a membership\" — make this failing step reliable for people scheduling appointments"
         },
         "who": {
           "zh": "天天排期、约时间的人",
           "en": "people scheduling appointments"
         },
         "why": {
-          "zh": "公开讨论里有人在问「QA round 2 on staging (10 Dec): 19 issues to fix」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"QA round 2 on staging (10 Dec): 19 issues to fix\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「A HyperNode with a second parent or a membership cycle block」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"A HyperNode with a second parent or a membership cycle block\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -1274,10 +1042,10 @@
       "tier": "opportunity"
     },
     {
-      "id": "solo-crm-no-check-that-metadata-api-settings-fields-named",
-      "nicheId": "solo-crm",
-      "nicheLabel": "CRM complexity for solo founders",
-      "title": "No check that Metadata API *Settings fields named in skills exist",
+      "id": "scheduling-assistant-forgets-a-booking-when-the-model-fails",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Assistant forgets a booking when the model fails mid-turn",
       "score": 29,
       "breakdown": {
         "frequency": 3,
@@ -1294,14 +1062,14 @@
         "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-11T04:26:39.000Z",
+      "lastSeen": "2026-12-12T02:00:14.000Z",
       "evidence": [
         {
-          "title": "No check that Metadata API *Settings fields named in skills exist",
-          "url": "https://github.com/forcedotcom/sf-skills/issues/470",
+          "title": "Assistant forgets a booking when the model fails mid-turn",
+          "url": "https://github.com/PedroSouza347/vetagenda/issues/6",
           "source": "github",
-          "createdAt": "2026-12-11T04:26:39.000Z",
-          "excerpt": "They do this in settings XML bodies, in SOAP `updateMetadata` blocks, or inline as `OpportunitySettings.enableOpportunityTeam`. If a field name is wrong, the deploy fails, and nothing catches it before release. #452 was "
+          "createdAt": "2026-12-12T02:00:14.000Z",
+          "excerpt": "`runAssistantTurn` keeps the messages of a turn in memory and saves them at the end. When a model call fails after a tool already ran, it discards everything but the tutor's message. The appointment exists in the databas"
         }
       ],
       "opportunityCard": {
@@ -1319,7 +1087,7 @@
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
         "total": 32,
-        "audience": "solo",
+        "audience": "ops",
         "validation": "interview",
         "riskFlags": [
           "single-source",
@@ -1328,24 +1096,24 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "qq8fm6:v1",
+      "cardKey": "le9bnk:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "solo-founder",
+        "persona": "scheduler",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「No check that Metadata API *Settings fields named in skills 」：给一个人干全部活的独立创业者把这个老出错的环节做稳",
-          "en": "Re: \"No check that Metadata API *Settings fields name\" — make this failing step reliable for solo founders doing everything themselves"
+          "zh": "关于「Assistant forgets a booking when the model fails mid-turn」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Assistant forgets a booking when the model fails\" — make this failing step reliable for people scheduling appointments"
         },
         "who": {
-          "zh": "一个人干全部活的独立创业者",
-          "en": "solo founders doing everything themselves"
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
         },
         "why": {
-          "zh": "公开讨论里有人在问「No check that Metadata API *Settings fields named in skills 」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"No check that Metadata API *Settings fields named in skills \" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Assistant forgets a booking when the model fails mid-turn」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Assistant forgets a booking when the model fails mid-turn\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -1355,253 +1123,10 @@
       "tier": "opportunity"
     },
     {
-      "id": "support-transcripts-a-custom-ticket-form-with-a-dynamic-group-modifi",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "A custom ticket form with a dynamic group modifier can block the agent view",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.8,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-10T23:26:35.000Z",
-      "evidence": [
-        {
-          "title": "A custom ticket form with a dynamic group modifier can block the agent view",
-          "url": "https://github.com/IndoERP/ERPForAll/issues/284",
-          "source": "github",
-          "createdAt": "2026-12-10T23:26:35.000Z",
-          "excerpt": "Correction following inspection of the installed view inheritance. The failing form has an extension that applies a dynamic `invisible` expression to a ` `. The renderer deliberately rejects that layout. The original rep"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "wy963c:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「A custom ticket form with a dynamic group modifier can block」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"A custom ticket form with a dynamic group modifi\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「A custom ticket form with a dynamic group modifier can block」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"A custom ticket form with a dynamic group modifier can block\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "support-transcripts-changing-a-source-password-or-token-fails-with-a",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "Changing a source password or token fails with a 500",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.7,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-10T17:47:18.000Z",
-      "evidence": [
-        {
-          "title": "Changing a source password or token fails with a 500",
-          "url": "https://github.com/getomnico/omni/issues/554",
-          "source": "github",
-          "createdAt": "2026-12-10T17:47:18.000Z",
-          "excerpt": "On the IMAP, Nextcloud, Paperless-ngx and Zendesk settings pages, saving a new password or token fails. The page posts to `/service-credentials` on the indexer, which has no such route."
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1k871zp:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Changing a source password or token fails with a 500」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"Changing a source password or token fails with a\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Changing a source password or token fails with a 500」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Changing a source password or token fails with a 500\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "support-transcripts-classic-console-shows-0-subscribed-events-for-ap",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "Classic Console shows 0 subscribed events for API notifications inherited from a group",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.7,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-10T17:36:07.000Z",
-      "evidence": [
-        {
-          "title": "Classic Console shows 0 subscribed events for API notifications inherited from a group",
-          "url": "https://github.com/gravitee-io/issues/issues/12170",
-          "source": "github",
-          "createdAt": "2026-12-10T17:36:07.000Z",
-          "excerpt": "Describe the bug : ------------------ On an API’s Notifications page in the classic Console, the Events subscribed badge counts only the current user’s own hooks. Events inherited from a group are omitted, so a group mem"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "12lr09w:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Classic Console shows 0 subscribed events for API notificati」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"Classic Console shows 0 subscribed events for AP\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Classic Console shows 0 subscribed events for API notificati」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Classic Console shows 0 subscribed events for API notificati\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "support-transcripts-discard-on-a-proposed-design-comes-back-after-re",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "Discard on a proposed design comes back after refresh",
+      "id": "scheduling-the-ai-connection-test-reports-a-daily-cap-below",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "The AI connection test reports a daily cap below one call as a temporary wait and omits the…",
       "score": 29,
       "breakdown": {
         "frequency": 3,
@@ -1618,14 +1143,14 @@
         "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-11T08:29:19.000Z",
+      "lastSeen": "2026-12-12T05:43:52.000Z",
       "evidence": [
         {
-          "title": "Discard on a proposed design comes back after refresh",
-          "url": "https://github.com/omar-os/omar/issues/534",
+          "title": "The AI connection test reports a daily cap below one call as a temporary wait and omits the reset time",
+          "url": "https://github.com/StealthCat/MrPatchy/issues/2749",
           "source": "github",
-          "createdAt": "2026-12-11T08:29:19.000Z",
-          "excerpt": "**Bug.** In Mission Control, clicking **Discard** on a proposed design hides it, but reloading the page brings the same proposal back (diagram + Deploy controls). **Why.** Discard only resets client state. On reload the "
+          "createdAt": "2026-12-12T05:43:52.000Z",
+          "excerpt": "Sibling of P3 #2730 (scoring), #2734 (plans) and #2738 (triage) for the administrator **AI connection test** (`POST /api/settings/ai-test`). Bug, P3. ## Reproduction (current main `5e504dc`, v1.216.0) Daily-cap mode with"
         }
       ],
       "opportunityCard": {
@@ -1643,7 +1168,7 @@
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
         "total": 32,
-        "audience": "support",
+        "audience": "ops",
         "validation": "interview",
         "riskFlags": [
           "single-source",
@@ -1652,24 +1177,24 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "s694xh:v1",
+      "cardKey": "fhyicy:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "support-team",
+        "persona": "scheduler",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Discard on a proposed design comes back after refresh」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"Discard on a proposed design comes back after re\" — make this failing step reliable for support teams"
+          "zh": "关于「The AI connection test reports a daily cap below one call as」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"The AI connection test reports a daily cap below\" — make this failing step reliable for people scheduling appointments"
         },
         "who": {
-          "zh": "客服团队",
-          "en": "support teams"
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Discard on a proposed design comes back after refresh」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Discard on a proposed design comes back after refresh\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「The AI connection test reports a daily cap below one call as」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"The AI connection test reports a daily cap below one call as\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -1679,10 +1204,10 @@
       "tier": "opportunity"
     },
     {
-      "id": "support-transcripts-erpnext-helpdesk-the-sign-in-times-out-after-the",
+      "id": "support-transcripts-cannot-fetch-values-on-add-expense-claim-despite",
       "nicheId": "support-transcripts",
       "nicheLabel": "Support tooling and transcript exports",
-      "title": "erpnext-helpdesk: the sign-in times out after the Keycloak callback",
+      "title": "\"Cannot Fetch Values\" on + Add Expense Claim despite a User Permission for that exact Company",
       "score": 29,
       "breakdown": {
         "frequency": 3,
@@ -1699,14 +1224,14 @@
         "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-11T00:49:20.000Z",
+      "lastSeen": "2026-12-11T18:48:24.000Z",
       "evidence": [
         {
-          "title": "erpnext-helpdesk: the sign-in times out after the Keycloak callback",
-          "url": "https://github.com/catenahq/catena-templates/issues/747",
+          "title": "\"Cannot Fetch Values\" on + Add Expense Claim despite a User Permission for that exact Company",
+          "url": "https://github.com/Mobioos/hrms/issues/5545",
           "source": "github",
-          "createdAt": "2026-12-11T00:49:20.000Z",
-          "excerpt": "On #670 and on the image-pin runs 47801018696, 48058876141 and 48318050005, sign_in, update_newest, update_oldest and rollback fail with: login POST failed (transport): . The Keycloak callback to the frontend answers 302"
+          "createdAt": "2026-12-11T18:48:24.000Z",
+          "excerpt": "> Issue d'origine : `https://github.com/frappe/hrms/issues/5545` > Ouverte par `rishatcogitohive` le 2026-10-29 --- ## Information about bug On a site with **two companies** (call them Company A and Company B), a user wh"
         }
       ],
       "opportunityCard": {
@@ -1733,7 +1258,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "fbbrsf:v1",
+      "cardKey": "osfkuz:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -1741,16 +1266,583 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「erpnext-helpdesk: the sign-in times out after the Keycloak c」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"erpnext-helpdesk: the sign-in times out after th\" — make this failing step reliable for support teams"
+          "zh": "关于「\"Cannot Fetch Values\" on + Add Expense Claim despite a User 」：给客服团队把这个老出错的环节做稳",
+          "en": "Re: \"\"Cannot Fetch Values\" on + Add Expense Claim des\" — make this failing step reliable for support teams"
         },
         "who": {
           "zh": "客服团队",
           "en": "support teams"
         },
         "why": {
-          "zh": "公开讨论里有人在问「erpnext-helpdesk: the sign-in times out after the Keycloak c」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"erpnext-helpdesk: the sign-in times out after the Keycloak c\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「\"Cannot Fetch Values\" on + Add Expense Claim despite a User 」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"\"Cannot Fetch Values\" on + Add Expense Claim despite a User \" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "support-transcripts-gateway-loses-an-environment-http-domain-when-th",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "Gateway loses an environment HTTP domain when the CP re-saves the same host; context-path APIs…",
+      "score": 29,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 14.7,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-11T16:20:35.000Z",
+      "evidence": [
+        {
+          "title": "Gateway loses an environment HTTP domain when the CP re-saves the same host; context-path APIs 404 until restart",
+          "url": "https://github.com/gravitee-io/issues/issues/12173",
+          "source": "github",
+          "createdAt": "2026-12-11T16:20:35.000Z",
+          "excerpt": "Describe the bug : ------------------ Saving environment Access Points in Cockpit can make every context-path API on that environment return 404 until the gateway restarts, even when only Portal fields change. The DB sti"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1tu7tck:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Gateway loses an environment HTTP domain when the CP re-save」：给客服团队把这个老出错的环节做稳",
+          "en": "Re: \"Gateway loses an environment HTTP domain when th\" — make this failing step reliable for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Gateway loses an environment HTTP domain when the CP re-save」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Gateway loses an environment HTTP domain when the CP re-save\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "support-transcripts-get-error-when-click-report-unpaid-expense-claim",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "Get Error when click Report - Unpaid Expense Claim",
+      "score": 29,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 14.7,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-11T17:33:37.000Z",
+      "evidence": [
+        {
+          "title": "Get Error when click Report - Unpaid Expense Claim",
+          "url": "https://github.com/Mobioos/hrms/issues/5144",
+          "source": "github",
+          "createdAt": "2026-12-11T17:33:37.000Z",
+          "excerpt": "> Issue d'origine : `https://github.com/frappe/hrms/issues/5144` > Ouverte par `gzbenson` le 2026-08-23 > Fermée le 2026-08-23 --- ### Information about bug Get Error when click Report - Unpaid Expense Claim ### Module H"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1v606pd:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Get Error when click Report - Unpaid Expense Claim」：给客服团队把这个老出错的环节做稳",
+          "en": "Re: \"Get Error when click Report - Unpaid Expense Cla\" — make this failing step reliable for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Get Error when click Report - Unpaid Expense Claim」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Get Error when click Report - Unpaid Expense Claim\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "support-transcripts-gko-admission-slows-with-api-count-and-ooms-on-b",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "GKO admission slows with API count and OOMs on bulk apply",
+      "score": 29,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 14.8,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-11T18:51:01.000Z",
+      "evidence": [
+        {
+          "title": "GKO admission slows with API count and OOMs on bulk apply",
+          "url": "https://github.com/gravitee-io/issues/issues/12174",
+          "source": "github",
+          "createdAt": "2026-12-11T18:51:01.000Z",
+          "excerpt": "Describe the bug : ------------------ On every ApiV4Definition create/update, the validating webhook's context path check (`ValidateNoConflictingPath`) does a full, uncached LIST of all ApiDefinitions and ApiV4Definition"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1uh1027:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「GKO admission slows with API count and OOMs on bulk apply」：给客服团队把这个老出错的环节做稳",
+          "en": "Re: \"GKO admission slows with API count and OOMs on b\" — make this failing step reliable for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「GKO admission slows with API count and OOMs on bulk apply」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"GKO admission slows with API count and OOMs on bulk apply\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "support-transcripts-page-people-not-found",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "page people not found",
+      "score": 29,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 14.8,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-11T17:55:20.000Z",
+      "evidence": [
+        {
+          "title": "page people not found",
+          "url": "https://github.com/Mobioos/hrms/issues/5356",
+          "source": "github",
+          "createdAt": "2026-12-11T17:55:20.000Z",
+          "excerpt": "> Issue d'origine : `https://github.com/frappe/hrms/issues/5356` > Ouverte par `matiyas-develop` le 2026-10-05 > Fermée le 2026-12-03 --- ### Information about bug { \"exc_type\": \"DoesNotExistError\", \"_server_messages\": \""
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "ss5gnx:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「page people not found」：给客服团队把这个老出错的环节做稳",
+          "en": "Re: \"page people not found\" — make this failing step reliable for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「page people not found」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"page people not found\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "support-transcripts-the-ready-made-gallery-says-your-message-was-not",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "The ready-made gallery says \"Your message was not sent; it is still in the box\" when the Engine…",
+      "score": 29,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 15,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-12T05:21:09.000Z",
+      "evidence": [
+        {
+          "title": "The ready-made gallery says \"Your message was not sent; it is still in the box\" when the Engine can't be reached, but it has no box and Karim wrote no message",
+          "url": "https://github.com/growthmora/gtmworks/issues/2879",
+          "source": "github",
+          "createdAt": "2026-12-12T05:21:09.000Z",
+          "excerpt": "## What is wrong The ready-made gallery has no message box: \"Add it\" sends Lead a message the server builds from the role. When that send fails because the Engine cannot be reached, the gallery shows the Conversation's w"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1f6vvot:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「The ready-made gallery says \"Your message was not sent; it i」：给客服团队把这个老出错的环节做稳",
+          "en": "Re: \"The ready-made gallery says \"Your message was no\" — make this failing step reliable for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「The ready-made gallery says \"Your message was not sent; it i」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"The ready-made gallery says \"Your message was not sent; it i\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "support-transcripts-triple-duplicate-error-messages-thrown-when-a-us",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "Triple duplicate error messages thrown when a user without permissions tries to delete or other…",
+      "score": 29,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 14.7,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-11T16:22:00.000Z",
+      "evidence": [
+        {
+          "title": "Triple duplicate error messages thrown when a user without permissions tries to delete or other Action a shift from the Roster view",
+          "url": "https://github.com/Mobioos/hrms/issues/4744",
+          "source": "github",
+          "createdAt": "2026-12-11T16:22:00.000Z",
+          "excerpt": "> Issue d'origine : `https://github.com/frappe/hrms/issues/4744` > Ouverte par `pphatangare` le 2026-06-21 --- ### Information about bug When a user (such as an intern or employee without explicitly granted Delete permis"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1eabmql:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Triple duplicate error messages thrown when a user without p」：给客服团队把这个老出错的环节做稳",
+          "en": "Re: \"Triple duplicate error messages thrown when a us\" — make this failing step reliable for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Triple duplicate error messages thrown when a user without p」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Triple duplicate error messages thrown when a user without p\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "invoice-export-creating-a-quote-with-lineamounttypes-quotelinea",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Creating a Quote with LineAmountTypes = QuoteLineAmountTypes.NOTAX response returns…",
+      "score": 28,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 14.1,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-10T11:27:56.000Z",
+      "evidence": [
+        {
+          "title": "Creating a Quote with LineAmountTypes = QuoteLineAmountTypes.NOTAX response returns LineAmountTypes = NONE",
+          "url": "https://github.com/XeroAPI/Xero-NetStandard/issues/687",
+          "source": "github",
+          "createdAt": "2026-12-10T11:27:56.000Z",
+          "excerpt": "**SDK you're using** - Version 12.4.0 **Describe the bug** Creating a Quote with LineAmountTypes = QuoteLineAmountTypes.NOTAX response returns LineAmountTypes = NONE **To Reproduce** We are using the Xero.NetStandard.OAu"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "jbiyus:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "bookkeeper",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Creating a Quote with LineAmountTypes = QuoteLineAmountTypes」：给代账会计和管报销的财务把这个老出错的环节做稳",
+          "en": "Re: \"Creating a Quote with LineAmountTypes = QuoteLin\" — make this failing step reliable for bookkeepers and finance staff"
+        },
+        "who": {
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Creating a Quote with LineAmountTypes = QuoteLineAmountTypes」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Creating a Quote with LineAmountTypes = QuoteLineAmountTypes\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -1764,11 +1856,11 @@
       "nicheId": "support-transcripts",
       "nicheLabel": "Support tooling and transcript exports",
       "title": "Gemini Transcribe 1",
-      "score": 29,
+      "score": 28,
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.9,
+        "recency": 14.4,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1841,496 +1933,10 @@
       "tier": "opportunity"
     },
     {
-      "id": "support-transcripts-hardware-checks-shipped-not-yet-seen-on-the-real",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "Hardware checks: shipped, not yet seen on the real device",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.9,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-11T04:57:07.000Z",
-      "evidence": [
-        {
-          "title": "Hardware checks: shipped, not yet seen on the real device",
-          "url": "https://github.com/homeframe/homeframe/issues/262",
-          "source": "github",
-          "createdAt": "2026-12-11T04:57:07.000Z",
-          "excerpt": "Everything here is built and shipped. It just hasn't been seen on the real device yet. One list so the per-feature issues can close. Tick a line when it's been checked; if one fails, open a bug and link it. If you have o"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1u656nx:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Hardware checks: shipped, not yet seen on the real device」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"Hardware checks: shipped, not yet seen on the re\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Hardware checks: shipped, not yet seen on the real device」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Hardware checks: shipped, not yet seen on the real device\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "support-transcripts-nullpointerexception-date-must-not-be-null-on-fi",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "NullPointerException \"date must not be null\" on first login when password policy has expiration…",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.5,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-10T09:49:18.000Z",
-      "evidence": [
-        {
-          "title": "NullPointerException \"date must not be null\" on first login when password policy has expiration and user is created during scime",
-          "url": "https://github.com/gravitee-io/issues/issues/12169",
-          "source": "github",
-          "createdAt": "2026-12-10T09:49:18.000Z",
-          "excerpt": "Describe the bug : ------------------ The first login of a user created through SCIM fails with `date must not be null` when the identity provider’s password policy has a non-zero expiration. The same credentials succeed"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1cajtx5:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「NullPointerException \"date must not be null\" on first login 」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"NullPointerException \"date must not be null\" on \" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「NullPointerException \"date must not be null\" on first login 」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"NullPointerException \"date must not be null\" on first login \" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "support-transcripts-page-cache-not-purged-for-non-latin-urls-when-a-",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "Page cache not purged for non-Latin URLs when a short word repeats inside a later word of the…",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-10T12:20:23.000Z",
-      "evidence": [
-        {
-          "title": "Page cache not purged for non-Latin URLs when a short word repeats inside a later word of the slug",
-          "url": "https://github.com/wp-media/wp-rocket/issues/9378",
-          "source": "github",
-          "createdAt": "2026-12-10T12:20:23.000Z",
-          "excerpt": "**Describe the bug** When a post's slug contains non-Latin words and a short word also appears inside a **later** word of the same slug (example Hebrew `/◊û◊î-◊ï◊û◊î/`), clearing that post's cache does nothing. \"Clear th"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "8nysi:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Page cache not purged for non-Latin URLs when a short word r」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"Page cache not purged for non-Latin URLs when a \" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Page cache not purged for non-Latin URLs when a short word r」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Page cache not purged for non-Latin URLs when a short word r\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "support-transcripts-plugin-forks-lose-the-selected-claude-account-wh",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "Plugin forks lose the selected Claude account when the native transcript is missing",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-11T08:19:27.000Z",
-      "evidence": [
-        {
-          "title": "Plugin forks lose the selected Claude account when the native transcript is missing",
-          "url": "https://github.com/openclaw/openclaw/issues/218276",
-          "source": "github",
-          "createdAt": "2026-12-11T08:19:27.000Z",
-          "excerpt": "A plugin can fork a Claude CLI chat on its selected subscription account while Claude’s native session file exists. If that file is gone, the same fork fails even though OpenClaw still has the conversation and the select"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "rdegxy:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Plugin forks lose the selected Claude account when the nativ」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"Plugin forks lose the selected Claude account wh\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Plugin forks lose the selected Claude account when the nativ」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Plugin forks lose the selected Claude account when the nativ\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "support-transcripts-route-tickets-to-team-and-assignee-status-from-t",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "Route tickets to team (and assignee/status) from Ticket Type",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.9,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-11T06:47:31.000Z",
-      "evidence": [
-        {
-          "title": "Route tickets to team (and assignee/status) from Ticket Type",
-          "url": "https://github.com/UnityAppSuite/unity-helpdesk/issues/48",
-          "source": "github",
-          "createdAt": "2026-12-11T06:47:31.000Z",
-          "excerpt": "Transport → Bug), nothing else changes. The ticket stays in its current team (default **Calling Team**, set by the edu_quality Property Setter `HD Ticket-agent_group-default`), keeps its assignee and keeps its status, so"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "10lo54b:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Route tickets to team (and assignee/status) from Ticket Type」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"Route tickets to team (and assignee/status) from\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Route tickets to team (and assignee/status) from Ticket Type」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Route tickets to team (and assignee/status) from Ticket Type\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "support-transcripts-the-product-contact-labels-are-not-set-for-some-",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "The product & contact labels are not set for some products and topics",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.7,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-10T21:11:19.000Z",
-      "evidence": [
-        {
-          "title": "The product & contact labels are not set for some products and topics",
-          "url": "https://github.com/mozilla/sumo/issues/3505",
-          "source": "github",
-          "createdAt": "2026-12-10T21:11:19.000Z",
-          "excerpt": "**Describe the bug** _Mozilla VPN_ **Missing product but contact label is set correctly** https://mozilladev.zendesk.com/agent/tickets/500352 -- [topic] I can't connect to Mozilla VPN https://mozilladev.zendesk.com/agent"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "oxohts:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「The product & contact labels are not set for some products a」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"The product & contact labels are not set for som\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「The product & contact labels are not set for some products a」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"The product & contact labels are not set for some products a\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "dev-workflow-configure-dependabot-for-automated-dependency-up",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "Configure Dependabot for automated dependency updates",
+      "id": "invoice-export-an-entity-with-no-anexo-24-files-migrates-from-a",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "An entity with no Anexo 24 files migrates from a spreadsheet: chart and opening trial balance…",
       "score": 27,
       "breakdown": {
         "frequency": 3,
@@ -2347,14 +1953,14 @@
         "manual"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-11T08:58:26.000Z",
+      "lastSeen": "2026-12-12T05:15:16.000Z",
       "evidence": [
         {
-          "title": "Configure Dependabot for automated dependency updates",
-          "url": "https://github.com/OneBusAway/watchdog/issues/654",
+          "title": "An entity with no Anexo 24 files migrates from a spreadsheet: chart and opening trial balance by CSV, through the same engine",
+          "url": "https://github.com/sedecim-com/Accounting/issues/1359",
           "source": "github",
-          "createdAt": "2026-12-11T08:58:26.000Z",
-          "excerpt": "Dependencies, Docker base images, Docker Compose images, and GitHub Actions can become outdated over time. Keeping these components updated manually makes it easier to miss newer versions, maintenance releases, and impor"
+          "createdAt": "2026-12-12T05:15:16.000Z",
+          "excerpt": "## Goal An entity with no Anexo 24 files migrates from a spreadsheet: chart and opening trial balance by CSV, through the same engine. ## Tranche and context - **Tranche:** new (review of 12 December 2026) · theme «Movin"
         }
       ],
       "opportunityCard": {
@@ -2372,7 +1978,7 @@
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
         "total": 32,
-        "audience": "unknown",
+        "audience": "ops",
         "validation": "interview",
         "riskFlags": [
           "single-source",
@@ -2381,24 +1987,24 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "cx96nc:v1",
+      "cardKey": "1sk3wib:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "indie-dev",
+        "persona": "bookkeeper",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Configure Dependabot for automated dependency updates」：给独立开发者把这件反复手动折腾的事一步做完",
-          "en": "Re: \"Configure Dependabot for automated dependency up\" — turn this repeated manual chore into one step for indie developers"
+          "zh": "关于「An entity with no Anexo 24 files migrates from a spreadsheet」：给代账会计和管报销的财务把这件反复手动折腾的事一步做完",
+          "en": "Re: \"An entity with no Anexo 24 files migrates from a\" — turn this repeated manual chore into one step for bookkeepers and finance staff"
         },
         "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Configure Dependabot for automated dependency updates」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Configure Dependabot for automated dependency updates\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「An entity with no Anexo 24 files migrates from a spreadsheet」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"An entity with no Anexo 24 files migrates from a spreadsheet\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -2408,15 +2014,693 @@
       "tier": "lead"
     },
     {
-      "id": "invoice-export-requirements-architecture-handloading-node-finde",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "Requirements & Architecture: Handloading Node Finder (macOS SwiftUI)",
+      "id": "scheduling-cross-namespace-variation-sharing",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Cross-namespace variation sharing",
       "score": 27,
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.9,
+        "recency": 15,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-12T04:48:53.000Z",
+      "evidence": [
+        {
+          "title": "Cross-namespace variation sharing",
+          "url": "https://github.com/casehubio/platform/issues/1132",
+          "source": "github",
+          "createdAt": "2026-12-12T04:48:53.000Z",
+          "excerpt": "## Context Cross-cutting concern for casehubio/platform#1122 (Adaptive Intent Pipeline). Patterns learned in one domain could transfer to structurally similar intents in others. \"Cancel my X\" is structurally the same whe"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "qq682o:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Cross-namespace variation sharing」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Cross-namespace variation sharing\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Cross-namespace variation sharing」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Cross-namespace variation sharing\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "support-transcripts-track-employee-document-expiry-residence-visa-em",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "Track employee document expiry (residence visa, Emirates ID, passport, labour card, health…",
+      "score": 27,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 4,
+        "recency": 14.8,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "manual"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-11T18:30:17.000Z",
+      "evidence": [
+        {
+          "title": "Track employee document expiry (residence visa, Emirates ID, passport, labour card, health insurance), remind HR and the employee ahead of time, and start a renewal checklist",
+          "url": "https://github.com/Jalalidin/sullam/issues/504",
+          "source": "github",
+          "createdAt": "2026-12-11T18:30:17.000Z",
+          "excerpt": "HR teams usually keep these dates in a spreadsheet, and a missed renewal is found late. The employee often holds the renewed passport, so the reminder has to reach them too, not only HR. ## Current behaviour Checked agai"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 3,
+          "feasibility": 6,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "16lrgf5:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Track employee document expiry (residence visa, Emirates ID,」：给客服团队把这件反复手动折腾的事一步做完",
+          "en": "Re: \"Track employee document expiry (residence visa, \" — turn this repeated manual chore into one step for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Track employee document expiry (residence visa, Emirates ID,」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Track employee document expiry (residence visa, Emirates ID,\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "dev-workflow-ci-debug-quality-gates-run-48937503675",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "ci-debug quality gates (run 48937503675)",
+      "score": 26,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 0,
+        "recency": 15,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-12T05:48:14.000Z",
+      "evidence": [
+        {
+          "title": "ci-debug quality gates (run 48937503675)",
+          "url": "https://github.com/openairymax/agentrt/issues/3191",
+          "source": "github",
+          "createdAt": "2026-12-12T05:48:14.000Z",
+          "excerpt": "Job: quality-gate Step: quality gates Run: 48937503675 https://github.com/openairymax/agentrt/actions/runs/48937503675 Log: /tmp/quality-gate.log（runner 临时文件，运行结束即销毁） Artifact: quality-gate-logs（随 run 归档，run 页面可下载；下方正文为节"
+        },
+        {
+          "title": "ci-debug quality gates (run 48937503675)",
+          "url": "https://github.com/openairymax/agentrt/issues/3191",
+          "source": "github",
+          "createdAt": "2026-12-12T05:48:14.000Z",
+          "excerpt": "Job: quality-gate Step: quality gates Run: 48937503675 https://github.com/openairymax/agentrt/actions/runs/48937503675 Log: /tmp/quality-gate.log（runner 临时文件，运行结束即销毁） Artifact: quality-gate-logs（随 run 归档，run 页面可下载；下方正文为节"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 2,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 22,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "18kfds:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "indie-dev",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「ci-debug quality gates (run 48937503675)」：给独立开发者把这个麻烦解决掉",
+          "en": "Re: \"ci-debug quality gates (run 48937503675)\" — remove this friction for indie developers"
+        },
+        "who": {
+          "zh": "独立开发者",
+          "en": "indie developers"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「ci-debug quality gates (run 48937503675)」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"ci-debug quality gates (run 48937503675)\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "dev-workflow-libfile-skills-json-2",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "LIBFILE:skills.json:2",
+      "score": 26,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 0,
+        "recency": 15,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-12T05:30:14.000Z",
+      "evidence": [
+        {
+          "title": "LIBFILE:skills.json:2",
+          "url": "https://github.com/Alambrator100k/Skills-Library/issues/9",
+          "source": "github",
+          "createdAt": "2026-12-12T05:30:11.000Z",
+          "excerpt": "featured\": true, \"repoShort\": \"obra/superpowers\", \"repoPath\": \"obra/superpowers/tree/main/skills/systematic-debugging\" }, { \"id\": 104, \"name\": \"resend/email-best-practices\", \"repo\": \"resend/resend-skills/tree/main/skills"
+        },
+        {
+          "title": "LIBFILE:skills.json:4",
+          "url": "https://github.com/Alambrator100k/Skills-Library/issues/11",
+          "source": "github",
+          "createdAt": "2026-12-12T05:30:14.000Z",
+          "excerpt": "er handling.\", \"cat\": \"بحث وكتابة\", \"src\": \"BehiSecc\", \"install\": \"git clone https://github.com/geekjourneyx/md2wechat-skill.git\", \"featured\": false, \"repoShort\": \"geekjourneyx/md2wechat-skill\", \"repoPath\": \"geekjourneyx"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 2,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 22,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1q1z7x5:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "indie-dev",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「LIBFILE:skills.json:2」：给独立开发者把这个麻烦解决掉",
+          "en": "Re: \"LIBFILE:skills.json:2\" — remove this friction for indie developers"
+        },
+        "who": {
+          "zh": "独立开发者",
+          "en": "indie developers"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「LIBFILE:skills.json:2」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"LIBFILE:skills.json:2\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "dev-workflow-rewrite-the-docs-site-s-pages-navigation-and-rep",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "Rewrite the docs site's pages, navigation and repo sections as external documentation",
+      "score": 26,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 0,
+        "recency": 15,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-12T05:50:46.000Z",
+      "evidence": [
+        {
+          "title": "Rewrite the docs site's pages, navigation and repo sections as external documentation",
+          "url": "https://github.com/cvillarr23/fantasy-project/issues/138",
+          "source": "github",
+          "createdAt": "2026-12-12T05:50:46.000Z",
+          "excerpt": "Part of #132 Step 3 of the external-documentation epic: bring this repo's own pages and the docs site's structure in line with the [docs style guide](https://github.com/cvillarr23/fantasy-project/blob/main/docs/contribut"
+        },
+        {
+          "title": "Rewrite the docs site's pages, navigation and repo sections as external documentation",
+          "url": "https://github.com/cvillarr23/fantasy-project/issues/138",
+          "source": "github",
+          "createdAt": "2026-12-12T05:50:46.000Z",
+          "excerpt": "Part of #132 Step 3 of the external-documentation epic: bring this repo's own pages and the docs site's structure in line with the [docs style guide](https://github.com/cvillarr23/fantasy-project/blob/main/docs/contribut"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 2,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 22,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "dd2p0x:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "indie-dev",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Rewrite the docs site's pages, navigation and repo sections 」：给独立开发者把这个麻烦解决掉",
+          "en": "Re: \"Rewrite the docs site's pages, navigation and re\" — remove this friction for indie developers"
+        },
+        "who": {
+          "zh": "独立开发者",
+          "en": "indie developers"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Rewrite the docs site's pages, navigation and repo sections 」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Rewrite the docs site's pages, navigation and repo sections \" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "dev-workflow-search-and-geocoding-recommended-improvements-ar",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "Search and geocoding: recommended improvements (ArcGIS vs AWS Places comparison)",
+      "score": 26,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 0,
+        "recency": 15,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-12T05:50:23.000Z",
+      "evidence": [
+        {
+          "title": "Search and geocoding: recommended improvements (ArcGIS vs AWS Places comparison)",
+          "url": "https://github.com/TAK-NZ/CloudTAK/issues/315",
+          "source": "github",
+          "createdAt": "2026-12-12T05:50:23.000Z",
+          "excerpt": "Analysis only. No code has been changed. Evidence base: - The comparison is in the appendix at the end of this issue: 129 forward queries and 30 reverse points, ArcGIS (via map.test.tak.nz) against AWS Places v2. Its Arc"
+        },
+        {
+          "title": "Search and geocoding: recommended improvements (ArcGIS vs AWS Places comparison)",
+          "url": "https://github.com/TAK-NZ/CloudTAK/issues/315",
+          "source": "github",
+          "createdAt": "2026-12-12T05:50:23.000Z",
+          "excerpt": "Analysis only. No code has been changed. Evidence base: - The comparison is in the appendix at the end of this issue: 129 forward queries and 30 reverse points, ArcGIS (via map.test.tak.nz) against AWS Places v2. Its Arc"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 2,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 22,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "oeix35:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "indie-dev",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Search and geocoding: recommended improvements (ArcGIS vs AW」：给独立开发者把这个麻烦解决掉",
+          "en": "Re: \"Search and geocoding: recommended improvements (\" — remove this friction for indie developers"
+        },
+        "who": {
+          "zh": "独立开发者",
+          "en": "indie developers"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Search and geocoding: recommended improvements (ArcGIS vs AW」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Search and geocoding: recommended improvements (ArcGIS vs AW\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "scheduling-usability-feedback-from-a-hands-on-front-desk-te",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Usability feedback from a hands-on front-desk test: patient names, search, today view, mobile",
+      "score": 26,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 0,
+        "recency": 15,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-12T03:57:39.000Z",
+      "evidence": [
+        {
+          "title": "Usability feedback from a hands-on front-desk test: patient names, search, today view, mobile",
+          "url": "https://github.com/Raktim94/Vaidyantra/issues/144",
+          "source": "github",
+          "createdAt": "2026-12-12T03:57:39.000Z",
+          "excerpt": "I ran the current `main` locally (staff-mode and plain demo mode, synthetic data) and went through it like a front-desk user: signed in as each demo role, registered patients, hit the duplicate check, booked, checked in "
+        },
+        {
+          "title": "Usability feedback from a hands-on front-desk test: patient names, search, today view, mobile",
+          "url": "https://github.com/Raktim94/Vaidyantra/issues/144",
+          "source": "github",
+          "createdAt": "2026-12-12T03:57:39.000Z",
+          "excerpt": "I ran the current `main` locally (staff-mode and plain demo mode, synthetic data) and went through it like a front-desk user: signed in as each demo role, registered patients, hit the duplicate check, booked, checked in "
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 2,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 22,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "4zajdm:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Usability feedback from a hands-on front-desk test: patient 」：给天天排期、约时间的人把这个麻烦解决掉",
+          "en": "Re: \"Usability feedback from a hands-on front-desk te\" — remove this friction for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Usability feedback from a hands-on front-desk test: patient 」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Usability feedback from a hands-on front-desk test: patient \" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "solo-crm-salesagent-auto-sends-model-written-prices-and-d",
+      "nicheId": "solo-crm",
+      "nicheLabel": "CRM complexity for solo founders",
+      "title": "SalesAgent auto-sends model-written prices and discounts unchecked: the deal record clamps the…",
+      "score": 26,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 0,
+        "recency": 15,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-12T05:21:26.000Z",
+      "evidence": [
+        {
+          "title": "SalesAgent auto-sends model-written prices and discounts unchecked: the deal record clamps the discount to the owner's cap, but the customer receives whatever the model wrote (40% and 3000 EGP against a 10% cap and a 5000 EGP catalog price)",
+          "url": "https://github.com/imMamdouhaboammar/whatsapp-agent/issues/318",
+          "source": "github",
+          "createdAt": "2026-12-12T05:21:26.000Z",
+          "excerpt": "> Research ID: `WA-RSCH-25` · Verified against `main` HEAD `1842df9` on 2026-12-12 (cited files unchanged and repros re-run on `0c65521`). All links are pinned to that commit. Part of #315. After the model answers, the c"
+        },
+        {
+          "title": "SalesAgent auto-sends model-written prices and discounts unchecked: the deal record clamps the discount to the owner's cap, but the customer receives whatever the model wrote (40% and 3000 EGP against a 10% cap and a 5000 EGP catalog price)",
+          "url": "https://github.com/imMamdouhaboammar/whatsapp-agent/issues/318",
+          "source": "github",
+          "createdAt": "2026-12-12T05:21:26.000Z",
+          "excerpt": "> Research ID: `WA-RSCH-25` · Verified against `main` HEAD `1842df9` on 2026-12-12 (cited files unchanged and repros re-run on `0c65521`). All links are pinned to that commit. Part of #315. After the model answers, the c"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 2,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 22,
+        "audience": "solo",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1q5zx77:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "solo-founder",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「SalesAgent auto-sends model-written prices and discounts unc」：给一个人干全部活的独立创业者把这个麻烦解决掉",
+          "en": "Re: \"SalesAgent auto-sends model-written prices and d\" — remove this friction for solo founders doing everything themselves"
+        },
+        "who": {
+          "zh": "一个人干全部活的独立创业者",
+          "en": "solo founders doing everything themselves"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「SalesAgent auto-sends model-written prices and discounts unc」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"SalesAgent auto-sends model-written prices and discounts unc\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "invoice-export-requirements-architecture-handloading-node-finde",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Requirements & Architecture: Handloading Node Finder (macOS SwiftUI)",
+      "score": 26,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 4,
+        "recency": 14.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2489,390 +2773,41 @@
       "tier": "lead"
     },
     {
-      "id": "invoice-export-distributor-workspace",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "Distributor workspace",
-      "score": 26,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-11T07:04:37.000Z",
-      "evidence": [
-        {
-          "title": "Distributor workspace",
-          "url": "https://github.com/arunsoman/FinancialServicesPlatform/issues/26",
-          "source": "github",
-          "createdAt": "2026-12-11T07:04:37.000Z",
-          "excerpt": "# MiSME Distributor Workspace — Requirements Discovery Brief ## 0. Scope, evidence, and prototype conventions This brief covers Section 7 in blueprint order and treats every quoted bullet as a **Blueprint requirement**. "
-        },
-        {
-          "title": "Distributor workspace",
-          "url": "https://github.com/arunsoman/FinancialServicesPlatform/issues/26",
-          "source": "github",
-          "createdAt": "2026-12-11T07:04:37.000Z",
-          "excerpt": "# MiSME Distributor Workspace — Requirements Discovery Brief ## 0. Scope, evidence, and prototype conventions This brief covers Section 7 in blueprint order and treats every quoted bullet as a **Blueprint requirement**. "
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "ejkpm2:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "bookkeeper",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Distributor workspace」：给代账会计和管报销的财务把这个麻烦解决掉",
-          "en": "Re: \"Distributor workspace\" — remove this friction for bookkeepers and finance staff"
-        },
-        "who": {
-          "zh": "代账会计和管报销的财务",
-          "en": "bookkeepers and finance staff"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Distributor workspace」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Distributor workspace\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "invoice-export-misme-manufacturer-workspace-6",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "MiSME Manufacturer Workspace -6",
-      "score": 26,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 14.9,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-11T06:31:48.000Z",
-      "evidence": [
-        {
-          "title": "MiSME Manufacturer Workspace -6",
-          "url": "https://github.com/arunsoman/FinancialServicesPlatform/issues/25",
-          "source": "github",
-          "createdAt": "2026-12-11T06:31:48.000Z",
-          "excerpt": "# MiSME Manufacturer Workspace ## Requirements Discovery Brief — Master Product Blueprint v1.0, Section 6 ### Scope and interpretation Only Section 6 was supplied for this brief. References to Sections 3–5 below are ther"
-        },
-        {
-          "title": "MiSME Manufacturer Workspace -6",
-          "url": "https://github.com/arunsoman/FinancialServicesPlatform/issues/25",
-          "source": "github",
-          "createdAt": "2026-12-11T06:31:48.000Z",
-          "excerpt": "# MiSME Manufacturer Workspace ## Requirements Discovery Brief — Master Product Blueprint v1.0, Section 6 ### Scope and interpretation Only Section 6 was supplied for this brief. References to Sections 3–5 below are ther"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1xrnch3:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "bookkeeper",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「MiSME Manufacturer Workspace -6」：给代账会计和管报销的财务把这个麻烦解决掉",
-          "en": "Re: \"MiSME Manufacturer Workspace -6\" — remove this friction for bookkeepers and finance staff"
-        },
-        "who": {
-          "zh": "代账会计和管报销的财务",
-          "en": "bookkeepers and finance staff"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「MiSME Manufacturer Workspace -6」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"MiSME Manufacturer Workspace -6\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "invoice-export-misme-section-5-requirements-discovery-brief",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "MiSME Section 5 requirements discovery brief",
-      "score": 26,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 14.9,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-11T06:15:57.000Z",
-      "evidence": [
-        {
-          "title": "MiSME Section 5 requirements discovery brief",
-          "url": "https://github.com/arunsoman/FinancialServicesPlatform/issues/24",
-          "source": "github",
-          "createdAt": "2026-12-11T06:15:57.000Z",
-          "excerpt": "# MiSME Section 5 requirements discovery brief **Purpose:** clickable UI prototype, with no backend **Blueprint:** Section 5, “Common Business Management Modules” **Audience:** product owner, designer, and prototype deve"
-        },
-        {
-          "title": "MiSME Section 5 requirements discovery brief",
-          "url": "https://github.com/arunsoman/FinancialServicesPlatform/issues/24",
-          "source": "github",
-          "createdAt": "2026-12-11T06:15:57.000Z",
-          "excerpt": "# MiSME Section 5 requirements discovery brief **Purpose:** clickable UI prototype, with no backend **Blueprint:** Section 5, “Common Business Management Modules” **Audience:** product owner, designer, and prototype deve"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "iibkol:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "bookkeeper",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「MiSME Section 5 requirements discovery brief」：给代账会计和管报销的财务把这个麻烦解决掉",
-          "en": "Re: \"MiSME Section 5 requirements discovery brief\" — remove this friction for bookkeepers and finance staff"
-        },
-        "who": {
-          "zh": "代账会计和管报销的财务",
-          "en": "bookkeepers and finance staff"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「MiSME Section 5 requirements discovery brief」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"MiSME Section 5 requirements discovery brief\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "invoice-export-truck-sales-agent-commercial-vehicle-dealer-pers",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "Truck Sales Agent / Commercial Vehicle Dealer Persona",
-      "score": 26,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-11T07:25:25.000Z",
-      "evidence": [
-        {
-          "title": "Truck Sales Agent / Commercial Vehicle Dealer Persona",
-          "url": "https://github.com/arunsoman/FinancialServicesPlatform/issues/27",
-          "source": "github",
-          "createdAt": "2026-12-11T07:25:25.000Z",
-          "excerpt": "# MiSME Section 8 — Requirements Discovery Brief **Truck Sales Agent / Commercial Vehicle Dealer Persona** **Prototype basis:** clickable UI only; all customers, partners, documents, payments, approvals, and responses ar"
-        },
-        {
-          "title": "Truck Sales Agent / Commercial Vehicle Dealer Persona",
-          "url": "https://github.com/arunsoman/FinancialServicesPlatform/issues/27",
-          "source": "github",
-          "createdAt": "2026-12-11T07:25:25.000Z",
-          "excerpt": "# MiSME Section 8 — Requirements Discovery Brief **Truck Sales Agent / Commercial Vehicle Dealer Persona** **Prototype basis:** clickable UI only; all customers, partners, documents, payments, approvals, and responses ar"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "tltsir:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "bookkeeper",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Truck Sales Agent / Commercial Vehicle Dealer Persona」：给代账会计和管报销的财务把这个麻烦解决掉",
-          "en": "Re: \"Truck Sales Agent / Commercial Vehicle Dealer Pe\" — remove this friction for bookkeepers and finance staff"
-        },
-        "who": {
-          "zh": "代账会计和管报销的财务",
-          "en": "bookkeepers and finance staff"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Truck Sales Agent / Commercial Vehicle Dealer Persona」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Truck Sales Agent / Commercial Vehicle Dealer Persona\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "scheduling-appointment-booking",
+      "id": "scheduling-booking-confirmation-polish-reschedule-cancel-li",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
-      "title": "Appointment Booking",
+      "title": "Booking confirmation polish: reschedule/cancel links, .ics download, redirect URL, and…",
       "score": 26,
       "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 15,
+        "frequency": 3,
+        "intensity": 4,
+        "recency": 13.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
-      "mentions": 2,
+      "mentions": 1,
       "sources": [
         "github"
       ],
-      "signals": [],
+      "signals": [
+        "churn"
+      ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-11T07:13:39.000Z",
+      "lastSeen": "2026-12-10T01:36:04.000Z",
       "evidence": [
         {
-          "title": "Appointment Booking",
-          "url": "https://github.com/JayasriM2005/hospital-management-system/issues/4",
+          "title": "Booking confirmation polish: reschedule/cancel links, .ics download, redirect URL, and single-use links",
+          "url": "https://github.com/VisiOffice/visical/issues/5",
           "source": "github",
-          "createdAt": "2026-12-11T07:13:39.000Z",
-          "excerpt": "Develop the appointment booking module for the Hospital Management System. Tasks: - Book new patient appointments. - Select doctor for appointments. - Set appointment date and time. - View appointment details. - Edit and"
-        },
-        {
-          "title": "Appointment Booking",
-          "url": "https://github.com/JayasriM2005/hospital-management-system/issues/4",
-          "source": "github",
-          "createdAt": "2026-12-11T07:13:39.000Z",
-          "excerpt": "Develop the appointment booking module for the Hospital Management System. Tasks: - Book new patient appointments. - Select doctor for appointments. - Set appointment date and time. - View appointment details. - Edit and"
+          "createdAt": "2026-12-10T01:36:04.000Z",
+          "excerpt": "Round out the invitee booking experience to match Calendly's solo flow. ### Scope - Show direct **Reschedule**, **Cancel**, and **Download .ics** actions on the `@visical/booking` confirmation screen (using `cancel_token"
         }
       ],
       "opportunityCard": {
         "version": 1,
         "dimensions": {
-          "demand": 2,
-          "urgency": 3,
+          "demand": 3,
+          "urgency": 6,
           "feasibility": 2,
           "monetization": 0,
           "confidence": 4,
@@ -2882,7 +2817,7 @@
         },
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
-        "total": 22,
+        "total": 30,
         "audience": "ops",
         "validation": "interview",
         "riskFlags": [
@@ -2892,7 +2827,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "1pwtzt5:v1",
+      "cardKey": "11i90xv:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -2900,367 +2835,23 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Appointment Booking」：给天天排期、约时间的人把这个麻烦解决掉",
-          "en": "Re: \"Appointment Booking\" — remove this friction for people scheduling appointments"
+          "zh": "关于「Booking confirmation polish: reschedule/cancel links, .ics d」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Booking confirmation polish: reschedule/cancel l\" — make this failing step reliable for people scheduling appointments"
         },
         "who": {
           "zh": "天天排期、约时间的人",
           "en": "people scheduling appointments"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Appointment Booking」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Appointment Booking\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Booking confirmation polish: reschedule/cancel links, .ics d」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Booking confirmation polish: reschedule/cancel links, .ics d\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
           "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
         }
       },
-      "tier": "opportunity"
-    },
-    {
-      "id": "scheduling-logic-admin-booking-update-ignores-validation-er",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Logic: admin booking update ignores validation errors; status enums mismatch; double-booking…",
-      "score": 26,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 14.9,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-11T05:44:07.000Z",
-      "evidence": [
-        {
-          "title": "Logic: admin booking update ignores validation errors; status enums mismatch; double-booking possible",
-          "url": "https://github.com/mdsaifullislam/medtour/issues/3",
-          "source": "github",
-          "createdAt": "2026-12-11T05:44:07.000Z",
-          "excerpt": "From the 2026-12-11 code review (High/Medium). - admin/update_booking.php computes a status-transition error but never checks it: invalid transitions are saved anyway. Its status dropdown offers all six statuses for ever"
-        },
-        {
-          "title": "Logic: admin booking update ignores validation errors; status enums mismatch; double-booking possible",
-          "url": "https://github.com/mdsaifullislam/medtour/issues/3",
-          "source": "github",
-          "createdAt": "2026-12-11T05:44:07.000Z",
-          "excerpt": "From the 2026-12-11 code review (High/Medium). - admin/update_booking.php computes a status-transition error but never checks it: invalid transitions are saved anyway. Its status dropdown offers all six statuses for ever"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1vo0htl:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Logic: admin booking update ignores validation errors; statu」：给天天排期、约时间的人把这个麻烦解决掉",
-          "en": "Re: \"Logic: admin booking update ignores validation e\" — remove this friction for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Logic: admin booking update ignores validation errors; statu」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Logic: admin booking update ignores validation errors; statu\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "scheduling-tbx-sync-20261211t081318-2-4",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "tbx-sync 20261211T081318 2/4",
-      "score": 26,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-11T08:13:21.000Z",
-      "evidence": [
-        {
-          "title": "tbx-sync 20261211T081318 2/4",
-          "url": "https://github.com/tbx-apis/tbx-apis.github.io/issues/307",
-          "source": "github",
-          "createdAt": "2026-12-11T08:13:21.000Z",
-          "excerpt": "TBX API Name,API Status,Category,Sub-Category,Detailed Description,Use-Case,Target Customers,Target Industry,Sample Request,Sample Response,Pre-Requisite Vehicle RC Status Check,Available for Future,Asset Verification,Ve"
-        },
-        {
-          "title": "tbx-sync 20261211T081318 2/4",
-          "url": "https://github.com/tbx-apis/tbx-apis.github.io/issues/307",
-          "source": "github",
-          "createdAt": "2026-12-11T08:13:21.000Z",
-          "excerpt": "TBX API Name,API Status,Category,Sub-Category,Detailed Description,Use-Case,Target Customers,Target Industry,Sample Request,Sample Response,Pre-Requisite Vehicle RC Status Check,Available for Future,Asset Verification,Ve"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1jcyszb:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「tbx-sync 20261211T081318 2/4」：给天天排期、约时间的人把这个麻烦解决掉",
-          "en": "Re: \"tbx-sync 20261211T081318 2/4\" — remove this friction for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「tbx-sync 20261211T081318 2/4」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"tbx-sync 20261211T081318 2/4\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "scheduling-truck-sales-agent-commercial-vehicle-dealer-pers",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Truck Sales Agent / Commercial Vehicle Dealer Persona",
-      "score": 26,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-11T07:25:25.000Z",
-      "evidence": [
-        {
-          "title": "Truck Sales Agent / Commercial Vehicle Dealer Persona",
-          "url": "https://github.com/arunsoman/FinancialServicesPlatform/issues/27",
-          "source": "github",
-          "createdAt": "2026-12-11T07:25:25.000Z",
-          "excerpt": "# MiSME Section 8 — Requirements Discovery Brief **Truck Sales Agent / Commercial Vehicle Dealer Persona** **Prototype basis:** clickable UI only; all customers, partners, documents, payments, approvals, and responses ar"
-        },
-        {
-          "title": "Truck Sales Agent / Commercial Vehicle Dealer Persona",
-          "url": "https://github.com/arunsoman/FinancialServicesPlatform/issues/27",
-          "source": "github",
-          "createdAt": "2026-12-11T07:25:25.000Z",
-          "excerpt": "# MiSME Section 8 — Requirements Discovery Brief **Truck Sales Agent / Commercial Vehicle Dealer Persona** **Prototype basis:** clickable UI only; all customers, partners, documents, payments, approvals, and responses ar"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1clkgrl:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Truck Sales Agent / Commercial Vehicle Dealer Persona」：给天天排期、约时间的人把这个麻烦解决掉",
-          "en": "Re: \"Truck Sales Agent / Commercial Vehicle Dealer Pe\" — remove this friction for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Truck Sales Agent / Commercial Vehicle Dealer Persona」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Truck Sales Agent / Commercial Vehicle Dealer Persona\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "support-transcripts-orjson-advisory-of-10-dec-2026-vu-691395-5-cves-",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "orjson advisory of 10 Dec 2026 (VU#691395, 5 CVEs, no upstream fix): CDK requires orjson, so…",
-      "score": 26,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 14.9,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-11T03:48:51.000Z",
-      "evidence": [
-        {
-          "title": "orjson advisory of 10 Dec 2026 (VU#691395, 5 CVEs, no upstream fix): CDK requires orjson, so Python connector images and manifest-server ship an affected version",
-          "url": "https://github.com/airbytehq/airbyte-python-cdk/issues/1394",
-          "source": "github",
-          "createdAt": "2026-12-11T03:48:51.000Z",
-          "excerpt": "On 10 Dec 2026 Trail of Bits published five unpatched memory-safety flaws in `orjson` (https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/, CERT/CC VU#691395). The newest `orjson` releas"
-        },
-        {
-          "title": "orjson advisory of 10 Dec 2026 (VU#691395, 5 CVEs, no upstream fix): CDK requires orjson, so Python connector images and manifest-server ship an affected version",
-          "url": "https://github.com/airbytehq/airbyte-python-cdk/issues/1394",
-          "source": "github",
-          "createdAt": "2026-12-11T03:48:51.000Z",
-          "excerpt": "On 10 Dec 2026 Trail of Bits published five unpatched memory-safety flaws in `orjson` (https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/, CERT/CC VU#691395). The newest `orjson` releas"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "o9wwyi:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「orjson advisory of 10 Dec 2026 (VU#691395, 5 CVEs, no upstre」：给客服团队把这个麻烦解决掉",
-          "en": "Re: \"orjson advisory of 10 Dec 2026 (VU#691395, 5 CVE\" — remove this friction for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「orjson advisory of 10 Dec 2026 (VU#691395, 5 CVEs, no upstre」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"orjson advisory of 10 Dec 2026 (VU#691395, 5 CVEs, no upstre\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
+      "tier": "lead"
     },
     {
       "id": "everyday-money-good-application-for-tracking-member-subscriptio",
@@ -3941,11 +3532,339 @@
         }
       },
       "tier": "lead"
+    },
+    {
+      "id": "personal-admin-backup-photos-and-videos-to-google-photos",
+      "nicheId": "personal-admin",
+      "nicheLabel": "Personal admin: documents, photos and contacts",
+      "title": "Backup photos and videos to Google Photos",
+      "score": 25,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 4,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [
+        "seeking"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2020-06-21T15:28:18.000Z",
+      "evidence": [
+        {
+          "title": "Backup photos and videos to Google Photos",
+          "url": "https://webapps.stackexchange.com/questions/143319/backup-photos-and-videos-to-google-photos",
+          "source": "consumerQa",
+          "createdAt": "2020-06-21T15:28:18.000Z",
+          "excerpt": "I am using the app download from https://photos.google.com/apps ( for Windows ) My question, how do I make sure that when I delete uploaded photos/videos from the local folder it won't be deleted in Google Photos? So for"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 2,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 24,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "nwv0kd:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "home-organizer",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Backup photos and videos to Google Photos」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
+          "en": "Re: \"Backup photos and videos to Google Photos\" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
+        },
+        "who": {
+          "zh": "要整理通讯录、照片、文件的人",
+          "en": "people organizing contacts, photos and files"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Backup photos and videos to Google Photos」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Backup photos and videos to Google Photos\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "personal-admin-backup-photos-to-the-cloud-while-traveling",
+      "nicheId": "personal-admin",
+      "nicheLabel": "Personal admin: documents, photos and contacts",
+      "title": "Backup photos to the cloud while traveling?",
+      "score": 25,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 4,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [
+        "seeking"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2022-06-25T10:57:52.000Z",
+      "evidence": [
+        {
+          "title": "Backup photos to the cloud while traveling?",
+          "url": "https://travel.stackexchange.com/questions/71575/backup-photos-to-the-cloud-while-traveling",
+          "source": "consumerQa",
+          "createdAt": "2022-06-25T10:57:52.000Z",
+          "excerpt": "I'm going to travel around China for 3 weeks and I'm thinking how to backup my photo to the cloud (any storage provider is ok) taken with my old Canon 500D. Since I love to take time lapse, I will take several GBs of RAW"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 2,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 24,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "1v4j8ur:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "home-organizer",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Backup photos to the cloud while traveling?」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
+          "en": "Re: \"Backup photos to the cloud while traveling?\" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
+        },
+        "who": {
+          "zh": "要整理通讯录、照片、文件的人",
+          "en": "people organizing contacts, photos and files"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Backup photos to the cloud while traveling?」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Backup photos to the cloud while traveling?\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "personal-admin-duplicate-folders-in-contacts-outlook-2010-merge",
+      "nicheId": "personal-admin",
+      "nicheLabel": "Personal admin: documents, photos and contacts",
+      "title": "Duplicate folders in contacts Outlook 2010 merge them",
+      "score": 25,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 4,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [
+        "seeking"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2016-08-05T07:39:50.000Z",
+      "evidence": [
+        {
+          "title": "Duplicate folders in contacts Outlook 2010 merge them",
+          "url": "https://superuser.com/questions/655968/duplicate-folders-in-contacts-outlook-2010-merge-them",
+          "source": "consumerQa",
+          "createdAt": "2016-08-05T07:39:50.000Z",
+          "excerpt": "I have 4 different folders for Outlook contacts, three personal folders and one suggested contact folder. How do I merge these into one because I have to search all three in order to find one. Thanks."
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 2,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 24,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "14is1mm:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "home-organizer",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Duplicate folders in contacts Outlook 2010 merge them」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
+          "en": "Re: \"Duplicate folders in contacts Outlook 2010 merge\" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
+        },
+        "who": {
+          "zh": "要整理通讯录、照片、文件的人",
+          "en": "people organizing contacts, photos and files"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Duplicate folders in contacts Outlook 2010 merge them」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Duplicate folders in contacts Outlook 2010 merge them\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "personal-admin-extracting-exporting-contacts-in-googleapps-for-",
+      "nicheId": "personal-admin",
+      "nicheLabel": "Personal admin: documents, photos and contacts",
+      "title": "Extracting/Exporting contacts in GoogleApps for Education directory",
+      "score": 25,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 4,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [
+        "seeking"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2018-02-07T08:02:57.000Z",
+      "evidence": [
+        {
+          "title": "Extracting/Exporting contacts in GoogleApps for Education directory",
+          "url": "https://webapps.stackexchange.com/questions/106855/extracting-exporting-contacts-in-googleapps-for-education-directory",
+          "source": "consumerQa",
+          "createdAt": "2018-02-07T08:02:57.000Z",
+          "excerpt": "I don't see a way to export the contacts in Google Apps four Education directory via Google's older/newer layout of contacts.google.com. If there is no such option, Is there any way to extract all contacts displayed in t"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 2,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 24,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "1y5yfgb:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "home-organizer",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Extracting/Exporting contacts in GoogleApps for Education di」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
+          "en": "Re: \"Extracting/Exporting contacts in GoogleApps for \" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
+        },
+        "who": {
+          "zh": "要整理通讯录、照片、文件的人",
+          "en": "people organizing contacts, photos and files"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Extracting/Exporting contacts in GoogleApps for Education di」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Extracting/Exporting contacts in GoogleApps for Education di\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
     }
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2026-12-11T09:15:38.440Z",
+    "at": "2026-12-12T05:53:45.220Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -3968,16 +3887,16 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2026-12-11T09:15:53.756Z",
+    "at": "2026-12-12T05:53:59.770Z",
     "model": "hy-mt2-plus",
     "status": "partial",
     "enabled": true,
     "total": 60,
-    "cached": 24,
-    "pending": 36,
+    "cached": 29,
+    "pending": 31,
     "judged": 0,
-    "kept": 45,
-    "rejected": 15,
+    "kept": 44,
+    "rejected": 16,
     "requests": 0,
     "ratioGuard": false,
     "forceKeepIds": 2,
@@ -3992,14 +3911,14 @@
   "ideaSummary": {
     "version": 4,
     "model": "hy-mt2-plus",
-    "at": "2026-12-11T09:16:52.667Z",
+    "at": "2026-12-12T05:54:44.354Z",
     "enabled": true,
     "status": "partial",
-    "total": 45,
+    "total": 44,
     "cached": 1,
     "generated": 0,
-    "templated": 33,
-    "leads": 11,
+    "templated": 25,
+    "leads": 18,
     "requests": 0,
     "errors": [
       "HTTP 402",

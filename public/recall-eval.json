@@ -1,11 +1,9 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-12-13T13:19:50.133Z",
-  "verdict": "fallback",
-  "method": "legacy",
-  "reasons": [
-    "finalTitleRate 58% < 60%"
-  ],
+  "evaluatedAt": "2026-12-14T07:48:22.283Z",
+  "verdict": "adopt",
+  "method": "relevance",
+  "reasons": [],
   "thresholds": {
     "minFinalTitleRate": 0.6,
     "minItems": 24
@@ -17,20 +15,20 @@
   },
   "global": {
     "relevance": {
-      "raw": 1069,
+      "raw": 1058,
       "itemCount": 60,
-      "recallHits": 429,
-      "finalHits": 35,
-      "recallTitleRate": 0.40130963517305895,
-      "finalTitleRate": 0.5833333333333334
+      "recallHits": 430,
+      "finalHits": 36,
+      "recallTitleRate": 0.4064272211720227,
+      "finalTitleRate": 0.6
     },
     "legacy": {
-      "raw": 1052,
+      "raw": 1050,
       "itemCount": 60,
-      "recallHits": 128,
-      "finalHits": 27,
-      "recallTitleRate": 0.12167300380228137,
-      "finalTitleRate": 0.45
+      "recallHits": 147,
+      "finalHits": 29,
+      "recallTitleRate": 0.14,
+      "finalTitleRate": 0.48333333333333334
     }
   },
   "perNiche": {
@@ -86,85 +84,85 @@
       {
         "niche": "solo-crm",
         "raw": 146,
-        "itemCount": 1,
-        "recallTitleRate": 0.3835616438356164,
-        "finalTitleRate": 1,
+        "itemCount": 0,
+        "recallTitleRate": 0.3561643835616438,
+        "finalTitleRate": 0,
         "stats": {
           "raw": 146,
-          "complaintRecords": 4,
-          "items": 1
+          "complaintRecords": 2,
+          "items": 0
         }
       },
       {
         "niche": "invoice-export",
-        "raw": 124,
-        "itemCount": 5,
-        "recallTitleRate": 0.4838709677419355,
-        "finalTitleRate": 0.8,
+        "raw": 116,
+        "itemCount": 6,
+        "recallTitleRate": 0.5344827586206896,
+        "finalTitleRate": 0.8333333333333334,
         "stats": {
-          "raw": 124,
-          "complaintRecords": 7,
-          "items": 5
+          "raw": 116,
+          "complaintRecords": 9,
+          "items": 6
         }
       },
       {
         "niche": "support-transcripts",
-        "raw": 150,
+        "raw": 151,
         "itemCount": 5,
-        "recallTitleRate": 0.3466666666666667,
+        "recallTitleRate": 0.3708609271523179,
         "finalTitleRate": 0.6,
         "stats": {
-          "raw": 150,
+          "raw": 151,
           "complaintRecords": 10,
           "items": 5
         }
       },
       {
         "niche": "scheduling",
-        "raw": 165,
-        "itemCount": 8,
-        "recallTitleRate": 0.5272727272727272,
-        "finalTitleRate": 0.75,
+        "raw": 163,
+        "itemCount": 14,
+        "recallTitleRate": 0.5460122699386503,
+        "finalTitleRate": 0.8571428571428571,
         "stats": {
-          "raw": 165,
-          "complaintRecords": 11,
-          "items": 8
+          "raw": 163,
+          "complaintRecords": 16,
+          "items": 14
         }
       },
       {
         "niche": "dev-workflow",
-        "raw": 165,
-        "itemCount": 7,
-        "recallTitleRate": 0.4121212121212121,
-        "finalTitleRate": 0.2857142857142857,
+        "raw": 166,
+        "itemCount": 8,
+        "recallTitleRate": 0.41566265060240964,
+        "finalTitleRate": 0.25,
         "stats": {
-          "raw": 165,
-          "complaintRecords": 9,
-          "items": 7
+          "raw": 166,
+          "complaintRecords": 10,
+          "items": 8
         }
       },
       {
         "niche": "auto-pet-app-booking",
-        "raw": 51,
+        "raw": 50,
         "itemCount": 0,
         "recallTitleRate": 0,
         "finalTitleRate": 0,
         "stats": {
-          "raw": 51,
+          "raw": 50,
           "complaintRecords": 0,
           "items": 0
         }
       },
       {
         "niche": "auto-6c3c0d95be",
-        "raw": 120,
-        "itemCount": 1,
-        "recallTitleRate": 0.25,
-        "finalTitleRate": 1,
+        "raw": 118,
+        "itemCount": 0,
+        "recallTitleRate": 0.22033898305084745,
+        "finalTitleRate": 0,
         "stats": {
-          "raw": 120,
-          "complaintRecords": 2,
-          "items": 1
+          "raw": 118,
+          "complaintRecords": 0,
+          "items": 0
         }
       }
     ],
@@ -221,7 +219,7 @@
         "niche": "solo-crm",
         "raw": 146,
         "itemCount": 3,
-        "recallTitleRate": 0.0273972602739726,
+        "recallTitleRate": 0.04794520547945205,
         "finalTitleRate": 0,
         "stats": {
           "raw": 146,
@@ -231,74 +229,74 @@
       },
       {
         "niche": "invoice-export",
-        "raw": 106,
-        "itemCount": 5,
-        "recallTitleRate": 0.16981132075471697,
-        "finalTitleRate": 0,
-        "stats": {
-          "raw": 106,
-          "complaintRecords": 6,
-          "items": 5
-        }
-      },
-      {
-        "niche": "support-transcripts",
-        "raw": 150,
+        "raw": 107,
         "itemCount": 8,
-        "recallTitleRate": 0.06,
-        "finalTitleRate": 0.25,
+        "recallTitleRate": 0.205607476635514,
+        "finalTitleRate": 0.125,
         "stats": {
-          "raw": 150,
-          "complaintRecords": 10,
+          "raw": 107,
+          "complaintRecords": 8,
           "items": 8
         }
       },
       {
-        "niche": "scheduling",
-        "raw": 165,
-        "itemCount": 13,
-        "recallTitleRate": 0.07272727272727272,
-        "finalTitleRate": 0.07692307692307693,
+        "niche": "support-transcripts",
+        "raw": 151,
+        "itemCount": 12,
+        "recallTitleRate": 0.06622516556291391,
+        "finalTitleRate": 0,
         "stats": {
-          "raw": 165,
-          "complaintRecords": 13,
-          "items": 13
+          "raw": 151,
+          "complaintRecords": 14,
+          "items": 12
+        }
+      },
+      {
+        "niche": "scheduling",
+        "raw": 163,
+        "itemCount": 10,
+        "recallTitleRate": 0.10429447852760736,
+        "finalTitleRate": 0.1,
+        "stats": {
+          "raw": 163,
+          "complaintRecords": 12,
+          "items": 10
         }
       },
       {
         "niche": "dev-workflow",
-        "raw": 165,
-        "itemCount": 21,
-        "recallTitleRate": 0.05454545454545454,
-        "finalTitleRate": 0.047619047619047616,
+        "raw": 166,
+        "itemCount": 11,
+        "recallTitleRate": 0.08433734939759036,
+        "finalTitleRate": 0.2727272727272727,
         "stats": {
-          "raw": 165,
-          "complaintRecords": 24,
-          "items": 21
+          "raw": 166,
+          "complaintRecords": 15,
+          "items": 11
         }
       },
       {
         "niche": "auto-pet-app-booking",
-        "raw": 51,
+        "raw": 50,
         "itemCount": 0,
         "recallTitleRate": 0,
         "finalTitleRate": 0,
         "stats": {
-          "raw": 51,
+          "raw": 50,
           "complaintRecords": 0,
           "items": 0
         }
       },
       {
         "niche": "auto-6c3c0d95be",
-        "raw": 121,
-        "itemCount": 1,
-        "recallTitleRate": 0,
+        "raw": 119,
+        "itemCount": 0,
+        "recallTitleRate": 0.008403361344537815,
         "finalTitleRate": 0,
         "stats": {
-          "raw": 121,
-          "complaintRecords": 1,
-          "items": 1
+          "raw": 119,
+          "complaintRecords": 0,
+          "items": 0
         }
       }
     ]
@@ -316,11 +314,6 @@
         "titleHit": false
       },
       {
-        "title": "Appointment Booking",
-        "niche": "scheduling",
-        "titleHit": true
-      },
-      {
         "title": "how do you verify your household budget?",
         "niche": "everyday-money",
         "titleHit": true
@@ -331,8 +324,8 @@
         "titleHit": false
       },
       {
-        "title": "Export invoices as CSV",
-        "niche": "invoice-export",
+        "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+        "niche": "dev-workflow",
         "titleHit": false
       },
       {
@@ -341,9 +334,14 @@
         "titleHit": true
       },
       {
-        "title": "Apps switcher: Desk opens the Helpdesk workspace instead of Desk",
-        "niche": "support-transcripts",
-        "titleHit": true
+        "title": "Export invoices as CSV",
+        "niche": "invoice-export",
+        "titleHit": false
+      },
+      {
+        "title": "How are business travel expenses usually reported when using the Dutch public transport system?",
+        "niche": "everyday-money",
+        "titleHit": false
       }
     ],
     "legacy": [
@@ -368,23 +366,23 @@
         "titleHit": false
       },
       {
-        "title": "Alerts list missing data once per check instead of once per table, crowding out other failures",
+        "title": "EPIC 4.2: Certified Enterprise ERP Connectors (zetik-erp & addons/)",
         "niche": "dev-workflow",
+        "titleHit": false
+      },
+      {
+        "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+        "niche": "dev-workflow",
+        "titleHit": false
+      },
+      {
+        "title": "Model a delayed failure after the Porto gate and show when to stop funding",
+        "niche": "invoice-export",
         "titleHit": false
       },
       {
         "title": "Export personal Outlook 2016 contacts, excluding the global address list",
         "niche": "personal-admin",
-        "titleHit": true
-      },
-      {
-        "title": "Business chat: fix the gaps the round 5 review found",
-        "niche": "solo-crm",
-        "titleHit": false
-      },
-      {
-        "title": "Apps switcher: Desk opens the Helpdesk workspace instead of Desk",
-        "niche": "support-transcripts",
         "titleHit": true
       }
     ]

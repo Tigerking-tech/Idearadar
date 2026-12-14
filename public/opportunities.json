@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T13:22:33.778Z",
+  "generatedAt": "2026-12-14T07:51:01.468Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
     "version": 2,
     "rejected": 1,
     "pinned": 0,
-    "cards": 36,
-    "activeNiches": 10
+    "cards": 60,
+    "activeNiches": 9
   },
   "recall": {
-    "method": "legacy",
-    "methodVersion": 1,
-    "verdict": "fallback",
+    "method": "relevance",
+    "methodVersion": 2,
+    "verdict": "adopt",
     "topicScope": "any",
     "nicheMetrics": [
       {
         "niche": "everyday-money",
-        "method": "legacy",
+        "method": "relevance",
         "raw": 40,
         "itemCount": 36,
         "recallTitleRate": 0.25,
@@ -26,7 +26,7 @@
       },
       {
         "niche": "pet-and-home-care",
-        "method": "legacy",
+        "method": "relevance",
         "raw": 26,
         "itemCount": 21,
         "recallTitleRate": 0.34615384615384615,
@@ -34,7 +34,7 @@
       },
       {
         "niche": "local-service-booking",
-        "method": "legacy",
+        "method": "relevance",
         "raw": 41,
         "itemCount": 33,
         "recallTitleRate": 0.6341463414634146,
@@ -42,7 +42,7 @@
       },
       {
         "niche": "personal-admin",
-        "method": "legacy",
+        "method": "relevance",
         "raw": 41,
         "itemCount": 32,
         "recallTitleRate": 0.7560975609756098,
@@ -50,51 +50,43 @@
       },
       {
         "niche": "solo-crm",
-        "method": "legacy",
+        "method": "relevance",
         "raw": 247,
-        "itemCount": 5,
-        "recallTitleRate": 0.06477732793522267,
-        "finalTitleRate": 0
+        "itemCount": 2,
+        "recallTitleRate": 0.4939271255060729,
+        "finalTitleRate": 1
       },
       {
         "niche": "invoice-export",
-        "method": "legacy",
-        "raw": 224,
-        "itemCount": 11,
-        "recallTitleRate": 0.16071428571428573,
-        "finalTitleRate": 0
+        "method": "relevance",
+        "raw": 223,
+        "itemCount": 10,
+        "recallTitleRate": 0.5201793721973094,
+        "finalTitleRate": 0.7
       },
       {
         "niche": "support-transcripts",
-        "method": "legacy",
+        "method": "relevance",
         "raw": 239,
-        "itemCount": 15,
-        "recallTitleRate": 0.07112970711297072,
-        "finalTitleRate": 0.26666666666666666
+        "itemCount": 11,
+        "recallTitleRate": 0.4435146443514644,
+        "finalTitleRate": 0.5454545454545454
       },
       {
         "niche": "scheduling",
-        "method": "legacy",
-        "raw": 253,
-        "itemCount": 17,
-        "recallTitleRate": 0.09486166007905138,
-        "finalTitleRate": 0.17647058823529413
+        "method": "relevance",
+        "raw": 251,
+        "itemCount": 14,
+        "recallTitleRate": 0.5418326693227091,
+        "finalTitleRate": 0.8571428571428571
       },
       {
         "niche": "dev-workflow",
-        "method": "legacy",
-        "raw": 224,
-        "itemCount": 22,
-        "recallTitleRate": 0.05803571428571429,
-        "finalTitleRate": 0.045454545454545456
-      },
-      {
-        "niche": "auto-6c3c0d95be",
-        "method": "legacy",
-        "raw": 121,
-        "itemCount": 1,
-        "recallTitleRate": 0,
-        "finalTitleRate": 0
+        "method": "relevance",
+        "raw": 227,
+        "itemCount": 9,
+        "recallTitleRate": 0.42290748898678415,
+        "finalTitleRate": 0.3333333333333333
       }
     ]
   },
@@ -103,19 +95,19 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 621
+      "rows": 622
     },
     {
       "id": "so",
       "label": "Stack Exchange / Stack Overflow (official API)",
       "enabled": true,
-      "rows": 40
+      "rows": 38
     },
     {
       "id": "github",
       "label": "GitHub Issues (public REST API)",
       "enabled": true,
-      "rows": 693
+      "rows": 690
     },
     {
       "id": "consumerQa",
@@ -143,9 +135,9 @@
     }
   ],
   "totals": {
-    "rawRecords": 1507,
+    "rawRecords": 1503,
     "complaintRecords": 209,
-    "opportunities": 36
+    "opportunities": 60
   },
   "errors": [],
   "items": [
@@ -158,7 +150,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 12.2,
+        "recency": 11.8,
         "corroboration": 5,
         "willingnessToPay": 15
       },
@@ -273,19 +265,206 @@
       "tier": "opportunity"
     },
     {
+      "id": "scheduling-appointment-booking",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Appointment Booking",
+      "score": 40,
+      "breakdown": {
+        "frequency": 18,
+        "intensity": 4,
+        "recency": 13.5,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 6,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-11T07:13:39.000Z",
+      "evidence": [
+        {
+          "title": "Appointment Booking",
+          "url": "https://github.com/Yalamurimonish/Hospital-Appointment-Booking-System/issues/3",
+          "source": "github",
+          "createdAt": "2026-12-01T11:43:21.000Z",
+          "excerpt": "Allow Patients to cancel appointments."
+        },
+        {
+          "title": "Appointment Booking",
+          "url": "https://github.com/AjayK-Yadav/Hospital-Management-System/issues/3",
+          "source": "github",
+          "createdAt": "2026-12-02T06:43:01.000Z",
+          "excerpt": "Develop a feature that allows patients to book, cancel and view appointments with doctors."
+        },
+        {
+          "title": "Appointment Booking",
+          "url": "https://github.com/umana200525/hospital-management-system/issues/3",
+          "source": "github",
+          "createdAt": "2026-12-02T07:14:28.000Z",
+          "excerpt": "Allow patients to book, view and cancel doctor appointments online."
+        },
+        {
+          "title": "Appointment Booking",
+          "url": "https://github.com/JayasriM2005/hospital-management-system/issues/4",
+          "source": "github",
+          "createdAt": "2026-12-11T07:13:39.000Z",
+          "excerpt": "Develop the appointment booking module for the Hospital Management System. Tasks: - Book new patient appointments. - Select doctor for appointments. - Set appointment date and time. - View appointment details. - Edit and"
+        },
+        {
+          "title": "Appointment Booking",
+          "url": "https://github.com/JayasriM2005/hospital-management-system/issues/4",
+          "source": "github",
+          "createdAt": "2026-12-11T07:13:39.000Z",
+          "excerpt": "Develop the appointment booking module for the Hospital Management System. Tasks: - Book new patient appointments. - Select doctor for appointments. - Set appointment date and time. - View appointment details. - Edit and"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 8,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 6,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 44,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "8v0t09:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Appointment Booking」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Appointment Booking\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Appointment Booking」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Appointment Booking\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "everyday-money-does-an-expenses-paid-interview-cover-meals-as-w",
+      "nicheId": "everyday-money",
+      "nicheLabel": "Everyday money: subscriptions, expenses and reimbursements",
+      "title": "Does an expenses-paid interview cover meals as well?",
+      "score": 36,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 0,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 15
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [],
+      "willingnessToPay": true,
+      "lastSeen": "2016-08-13T12:03:16.000Z",
+      "evidence": [
+        {
+          "title": "Does an expenses-paid interview cover meals as well?",
+          "url": "https://workplace.stackexchange.com/questions/74199/does-an-expenses-paid-interview-cover-meals-as-well",
+          "source": "consumerQa",
+          "createdAt": "2016-08-13T12:03:16.000Z",
+          "excerpt": "This is for a position in the US. The company is paying for the flight, cab, hotel expenses. The domestic flight is over 4 hours each way. Can I also claim the food expense during my travel and stay. The company provides"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 2,
+          "urgency": 2,
+          "feasibility": 2,
+          "monetization": 8,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 36,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "4kivcq:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "budget-keeper",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Does an expenses-paid interview cover meals as well?」：给管账、盯订阅的普通人把这个麻烦解决掉",
+          "en": "Re: \"Does an expenses-paid interview cover meals as w\" — remove this friction for people tracking budgets and subscriptions"
+        },
+        "who": {
+          "zh": "管账、盯订阅的普通人",
+          "en": "people tracking budgets and subscriptions"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Does an expenses-paid interview cover meals as well?」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Does an expenses-paid interview cover meals as well?\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
       "id": "support-transcripts-github-sponsors-took-a-1k-fee-on-a-1k-donation",
       "nicheId": "support-transcripts",
       "nicheLabel": "Support tooling and transcript exports",
       "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-      "score": 38,
+      "score": 34,
       "breakdown": {
-        "frequency": 9,
+        "frequency": 6,
         "intensity": 10,
-        "recency": 13.7,
+        "recency": 13.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
-      "mentions": 3,
+      "mentions": 2,
       "sources": [
         "hn"
       ],
@@ -305,13 +484,6 @@
         },
         {
           "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-          "url": "https://news.ycombinator.com/item?id=50841131",
-          "source": "hn",
-          "createdAt": "2026-12-10T17:25:02.000Z",
-          "excerpt": "Wanted to explain dynamics between customer support and development. Customer support is often woefully understaffed/experienced compared to the size of the product. If the report from 2024 actually got reported as a tic"
-        },
-        {
-          "title": "GitHub Sponsors took a $1k fee on a $1k donation",
           "url": "https://news.ycombinator.com/item?id=50845293",
           "source": "hn",
           "createdAt": "2026-12-10T22:02:23.000Z",
@@ -321,22 +493,23 @@
       "opportunityCard": {
         "version": 1,
         "dimensions": {
-          "demand": 8,
+          "demand": 7,
           "urgency": 6,
           "feasibility": 6,
           "monetization": 0,
-          "confidence": 5,
+          "confidence": 4,
           "competition": null,
           "marketSize": null,
           "retention": null
         },
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
-        "total": 50,
+        "total": 46,
         "audience": "support",
         "validation": "interview",
         "riskFlags": [
           "single-source",
+          "thin-evidence",
           "no-wtp",
           "unverified-competition"
         ]
@@ -368,10 +541,176 @@
       "tier": "opportunity"
     },
     {
-      "id": "dev-workflow-alerts-list-missing-data-once-per-check-instead-",
+      "id": "everyday-money-how-do-you-verify-your-household-budget",
+      "nicheId": "everyday-money",
+      "nicheLabel": "Everyday money: subscriptions, expenses and reimbursements",
+      "title": "how do you verify your household budget?",
+      "score": 31,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 10,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [
+        "broken",
+        "manual"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2019-09-25T18:30:00.000Z",
+      "evidence": [
+        {
+          "title": "how do you verify your household budget?",
+          "url": "https://money.stackexchange.com/questions/47446/how-do-you-verify-your-household-budget",
+          "source": "consumerQa",
+          "createdAt": "2019-09-25T18:30:00.000Z",
+          "excerpt": "I have a monthly household budget where I track income and expenses broken down by category. It's just an Excel spreadsheet where I enter the amounts from all receipts into the appropriate category. It's quite easy to ma"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 7,
+          "urgency": 5,
+          "feasibility": 6,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 44,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "tl2dfw:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "budget-keeper",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「how do you verify your household budget?」：给管账、盯订阅的普通人把这件反复手动折腾的事一步做完",
+          "en": "Re: \"how do you verify your household budget?\" — turn this repeated manual chore into one step for people tracking budgets and subscriptions"
+        },
+        "who": {
+          "zh": "管账、盯订阅的普通人",
+          "en": "people tracking budgets and subscriptions"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「how do you verify your household budget?」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"how do you verify your household budget?\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "everyday-money-what-functions-can-i-use-to-track-subscriptions",
+      "nicheId": "everyday-money",
+      "nicheLabel": "Everyday money: subscriptions, expenses and reimbursements",
+      "title": "What functions can I use to track subscriptions?",
+      "score": 30,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 9,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [
+        "pain",
+        "manual"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2013-12-10T02:14:24.000Z",
+      "evidence": [
+        {
+          "title": "What functions can I use to track subscriptions?",
+          "url": "https://superuser.com/questions/685935/what-functions-can-i-use-to-track-subscriptions",
+          "source": "consumerQa",
+          "createdAt": "2013-12-10T02:14:24.000Z",
+          "excerpt": "I am struggling to make a spreadsheet which will help me take control of member's subscription fees. Fees are paid per month. The spreadsheet has 12 horizontal cells, each one for a different month of the year. I created"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 6,
+          "urgency": 4,
+          "feasibility": 6,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 40,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "6wy4be:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "budget-keeper",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「What functions can I use to track subscriptions?」：给管账、盯订阅的普通人把这件反复手动折腾的事一步做完",
+          "en": "Re: \"What functions can I use to track subscriptions?\" — turn this repeated manual chore into one step for people tracking budgets and subscriptions"
+        },
+        "who": {
+          "zh": "管账、盯订阅的普通人",
+          "en": "people tracking budgets and subscriptions"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「What functions can I use to track subscriptions?」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"What functions can I use to track subscriptions?\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "dev-workflow-ai-hulud-a-live-malicious-campaign-targeting-ai-",
       "nicheId": "dev-workflow",
       "nicheLabel": "Developer workflow and integration friction",
-      "title": "Alerts list missing data once per check instead of once per table, crowding out other failures",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
       "score": 29,
       "breakdown": {
         "frequency": 3,
@@ -382,20 +721,20 @@
       },
       "mentions": 1,
       "sources": [
-        "github"
+        "hn"
       ],
       "signals": [
         "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-13T13:08:22.000Z",
+      "lastSeen": "2026-12-14T05:58:34.000Z",
       "evidence": [
         {
-          "title": "Alerts list missing data once per check instead of once per table, crowding out other failures",
-          "url": "https://github.com/ottogroup/koality/issues/564",
-          "source": "github",
-          "createdAt": "2026-12-13T13:08:22.000Z",
-          "excerpt": "Found in a fresh analysis of the alerts (`alerts.py`). ## What's wrong Missing data, the most common failure (a table that wasn't loaded yet), fails every check of that table, and an alert lists each of those checks on a"
+          "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+          "url": "https://news.ycombinator.com/item?id=50885930",
+          "source": "hn",
+          "createdAt": "2026-12-14T05:58:34.000Z",
+          "excerpt": "But then that’s a bug in the security sandbox, not “expected behavior of a CI pipeline/package manager”, which is much more straightforward to understand how to fix in theory, if not in practice, yet. I don’t think anyon"
         }
       ],
       "opportunityCard": {
@@ -422,7 +761,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "1wowb1w:v1",
+      "cardKey": "105wc85:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -430,16 +769,16 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Alerts list missing data once per check instead of once per 」：给独立开发者把这个老出错的环节做稳",
-          "en": "Re: \"Alerts list missing data once per check instead \" — make this failing step reliable for indie developers"
+          "zh": "关于「AI Hulud: A Live Malicious Campaign Targeting AI Agents Is S」：给独立开发者把这个老出错的环节做稳",
+          "en": "Re: \"AI Hulud: A Live Malicious Campaign Targeting AI\" — make this failing step reliable for indie developers"
         },
         "who": {
           "zh": "独立开发者",
           "en": "indie developers"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Alerts list missing data once per check instead of once per 」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Alerts list missing data once per check instead of once per \" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「AI Hulud: A Live Malicious Campaign Targeting AI Agents Is S」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"AI Hulud: A Live Malicious Campaign Targeting AI Agents Is S\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -535,339 +874,684 @@
       "tier": "lead"
     },
     {
-      "id": "solo-crm-business-chat-fix-the-gaps-the-round-5-review-fo",
-      "nicheId": "solo-crm",
-      "nicheLabel": "CRM complexity for solo founders",
-      "title": "Business chat: fix the gaps the round 5 review found",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-13T12:46:38.000Z",
-      "evidence": [
-        {
-          "title": "Business chat: fix the gaps the round 5 review found",
-          "url": "https://github.com/margince/margince/issues/14976",
-          "source": "github",
-          "createdAt": "2026-12-13T12:46:38.000Z",
-          "excerpt": "A review of the merged business chat fixes (#14883, #14937, #14933, #14951, #14952, #14953) found these gaps. Part of #14183. One PR fixes all of them. 1. **Home no longer lists broken chat accounts.** `FleetConcernsTx` "
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "solo",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1a17phi:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "solo-founder",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Business chat: fix the gaps the round 5 review found」：给一个人干全部活的独立创业者把这个老出错的环节做稳",
-          "en": "Re: \"Business chat: fix the gaps the round 5 review f\" — make this failing step reliable for solo founders doing everything themselves"
-        },
-        "who": {
-          "zh": "一个人干全部活的独立创业者",
-          "en": "solo founders doing everything themselves"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Business chat: fix the gaps the round 5 review found」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Business chat: fix the gaps the round 5 review found\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "solo-crm-run-the-repository-s-checks-before-the-push-with",
-      "nicheId": "solo-crm",
-      "nicheLabel": "CRM complexity for solo founders",
-      "title": "Run the repository's checks before the push, with one repair round",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-12T20:26:30.000Z",
-      "evidence": [
-        {
-          "title": "Run the repository's checks before the push, with one repair round",
-          "url": "https://github.com/LeonBerner/jidoka/issues/352",
-          "source": "github",
-          "createdAt": "2026-12-12T20:26:30.000Z",
-          "excerpt": "## Goal A pull request that fails CI on lint, formatting or a unit test that the agent could have run and fixed in the workspace never gets pushed. After `implement`, Jidoka itself runs the checks the repository declares"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "solo",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1ds451f:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "solo-founder",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Run the repository's checks before the push, with one repair」：给一个人干全部活的独立创业者把这个老出错的环节做稳",
-          "en": "Re: \"Run the repository's checks before the push, wit\" — make this failing step reliable for solo founders doing everything themselves"
-        },
-        "who": {
-          "zh": "一个人干全部活的独立创业者",
-          "en": "solo founders doing everything themselves"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Run the repository's checks before the push, with one repair」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Run the repository's checks before the push, with one repair\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "support-transcripts-apps-switcher-desk-opens-the-helpdesk-workspace-",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "Apps switcher: Desk opens the Helpdesk workspace instead of Desk",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-13T11:38:49.000Z",
-      "evidence": [
-        {
-          "title": "Apps switcher: Desk opens the Helpdesk workspace instead of Desk",
-          "url": "https://github.com/frappe/helpdesk/issues/4226",
-          "source": "github",
-          "createdAt": "2026-12-13T11:38:49.000Z",
-          "excerpt": "### Information about bug In the agent UI, **Apps → Desk** opens `/desk/helpdesk`. On v16 that is the Helpdesk workspace inside Desk, not Desk itself. - Before the v16 port (825ec55d8) the entry was `/app`, i.e. Desk hom"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "ktjr8d:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Apps switcher: Desk opens the Helpdesk workspace instead of 」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"Apps switcher: Desk opens the Helpdesk workspace\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Apps switcher: Desk opens the Helpdesk workspace instead of 」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Apps switcher: Desk opens the Helpdesk workspace instead of \" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "support-transcripts-trying-to-install-and-returns-error",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "Trying to install and returns ERROR",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-13T11:24:24.000Z",
-      "evidence": [
-        {
-          "title": "Trying to install and returns ERROR",
-          "url": "https://github.com/frappe/helpdesk/issues/4225",
-          "source": "github",
-          "createdAt": "2026-12-13T11:24:24.000Z",
-          "excerpt": "### Information about bug INFO: App moved from apps/helpdesk to archived/apps/helpdesk-2026-12-13 Getting helpdesk $ git clone https://github.com/frappe/helpdesk.git --branch version-16 --depth 1 --origin upstream Clonin"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "bukfsb:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Trying to install and returns ERROR」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"Trying to install and returns ERROR\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Trying to install and returns ERROR」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Trying to install and returns ERROR\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "invoice-export-catalog-metadata-moved",
+      "id": "invoice-export-export-invoices-as-csv",
       "nicheId": "invoice-export",
       "nicheLabel": "Invoicing and expense export failures",
-      "title": "Catalog metadata moved",
+      "title": "Export invoices as CSV",
       "score": 28,
       "breakdown": {
+        "frequency": 6,
+        "intensity": 4,
+        "recency": 13.3,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "manual"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-10T22:36:16.000Z",
+      "evidence": [
+        {
+          "title": "Export invoices as CSV",
+          "url": "https://github.com/nexusocean/mintit/issues/9",
+          "source": "github",
+          "createdAt": "2026-11-19T02:09:23.000Z",
+          "excerpt": "Merchants need invoice data for accounting. The dashboard's invoice list (`GET /v1/admin/invoices`) is paginated (20 per page), and there's no way to export it. ### What to do - Add `GET /v1/admin/invoices/export` in `ap"
+        },
+        {
+          "title": "Export the invoices to CSV",
+          "url": "https://github.com/skuggi-demo/invoice-tracker/issues/21",
+          "source": "github",
+          "createdAt": "2026-12-10T22:36:16.000Z",
+          "excerpt": "Our accountant asks for a spreadsheet every month. Add: ```bash python -m invoices export invoices.csv ``` One row per invoice: number, customer, issued date, due date, total, status."
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 3,
+          "feasibility": 6,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 34,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "29rhty:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "bookkeeper",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Export invoices as CSV」：给代账会计和管报销的财务把这件反复手动折腾的事一步做完",
+          "en": "Re: \"Export invoices as CSV\" — turn this repeated manual chore into one step for bookkeepers and finance staff"
+        },
+        "who": {
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Export invoices as CSV」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Export invoices as CSV\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "everyday-money-how-are-business-travel-expenses-usually-reporte",
+      "nicheId": "everyday-money",
+      "nicheLabel": "Everyday money: subscriptions, expenses and reimbursements",
+      "title": "How are business travel expenses usually reported when using the Dutch public transport system?",
+      "score": 28,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 7,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [
+        "seeking",
+        "question"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2023-02-06T13:26:58.000Z",
+      "evidence": [
+        {
+          "title": "How are business travel expenses usually reported when using the Dutch public transport system?",
+          "url": "https://travel.stackexchange.com/questions/179234/how-are-business-travel-expenses-usually-reported-when-using-the-dutch-public-tr",
+          "source": "consumerQa",
+          "createdAt": "2023-02-06T13:26:58.000Z",
+          "excerpt": "What is the best way to get receipts of the actual trips when filing expense reports during business travel in the Netherlands? The specificity is the use of the OV-chipkaart with preloaded balance to pay for the trips. "
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 5,
+          "urgency": 2,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 26,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "16yz8hb:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "budget-keeper",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「How are business travel expenses usually reported when using」：给管账、盯订阅的普通人把这件反复手动折腾的事一步做完",
+          "en": "Re: \"How are business travel expenses usually reporte\" — turn this repeated manual chore into one step for people tracking budgets and subscriptions"
+        },
+        "who": {
+          "zh": "管账、盯订阅的普通人",
+          "en": "people tracking budgets and subscriptions"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「How are business travel expenses usually reported when using」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"How are business travel expenses usually reported when using\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "local-service-booking-can-i-get-uk-visa-appointment-fees-refund-before",
+      "nicheId": "local-service-booking",
+      "nicheLabel": "Local services: appointments, cancellations and refunds",
+      "title": "Can I get UK visa appointment fees refund before my appointment date?",
+      "score": 28,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 7,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [
+        "churn",
+        "question"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2016-07-26T21:14:33.000Z",
+      "evidence": [
+        {
+          "title": "Can I get UK visa appointment fees refund before my appointment date?",
+          "url": "https://travel.stackexchange.com/questions/68492/can-i-get-uk-visa-appointment-fees-refund-before-my-appointment-date",
+          "source": "consumerQa",
+          "createdAt": "2016-07-26T21:14:33.000Z",
+          "excerpt": "I have taken appointment for my UK travel visa one week from now. But I want to cancel my UK trip. Can I claim refund for appointment fees paid on appointment cancellation?"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 5,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "h48wuj:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "service-owner",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Can I get UK visa appointment fees refund before my appointm」：给要管预约和退改的小商家把这件反复手动折腾的事一步做完",
+          "en": "Re: \"Can I get UK visa appointment fees refund before\" — turn this repeated manual chore into one step for small businesses handling bookings"
+        },
+        "who": {
+          "zh": "要管预约和退改的小商家",
+          "en": "small businesses handling bookings"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Can I get UK visa appointment fees refund before my appointm」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Can I get UK visa appointment fees refund before my appointm\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "local-service-booking-set-specific-date-and-time-as-reminder-in-outloo",
+      "nicheId": "local-service-booking",
+      "nicheLabel": "Local services: appointments, cancellations and refunds",
+      "title": "Set specific date and time as reminder in Outlook for an appointment",
+      "score": 28,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 7,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [
+        "seeking",
+        "question"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2017-08-15T16:54:39.000Z",
+      "evidence": [
+        {
+          "title": "Set specific date and time as reminder in Outlook for an appointment",
+          "url": "https://superuser.com/questions/661060/set-specific-date-and-time-as-reminder-in-outlook-for-an-appointment",
+          "source": "consumerQa",
+          "createdAt": "2017-08-15T16:54:39.000Z",
+          "excerpt": "How to set a specific reminder time, say Oct 21 2013 11:33 AM, for an appointment in MS Outlook 2010, which is scheduled for some different / arbitrary date? Certainly, I could just schedule the appointment to 11:43 AM a"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 5,
+          "urgency": 2,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 26,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "1l86vk0:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "service-owner",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Set specific date and time as reminder in Outlook for an app」：给要管预约和退改的小商家把这件反复手动折腾的事一步做完",
+          "en": "Re: \"Set specific date and time as reminder in Outloo\" — turn this repeated manual chore into one step for small businesses handling bookings"
+        },
+        "who": {
+          "zh": "要管预约和退改的小商家",
+          "en": "small businesses handling bookings"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Set specific date and time as reminder in Outlook for an app」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Set specific date and time as reminder in Outlook for an app\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "local-service-booking-what-is-the-cancellation-fee-for-uk-visa-applica",
+      "nicheId": "local-service-booking",
+      "nicheLabel": "Local services: appointments, cancellations and refunds",
+      "title": "What is the Cancellation fee for UK visa application?",
+      "score": 28,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 7,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [
+        "churn",
+        "question"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2019-09-17T09:19:53.000Z",
+      "evidence": [
+        {
+          "title": "What is the Cancellation fee for UK visa application?",
+          "url": "https://travel.stackexchange.com/questions/146956/what-is-the-cancellation-fee-for-uk-visa-application",
+          "source": "consumerQa",
+          "createdAt": "2019-09-17T09:19:53.000Z",
+          "excerpt": "What are the charges of cancelling the UK visa application? I haven't done the biometrics yet in fact not even booked the appointment, just submitted the application on gov.uk website and done the payment. So - Will I ge"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 5,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "fu3oiv:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "service-owner",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「What is the Cancellation fee for UK visa application?」：给要管预约和退改的小商家把这件反复手动折腾的事一步做完",
+          "en": "Re: \"What is the Cancellation fee for UK visa applica\" — turn this repeated manual chore into one step for small businesses handling bookings"
+        },
+        "who": {
+          "zh": "要管预约和退改的小商家",
+          "en": "small businesses handling bookings"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「What is the Cancellation fee for UK visa application?」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"What is the Cancellation fee for UK visa application?\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "personal-admin-export-contacts-from-itunes-to-google",
+      "nicheId": "personal-admin",
+      "nicheLabel": "Personal admin: documents, photos and contacts",
+      "title": "Export contacts from iTunes to Google",
+      "score": 28,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 7,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [
+        "seeking",
+        "question"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2014-05-02T16:11:51.000Z",
+      "evidence": [
+        {
+          "title": "Export contacts from iTunes to Google",
+          "url": "https://superuser.com/questions/403619/export-contacts-from-itunes-to-google",
+          "source": "consumerQa",
+          "createdAt": "2014-05-02T16:11:51.000Z",
+          "excerpt": "How do I export the contacts backed up in iTunes from a MacBook to a Google account?"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 5,
+          "urgency": 2,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 26,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "1k43m2p:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "home-organizer",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Export contacts from iTunes to Google」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
+          "en": "Re: \"Export contacts from iTunes to Google\" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
+        },
+        "who": {
+          "zh": "要整理通讯录、照片、文件的人",
+          "en": "people organizing contacts, photos and files"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Export contacts from iTunes to Google」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Export contacts from iTunes to Google\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "personal-admin-export-contacts-from-yahoo-hotmail-to-outlook-20",
+      "nicheId": "personal-admin",
+      "nicheLabel": "Personal admin: documents, photos and contacts",
+      "title": "Export contacts from Yahoo! & Hotmail to Outlook 2007",
+      "score": 28,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 7,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [
+        "seeking",
+        "question"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2011-04-08T10:58:14.000Z",
+      "evidence": [
+        {
+          "title": "Export contacts from Yahoo! & Hotmail to Outlook 2007",
+          "url": "https://webapps.stackexchange.com/questions/359/export-contacts-from-yahoo-hotmail-to-outlook-2007",
+          "source": "consumerQa",
+          "createdAt": "2011-04-08T10:58:14.000Z",
+          "excerpt": "How can I export my contact lists in Yahoo! and Hotmail accounts to Outlook 2007? If you have done that before, was it easy and %100 percent successful (i.e. no missing or duplicate entries)?"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 5,
+          "urgency": 2,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 26,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "x31fc3:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "home-organizer",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Export contacts from Yahoo! & Hotmail to Outlook 2007」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
+          "en": "Re: \"Export contacts from Yahoo! & Hotmail to Outlook\" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
+        },
+        "who": {
+          "zh": "要整理通讯录、照片、文件的人",
+          "en": "people organizing contacts, photos and files"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Export contacts from Yahoo! & Hotmail to Outlook 2007」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Export contacts from Yahoo! & Hotmail to Outlook 2007\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "personal-admin-how-to-manage-duplicate-contacts-in-thunderbird",
+      "nicheId": "personal-admin",
+      "nicheLabel": "Personal admin: documents, photos and contacts",
+      "title": "How to manage duplicate contacts in Thunderbird?",
+      "score": 28,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 7,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [
+        "seeking",
+        "question"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2025-08-11T11:54:52.000Z",
+      "evidence": [
+        {
+          "title": "How to manage duplicate contacts in Thunderbird?",
+          "url": "https://superuser.com/questions/1842350/how-to-manage-duplicate-contacts-in-thunderbird",
+          "source": "consumerQa",
+          "createdAt": "2025-08-11T11:54:52.000Z",
+          "excerpt": "How can duplicate contacts be merged? Ideally by the merged contact not losing any information contained in any of the duplicates, possibly with manual review of the changes beforehand? Thunderbird 115.10.2. Some contact"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 5,
+          "urgency": 2,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 26,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "19twsya:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "home-organizer",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「How to manage duplicate contacts in Thunderbird?」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
+          "en": "Re: \"How to manage duplicate contacts in Thunderbird?\" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
+        },
+        "who": {
+          "zh": "要整理通讯录、照片、文件的人",
+          "en": "people organizing contacts, photos and files"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「How to manage duplicate contacts in Thunderbird?」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"How to manage duplicate contacts in Thunderbird?\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "invoice-export-creating-a-quote-with-lineamounttypes-quotelinea",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Creating a Quote with LineAmountTypes = QuoteLineAmountTypes.NOTAX response returns…",
+      "score": 27,
+      "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.2,
+        "recency": 13.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -879,14 +1563,14 @@
         "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-11T21:28:25.000Z",
+      "lastSeen": "2026-12-10T11:27:56.000Z",
       "evidence": [
         {
-          "title": "Catalog metadata moved",
-          "url": "https://github.com/Useful-Build/inhouse/issues/1613",
+          "title": "Creating a Quote with LineAmountTypes = QuoteLineAmountTypes.NOTAX response returns LineAmountTypes = NONE",
+          "url": "https://github.com/XeroAPI/Xero-NetStandard/issues/687",
           "source": "github",
-          "createdAt": "2026-12-11T21:28:25.000Z",
-          "excerpt": "Failed at 2026-12-11 21:28 UTC. ``` ok klaviyo FAIL notion resource is \"https://mcp.notion.com\", the catalog says https://mcp.notion.com/mcp ok linear ok airtable ok xero ok canva ok mailchimp ok gorgias ok stripe ok pay"
+          "createdAt": "2026-12-10T11:27:56.000Z",
+          "excerpt": "**SDK you're using** - Version 12.4.0 **Describe the bug** Creating a Quote with LineAmountTypes = QuoteLineAmountTypes.NOTAX response returns LineAmountTypes = NONE **To Reproduce** We are using the Xero.NetStandard.OAu"
         }
       ],
       "opportunityCard": {
@@ -913,7 +1597,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "1aedlez:v1",
+      "cardKey": "jbiyus:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -921,323 +1605,60 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Catalog metadata moved」：给代账会计和管报销的财务把这个老出错的环节做稳",
-          "en": "Re: \"Catalog metadata moved\" — make this failing step reliable for bookkeepers and finance staff"
+          "zh": "关于「Creating a Quote with LineAmountTypes = QuoteLineAmountTypes」：给代账会计和管报销的财务把这个老出错的环节做稳",
+          "en": "Re: \"Creating a Quote with LineAmountTypes = QuoteLin\" — make this failing step reliable for bookkeepers and finance staff"
         },
         "who": {
           "zh": "代账会计和管报销的财务",
           "en": "bookkeepers and finance staff"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Catalog metadata moved」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Catalog metadata moved\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Creating a Quote with LineAmountTypes = QuoteLineAmountTypes」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Creating a Quote with LineAmountTypes = QuoteLineAmountTypes\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
           "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
         }
       },
-      "tier": "opportunity"
+      "tier": "lead"
     },
     {
-      "id": "dev-workflow-onboard-to-verify-harness-agent-self-verificatio",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "Onboard to verify-harness: agent self-verification (Stop gate, safe dev mode, e2e, CI)",
-      "score": 26,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-13T13:18:53.000Z",
-      "evidence": [
-        {
-          "title": "Onboard to verify-harness: agent self-verification (Stop gate, safe dev mode, e2e, CI)",
-          "url": "https://github.com/ffrt-labs/agregado/issues/262",
-          "source": "github",
-          "createdAt": "2026-12-13T13:18:53.000Z",
-          "excerpt": "## Goal Let Claude verify its own work in Agregado end to end. It can't stop while checks are red, it can boot the whole pipeline offline with fakes and drive the HTMX pages, and CI is the final gate. Part of the Softwar"
-        },
-        {
-          "title": "Onboard to verify-harness: agent self-verification (Stop gate, safe dev mode, e2e, CI)",
-          "url": "https://github.com/ffrt-labs/agregado/issues/262",
-          "source": "github",
-          "createdAt": "2026-12-13T13:18:53.000Z",
-          "excerpt": "## Goal Let Claude verify its own work in Agregado end to end. It can't stop while checks are red, it can boot the whole pipeline offline with fakes and drive the HTMX pages, and CI is the final gate. Part of the Softwar"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "unknown",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "h6h05s:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "indie-dev",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Onboard to verify-harness: agent self-verification (Stop gat」：给独立开发者把这个麻烦解决掉",
-          "en": "Re: \"Onboard to verify-harness: agent self-verificati\" — remove this friction for indie developers"
-        },
-        "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Onboard to verify-harness: agent self-verification (Stop gat」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Onboard to verify-harness: agent self-verification (Stop gat\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "dev-workflow-one-step-ci-path-run-tests-through-dev-proxy-on-",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "One-step CI path: run tests through Dev Proxy on any CI provider and OS, including fork PRs…",
-      "score": 26,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-13T13:20:14.000Z",
-      "evidence": [
-        {
-          "title": "One-step CI path: run tests through Dev Proxy on any CI provider and OS, including fork PRs without secrets",
-          "url": "https://github.com/dotnet/dev-proxy/issues/2223",
-          "source": "github",
-          "createdAt": "2026-12-13T13:20:14.000Z",
-          "excerpt": "## What Make running tests through Dev Proxy in CI a single step that works the same on GitHub Actions (Linux, macOS and Windows runners), Azure Pipelines and GitLab CI: ```yaml - run: npx @devproxy/cli run -- npm test `"
-        },
-        {
-          "title": "One-step CI path: run tests through Dev Proxy on any CI provider and OS, including fork PRs without secrets",
-          "url": "https://github.com/dotnet/dev-proxy/issues/2223",
-          "source": "github",
-          "createdAt": "2026-12-13T13:20:14.000Z",
-          "excerpt": "## What Make running tests through Dev Proxy in CI a single step that works the same on GitHub Actions (Linux, macOS and Windows runners), Azure Pipelines and GitLab CI: ```yaml - run: npx @devproxy/cli run -- npm test `"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "unknown",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1nbqtko:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "indie-dev",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「One-step CI path: run tests through Dev Proxy on any CI prov」：给独立开发者把这个麻烦解决掉",
-          "en": "Re: \"One-step CI path: run tests through Dev Proxy on\" — remove this friction for indie developers"
-        },
-        "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「One-step CI path: run tests through Dev Proxy on any CI prov」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"One-step CI path: run tests through Dev Proxy on any CI prov\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "invoice-export-resolve-sync-conflicts-in-the-original-editor-an",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "Resolve sync conflicts in the original editor and notify users who have navigated away",
-      "score": 26,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-13T11:15:38.000Z",
-      "evidence": [
-        {
-          "title": "Resolve sync conflicts in the original editor and notify users who have navigated away",
-          "url": "https://github.com/KvitBit/KvitBit/issues/717",
-          "source": "github",
-          "createdAt": "2026-12-13T11:15:38.000Z",
-          "excerpt": "When a pending edit conflicts with a newer version, let the user resolve it where they originally worked. The current web sync panel only offers discard for stale edits. The mobile unwrapWritten path can discard queued e"
-        },
-        {
-          "title": "Resolve sync conflicts in the original editor and notify users who have navigated away",
-          "url": "https://github.com/KvitBit/KvitBit/issues/717",
-          "source": "github",
-          "createdAt": "2026-12-13T11:15:38.000Z",
-          "excerpt": "When a pending edit conflicts with a newer version, let the user resolve it where they originally worked. The current web sync panel only offers discard for stale edits. The mobile unwrapWritten path can discard queued e"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1j9voy6:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "bookkeeper",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Resolve sync conflicts in the original editor and notify use」：给代账会计和管报销的财务把这个麻烦解决掉",
-          "en": "Re: \"Resolve sync conflicts in the original editor an\" — remove this friction for bookkeepers and finance staff"
-        },
-        "who": {
-          "zh": "代账会计和管报销的财务",
-          "en": "bookkeepers and finance staff"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Resolve sync conflicts in the original editor and notify use」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Resolve sync conflicts in the original editor and notify use\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "scheduling-tbx-sync-20261213t124133-2-4",
+      "id": "scheduling-operation-appointment-cancel",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
-      "title": "tbx-sync 20261213T124133 2/4",
-      "score": 26,
+      "title": "Operation appointment.cancel",
+      "score": 27,
       "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 15,
+        "frequency": 3,
+        "intensity": 4,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
-      "mentions": 2,
+      "mentions": 1,
       "sources": [
         "github"
       ],
-      "signals": [],
+      "signals": [
+        "churn"
+      ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-13T12:41:37.000Z",
+      "lastSeen": "2026-12-13T17:39:58.000Z",
       "evidence": [
         {
-          "title": "tbx-sync 20261213T124133 2/4",
-          "url": "https://github.com/tbx-apis/tbx-apis.github.io/issues/327",
+          "title": "Operation appointment.cancel",
+          "url": "https://github.com/LetsFinishSchool/chronos-v3/issues/249",
           "source": "github",
-          "createdAt": "2026-12-13T12:41:37.000Z",
-          "excerpt": "TBX API Name,API Status,Category,Sub-Category,Detailed Description,Use-Case,Target Customers,Target Industry,Sample Request,Sample Response,Pre-Requisite Vehicle RC Status Check,Available for Future,Asset Verification,Ve"
-        },
-        {
-          "title": "tbx-sync 20261213T124133 2/4",
-          "url": "https://github.com/tbx-apis/tbx-apis.github.io/issues/327",
-          "source": "github",
-          "createdAt": "2026-12-13T12:41:37.000Z",
-          "excerpt": "TBX API Name,API Status,Category,Sub-Category,Detailed Description,Use-Case,Target Customers,Target Industry,Sample Request,Sample Response,Pre-Requisite Vehicle RC Status Check,Available for Future,Asset Verification,Ve"
+          "createdAt": "2026-12-13T17:39:58.000Z",
+          "excerpt": "Teil von #15 ## Ziel Die Operation `appointment.cancel` sagt einen geplanten Termin ab (Zustand `geplant` → `abgesagt`) und meldet das Ereignis `appointment.cancelled`. ## Umsetzung Fachmodul `crates/domain/src/appointme"
         }
       ],
       "opportunityCard": {
         "version": 1,
         "dimensions": {
-          "demand": 2,
-          "urgency": 3,
+          "demand": 3,
+          "urgency": 6,
           "feasibility": 2,
           "monetization": 0,
           "confidence": 4,
@@ -1247,7 +1668,7 @@
         },
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
-        "total": 22,
+        "total": 30,
         "audience": "ops",
         "validation": "interview",
         "riskFlags": [
@@ -1257,7 +1678,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "1onm2n9:v1",
+      "cardKey": "13n58l0:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -1265,16 +1686,352 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「tbx-sync 20261213T124133 2/4」：给天天排期、约时间的人把这个麻烦解决掉",
-          "en": "Re: \"tbx-sync 20261213T124133 2/4\" — remove this friction for people scheduling appointments"
+          "zh": "关于「Operation appointment.cancel」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Operation appointment.cancel\" — make this failing step reliable for people scheduling appointments"
         },
         "who": {
           "zh": "天天排期、约时间的人",
           "en": "people scheduling appointments"
         },
         "why": {
-          "zh": "公开讨论里有人在问「tbx-sync 20261213T124133 2/4」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"tbx-sync 20261213T124133 2/4\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Operation appointment.cancel」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Operation appointment.cancel\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "support-transcripts-a-zendesk-host-that-can-t-be-reached-ends-zendes",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "A Zendesk host that can't be reached ends zendesk_auth_unavailable",
+      "score": 27,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 12.7,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-09T16:27:19.000Z",
+      "evidence": [
+        {
+          "title": "A Zendesk host that can't be reached ends zendesk_auth_unavailable",
+          "url": "https://github.com/hoangluongtran0309/ReleaseFlow/issues/182",
+          "source": "github",
+          "createdAt": "2026-12-09T16:27:19.000Z",
+          "excerpt": "An unreachable Zendesk host fails at the first call, the token request, and is recorded as `FAILED zendesk_auth_unavailable`. The status is right, since nothing was published. But the code reads like an authentication fa"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "wrwd1v:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「A Zendesk host that can't be reached ends zendesk_auth_unava」：给客服团队把这个老出错的环节做稳",
+          "en": "Re: \"A Zendesk host that can't be reached ends zendes\" — make this failing step reliable for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「A Zendesk host that can't be reached ends zendesk_auth_unava」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"A Zendesk host that can't be reached ends zendesk_auth_unava\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "support-transcripts-the-product-contact-labels-are-not-set-for-some-",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "The product & contact labels are not set for some products and topics",
+      "score": 27,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 13.3,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-10T21:11:19.000Z",
+      "evidence": [
+        {
+          "title": "The product & contact labels are not set for some products and topics",
+          "url": "https://github.com/mozilla/sumo/issues/3505",
+          "source": "github",
+          "createdAt": "2026-12-10T21:11:19.000Z",
+          "excerpt": "**Describe the bug** _Mozilla VPN_ **Missing product but contact label is set correctly** https://mozilladev.zendesk.com/agent/tickets/500352 -- [topic] I can't connect to Mozilla VPN https://mozilladev.zendesk.com/agent"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "oxohts:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「The product & contact labels are not set for some products a」：给客服团队把这个老出错的环节做稳",
+          "en": "Re: \"The product & contact labels are not set for som\" — make this failing step reliable for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「The product & contact labels are not set for some products a」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"The product & contact labels are not set for some products a\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "pet-and-home-care-can-i-consider-pets-as-evidence-of-family-member",
+      "nicheId": "pet-and-home-care",
+      "nicheLabel": "Pet and home care: records, reminders and care schedules",
+      "title": "Can I consider pets as \"evidence of family members remaining in your home country whilst you…",
+      "score": 26,
+      "breakdown": {
+        "frequency": 10,
+        "intensity": 0,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2019-08-17T15:36:51.000Z",
+      "evidence": [
+        {
+          "title": "Can I consider pets as \"evidence of family members remaining in your home country whilst you travel\"?",
+          "url": "https://travel.stackexchange.com/questions/135235/can-i-consider-pets-as-evidence-of-family-members-remaining-in-your-home-countr",
+          "source": "consumerQa",
+          "createdAt": "2019-08-17T15:36:51.000Z",
+          "excerpt": "I have applied for standard UK visitor visa's for me and my wife and children. I have elderly parents staying behind, but they do not live with me and are not dependants, nor did I list them as such in the application. W"
+        },
+        {
+          "title": "Can I consider pets as \"evidence of family members remaining in your home country whilst you travel\"?",
+          "url": "https://travel.stackexchange.com/questions/135235/can-i-consider-pets-as-evidence-of-family-members-remaining-in-your-home-countr",
+          "source": "consumerQa",
+          "createdAt": "2019-08-17T15:36:51.000Z",
+          "excerpt": "I have applied for standard UK visitor visa's for me and my wife and children. I have elderly parents staying behind, but they do not live with me and are not dependants, nor did I list them as such in the application. W"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 2,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 5,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 24,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "3srtq8:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "pet-owner",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Can I consider pets as \"evidence of family members remaining」：给养宠物、要记照护安排的人把这个麻烦解决掉",
+          "en": "Re: \"Can I consider pets as \"evidence of family membe\" — remove this friction for pet owners juggling care schedules"
+        },
+        "who": {
+          "zh": "养宠物、要记照护安排的人",
+          "en": "pet owners juggling care schedules"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Can I consider pets as \"evidence of family members remaining」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Can I consider pets as \"evidence of family members remaining\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "pet-and-home-care-is-it-normal-for-my-vet-to-ask-me-for-my-driver-",
+      "nicheId": "pet-and-home-care",
+      "nicheLabel": "Pet and home care: records, reminders and care schedules",
+      "title": "Is it normal for my vet to ask me for my driver's license number?",
+      "score": 26,
+      "breakdown": {
+        "frequency": 10,
+        "intensity": 0,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2025-02-25T21:48:22.000Z",
+      "evidence": [
+        {
+          "title": "Is it normal for my vet to ask me for my driver's license number?",
+          "url": "https://pets.stackexchange.com/questions/39209/is-it-normal-for-my-vet-to-ask-me-for-my-drivers-license-number",
+          "source": "consumerQa",
+          "createdAt": "2025-02-25T21:48:22.000Z",
+          "excerpt": "I've been using the same vet clinic for 5 years and have never changed my address on file. My pets have had all of their appointments on time, every time, every year. Suddenly, the vet clinic claims they need a valid pro"
+        },
+        {
+          "title": "Is it normal for my vet to ask me for my driver's license number?",
+          "url": "https://pets.stackexchange.com/questions/39209/is-it-normal-for-my-vet-to-ask-me-for-my-drivers-license-number",
+          "source": "consumerQa",
+          "createdAt": "2025-02-25T21:48:22.000Z",
+          "excerpt": "I've been using the same vet clinic for 5 years and have never changed my address on file. My pets have had all of their appointments on time, every time, every year. Suddenly, the vet clinic claims they need a valid pro"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 2,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 5,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 24,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "sfd8g1:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "pet-owner",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Is it normal for my vet to ask me for my driver's license nu」：给养宠物、要记照护安排的人把这个麻烦解决掉",
+          "en": "Re: \"Is it normal for my vet to ask me for my driver'\" — remove this friction for pet owners juggling care schedules"
+        },
+        "who": {
+          "zh": "养宠物、要记照护安排的人",
+          "en": "pet owners juggling care schedules"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Is it normal for my vet to ask me for my driver's license nu」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Is it normal for my vet to ask me for my driver's license nu\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -1282,6 +2039,87 @@
         }
       },
       "tier": "opportunity"
+    },
+    {
+      "id": "scheduling-booking-the-bookings-page-shows-cancelability",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Booking: the bookings page shows cancelability",
+      "score": 26,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 4,
+        "recency": 13.6,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-11T10:36:01.000Z",
+      "evidence": [
+        {
+          "title": "Booking: the bookings page shows cancelability",
+          "url": "https://github.com/Andrey-Temchenko/art-of-motion/issues/28",
+          "source": "github",
+          "createdAt": "2026-12-11T10:36:01.000Z",
+          "excerpt": "## Parent #24 (spec), candidate #3. Vocabulary: `GLOSSARY.md`; decision: ADR-0001. ## What to build The client's bookings page shows, for each booking, until when it can be cancelled, that it can no longer be cancelled ("
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "11j0ayo:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Booking: the bookings page shows cancelability」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Booking: the bookings page shows cancelability\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Booking: the bookings page shows cancelability」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Booking: the bookings page shows cancelability\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
     },
     {
       "id": "everyday-money-good-application-for-tracking-member-subscriptio",
@@ -1530,6 +2368,170 @@
         "why": {
           "zh": "公开讨论里有人在问「如何在The Old Reader中合并RSS源？」，现有做法还不省心；具体价值需点开原帖判断。",
           "en": "Someone raised \"How do I merge my RSS feeds in \"The Old Reader\"?\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "everyday-money-using-offset-function-across-multiple-sheets",
+      "nicheId": "everyday-money",
+      "nicheLabel": "Everyday money: subscriptions, expenses and reimbursements",
+      "title": "Using OFFSET function across multiple sheets",
+      "score": 25,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 4,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [
+        "manual"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2021-10-17T16:06:45.000Z",
+      "evidence": [
+        {
+          "title": "Using OFFSET function across multiple sheets",
+          "url": "https://webapps.stackexchange.com/questions/159642/using-offset-function-across-multiple-sheets",
+          "source": "consumerQa",
+          "createdAt": "2021-10-17T16:06:45.000Z",
+          "excerpt": "New to Google sheets, so feel like I'm falling down somewhat of a rabbit hole trying to figure this out... I have a spreadsheet 'sheet 1' where we keep the details of our sales - Name, address, design, size, tracking. Th"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 2,
+          "feasibility": 6,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "q0gj23:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "budget-keeper",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Using OFFSET function across multiple sheets」：给管账、盯订阅的普通人把这件反复手动折腾的事一步做完",
+          "en": "Re: \"Using OFFSET function across multiple sheets\" — turn this repeated manual chore into one step for people tracking budgets and subscriptions"
+        },
+        "who": {
+          "zh": "管账、盯订阅的普通人",
+          "en": "people tracking budgets and subscriptions"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Using OFFSET function across multiple sheets」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Using OFFSET function across multiple sheets\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "everyday-money-what-to-use-for-recording-a-rental",
+      "nicheId": "everyday-money",
+      "nicheLabel": "Everyday money: subscriptions, expenses and reimbursements",
+      "title": "What To Use For Recording A Rental?",
+      "score": 25,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 4,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [
+        "manual"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2022-03-06T11:49:50.000Z",
+      "evidence": [
+        {
+          "title": "What To Use For Recording A Rental?",
+          "url": "https://money.stackexchange.com/questions/149659/what-to-use-for-recording-a-rental",
+          "source": "consumerQa",
+          "createdAt": "2022-03-06T11:49:50.000Z",
+          "excerpt": "We've rented our old place. So we've got obligations now under landlord and tenants act 1936 and residential tenancies act 1995 to keep proper records. A new thing for us. Getting by with a spreadsheet and using Word for"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 2,
+          "feasibility": 6,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "fict93:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "budget-keeper",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「What To Use For Recording A Rental?」：给管账、盯订阅的普通人把这件反复手动折腾的事一步做完",
+          "en": "Re: \"What To Use For Recording A Rental?\" — turn this repeated manual chore into one step for people tracking budgets and subscriptions"
+        },
+        "who": {
+          "zh": "管账、盯订阅的普通人",
+          "en": "people tracking budgets and subscriptions"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「What To Use For Recording A Rental?」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"What To Use For Recording A Rental?\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -1955,6 +2957,170 @@
         "why": {
           "zh": "公开讨论里有人在问「因项目截止日期同意取消精心准备的度假行程」，现有做法还不省心；具体价值需点开原帖判断。",
           "en": "Someone raised \"I agreed to cancel a long-planned vacation (with travel cost\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "local-service-booking-received-dispute-credit-and-refund",
+      "nicheId": "local-service-booking",
+      "nicheLabel": "Local services: appointments, cancellations and refunds",
+      "title": "Received dispute credit and refund",
+      "score": 25,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 4,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2020-06-30T20:14:33.000Z",
+      "evidence": [
+        {
+          "title": "Received dispute credit and refund",
+          "url": "https://money.stackexchange.com/questions/127238/received-dispute-credit-and-refund",
+          "source": "consumerQa",
+          "createdAt": "2020-06-30T20:14:33.000Z",
+          "excerpt": "I had booked a flight with an airline through my chase credit card. It was a connecting flight and the airline canceled one of the connecting flights but didn't cancel and refund my trip. So I tried to cancel my entire t"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "1lrj0p:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "service-owner",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Received dispute credit and refund」：给要管预约和退改的小商家把这个老出错的环节做稳",
+          "en": "Re: \"Received dispute credit and refund\" — make this failing step reliable for small businesses handling bookings"
+        },
+        "who": {
+          "zh": "要管预约和退改的小商家",
+          "en": "small businesses handling bookings"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Received dispute credit and refund」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Received dispute credit and refund\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "local-service-booking-selling-a-bike-they-offered-to-buy-it-through-a-",
+      "nicheId": "local-service-booking",
+      "nicheLabel": "Local services: appointments, cancellations and refunds",
+      "title": "Selling a bike, they offered to buy it through a courier; how does this scam work?",
+      "score": 25,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 4,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2020-10-26T18:57:01.000Z",
+      "evidence": [
+        {
+          "title": "Selling a bike, they offered to buy it through a courier; how does this scam work?",
+          "url": "https://money.stackexchange.com/questions/132252/selling-a-bike-they-offered-to-buy-it-through-a-courier-how-does-this-scam-wor",
+          "source": "consumerQa",
+          "createdAt": "2020-10-26T18:57:01.000Z",
+          "excerpt": "My sister is selling her old dirt bike through Gumtree. She got an email this morning saying the following: Cheers for the prompt responses! please consider it sold and cancel every other appointment regarding it, I am b"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "1xkrkn1:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "service-owner",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Selling a bike, they offered to buy it through a courier; ho」：给要管预约和退改的小商家把这个老出错的环节做稳",
+          "en": "Re: \"Selling a bike, they offered to buy it through a\" — make this failing step reliable for small businesses handling bookings"
+        },
+        "who": {
+          "zh": "要管预约和退改的小商家",
+          "en": "small businesses handling bookings"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Selling a bike, they offered to buy it through a courier; ho」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Selling a bike, they offered to buy it through a courier; ho\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -2538,6 +3704,252 @@
       "tier": "lead"
     },
     {
+      "id": "pet-and-home-care-my-rabbit-is-hyperventilating-and-can-t-get-comf",
+      "nicheId": "pet-and-home-care",
+      "nicheLabel": "Pet and home care: records, reminders and care schedules",
+      "title": "My rabbit is hyperventilating and can't get comfortable. What is wrong with her?",
+      "score": 25,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 4,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [
+        "seeking"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2019-05-29T04:59:17.000Z",
+      "evidence": [
+        {
+          "title": "My rabbit is hyperventilating and can't get comfortable. What is wrong with her?",
+          "url": "https://pets.stackexchange.com/questions/2123/my-rabbit-is-hyperventilating-and-cant-get-comfortable-what-is-wrong-with-her",
+          "source": "consumerQa",
+          "createdAt": "2019-05-29T04:59:17.000Z",
+          "excerpt": "I am back from the ER, the rabbit seems okay right now; but I'm still concerned that there might be something wrong with her. Here is a video of her in hyperventilating and unable to get comfortable . My presence makes h"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 2,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 24,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "yn4qkf:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "pet-owner",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「My rabbit is hyperventilating and can't get comfortable. Wha」：给养宠物、要记照护安排的人把这件反复手动折腾的事一步做完",
+          "en": "Re: \"My rabbit is hyperventilating and can't get comf\" — turn this repeated manual chore into one step for pet owners juggling care schedules"
+        },
+        "who": {
+          "zh": "养宠物、要记照护安排的人",
+          "en": "pet owners juggling care schedules"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「My rabbit is hyperventilating and can't get comfortable. Wha」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"My rabbit is hyperventilating and can't get comfortable. Wha\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "local-service-booking-making-up-for-having-accidentally-left-work-earl",
+      "nicheId": "local-service-booking",
+      "nicheLabel": "Local services: appointments, cancellations and refunds",
+      "title": "Making up for having accidentally left work early",
+      "score": 24,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 3,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [
+        "question"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2019-10-09T06:58:36.000Z",
+      "evidence": [
+        {
+          "title": "Making up for having accidentally left work early",
+          "url": "https://workplace.stackexchange.com/questions/99729/making-up-for-having-accidentally-left-work-early",
+          "source": "consumerQa",
+          "createdAt": "2019-10-09T06:58:36.000Z",
+          "excerpt": "My shift schedule just changed and I accidentally left work 30 minutes early. Where I work monitors us very carefully on the computer and they are very strict about these sorts of things. I'm wondering what I should do? "
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 2,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 22,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "1jz8n1t:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "service-owner",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Making up for having accidentally left work early」：给要管预约和退改的小商家把这件反复手动折腾的事一步做完",
+          "en": "Re: \"Making up for having accidentally left work earl\" — turn this repeated manual chore into one step for small businesses handling bookings"
+        },
+        "who": {
+          "zh": "要管预约和退改的小商家",
+          "en": "small businesses handling bookings"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Making up for having accidentally left work early」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Making up for having accidentally left work early\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "local-service-booking-who-s-calendar-reminder-is-in-control",
+      "nicheId": "local-service-booking",
+      "nicheLabel": "Local services: appointments, cancellations and refunds",
+      "title": "Who's calendar reminder is in control?",
+      "score": 24,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 3,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [
+        "question"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2015-08-29T00:58:24.000Z",
+      "evidence": [
+        {
+          "title": "Who's calendar reminder is in control?",
+          "url": "https://superuser.com/questions/425845/whos-calendar-reminder-is-in-control",
+          "source": "consumerQa",
+          "createdAt": "2015-08-29T00:58:24.000Z",
+          "excerpt": "When I send a calendar appointment using Outlook 10 to my boss and set the reminder to NONE, does the reminder stay at NONE on my boss's calendar or does it change to my boss's default reminder setting on her calendar? ("
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 2,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 22,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "qf2lb4:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "service-owner",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Who's calendar reminder is in control?」：给要管预约和退改的小商家把这件反复手动折腾的事一步做完",
+          "en": "Re: \"Who's calendar reminder is in control?\" — turn this repeated manual chore into one step for small businesses handling bookings"
+        },
+        "who": {
+          "zh": "要管预约和退改的小商家",
+          "en": "small businesses handling bookings"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Who's calendar reminder is in control?」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Who's calendar reminder is in control?\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
       "id": "personal-admin-automatically-run-find-merge-duplicates-in-gmail",
       "nicheId": "personal-admin",
       "nicheLabel": "Personal admin: documents, photos and contacts",
@@ -2620,10 +4032,418 @@
       "tier": "lead"
     },
     {
-      "id": "auto-6c3c0d95be-qa-wait-for-the-inline-category-save-before-read",
-      "nicheId": "auto-6c3c0d95be",
-      "nicheLabel": "宠物寄养",
-      "title": "QA: wait for the inline category save before reading the transaction",
+      "id": "personal-admin-contacts-export-problems-with-google-contacts-pr",
+      "nicheId": "personal-admin",
+      "nicheLabel": "Personal admin: documents, photos and contacts",
+      "title": "Contacts export problems with Google Contacts Preview",
+      "score": 24,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 3,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [
+        "question"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2018-07-27T08:15:13.000Z",
+      "evidence": [
+        {
+          "title": "Contacts export problems with Google Contacts Preview",
+          "url": "https://webapps.stackexchange.com/questions/78093/contacts-export-problems-with-google-contacts-preview",
+          "source": "consumerQa",
+          "createdAt": "2018-07-27T08:15:13.000Z",
+          "excerpt": "I tried to export contacts from Google Contacts Preview but was told to go to old contacts to do so but there was no \"export\" contacts on the toolbar just import contacts. what should I do?"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 2,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 22,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "ok4kae:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "home-organizer",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Contacts export problems with Google Contacts Preview」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
+          "en": "Re: \"Contacts export problems with Google Contacts Pr\" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
+        },
+        "who": {
+          "zh": "要整理通讯录、照片、文件的人",
+          "en": "people organizing contacts, photos and files"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Contacts export problems with Google Contacts Preview」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Contacts export problems with Google Contacts Preview\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "personal-admin-external-hard-drive-for-storing-photo-backups-wh",
+      "nicheId": "personal-admin",
+      "nicheLabel": "Personal admin: documents, photos and contacts",
+      "title": "External hard drive for storing photo backups whilst travelling",
+      "score": 24,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 3,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [
+        "question"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2013-03-12T07:18:36.000Z",
+      "evidence": [
+        {
+          "title": "External hard drive for storing photo backups whilst travelling",
+          "url": "https://travel.stackexchange.com/questions/14403/external-hard-drive-for-storing-photo-backups-whilst-travelling",
+          "source": "consumerQa",
+          "createdAt": "2013-03-12T07:18:36.000Z",
+          "excerpt": "Can anyone recommend a sturdy external hard drive specifically designed for travelling that I can back up photos and videos on?"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 2,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 22,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "l26e63:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "home-organizer",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「External hard drive for storing photo backups whilst travell」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
+          "en": "Re: \"External hard drive for storing photo backups wh\" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
+        },
+        "who": {
+          "zh": "要整理通讯录、照片、文件的人",
+          "en": "people organizing contacts, photos and files"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「External hard drive for storing photo backups whilst travell」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"External hard drive for storing photo backups whilst travell\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "personal-admin-is-there-a-facility-in-outlook-2003-that-will-fi",
+      "nicheId": "personal-admin",
+      "nicheLabel": "Personal admin: documents, photos and contacts",
+      "title": "Is there a facility in OUTLOOK 2003 that will find and merge duplicate contacts?",
+      "score": 24,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 3,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [
+        "question"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2013-07-10T03:27:10.000Z",
+      "evidence": [
+        {
+          "title": "Is there a facility in OUTLOOK 2003 that will find and merge duplicate contacts?",
+          "url": "https://superuser.com/questions/121622/is-there-a-facility-in-outlook-2003-that-will-find-and-merge-duplicate-contacts",
+          "source": "consumerQa",
+          "createdAt": "2013-07-10T03:27:10.000Z",
+          "excerpt": "Is there a facility in OUTLOOK 2003 that will find and merge duplicate contacts? OS is Windows XP SP3."
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 2,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 22,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "1g9tf5t:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "home-organizer",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Is there a facility in OUTLOOK 2003 that will find and merge」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
+          "en": "Re: \"Is there a facility in OUTLOOK 2003 that will fi\" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
+        },
+        "who": {
+          "zh": "要整理通讯录、照片、文件的人",
+          "en": "people organizing contacts, photos and files"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Is there a facility in OUTLOOK 2003 that will find and merge」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Is there a facility in OUTLOOK 2003 that will find and merge\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "pet-and-home-care-can-these-vaccine-records-and-test-tool-kit-sati",
+      "nicheId": "pet-and-home-care",
+      "nicheLabel": "Pet and home care: records, reminders and care schedules",
+      "title": "Can these vaccine records and test tool kit satisfy the requirements for entering Hong Kong?",
+      "score": 24,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 3,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [
+        "question"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2023-01-28T17:44:05.000Z",
+      "evidence": [
+        {
+          "title": "Can these vaccine records and test tool kit satisfy the requirements for entering Hong Kong?",
+          "url": "https://travel.stackexchange.com/questions/179058/can-these-vaccine-records-and-test-tool-kit-satisfy-the-requirements-for-enterin",
+          "source": "consumerQa",
+          "createdAt": "2023-01-28T17:44:05.000Z",
+          "excerpt": "Do you have to meet any COVID-related requirements if you are arriving at Hong Kong International Airport and intend to take the high-speed train into mainland China? Non-Hong Kong residents aged 12 or above on the day o"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 2,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 22,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "gifeir:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "pet-owner",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Can these vaccine records and test tool kit satisfy the requ」：给养宠物、要记照护安排的人把这件反复手动折腾的事一步做完",
+          "en": "Re: \"Can these vaccine records and test tool kit sati\" — turn this repeated manual chore into one step for pet owners juggling care schedules"
+        },
+        "who": {
+          "zh": "养宠物、要记照护安排的人",
+          "en": "pet owners juggling care schedules"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Can these vaccine records and test tool kit satisfy the requ」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Can these vaccine records and test tool kit satisfy the requ\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "pet-and-home-care-how-do-i-get-dynamic-images-to-show-up-on-each-m",
+      "nicheId": "pet-and-home-care",
+      "nicheLabel": "Pet and home care: records, reminders and care schedules",
+      "title": "How do I get Dynamic Images to show up on each Microsoft Access 2007 database for reporting?",
+      "score": 24,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 0,
+        "recency": 10.8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-05-09T16:06:10.000Z",
+      "evidence": [
+        {
+          "title": "How do I get Dynamic Images to show up on each Microsoft Access 2007 database for reporting?",
+          "url": "https://superuser.com/questions/143729/how-do-i-get-dynamic-images-to-show-up-on-each-microsoft-access-2007-database-fo",
+          "source": "consumerQa",
+          "createdAt": "2026-05-09T16:06:10.000Z",
+          "excerpt": "I'm finding it difficult to get MS reporting working to what I'd like to show. What I'm trying to do is: a) In my database store a URL file (HTTP external file), that is a .jpeg. I'd like to use that URL to call the imag"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 2,
+          "urgency": 2,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 20,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "izbpgr:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "pet-owner",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「How do I get Dynamic Images to show up on each Microsoft Acc」：给养宠物、要记照护安排的人把这个麻烦解决掉",
+          "en": "Re: \"How do I get Dynamic Images to show up on each M\" — remove this friction for pet owners juggling care schedules"
+        },
+        "who": {
+          "zh": "养宠物、要记照护安排的人",
+          "en": "pet owners juggling care schedules"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「How do I get Dynamic Images to show up on each Microsoft Acc」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"How do I get Dynamic Images to show up on each Microsoft Acc\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "dev-workflow-brokerage-api-integration-e-trade",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "Brokerage API integration: E*TRADE",
       "score": 23,
       "breakdown": {
         "frequency": 3,
@@ -2638,14 +4458,14 @@
       ],
       "signals": [],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-13T04:57:38.000Z",
+      "lastSeen": "2026-12-13T22:38:27.000Z",
       "evidence": [
         {
-          "title": "QA: wait for the inline category save before reading the transaction",
-          "url": "https://github.com/gregwym/offbook/issues/849",
+          "title": "Brokerage API integration: E*TRADE",
+          "url": "https://github.com/CIInc/robinhood-options-mobile/issues/362",
           "source": "github",
-          "createdAt": "2026-12-13T04:57:38.000Z",
-          "excerpt": "The inline category journey can read the transaction before its update finishes. This can block unrelated PRs even when the save succeeds. Found while checking #848. The MCP preview change does not touch this UI or its t"
+          "createdAt": "2026-12-13T22:38:27.000Z",
+          "excerpt": "Integrate the E*TRADE (Morgan Stanley) Developer API behind `IBrokerageService` (`EtradeService`) and `BrokerageSource.etrade` for US equities, ETFs, mutual funds, and options. - Respect `AccountStore` balance masking, `"
         }
       ],
       "opportunityCard": {
@@ -2672,24 +4492,24 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "1gtrq7h:v1",
+      "cardKey": "aor1ry:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "general",
+        "persona": "indie-dev",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「QA: wait for the inline category save before reading the tra」：给有这类麻烦的人把这个麻烦解决掉",
-          "en": "Re: \"QA: wait for the inline category save before rea\" — remove this friction for people running into this"
+          "zh": "关于「Brokerage API integration: E*TRADE」：给独立开发者把这个麻烦解决掉",
+          "en": "Re: \"Brokerage API integration: E*TRADE\" — remove this friction for indie developers"
         },
         "who": {
-          "zh": "有这类麻烦的人",
-          "en": "people running into this"
+          "zh": "独立开发者",
+          "en": "indie developers"
         },
         "why": {
-          "zh": "公开讨论里有人在问「QA: wait for the inline category save before reading the tra」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"QA: wait for the inline category save before reading the tra\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Brokerage API integration: E*TRADE」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Brokerage API integration: E*TRADE\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -2699,15 +4519,15 @@
       "tier": "lead"
     },
     {
-      "id": "dev-workflow-a-same-name-re-create-of-an-sns-topic-leaves-the",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "A same-name re-create of an SNS topic leaves the old subscription live and untracked: duplicate…",
+      "id": "invoice-export-strange-bug-with-the-boss-xero-and-beast-crest",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Strange bug with the boss Xero and beast crest",
       "score": 23,
       "breakdown": {
         "frequency": 3,
-        "intensity": 0,
-        "recency": 15,
+        "intensity": 6,
+        "recency": 8.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2715,23 +4535,25 @@
       "sources": [
         "github"
       ],
-      "signals": [],
+      "signals": [
+        "broken"
+      ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-13T13:21:40.000Z",
+      "lastSeen": "2026-12-01T23:40:10.000Z",
       "evidence": [
         {
-          "title": "A same-name re-create of an SNS topic leaves the old subscription live and untracked: duplicate deliveries, and an orphan after destroy",
-          "url": "https://github.com/go-to-k/cdkd/issues/8229",
+          "title": "Strange bug with the boss Xero and beast crest",
+          "url": "https://github.com/jakobhellermann/hkmod-HornetInHallownest/issues/189",
           "source": "github",
-          "createdAt": "2026-12-13T13:21:40.000Z",
-          "excerpt": "## Summary When cdkd deletes an SNS topic with a user-supplied name and creates it again under the same name in one deploy, the old topic's subscription survives. cdkd does not track it. It delivers every message a secon"
+          "createdAt": "2026-12-01T23:40:10.000Z",
+          "excerpt": "### What happened? For some reason when you try to start the Xero fight will using the beast crest the fight bug. The boss doesn't spawn and you have your downslash attack on you stuck dealing infinite damage. Might want"
         }
       ],
       "opportunityCard": {
         "version": 1,
         "dimensions": {
-          "demand": 1,
-          "urgency": 3,
+          "demand": 4,
+          "urgency": 5,
           "feasibility": 2,
           "monetization": 0,
           "confidence": 4,
@@ -2741,8 +4563,8 @@
         },
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
-        "total": 20,
-        "audience": "unknown",
+        "total": 30,
+        "audience": "ops",
         "validation": "interview",
         "riskFlags": [
           "single-source",
@@ -2751,24 +4573,24 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "iawk7:v1",
+      "cardKey": "18v5zzd:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "indie-dev",
+        "persona": "bookkeeper",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「A same-name re-create of an SNS topic leaves the old subscri」：给独立开发者把这个麻烦解决掉",
-          "en": "Re: \"A same-name re-create of an SNS topic leaves the\" — remove this friction for indie developers"
+          "zh": "关于「Strange bug with the boss Xero and beast crest」：给代账会计和管报销的财务把这个老出错的环节做稳",
+          "en": "Re: \"Strange bug with the boss Xero and beast crest\" — make this failing step reliable for bookkeepers and finance staff"
         },
         "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
         },
         "why": {
-          "zh": "公开讨论里有人在问「A same-name re-create of an SNS topic leaves the old subscri」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"A same-name re-create of an SNS topic leaves the old subscri\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Strange bug with the boss Xero and beast crest」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Strange bug with the boss Xero and beast crest\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -2778,15 +4600,15 @@
       "tier": "lead"
     },
     {
-      "id": "dev-workflow-a-transient-activate-or-attach-failure-strands-r",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "A transient activate or attach failure strands React providers until reload",
+      "id": "scheduling-book-a-class-booking-model-booking-service-and-m",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Book a class: Booking model, booking service and My bookings page",
       "score": 23,
       "breakdown": {
         "frequency": 3,
         "intensity": 0,
-        "recency": 15,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2796,14 +4618,14 @@
       ],
       "signals": [],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-13T13:19:23.000Z",
+      "lastSeen": "2026-12-13T19:20:13.000Z",
       "evidence": [
         {
-          "title": "A transient activate or attach failure strands React providers until reload",
-          "url": "https://github.com/yorkie-team/yorkie-js-sdk/issues/1594",
+          "title": "Book a class: Booking model, booking service and My bookings page",
+          "url": "https://github.com/rishikeshr/booking-system-small/issues/4",
           "source": "github",
-          "createdAt": "2026-12-13T13:19:23.000Z",
-          "excerpt": "**What happened?** In `@yorkie-js/react`, a single transient failure while activating the client or attaching a document leaves the provider in a terminal error state. Nothing retries, so the document stays unopened unti"
+          "createdAt": "2026-12-13T19:20:13.000Z",
+          "excerpt": "## Context The core feature: a logged-in client books a spot in a class. Introduces the `bookings` app and the service layer that all later booking rules build on (see \"Service layer rule\" in docs/ARCHITECTURE.md). ## Sc"
         }
       ],
       "opportunityCard": {
@@ -2821,7 +4643,7 @@
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
         "total": 20,
-        "audience": "unknown",
+        "audience": "ops",
         "validation": "interview",
         "riskFlags": [
           "single-source",
@@ -2830,24 +4652,24 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "1gphepc:v1",
+      "cardKey": "97uwye:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "indie-dev",
+        "persona": "scheduler",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「A transient activate or attach failure strands React provide」：给独立开发者把这个麻烦解决掉",
-          "en": "Re: \"A transient activate or attach failure strands R\" — remove this friction for indie developers"
+          "zh": "关于「Book a class: Booking model, booking service and My bookings」：给天天排期、约时间的人把这个麻烦解决掉",
+          "en": "Re: \"Book a class: Booking model, booking service and\" — remove this friction for people scheduling appointments"
         },
         "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
         },
         "why": {
-          "zh": "公开讨论里有人在问「A transient activate or attach failure strands React provide」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"A transient activate or attach failure strands React provide\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Book a class: Booking model, booking service and My bookings」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Book a class: Booking model, booking service and My bookings\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -2857,15 +4679,15 @@
       "tier": "lead"
     },
     {
-      "id": "dev-workflow-acceptance-docs-prepare-the-real-slack-first-use",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "Acceptance docs: prepare the real Slack first-use procedure",
+      "id": "scheduling-decide-whether-scheduling-turns-carry-the-short-",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Decide whether scheduling turns carry the short scheduling rules",
       "score": 23,
       "breakdown": {
         "frequency": 3,
         "intensity": 0,
-        "recency": 15,
+        "recency": 14.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2875,14 +4697,14 @@
       ],
       "signals": [],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-13T13:07:15.000Z",
+      "lastSeen": "2026-12-13T20:48:34.000Z",
       "evidence": [
         {
-          "title": "Acceptance docs: prepare the real Slack first-use procedure",
-          "url": "https://github.com/yousan/hataori/issues/2380",
+          "title": "Decide whether scheduling turns carry the short scheduling rules",
+          "url": "https://github.com/arpg/tacitus/issues/611",
           "source": "github",
-          "createdAt": "2026-12-13T13:07:15.000Z",
-          "excerpt": "Part of #1303. ## What and why The real Slack first-use gate already exists but has no bounded operator procedure. Prepare its settled cases while the captured driver integration remains pending. ## Builds on #1303 and #"
+          "createdAt": "2026-12-13T20:48:34.000Z",
+          "excerpt": "**The choice** Whether a scheduling turn on Claude or Codex carries the short scheduling rules (the stamped digest, about 9.5 KB) instead of the whole rules file (about 39 KB). The setting exists and is off. **Evidence**"
         }
       ],
       "opportunityCard": {
@@ -2900,7 +4722,7 @@
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
         "total": 20,
-        "audience": "unknown",
+        "audience": "ops",
         "validation": "interview",
         "riskFlags": [
           "single-source",
@@ -2909,24 +4731,24 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "xp1mro:v1",
+      "cardKey": "159p6vo:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "indie-dev",
+        "persona": "scheduler",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Acceptance docs: prepare the real Slack first-use procedure」：给独立开发者把这个麻烦解决掉",
-          "en": "Re: \"Acceptance docs: prepare the real Slack first-us\" — remove this friction for indie developers"
+          "zh": "关于「Decide whether scheduling turns carry the short scheduling r」：给天天排期、约时间的人把这个麻烦解决掉",
+          "en": "Re: \"Decide whether scheduling turns carry the short \" — remove this friction for people scheduling appointments"
         },
         "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Acceptance docs: prepare the real Slack first-use procedure」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Acceptance docs: prepare the real Slack first-use procedure\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Decide whether scheduling turns carry the short scheduling r」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Decide whether scheduling turns carry the short scheduling r\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -2936,15 +4758,15 @@
       "tier": "lead"
     },
     {
-      "id": "dev-workflow-agent-skill-trigger-on-can-t-reach-the-api-situa",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "Agent skill: trigger on \"can't reach the API\" situations, safe defaults, and schema versions…",
+      "id": "scheduling-operation-appointment-update",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Operation appointment.update",
       "score": 23,
       "breakdown": {
         "frequency": 3,
         "intensity": 0,
-        "recency": 15,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2954,14 +4776,14 @@
       ],
       "signals": [],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-13T13:22:05.000Z",
+      "lastSeen": "2026-12-13T17:39:56.000Z",
       "evidence": [
         {
-          "title": "Agent skill: trigger on \"can't reach the API\" situations, safe defaults, and schema versions kept in sync",
-          "url": "https://github.com/dotnet/dev-proxy/issues/2225",
+          "title": "Operation appointment.update",
+          "url": "https://github.com/LetsFinishSchool/chronos-v3/issues/248",
           "source": "github",
-          "createdAt": "2026-12-13T13:22:05.000Z",
-          "excerpt": "## What Make the Dev Proxy agent skill ([`skills/dev-proxy`](https://github.com/dotnet/dev-proxy/tree/e99d89c91bc0f8a1a54d8b06750c2c81d9b93a46/skills/dev-proxy)) activate when a coding agent is in a situation Dev Proxy s"
+          "createdAt": "2026-12-13T17:39:56.000Z",
+          "excerpt": "Teil von #15 ## Ziel Die Operation `appointment.update` ändert und verschiebt einen geplanten Termin und meldet das Ereignis `appointment.updated`. ## Umsetzung Fachmodul `crates/domain/src/appointments/update.rs`; Vorbi"
         }
       ],
       "opportunityCard": {
@@ -2979,7 +4801,7 @@
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
         "total": 20,
-        "audience": "unknown",
+        "audience": "ops",
         "validation": "interview",
         "riskFlags": [
           "single-source",
@@ -2988,24 +4810,24 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "7yehxi:v1",
+      "cardKey": "s31rc6:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "indie-dev",
+        "persona": "scheduler",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Agent skill: trigger on \"can't reach the API\" situations, sa」：给独立开发者把这个麻烦解决掉",
-          "en": "Re: \"Agent skill: trigger on \"can't reach the API\" si\" — remove this friction for indie developers"
+          "zh": "关于「Operation appointment.update」：给天天排期、约时间的人把这个麻烦解决掉",
+          "en": "Re: \"Operation appointment.update\" — remove this friction for people scheduling appointments"
         },
         "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Agent skill: trigger on \"can't reach the API\" situations, sa」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Agent skill: trigger on \"can't reach the API\" situations, sa\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Operation appointment.update」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Operation appointment.update\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -3015,15 +4837,15 @@
       "tier": "lead"
     },
     {
-      "id": "dev-workflow-auth-completeness-refresh-flow-credentials-optio",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "Auth completeness: refresh flow, credentials option, GitHub OAuth helpers, unbind bug",
+      "id": "scheduling-operationen-appointment-list-und-appointment-get",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Operationen appointment.list und appointment.get",
       "score": 23,
       "breakdown": {
         "frequency": 3,
         "intensity": 0,
-        "recency": 15,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3033,14 +4855,14 @@
       ],
       "signals": [],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-13T13:16:08.000Z",
+      "lastSeen": "2026-12-13T17:39:47.000Z",
       "evidence": [
         {
-          "title": "Auth completeness: refresh flow, credentials option, GitHub OAuth helpers, unbind bug",
-          "url": "https://github.com/hakodb/hakobackend-ts/issues/24",
+          "title": "Operationen appointment.list und appointment.get",
+          "url": "https://github.com/LetsFinishSchool/chronos-v3/issues/243",
           "source": "github",
-          "createdAt": "2026-12-13T13:16:08.000Z",
-          "excerpt": "## Findings - **No `refresh()` client method** (register/login/logout/me only, `client.ts:1014-1049`). Local BFF rotates refresh tokens via HttpOnly cookies; without a client refresh call, browser apps must hand-roll the"
+          "createdAt": "2026-12-13T17:39:47.000Z",
+          "excerpt": "Teil von #239 ## Ziel Mitglieder lesen ihre Termine über die Operationen `appointment.list` (kommende oder vergangene Termine ihrer Teams) und `appointment.get` (ein Termin mit allen Angaben). ## Umsetzung Fachmodul `cra"
         }
       ],
       "opportunityCard": {
@@ -3058,7 +4880,7 @@
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
         "total": 20,
-        "audience": "unknown",
+        "audience": "ops",
         "validation": "interview",
         "riskFlags": [
           "single-source",
@@ -3067,24 +4889,24 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "ijoun8:v1",
+      "cardKey": "1ctb6q7:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "indie-dev",
+        "persona": "scheduler",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Auth completeness: refresh flow, credentials option, GitHub 」：给独立开发者把这个麻烦解决掉",
-          "en": "Re: \"Auth completeness: refresh flow, credentials opt\" — remove this friction for indie developers"
+          "zh": "关于「Operationen appointment.list und appointment.get」：给天天排期、约时间的人把这个麻烦解决掉",
+          "en": "Re: \"Operationen appointment.list und appointment.get\" — remove this friction for people scheduling appointments"
         },
         "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Auth completeness: refresh flow, credentials option, GitHub 」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Auth completeness: refresh flow, credentials option, GitHub \" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Operationen appointment.list und appointment.get」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Operationen appointment.list und appointment.get\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -3094,15 +4916,15 @@
       "tier": "lead"
     },
     {
-      "id": "dev-workflow-ci-fails-in-the-generated-project-pipeline-on-ma",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "CI fails in the generated project pipeline on main",
+      "id": "support-transcripts-intercom-test-test-standing-gate-observes-hold-a",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "Intercom test test_standing_gate_observes_hold_after_daybreak_setup failed in CI on a branch…",
       "score": 23,
       "breakdown": {
         "frequency": 3,
         "intensity": 0,
-        "recency": 15,
+        "recency": 14.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3112,14 +4934,14 @@
       ],
       "signals": [],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-13T13:15:36.000Z",
+      "lastSeen": "2026-12-13T10:40:51.000Z",
       "evidence": [
         {
-          "title": "CI fails in the generated project pipeline on main",
-          "url": "https://github.com/deathlabs/cookiecutter-fastmcp/issues/4",
+          "title": "Intercom test test_standing_gate_observes_hold_after_daybreak_setup failed in CI on a branch that changes no Intercom file",
+          "url": "https://github.com/nisavid/provingkit/issues/1283",
           "source": "github",
-          "createdAt": "2026-12-13T13:15:36.000Z",
-          "excerpt": "The Run the CI Pipeline step exited with code 2 in https://github.com/deathlabs/cookiecutter-fastmcp/actions/runs/49061449973. The repair branch for #3 also failed in https://github.com/deathlabs/cookiecutter-fastmcp/act"
+          "createdAt": "2026-12-13T10:40:51.000Z",
+          "excerpt": "> *This was generated by AI during triage.* ## What failed In the Provingkit gates run [49095032074](https://github.com/nisavid/provingkit/actions/runs/49095032074), the Surreal Intercom source contract job [151020100410"
         }
       ],
       "opportunityCard": {
@@ -3137,7 +4959,7 @@
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
         "total": 20,
-        "audience": "unknown",
+        "audience": "support",
         "validation": "interview",
         "riskFlags": [
           "single-source",
@@ -3146,24 +4968,24 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "e7gocp:v1",
+      "cardKey": "1jgicjs:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "indie-dev",
+        "persona": "support-team",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「CI fails in the generated project pipeline on main」：给独立开发者把这个麻烦解决掉",
-          "en": "Re: \"CI fails in the generated project pipeline on ma\" — remove this friction for indie developers"
+          "zh": "关于「Intercom test test_standing_gate_observes_hold_after_daybrea」：给客服团队把这个麻烦解决掉",
+          "en": "Re: \"Intercom test test_standing_gate_observes_hold_a\" — remove this friction for support teams"
         },
         "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
+          "zh": "客服团队",
+          "en": "support teams"
         },
         "why": {
-          "zh": "公开讨论里有人在问「CI fails in the generated project pipeline on main」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"CI fails in the generated project pipeline on main\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Intercom test test_standing_gate_observes_hold_after_daybrea」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Intercom test test_standing_gate_observes_hold_after_daybrea\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -3171,11 +4993,176 @@
         }
       },
       "tier": "lead"
+    },
+    {
+      "id": "support-transcripts-render-mermaid-diagrams-in-the-chat-transcript",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "Render Mermaid diagrams in the chat transcript",
+      "score": 23,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 0,
+        "recency": 14.9,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-14T04:14:51.000Z",
+      "evidence": [
+        {
+          "title": "Render Mermaid diagrams in the chat transcript",
+          "url": "https://github.com/ottamdev/ottam/issues/202",
+          "source": "github",
+          "createdAt": "2026-12-14T04:14:51.000Z",
+          "excerpt": "## Goal When an agent replies with a fenced `mermaid` code block, the transcript shows the rendered diagram instead of raw Mermaid source. The source stays easy to see and copy, and a block that can't be rendered still r"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 1,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 20,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1lphj2:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Render Mermaid diagrams in the chat transcript」：给客服团队把这个麻烦解决掉",
+          "en": "Re: \"Render Mermaid diagrams in the chat transcript\" — remove this friction for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Render Mermaid diagrams in the chat transcript」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Render Mermaid diagrams in the chat transcript\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "support-transcripts-california-to-require-businesses-to-provide-cust",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "California to require businesses to provide customers with human support",
+      "score": 22,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 0,
+        "recency": 10.7,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "hn"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-05T19:21:40.000Z",
+      "evidence": [
+        {
+          "title": "California to require businesses to provide customers with human support",
+          "url": "https://news.ycombinator.com/item?id=50772356",
+          "source": "hn",
+          "createdAt": "2026-12-05T11:18:45.000Z",
+          "excerpt": "I've been locked out of the admin account for one of my Microsoft 365 tenants for 72 hours now because I misconfigured MFA settings, and I've been unable to reach a human being to fix this problem. If you call Microsoft'"
+        },
+        {
+          "title": "California to require businesses to provide customers with human support",
+          "url": "https://news.ycombinator.com/item?id=50776884",
+          "source": "hn",
+          "createdAt": "2026-12-05T19:21:40.000Z",
+          "excerpt": "I had a bad experience with uber eats support. Something was spilled, I took pictures, I made a support ticket and literally 3 days later after no reponses, they said the photo wasn’t good enough. I don’t have the item a"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 2,
+          "urgency": 2,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 20,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1u61mux:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「California to require businesses to provide customers with h」：给客服团队把这个麻烦解决掉",
+          "en": "Re: \"California to require businesses to provide cust\" — remove this friction for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「California to require businesses to provide customers with h」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"California to require businesses to provide customers with h\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
     }
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2026-12-13T13:23:54.856Z",
+    "at": "2026-12-14T07:52:23.310Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -3198,18 +5185,18 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2026-12-13T13:24:02.867Z",
+    "at": "2026-12-14T07:52:32.144Z",
     "model": "hy-mt2-plus",
-    "status": "partial",
+    "status": "suspicious",
     "enabled": true,
     "total": 60,
-    "cached": 41,
-    "pending": 19,
+    "cached": 44,
+    "pending": 16,
     "judged": 0,
-    "kept": 36,
-    "rejected": 24,
+    "kept": 60,
+    "rejected": 0,
     "requests": 0,
-    "ratioGuard": false,
+    "ratioGuard": true,
     "forceKeepIds": 2,
     "forceKept": 0,
     "skippedReason": null,
@@ -3222,14 +5209,14 @@
   "ideaSummary": {
     "version": 4,
     "model": "hy-mt2-plus",
-    "at": "2026-12-13T13:24:21.647Z",
+    "at": "2026-12-14T07:52:44.507Z",
     "enabled": true,
     "status": "partial",
-    "total": 36,
+    "total": 60,
     "cached": 1,
     "generated": 0,
-    "templated": 11,
-    "leads": 24,
+    "templated": 7,
+    "leads": 52,
     "requests": 0,
     "errors": [
       "HTTP 402",

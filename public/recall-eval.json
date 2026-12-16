@@ -1,9 +1,11 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-12-15T10:00:43.406Z",
-  "verdict": "adopt",
-  "method": "relevance",
-  "reasons": [],
+  "evaluatedAt": "2026-12-16T05:54:07.325Z",
+  "verdict": "fallback",
+  "method": "legacy",
+  "reasons": [
+    "finalTitleRate 57% < 60%"
+  ],
   "thresholds": {
     "minFinalTitleRate": 0.6,
     "minItems": 24
@@ -15,19 +17,19 @@
   },
   "global": {
     "relevance": {
-      "raw": 1070,
+      "raw": 1069,
       "itemCount": 60,
-      "recallHits": 431,
-      "finalHits": 36,
-      "recallTitleRate": 0.402803738317757,
-      "finalTitleRate": 0.6
+      "recallHits": 429,
+      "finalHits": 34,
+      "recallTitleRate": 0.40130963517305895,
+      "finalTitleRate": 0.5666666666666667
     },
     "legacy": {
-      "raw": 1047,
+      "raw": 1054,
       "itemCount": 60,
-      "recallHits": 136,
+      "recallHits": 128,
       "finalHits": 28,
-      "recallTitleRate": 0.12989493791786055,
+      "recallTitleRate": 0.12144212523719165,
       "finalTitleRate": 0.4666666666666667
     }
   },
@@ -85,58 +87,58 @@
         "niche": "solo-crm",
         "raw": 148,
         "itemCount": 0,
-        "recallTitleRate": 0.3716216216216216,
+        "recallTitleRate": 0.36486486486486486,
         "finalTitleRate": 0,
         "stats": {
           "raw": 148,
-          "complaintRecords": 2,
+          "complaintRecords": 3,
           "items": 0
         }
       },
       {
         "niche": "invoice-export",
         "raw": 125,
-        "itemCount": 6,
-        "recallTitleRate": 0.512,
-        "finalTitleRate": 0.6666666666666666,
+        "itemCount": 4,
+        "recallTitleRate": 0.528,
+        "finalTitleRate": 0.5,
         "stats": {
           "raw": 125,
-          "complaintRecords": 10,
-          "items": 6
+          "complaintRecords": 9,
+          "items": 4
         }
       },
       {
         "niche": "support-transcripts",
         "raw": 150,
-        "itemCount": 5,
-        "recallTitleRate": 0.37333333333333335,
-        "finalTitleRate": 0.6,
+        "itemCount": 6,
+        "recallTitleRate": 0.36,
+        "finalTitleRate": 0.5,
         "stats": {
           "raw": 150,
-          "complaintRecords": 9,
-          "items": 5
+          "complaintRecords": 10,
+          "items": 6
         }
       },
       {
         "niche": "scheduling",
-        "raw": 163,
-        "itemCount": 16,
-        "recallTitleRate": 0.5398773006134969,
-        "finalTitleRate": 0.8125,
+        "raw": 161,
+        "itemCount": 13,
+        "recallTitleRate": 0.5527950310559007,
+        "finalTitleRate": 0.7692307692307693,
         "stats": {
-          "raw": 163,
-          "complaintRecords": 18,
-          "items": 16
+          "raw": 161,
+          "complaintRecords": 16,
+          "items": 13
         }
       },
       {
         "niche": "dev-workflow",
-        "raw": 167,
+        "raw": 166,
         "itemCount": 7,
-        "recallTitleRate": 0.39520958083832336,
+        "recallTitleRate": 0.39156626506024095,
         "finalTitleRate": 0.2857142857142857,
         "stats": {
-          "raw": 167,
+          "raw": 166,
           "complaintRecords": 10,
           "items": 7
         }
@@ -155,12 +157,12 @@
       },
       {
         "niche": "auto-6c3c0d95be",
-        "raw": 119,
+        "raw": 121,
         "itemCount": 0,
-        "recallTitleRate": 0.2184873949579832,
+        "recallTitleRate": 0.2066115702479339,
         "finalTitleRate": 0,
         "stats": {
-          "raw": 119,
+          "raw": 121,
           "complaintRecords": 0,
           "items": 0
         }
@@ -218,61 +220,61 @@
       {
         "niche": "solo-crm",
         "raw": 148,
-        "itemCount": 1,
+        "itemCount": 3,
         "recallTitleRate": 0.02702702702702703,
         "finalTitleRate": 0,
         "stats": {
           "raw": 148,
-          "complaintRecords": 1,
-          "items": 1
+          "complaintRecords": 4,
+          "items": 3
         }
       },
       {
         "niche": "invoice-export",
-        "raw": 101,
-        "itemCount": 7,
-        "recallTitleRate": 0.1485148514851485,
-        "finalTitleRate": 0.2857142857142857,
+        "raw": 109,
+        "itemCount": 6,
+        "recallTitleRate": 0.1743119266055046,
+        "finalTitleRate": 0.3333333333333333,
         "stats": {
-          "raw": 101,
-          "complaintRecords": 7,
-          "items": 7
+          "raw": 109,
+          "complaintRecords": 6,
+          "items": 6
         }
       },
       {
         "niche": "support-transcripts",
         "raw": 150,
-        "itemCount": 12,
-        "recallTitleRate": 0.05333333333333334,
-        "finalTitleRate": 0,
+        "itemCount": 7,
+        "recallTitleRate": 0.013333333333333334,
+        "finalTitleRate": 0.2857142857142857,
         "stats": {
           "raw": 150,
-          "complaintRecords": 14,
-          "items": 12
+          "complaintRecords": 9,
+          "items": 7
         }
       },
       {
         "niche": "scheduling",
-        "raw": 163,
-        "itemCount": 8,
-        "recallTitleRate": 0.10429447852760736,
-        "finalTitleRate": 0,
+        "raw": 161,
+        "itemCount": 14,
+        "recallTitleRate": 0.09937888198757763,
+        "finalTitleRate": 0.07142857142857142,
         "stats": {
-          "raw": 163,
-          "complaintRecords": 9,
-          "items": 8
+          "raw": 161,
+          "complaintRecords": 14,
+          "items": 14
         }
       },
       {
         "niche": "dev-workflow",
-        "raw": 167,
-        "itemCount": 13,
-        "recallTitleRate": 0.09580838323353294,
-        "finalTitleRate": 0.23076923076923078,
+        "raw": 166,
+        "itemCount": 12,
+        "recallTitleRate": 0.06626506024096386,
+        "finalTitleRate": 0.16666666666666666,
         "stats": {
-          "raw": 167,
-          "complaintRecords": 16,
-          "items": 13
+          "raw": 166,
+          "complaintRecords": 19,
+          "items": 12
         }
       },
       {
@@ -289,12 +291,12 @@
       },
       {
         "niche": "auto-6c3c0d95be",
-        "raw": 120,
+        "raw": 122,
         "itemCount": 0,
         "recallTitleRate": 0,
         "finalTitleRate": 0,
         "stats": {
-          "raw": 120,
+          "raw": 122,
           "complaintRecords": 0,
           "items": 0
         }
@@ -314,6 +316,11 @@
         "titleHit": false
       },
       {
+        "title": "CI/CD pipeline integration",
+        "niche": "dev-workflow",
+        "titleHit": true
+      },
+      {
         "title": "how do you verify your household budget?",
         "niche": "everyday-money",
         "titleHit": true
@@ -329,18 +336,13 @@
         "titleHit": true
       },
       {
-        "title": "Export invoices as CSV",
-        "niche": "invoice-export",
+        "title": "Algorithmic wage experiments destabilize nursing",
+        "niche": "scheduling",
         "titleHit": false
       },
       {
         "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
         "niche": "dev-workflow",
-        "titleHit": false
-      },
-      {
-        "title": "How are business travel expenses usually reported when using the Dutch public transport system?",
-        "niche": "everyday-money",
         "titleHit": false
       }
     ],
@@ -356,11 +358,6 @@
         "titleHit": false
       },
       {
-        "title": "TestGitOpRetriesAfterHang fails on a loaded runner: the fast deadline is four times one quiet…",
-        "niche": "scheduling",
-        "titleHit": false
-      },
-      {
         "title": "how do you verify your household budget?",
         "niche": "everyday-money",
         "titleHit": true
@@ -371,19 +368,24 @@
         "titleHit": false
       },
       {
-        "title": "Payment providers quietly turn a missing product into the free plan",
+        "title": "Controller crash-loops when TLS certificate watcher cannot initialize inotify",
         "niche": "dev-workflow",
         "titleHit": false
       },
       {
-        "title": "Review workflow: wait for required status checks before bot approval; a failed required check…",
+        "title": "Test that a message failing past its own expiry writes its message.failed webhook delivery",
         "niche": "dev-workflow",
-        "titleHit": false
+        "titleHit": true
       },
       {
         "title": "Export personal Outlook 2016 contacts, excluding the global address list",
         "niche": "personal-admin",
         "titleHit": true
+      },
+      {
+        "title": "Algorithmic wage experiments destabilize nursing",
+        "niche": "scheduling",
+        "titleHit": false
       }
     ]
   },

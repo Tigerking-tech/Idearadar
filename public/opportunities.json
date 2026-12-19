@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T05:05:23.948Z",
+  "generatedAt": "2026-12-19T11:59:19.233Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
@@ -51,41 +51,41 @@
       {
         "niche": "solo-crm",
         "method": "relevance",
-        "raw": 245,
+        "raw": 244,
         "itemCount": 3,
-        "recallTitleRate": 0.49795918367346936,
+        "recallTitleRate": 0.5,
         "finalTitleRate": 1
       },
       {
         "niche": "invoice-export",
         "method": "relevance",
-        "raw": 213,
+        "raw": 224,
         "itemCount": 8,
-        "recallTitleRate": 0.6056338028169014,
+        "recallTitleRate": 0.5803571428571429,
         "finalTitleRate": 0.5
       },
       {
         "niche": "support-transcripts",
         "method": "relevance",
-        "raw": 238,
-        "itemCount": 11,
-        "recallTitleRate": 0.4579831932773109,
-        "finalTitleRate": 0.9090909090909091
+        "raw": 242,
+        "itemCount": 12,
+        "recallTitleRate": 0.45041322314049587,
+        "finalTitleRate": 0.9166666666666666
       },
       {
         "niche": "scheduling",
         "method": "relevance",
-        "raw": 248,
-        "itemCount": 19,
-        "recallTitleRate": 0.6088709677419355,
-        "finalTitleRate": 0.7368421052631579
+        "raw": 247,
+        "itemCount": 20,
+        "recallTitleRate": 0.611336032388664,
+        "finalTitleRate": 0.75
       },
       {
         "niche": "dev-workflow",
         "method": "relevance",
-        "raw": 224,
+        "raw": 223,
         "itemCount": 6,
-        "recallTitleRate": 0.42410714285714285,
+        "recallTitleRate": 0.43946188340807174,
         "finalTitleRate": 0.6666666666666666
       }
     ]
@@ -95,13 +95,13 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 607
+      "rows": 620
     },
     {
       "id": "so",
       "label": "Stack Exchange / Stack Overflow (official API)",
       "enabled": true,
-      "rows": 37
+      "rows": 35
     },
     {
       "id": "github",
@@ -119,7 +119,7 @@
       "id": "rss",
       "label": "Configured RSS / Atom feeds",
       "enabled": true,
-      "rows": 0
+      "rows": 1
     },
     {
       "id": "firstParty",
@@ -135,8 +135,8 @@
     }
   ],
   "totals": {
-    "rawRecords": 1491,
-    "complaintRecords": 206,
+    "rawRecords": 1503,
+    "complaintRecords": 204,
     "opportunities": 36
   },
   "errors": [],
@@ -150,7 +150,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 9.4,
+        "recency": 9.2,
         "corroboration": 5,
         "willingnessToPay": 15
       },
@@ -273,7 +273,7 @@
       "breakdown": {
         "frequency": 18,
         "intensity": 4,
-        "recency": 11,
+        "recency": 10.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -381,7 +381,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 6,
-        "recency": 14.7,
+        "recency": 14.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -469,7 +469,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 10,
-        "recency": 10.9,
+        "recency": 10.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -636,87 +636,6 @@
       "tier": "lead"
     },
     {
-      "id": "support-transcripts-zendesk-py-uses-a-star-import-from-pyspark-sql-t",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "zendesk.py uses a star import from pyspark.sql.types",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-18T08:47:26.000Z",
-      "evidence": [
-        {
-          "title": "zendesk.py uses a star import from pyspark.sql.types",
-          "url": "https://github.com/databrickslabs/lakeflow-community-connectors/issues/399",
-          "source": "github",
-          "createdAt": "2026-12-18T08:47:26.000Z",
-          "excerpt": "the star import hides which names the module uses. pylint reports it as `W0401` and `W0614`, but ci disables the `W` class, so nothing fails. ## evidence - `sources/zendesk/zendesk.py:6`: `from pyspark.sql.types import *"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "19eyzao:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「zendesk.py uses a star import from pyspark.sql.types」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"zendesk.py uses a star import from pyspark.sql.t\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「zendesk.py uses a star import from pyspark.sql.types」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"zendesk.py uses a star import from pyspark.sql.types\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
       "id": "scheduling-calendly-oauth2-api-credential-fails-to-connect-",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -725,7 +644,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.1,
+        "recency": 13.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -806,7 +725,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.5,
+        "recency": 14.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -887,7 +806,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.1,
+        "recency": 14,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -968,7 +887,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.4,
+        "recency": 14.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1041,34 +960,34 @@
       "tier": "opportunity"
     },
     {
-      "id": "dev-workflow-ai-hulud-a-live-malicious-campaign-targeting-ai-",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-      "score": 27,
+      "id": "support-transcripts-zendesk-py-uses-a-star-import-from-pyspark-sql-t",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "zendesk.py uses a star import from pyspark.sql.types",
+      "score": 28,
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 12.5,
+        "recency": 14.4,
         "corroboration": 5,
         "willingnessToPay": 0
       },
       "mentions": 1,
       "sources": [
-        "hn"
+        "github"
       ],
       "signals": [
         "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-14T05:58:34.000Z",
+      "lastSeen": "2026-12-18T08:47:26.000Z",
       "evidence": [
         {
-          "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-          "url": "https://news.ycombinator.com/item?id=50885930",
-          "source": "hn",
-          "createdAt": "2026-12-14T05:58:34.000Z",
-          "excerpt": "But then that’s a bug in the security sandbox, not “expected behavior of a CI pipeline/package manager”, which is much more straightforward to understand how to fix in theory, if not in practice, yet. I don’t think anyon"
+          "title": "zendesk.py uses a star import from pyspark.sql.types",
+          "url": "https://github.com/databrickslabs/lakeflow-community-connectors/issues/399",
+          "source": "github",
+          "createdAt": "2026-12-18T08:47:26.000Z",
+          "excerpt": "the star import hides which names the module uses. pylint reports it as `W0401` and `W0614`, but ci disables the `W` class, so nothing fails. ## evidence - `sources/zendesk/zendesk.py:6`: `from pyspark.sql.types import *"
         }
       ],
       "opportunityCard": {
@@ -1086,7 +1005,7 @@
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
         "total": 32,
-        "audience": "unknown",
+        "audience": "support",
         "validation": "interview",
         "riskFlags": [
           "single-source",
@@ -1095,24 +1014,105 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "105wc85:v1",
+      "cardKey": "19eyzao:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "indie-dev",
+        "persona": "support-team",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「AI Hulud: A Live Malicious Campaign Targeting AI Agents Is S」：给独立开发者把这个老出错的环节做稳",
-          "en": "Re: \"AI Hulud: A Live Malicious Campaign Targeting AI\" — make this failing step reliable for indie developers"
+          "zh": "关于「zendesk.py uses a star import from pyspark.sql.types」：给客服团队把这个老出错的环节做稳",
+          "en": "Re: \"zendesk.py uses a star import from pyspark.sql.t\" — make this failing step reliable for support teams"
         },
         "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
+          "zh": "客服团队",
+          "en": "support teams"
         },
         "why": {
-          "zh": "公开讨论里有人在问「AI Hulud: A Live Malicious Campaign Targeting AI Agents Is S」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"AI Hulud: A Live Malicious Campaign Targeting AI Agents Is S\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「zendesk.py uses a star import from pyspark.sql.types」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"zendesk.py uses a star import from pyspark.sql.types\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "scheduling-cancel-appointment-api",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Cancel Appointment API",
+      "score": 27,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 4,
+        "recency": 15,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-19T10:16:42.000Z",
+      "evidence": [
+        {
+          "title": "Cancel Appointment API",
+          "url": "https://github.com/vandetthea01-art/group08-clinic-appointments-frontend/issues/39",
+          "source": "github",
+          "createdAt": "2026-12-19T10:16:42.000Z",
+          "excerpt": "| Cancel appointments -- | --"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1xz43cg:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Cancel Appointment API」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Cancel Appointment API\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Cancel Appointment API」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Cancel Appointment API\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -1130,7 +1130,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 14.8,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1208,6 +1208,173 @@
       "tier": "opportunity"
     },
     {
+      "id": "support-transcripts-integrations-for-intercom-zendesk-basecamp-teamw",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "Integrations for Intercom, Zendesk, Basecamp, Teamwork and Wrike",
+      "score": 26,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 0,
+        "recency": 14.9,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-19T08:23:07.000Z",
+      "evidence": [
+        {
+          "title": "Integrations for Intercom, Zendesk, Basecamp, Teamwork and Wrike",
+          "url": "https://github.com/tellfix/tellfix/issues/8",
+          "source": "github",
+          "createdAt": "2026-12-19T08:23:07.000Z",
+          "excerpt": "Part of the roadmap tracker #19. The public line is on tellfix.app/roadmap; order lives in #19. **Roadmap** > We will add integrations for Intercom, Zendesk, Basecamp, Teamwork and Wrike. Group \"Later\" (\"Planned, with no"
+        },
+        {
+          "title": "Integrations for Intercom, Zendesk, Basecamp, Teamwork and Wrike",
+          "url": "https://github.com/tellfix/tellfix/issues/8",
+          "source": "github",
+          "createdAt": "2026-12-19T08:23:07.000Z",
+          "excerpt": "Part of the roadmap tracker #19. The public line is on tellfix.app/roadmap; order lives in #19. **Roadmap** > We will add integrations for Intercom, Zendesk, Basecamp, Teamwork and Wrike. Group \"Later\" (\"Planned, with no"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 2,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 22,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "gm4eq7:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Integrations for Intercom, Zendesk, Basecamp, Teamwork and W」：给客服团队把这个麻烦解决掉",
+          "en": "Re: \"Integrations for Intercom, Zendesk, Basecamp, Te\" — remove this friction for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Integrations for Intercom, Zendesk, Basecamp, Teamwork and W」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Integrations for Intercom, Zendesk, Basecamp, Teamwork and W\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "dev-workflow-ai-hulud-a-live-malicious-campaign-targeting-ai-",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "score": 26,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 12.4,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "hn"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-14T05:58:34.000Z",
+      "evidence": [
+        {
+          "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+          "url": "https://news.ycombinator.com/item?id=50885930",
+          "source": "hn",
+          "createdAt": "2026-12-14T05:58:34.000Z",
+          "excerpt": "But then that’s a bug in the security sandbox, not “expected behavior of a CI pipeline/package manager”, which is much more straightforward to understand how to fix in theory, if not in practice, yet. I don’t think anyon"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "105wc85:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "indie-dev",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「AI Hulud: A Live Malicious Campaign Targeting AI Agents Is S」：给独立开发者把这个老出错的环节做稳",
+          "en": "Re: \"AI Hulud: A Live Malicious Campaign Targeting AI\" — make this failing step reliable for indie developers"
+        },
+        "who": {
+          "zh": "独立开发者",
+          "en": "indie developers"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「AI Hulud: A Live Malicious Campaign Targeting AI Agents Is S」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"AI Hulud: A Live Malicious Campaign Targeting AI Agents Is S\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
       "id": "scheduling-cancel-an-appointment",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -1216,7 +1383,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.4,
+        "recency": 14.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1297,7 +1464,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.4,
+        "recency": 14.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1378,7 +1545,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 14.1,
+        "recency": 13.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2789,87 +2956,6 @@
       "tier": "lead"
     },
     {
-      "id": "solo-crm-salesforce-connector-loose-ends",
-      "nicheId": "solo-crm",
-      "nicheLabel": "CRM complexity for solo founders",
-      "title": "Salesforce connector loose ends",
-      "score": 24,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 9.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-08T11:41:23.000Z",
-      "evidence": [
-        {
-          "title": "Salesforce connector loose ends",
-          "url": "https://github.com/ValueRetail/vrsky/issues/955",
-          "source": "github",
-          "createdAt": "2026-12-08T11:41:23.000Z",
-          "excerpt": "Small gaps in the Salesforce producer and consumer. - [ ] #779 Salesforce Bulk: a remembered job Salesforce has deleted is never recovered — recover when Salesforce has deleted a remembered Bulk job instead of failing ev"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 5,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "solo",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1p5qeka:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "solo-founder",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Salesforce connector loose ends」：给一个人干全部活的独立创业者把这个老出错的环节做稳",
-          "en": "Re: \"Salesforce connector loose ends\" — make this failing step reliable for solo founders doing everything themselves"
-        },
-        "who": {
-          "zh": "一个人干全部活的独立创业者",
-          "en": "solo founders doing everything themselves"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Salesforce connector loose ends」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Salesforce connector loose ends\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
       "id": "support-transcripts-a-zendesk-host-that-can-t-be-reached-ends-zendes",
       "nicheId": "support-transcripts",
       "nicheLabel": "Support tooling and transcript exports",
@@ -2878,7 +2964,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 10.2,
+        "recency": 10.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2959,7 +3045,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 0,
-        "recency": 15,
+        "recency": 14.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3038,7 +3124,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 10.9,
+        "recency": 10.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3109,90 +3195,11 @@
         }
       },
       "tier": "lead"
-    },
-    {
-      "id": "invoice-export-keycloak-authentication-bypass-account-takeover-",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "score": 23,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 0,
-        "recency": 14.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "hn"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-18T09:14:28.000Z",
-      "evidence": [
-        {
-          "title": "Keycloak authentication bypass/account takeover vulnerability",
-          "url": "https://news.ycombinator.com/item?id=50948884",
-          "source": "hn",
-          "createdAt": "2026-12-18T09:14:28.000Z",
-          "excerpt": "FusionAuth is not trustworthy. I received the following message from you: > A critical vulnerability has been identified and fixed in FusionAuth 1.69.2. > > We identified and fixed a critical vulnerability in FusionAuth "
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 1,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 20,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "74mpzh:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "bookkeeper",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Keycloak authentication bypass/account takeover vulnerabilit」：给代账会计和管报销的财务把这个麻烦解决掉",
-          "en": "Re: \"Keycloak authentication bypass/account takeover \" — remove this friction for bookkeepers and finance staff"
-        },
-        "who": {
-          "zh": "代账会计和管报销的财务",
-          "en": "bookkeepers and finance staff"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Keycloak authentication bypass/account takeover vulnerabilit」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Keycloak authentication bypass/account takeover vulnerabilit\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
     }
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2026-12-19T05:06:49.213Z",
+    "at": "2026-12-19T12:01:42.916Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -3215,7 +3222,7 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2026-12-19T05:06:57.836Z",
+    "at": "2026-12-19T12:01:51.554Z",
     "model": "hy-mt2-plus",
     "status": "partial",
     "enabled": true,
@@ -3239,14 +3246,14 @@
   "ideaSummary": {
     "version": 4,
     "model": "hy-mt2-plus",
-    "at": "2026-12-19T05:07:15.500Z",
+    "at": "2026-12-19T12:02:11.047Z",
     "enabled": true,
     "status": "partial",
     "total": 36,
     "cached": 1,
     "generated": 0,
-    "templated": 10,
-    "leads": 25,
+    "templated": 11,
+    "leads": 24,
     "requests": 0,
     "errors": [
       "HTTP 402",

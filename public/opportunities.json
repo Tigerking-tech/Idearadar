@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:19.233Z",
+  "generatedAt": "2026-12-19T17:00:58.383Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
@@ -52,24 +52,24 @@
         "niche": "solo-crm",
         "method": "relevance",
         "raw": 244,
-        "itemCount": 3,
-        "recallTitleRate": 0.5,
+        "itemCount": 2,
+        "recallTitleRate": 0.4959016393442623,
         "finalTitleRate": 1
       },
       {
         "niche": "invoice-export",
         "method": "relevance",
-        "raw": 224,
-        "itemCount": 8,
-        "recallTitleRate": 0.5803571428571429,
-        "finalTitleRate": 0.5
+        "raw": 225,
+        "itemCount": 9,
+        "recallTitleRate": 0.5822222222222222,
+        "finalTitleRate": 0.5555555555555556
       },
       {
         "niche": "support-transcripts",
         "method": "relevance",
-        "raw": 242,
+        "raw": 240,
         "itemCount": 12,
-        "recallTitleRate": 0.45041322314049587,
+        "recallTitleRate": 0.45416666666666666,
         "finalTitleRate": 0.9166666666666666
       },
       {
@@ -85,7 +85,7 @@
         "method": "relevance",
         "raw": 223,
         "itemCount": 6,
-        "recallTitleRate": 0.43946188340807174,
+        "recallTitleRate": 0.45739910313901344,
         "finalTitleRate": 0.6666666666666666
       }
     ]
@@ -95,13 +95,13 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 620
+      "rows": 619
     },
     {
       "id": "so",
       "label": "Stack Exchange / Stack Overflow (official API)",
       "enabled": true,
-      "rows": 35
+      "rows": 34
     },
     {
       "id": "github",
@@ -119,7 +119,7 @@
       "id": "rss",
       "label": "Configured RSS / Atom feeds",
       "enabled": true,
-      "rows": 1
+      "rows": 2
     },
     {
       "id": "firstParty",
@@ -135,8 +135,8 @@
     }
   ],
   "totals": {
-    "rawRecords": 1503,
-    "complaintRecords": 204,
+    "rawRecords": 1502,
+    "complaintRecords": 203,
     "opportunities": 36
   },
   "errors": [],
@@ -150,7 +150,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 9.2,
+        "recency": 9.1,
         "corroboration": 5,
         "willingnessToPay": 15
       },
@@ -273,7 +273,7 @@
       "breakdown": {
         "frequency": 18,
         "intensity": 4,
-        "recency": 10.9,
+        "recency": 10.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -373,15 +373,104 @@
       "tier": "opportunity"
     },
     {
+      "id": "support-transcripts-github-sponsors-took-a-1k-fee-on-a-1k-donation",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "score": 32,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 10,
+        "recency": 10.6,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "hn"
+      ],
+      "signals": [
+        "broken",
+        "manual"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-10T22:02:23.000Z",
+      "evidence": [
+        {
+          "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+          "url": "https://news.ycombinator.com/item?id=50837732",
+          "source": "hn",
+          "createdAt": "2026-12-10T13:09:43.000Z",
+          "excerpt": "I also have a story about a GitHub billing/support fail, though not nearly as bad as this. For one of my GitHub orgs, GitHub Advanced Security got turned on without user action. I noticed the charge in July, turned off t"
+        },
+        {
+          "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+          "url": "https://news.ycombinator.com/item?id=50845293",
+          "source": "hn",
+          "createdAt": "2026-12-10T22:02:23.000Z",
+          "excerpt": "If the underlying issue wasn't uncovered back in 2024, was the problem somehow manually addressed for that user who not only opened a support case but felt the need to post to the community discussion forum after however"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 7,
+          "urgency": 5,
+          "feasibility": 6,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 44,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "15yltde:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「GitHub Sponsors took a $1k fee on a $1k donation」：给客服团队把这件反复手动折腾的事一步做完",
+          "en": "Re: \"GitHub Sponsors took a $1k fee on a $1k donation\" — turn this repeated manual chore into one step for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「GitHub Sponsors took a $1k fee on a $1k donation」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"GitHub Sponsors took a $1k fee on a $1k donation\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "scheduling-uk-house-of-lords-to-be-scrapped-in-burnham-s-10",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
       "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
-      "score": 32,
+      "score": 31,
       "breakdown": {
         "frequency": 6,
         "intensity": 6,
-        "recency": 14.5,
+        "recency": 14.4,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -461,50 +550,42 @@
       "tier": "opportunity"
     },
     {
-      "id": "support-transcripts-github-sponsors-took-a-1k-fee-on-a-1k-donation",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-      "score": 32,
+      "id": "invoice-export-reports-e2e-fails-live-run-expense-report-query-",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Reports E2E fails live: run_expense_report_query returns 0 rows (Sync pending) while mock…",
+      "score": 29,
       "breakdown": {
-        "frequency": 6,
-        "intensity": 10,
-        "recency": 10.7,
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 14.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
-      "mentions": 2,
+      "mentions": 1,
       "sources": [
-        "hn"
+        "github"
       ],
       "signals": [
-        "broken",
-        "manual"
+        "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-10T22:02:23.000Z",
+      "lastSeen": "2026-12-19T13:49:07.000Z",
       "evidence": [
         {
-          "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-          "url": "https://news.ycombinator.com/item?id=50837732",
-          "source": "hn",
-          "createdAt": "2026-12-10T13:09:43.000Z",
-          "excerpt": "I also have a story about a GitHub billing/support fail, though not nearly as bad as this. For one of my GitHub orgs, GitHub Advanced Security got turned on without user action. I noticed the charge in July, turned off t"
-        },
-        {
-          "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-          "url": "https://news.ycombinator.com/item?id=50845293",
-          "source": "hn",
-          "createdAt": "2026-12-10T22:02:23.000Z",
-          "excerpt": "If the underlying issue wasn't uncovered back in 2024, was the problem somehow manually addressed for that user who not only opened a support case but felt the need to post to the community discussion forum after however"
+          "title": "Reports E2E fails live: run_expense_report_query returns 0 rows (Sync pending) while mock bypasses expense_reports projection",
+          "url": "https://github.com/SulaksanaPutra/expense-app/issues/316",
+          "source": "github",
+          "createdAt": "2026-12-19T13:49:07.000Z",
+          "excerpt": "## Summary In `npm run test:e2e:live`, `tests/e2e/ai-reports.spec.ts:496` (*builds template in AiReportBuilderModal, verifies live /reports/[id] Viewer, and deletes via ConfirmDialog*) fails on both `desktop-chromium` an"
         }
       ],
       "opportunityCard": {
         "version": 1,
         "dimensions": {
-          "demand": 7,
-          "urgency": 5,
-          "feasibility": 6,
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
           "monetization": 0,
           "confidence": 4,
           "competition": null,
@@ -513,8 +594,8 @@
         },
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
-        "total": 44,
-        "audience": "support",
+        "total": 32,
+        "audience": "ops",
         "validation": "interview",
         "riskFlags": [
           "single-source",
@@ -523,24 +604,24 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "15yltde:v1",
+      "cardKey": "17fkcdz:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "support-team",
+        "persona": "bookkeeper",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「GitHub Sponsors took a $1k fee on a $1k donation」：给客服团队把这件反复手动折腾的事一步做完",
-          "en": "Re: \"GitHub Sponsors took a $1k fee on a $1k donation\" — turn this repeated manual chore into one step for support teams"
+          "zh": "关于「Reports E2E fails live: run_expense_report_query returns 0 r」：给代账会计和管报销的财务把这个老出错的环节做稳",
+          "en": "Re: \"Reports E2E fails live: run_expense_report_query\" — make this failing step reliable for bookkeepers and finance staff"
         },
         "who": {
-          "zh": "客服团队",
-          "en": "support teams"
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
         },
         "why": {
-          "zh": "公开讨论里有人在问「GitHub Sponsors took a $1k fee on a $1k donation」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"GitHub Sponsors took a $1k fee on a $1k donation\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Reports E2E fails live: run_expense_report_query returns 0 r」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Reports E2E fails live: run_expense_report_query returns 0 r\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -644,7 +725,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 13.9,
+        "recency": 13.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -725,7 +806,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.3,
+        "recency": 14.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -806,7 +887,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14,
+        "recency": 13.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -887,7 +968,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.3,
+        "recency": 14.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -968,7 +1049,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.4,
+        "recency": 14.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1049,7 +1130,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 15,
+        "recency": 14.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1130,7 +1211,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 14.7,
+        "recency": 14.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1216,7 +1297,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 14.9,
+        "recency": 14.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1302,7 +1383,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 12.4,
+        "recency": 12.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1383,7 +1464,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.2,
+        "recency": 14.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1464,7 +1545,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.2,
+        "recency": 14.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1545,7 +1626,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 13.9,
+        "recency": 13.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2964,7 +3045,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 10.1,
+        "recency": 10,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3045,7 +3126,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 0,
-        "recency": 14.8,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3114,92 +3195,11 @@
         }
       },
       "tier": "lead"
-    },
-    {
-      "id": "invoice-export-export-the-invoices-to-csv",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "Export the invoices to CSV",
-      "score": 23,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 4,
-        "recency": 10.7,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "manual"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-10T22:36:16.000Z",
-      "evidence": [
-        {
-          "title": "Export the invoices to CSV",
-          "url": "https://github.com/skuggi-demo/invoice-tracker/issues/21",
-          "source": "github",
-          "createdAt": "2026-12-10T22:36:16.000Z",
-          "excerpt": "Our accountant asks for a spreadsheet every month. Add: ```bash python -m invoices export invoices.csv ``` One row per invoice: number, customer, issued date, due date, total, status."
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 3,
-          "urgency": 2,
-          "feasibility": 6,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "14g2p94:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "bookkeeper",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Export the invoices to CSV」：给代账会计和管报销的财务把这件反复手动折腾的事一步做完",
-          "en": "Re: \"Export the invoices to CSV\" — turn this repeated manual chore into one step for bookkeepers and finance staff"
-        },
-        "who": {
-          "zh": "代账会计和管报销的财务",
-          "en": "bookkeepers and finance staff"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Export the invoices to CSV」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Export the invoices to CSV\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
     }
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2026-12-19T12:01:42.916Z",
+    "at": "2026-12-19T17:02:57.707Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -3222,7 +3222,7 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2026-12-19T12:01:51.554Z",
+    "at": "2026-12-19T17:03:05.636Z",
     "model": "hy-mt2-plus",
     "status": "partial",
     "enabled": true,
@@ -3246,14 +3246,14 @@
   "ideaSummary": {
     "version": 4,
     "model": "hy-mt2-plus",
-    "at": "2026-12-19T12:02:11.047Z",
+    "at": "2026-12-19T17:03:26.241Z",
     "enabled": true,
     "status": "partial",
     "total": 36,
     "cached": 1,
     "generated": 0,
-    "templated": 11,
-    "leads": 24,
+    "templated": 12,
+    "leads": 23,
     "requests": 0,
     "errors": [
       "HTTP 402",

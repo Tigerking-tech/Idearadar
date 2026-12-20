@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:07:28.268Z",
+  "generatedAt": "2026-12-20T17:19:36.826Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
@@ -51,42 +51,42 @@
       {
         "niche": "solo-crm",
         "method": "relevance",
-        "raw": 245,
+        "raw": 244,
         "itemCount": 13,
-        "recallTitleRate": 0.49795918367346936,
+        "recallTitleRate": 0.5,
         "finalTitleRate": 1
       },
       {
         "niche": "invoice-export",
         "method": "relevance",
-        "raw": 220,
-        "itemCount": 26,
-        "recallTitleRate": 0.6,
-        "finalTitleRate": 0.8461538461538461
+        "raw": 223,
+        "itemCount": 27,
+        "recallTitleRate": 0.5919282511210763,
+        "finalTitleRate": 0.8518518518518519
       },
       {
         "niche": "support-transcripts",
         "method": "relevance",
-        "raw": 243,
+        "raw": 240,
         "itemCount": 17,
-        "recallTitleRate": 0.4444444444444444,
+        "recallTitleRate": 0.44166666666666665,
         "finalTitleRate": 0.9411764705882353
       },
       {
         "niche": "scheduling",
         "method": "relevance",
-        "raw": 251,
-        "itemCount": 24,
-        "recallTitleRate": 0.6414342629482072,
-        "finalTitleRate": 0.7083333333333334
+        "raw": 243,
+        "itemCount": 23,
+        "recallTitleRate": 0.654320987654321,
+        "finalTitleRate": 0.6956521739130435
       },
       {
         "niche": "dev-workflow",
         "method": "relevance",
-        "raw": 226,
-        "itemCount": 4,
-        "recallTitleRate": 0.4336283185840708,
-        "finalTitleRate": 0.5
+        "raw": 229,
+        "itemCount": 3,
+        "recallTitleRate": 0.43231441048034935,
+        "finalTitleRate": 0.3333333333333333
       }
     ]
   },
@@ -95,19 +95,19 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 620
+      "rows": 606
     },
     {
       "id": "so",
       "label": "Stack Exchange / Stack Overflow (official API)",
       "enabled": true,
-      "rows": 36
+      "rows": 35
     },
     {
       "id": "github",
       "label": "GitHub Issues (public REST API)",
       "enabled": true,
-      "rows": 698
+      "rows": 699
     },
     {
       "id": "consumerQa",
@@ -119,7 +119,7 @@
       "id": "rss",
       "label": "Configured RSS / Atom feeds",
       "enabled": true,
-      "rows": 5
+      "rows": 7
     },
     {
       "id": "firstParty",
@@ -135,8 +135,8 @@
     }
   ],
   "totals": {
-    "rawRecords": 1507,
-    "complaintRecords": 232,
+    "rawRecords": 1495,
+    "complaintRecords": 231,
     "opportunities": 36
   },
   "errors": [],
@@ -150,7 +150,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 8.7,
+        "recency": 8.6,
         "corroboration": 5,
         "willingnessToPay": 15
       },
@@ -273,7 +273,7 @@
       "breakdown": {
         "frequency": 15,
         "intensity": 4,
-        "recency": 10.4,
+        "recency": 10.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -381,7 +381,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 6,
-        "recency": 14,
+        "recency": 13.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -469,7 +469,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 10,
-        "recency": 10.2,
+        "recency": 10.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -541,87 +541,6 @@
         "why": {
           "zh": "公开讨论里有人在问「GitHub Sponsors took a $1k fee on a $1k donation」，现有做法还不省心；具体价值需点开原帖判断。",
           "en": "Someone raised \"GitHub Sponsors took a $1k fee on a $1k donation\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "invoice-export-reports-e2e-fails-live-run-expense-report-query-",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "Reports E2E fails live: run_expense_report_query returns 0 rows (Sync pending) while mock…",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.5,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-19T13:49:07.000Z",
-      "evidence": [
-        {
-          "title": "Reports E2E fails live: run_expense_report_query returns 0 rows (Sync pending) while mock bypasses expense_reports projection",
-          "url": "https://github.com/SulaksanaPutra/expense-app/issues/316",
-          "source": "github",
-          "createdAt": "2026-12-19T13:49:07.000Z",
-          "excerpt": "## Summary In `npm run test:e2e:live`, `tests/e2e/ai-reports.spec.ts:496` (*builds template in AiReportBuilderModal, verifies live /reports/[id] Viewer, and deletes via ConfirmDialog*) fails on both `desktop-chromium` an"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "17fkcdz:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "bookkeeper",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Reports E2E fails live: run_expense_report_query returns 0 r」：给代账会计和管报销的财务把这个老出错的环节做稳",
-          "en": "Re: \"Reports E2E fails live: run_expense_report_query\" — make this failing step reliable for bookkeepers and finance staff"
-        },
-        "who": {
-          "zh": "代账会计和管报销的财务",
-          "en": "bookkeepers and finance staff"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Reports E2E fails live: run_expense_report_query returns 0 r」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Reports E2E fails live: run_expense_report_query returns 0 r\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -717,6 +636,168 @@
       "tier": "lead"
     },
     {
+      "id": "scheduling-cloudflare-blocks-users-who-try-to-avoid-being-f",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "score": 29,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 14.9,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "hn"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-20T12:51:54.000Z",
+      "evidence": [
+        {
+          "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+          "url": "https://news.ycombinator.com/item?id=50976366",
+          "source": "hn",
+          "createdAt": "2026-12-20T12:51:54.000Z",
+          "excerpt": "Good luck booking a hotel room on bestwestern.fr! (It's behind cloudflare, but not the static resources, only the XHRs). When the room/rate XHR fails, the site simply shows \"no rooms available\", because you can't solve C"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "ysybfh:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Cloudflare blocks users who try to avoid being fingerprinted」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Cloudflare blocks users who try to avoid being f\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Cloudflare blocks users who try to avoid being fingerprinted」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Cloudflare blocks users who try to avoid being fingerprinted\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "invoice-export-reports-e2e-fails-live-run-expense-report-query-",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Reports E2E fails live: run_expense_report_query returns 0 rows (Sync pending) while mock…",
+      "score": 28,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 14.4,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-19T13:49:07.000Z",
+      "evidence": [
+        {
+          "title": "Reports E2E fails live: run_expense_report_query returns 0 rows (Sync pending) while mock bypasses expense_reports projection",
+          "url": "https://github.com/SulaksanaPutra/expense-app/issues/316",
+          "source": "github",
+          "createdAt": "2026-12-19T13:49:07.000Z",
+          "excerpt": "## Summary In `npm run test:e2e:live`, `tests/e2e/ai-reports.spec.ts:496` (*builds template in AiReportBuilderModal, verifies live /reports/[id] Viewer, and deletes via ConfirmDialog*) fails on both `desktop-chromium` an"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "17fkcdz:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "bookkeeper",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Reports E2E fails live: run_expense_report_query returns 0 r」：给代账会计和管报销的财务把这个老出错的环节做稳",
+          "en": "Re: \"Reports E2E fails live: run_expense_report_query\" — make this failing step reliable for bookkeepers and finance staff"
+        },
+        "who": {
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Reports E2E fails live: run_expense_report_query returns 0 r」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Reports E2E fails live: run_expense_report_query returns 0 r\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "support-transcripts-intermittent-initial-transcript-row-timeout-in-c",
       "nicheId": "support-transcripts",
       "nicheLabel": "Support tooling and transcript exports",
@@ -725,7 +806,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 13.8,
+        "recency": 13.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -806,7 +887,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 13.8,
+        "recency": 13.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -887,7 +968,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.7,
+        "recency": 14.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -968,7 +1049,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.6,
+        "recency": 14.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1049,7 +1130,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 13.4,
+        "recency": 13.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1130,7 +1211,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.6,
+        "recency": 14.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1211,7 +1292,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 14.6,
+        "recency": 14.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1297,7 +1378,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 14.8,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1383,7 +1464,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 11.9,
+        "recency": 11.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1456,87 +1537,6 @@
       "tier": "lead"
     },
     {
-      "id": "scheduling-cancel-an-appointment",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Cancel an Appointment",
-      "score": 26,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 4,
-        "recency": 13.7,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "churn"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-17T22:20:25.000Z",
-      "evidence": [
-        {
-          "title": "Cancel an Appointment",
-          "url": "https://github.com/theanhngujen/pet-clinic-backend/issues/15",
-          "source": "github",
-          "createdAt": "2026-12-17T22:20:25.000Z",
-          "excerpt": "## Parent #3 ## What to build A Customer cancels their own Booked Appointment up to 2 hours before its Time Slot. Customer Service Staff cancel any Booked Appointment of their Clinic at any time with a reason. Cancelling"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 3,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "sywbkt:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Cancel an Appointment」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Cancel an Appointment\" — make this failing step reliable for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Cancel an Appointment」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Cancel an Appointment\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
       "id": "scheduling-cancel-appointment-api",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -1545,7 +1545,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.5,
+        "recency": 14.4,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1626,7 +1626,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 13.7,
+        "recency": 13.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2958,7 +2958,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 13.4,
+        "recency": 13.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3118,15 +3118,15 @@
       "tier": "lead"
     },
     {
-      "id": "support-transcripts-a-zendesk-host-that-can-t-be-reached-ends-zendes",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "A Zendesk host that can't be reached ends zendesk_auth_unavailable",
-      "score": 24,
+      "id": "invoice-export-expense-thread-page-is-empty-when-change-workspa",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Expense thread page is empty when Change workspace from paid DM expense",
+      "score": 23,
       "breakdown": {
         "frequency": 3,
-        "intensity": 6,
-        "recency": 9.6,
+        "intensity": 0,
+        "recency": 14.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3134,25 +3134,23 @@
       "sources": [
         "github"
       ],
-      "signals": [
-        "broken"
-      ],
+      "signals": [],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-09T16:27:19.000Z",
+      "lastSeen": "2026-12-19T17:20:59.000Z",
       "evidence": [
         {
-          "title": "A Zendesk host that can't be reached ends zendesk_auth_unavailable",
-          "url": "https://github.com/hoangluongtran0309/ReleaseFlow/issues/182",
+          "title": "Expense thread page is empty when Change workspace from paid DM expense",
+          "url": "https://github.com/Expensify/App/issues/110682",
           "source": "github",
-          "createdAt": "2026-12-09T16:27:19.000Z",
-          "excerpt": "An unreachable Zendesk host fails at the first call, the token request, and is recorded as `FAILED zendesk_auth_unavailable`. The status is right, since nothing was published. But the code reads like an authentication fa"
+          "createdAt": "2026-12-19T17:20:59.000Z",
+          "excerpt": "___ **Version Number:** 9.5.66-0 **Reproducible in staging?:** Yes **Reproducible in production?:** No **If this was caught during regression testing, add the test name, ID and link from BrowserStack:** https://github.co"
         }
       ],
       "opportunityCard": {
         "version": 1,
         "dimensions": {
-          "demand": 4,
-          "urgency": 5,
+          "demand": 1,
+          "urgency": 3,
           "feasibility": 2,
           "monetization": 0,
           "confidence": 4,
@@ -3162,8 +3160,8 @@
         },
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
-        "total": 30,
-        "audience": "support",
+        "total": 20,
+        "audience": "ops",
         "validation": "interview",
         "riskFlags": [
           "single-source",
@@ -3172,24 +3170,24 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "wrwd1v:v1",
+      "cardKey": "1j24ubn:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "support-team",
+        "persona": "bookkeeper",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「A Zendesk host that can't be reached ends zendesk_auth_unava」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"A Zendesk host that can't be reached ends zendes\" — make this failing step reliable for support teams"
+          "zh": "关于「Expense thread page is empty when Change workspace from paid」：给代账会计和管报销的财务把这个麻烦解决掉",
+          "en": "Re: \"Expense thread page is empty when Change workspa\" — remove this friction for bookkeepers and finance staff"
         },
         "who": {
-          "zh": "客服团队",
-          "en": "support teams"
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
         },
         "why": {
-          "zh": "公开讨论里有人在问「A Zendesk host that can't be reached ends zendesk_auth_unava」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"A Zendesk host that can't be reached ends zendesk_auth_unava\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Expense thread page is empty when Change workspace from paid」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Expense thread page is empty when Change workspace from paid\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -3201,7 +3199,7 @@
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2026-12-20T12:08:48.766Z",
+    "at": "2026-12-20T17:21:28.889Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -3224,7 +3222,7 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2026-12-20T12:08:57.677Z",
+    "at": "2026-12-20T17:21:37.800Z",
     "model": "hy-mt2-plus",
     "status": "partial",
     "enabled": true,
@@ -3248,14 +3246,14 @@
   "ideaSummary": {
     "version": 4,
     "model": "hy-mt2-plus",
-    "at": "2026-12-20T12:09:13.158Z",
+    "at": "2026-12-20T17:21:55.697Z",
     "enabled": true,
     "status": "partial",
     "total": 36,
     "cached": 1,
     "generated": 0,
-    "templated": 9,
-    "leads": 26,
+    "templated": 10,
+    "leads": 25,
     "requests": 0,
     "errors": [
       "HTTP 402",

@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T21:15:49.088Z",
+  "generatedAt": "2026-12-20T04:55:58.874Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
     "version": 2,
     "rejected": 1,
     "pinned": 0,
-    "cards": 38,
+    "cards": 36,
     "activeNiches": 9
   },
   "recall": {
@@ -52,41 +52,41 @@
         "niche": "solo-crm",
         "method": "relevance",
         "raw": 246,
-        "itemCount": 2,
+        "itemCount": 13,
         "recallTitleRate": 0.491869918699187,
         "finalTitleRate": 1
       },
       {
         "niche": "invoice-export",
         "method": "relevance",
-        "raw": 225,
-        "itemCount": 10,
-        "recallTitleRate": 0.5822222222222222,
-        "finalTitleRate": 0.6
+        "raw": 223,
+        "itemCount": 28,
+        "recallTitleRate": 0.5919282511210763,
+        "finalTitleRate": 0.8571428571428571
       },
       {
         "niche": "support-transcripts",
         "method": "relevance",
-        "raw": 238,
-        "itemCount": 12,
-        "recallTitleRate": 0.4579831932773109,
-        "finalTitleRate": 0.9166666666666666
+        "raw": 243,
+        "itemCount": 17,
+        "recallTitleRate": 0.448559670781893,
+        "finalTitleRate": 0.9411764705882353
       },
       {
         "niche": "scheduling",
         "method": "relevance",
-        "raw": 249,
-        "itemCount": 25,
-        "recallTitleRate": 0.5983935742971888,
-        "finalTitleRate": 0.72
+        "raw": 250,
+        "itemCount": 26,
+        "recallTitleRate": 0.648,
+        "finalTitleRate": 0.7307692307692307
       },
       {
         "niche": "dev-workflow",
         "method": "relevance",
-        "raw": 224,
-        "itemCount": 6,
-        "recallTitleRate": 0.45089285714285715,
-        "finalTitleRate": 0.6666666666666666
+        "raw": 226,
+        "itemCount": 5,
+        "recallTitleRate": 0.4336283185840708,
+        "finalTitleRate": 0.6
       }
     ]
   },
@@ -95,7 +95,7 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 620
+      "rows": 621
     },
     {
       "id": "so",
@@ -119,7 +119,7 @@
       "id": "rss",
       "label": "Configured RSS / Atom feeds",
       "enabled": true,
-      "rows": 2
+      "rows": 7
     },
     {
       "id": "firstParty",
@@ -135,9 +135,9 @@
     }
   ],
   "totals": {
-    "rawRecords": 1504,
-    "complaintRecords": 209,
-    "opportunities": 38
+    "rawRecords": 1510,
+    "complaintRecords": 238,
+    "opportunities": 36
   },
   "errors": [],
   "items": [
@@ -150,7 +150,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 9,
+        "recency": 8.9,
         "corroboration": 5,
         "willingnessToPay": 15
       },
@@ -273,7 +273,7 @@
       "breakdown": {
         "frequency": 15,
         "intensity": 4,
-        "recency": 10.7,
+        "recency": 10.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -373,15 +373,103 @@
       "tier": "opportunity"
     },
     {
+      "id": "scheduling-uk-house-of-lords-to-be-scrapped-in-burnham-s-10",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+      "score": 31,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 6,
+        "recency": 14.2,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "hn"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-18T14:11:09.000Z",
+      "evidence": [
+        {
+          "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+          "url": "https://news.ycombinator.com/item?id=50944437",
+          "source": "hn",
+          "createdAt": "2026-12-17T23:14:56.000Z",
+          "excerpt": "It's not working very well, but what makes you think an appointment based system would be any better? Are you familiar with the history and role of the house of lords that everyone is romanticizing? Appointed positions a"
+        },
+        {
+          "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+          "url": "https://news.ycombinator.com/item?id=50951717",
+          "source": "hn",
+          "createdAt": "2026-12-18T14:11:09.000Z",
+          "excerpt": "I disagree strongly with your dismissal here. In the sense that I don't argue with the substantive point about qualification but I don't agree with your tone. To be clear, I personaly differ with Owen politically, and I "
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 5,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 34,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "90ac8:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「UK House of Lords to be scrapped in Burnham's 10-year plan」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"UK House of Lords to be scrapped in Burnham's 10\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「UK House of Lords to be scrapped in Burnham's 10-year plan」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"UK House of Lords to be scrapped in Burnham's 10-year plan\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "support-transcripts-github-sponsors-took-a-1k-fee-on-a-1k-donation",
       "nicheId": "support-transcripts",
       "nicheLabel": "Support tooling and transcript exports",
       "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-      "score": 32,
+      "score": 31,
       "breakdown": {
         "frequency": 6,
         "intensity": 10,
-        "recency": 10.5,
+        "recency": 10.4,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -462,94 +550,6 @@
       "tier": "opportunity"
     },
     {
-      "id": "scheduling-uk-house-of-lords-to-be-scrapped-in-burnham-s-10",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
-      "score": 31,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 6,
-        "recency": 14.4,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "hn"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-18T14:11:09.000Z",
-      "evidence": [
-        {
-          "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
-          "url": "https://news.ycombinator.com/item?id=50944437",
-          "source": "hn",
-          "createdAt": "2026-12-17T23:14:56.000Z",
-          "excerpt": "It's not working very well, but what makes you think an appointment based system would be any better? Are you familiar with the history and role of the house of lords that everyone is romanticizing? Appointed positions a"
-        },
-        {
-          "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
-          "url": "https://news.ycombinator.com/item?id=50951717",
-          "source": "hn",
-          "createdAt": "2026-12-18T14:11:09.000Z",
-          "excerpt": "I disagree strongly with your dismissal here. In the sense that I don't argue with the substantive point about qualification but I don't agree with your tone. To be clear, I personaly differ with Owen politically, and I "
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 5,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 34,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "90ac8:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「UK House of Lords to be scrapped in Burnham's 10-year plan」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"UK House of Lords to be scrapped in Burnham's 10\" — make this failing step reliable for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「UK House of Lords to be scrapped in Burnham's 10-year plan」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"UK House of Lords to be scrapped in Burnham's 10-year plan\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
       "id": "invoice-export-reports-e2e-fails-live-run-expense-report-query-",
       "nicheId": "invoice-export",
       "nicheLabel": "Invoicing and expense export failures",
@@ -558,7 +558,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.8,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -725,7 +725,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 13.7,
+        "recency": 13.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -806,7 +806,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.1,
+        "recency": 14,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -879,87 +879,6 @@
       "tier": "opportunity"
     },
     {
-      "id": "support-transcripts-zendesk-calls-are-not-retried-when-the-connectio",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "Zendesk calls are not retried when the connection drops",
-      "score": 28,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 13.8,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-17T10:50:29.000Z",
-      "evidence": [
-        {
-          "title": "Zendesk calls are not retried when the connection drops",
-          "url": "https://github.com/DFE-Digital/check-performance-data/issues/1105",
-          "source": "github",
-          "createdAt": "2026-12-17T10:50:29.000Z",
-          "excerpt": "It does not. The call fails at the first dropped connection. - **Amendments and results enquiries:** the queue tries the whole message again later, so the request is delayed, and one of its five attempts is used. - **Evi"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "12m7js5:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Zendesk calls are not retried when the connection drops」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"Zendesk calls are not retried when the connectio\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Zendesk calls are not retried when the connection drops」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Zendesk calls are not retried when the connection drops\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
       "id": "support-transcripts-zendesk-integration-connect-with-an-oauth-client",
       "nicheId": "support-transcripts",
       "nicheLabel": "Support tooling and transcript exports",
@@ -968,7 +887,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.1,
+        "recency": 13.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1041,87 +960,6 @@
       "tier": "opportunity"
     },
     {
-      "id": "support-transcripts-zendesk-py-uses-a-star-import-from-pyspark-sql-t",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "zendesk.py uses a star import from pyspark.sql.types",
-      "score": 28,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.2,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-18T08:47:26.000Z",
-      "evidence": [
-        {
-          "title": "zendesk.py uses a star import from pyspark.sql.types",
-          "url": "https://github.com/databrickslabs/lakeflow-community-connectors/issues/399",
-          "source": "github",
-          "createdAt": "2026-12-18T08:47:26.000Z",
-          "excerpt": "the star import hides which names the module uses. pylint reports it as `W0401` and `W0614`, but ci disables the `W` class, so nothing fails. ## evidence - `sources/zendesk/zendesk.py:6`: `from pyspark.sql.types import *"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "19eyzao:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「zendesk.py uses a star import from pyspark.sql.types」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"zendesk.py uses a star import from pyspark.sql.t\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「zendesk.py uses a star import from pyspark.sql.types」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"zendesk.py uses a star import from pyspark.sql.types\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
       "id": "scheduling-appointment-details",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -1130,7 +968,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 15,
+        "recency": 14.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1211,7 +1049,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 15,
+        "recency": 14.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1292,7 +1130,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.8,
+        "recency": 14.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1373,7 +1211,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 15,
+        "recency": 14.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1454,7 +1292,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 14.9,
+        "recency": 14.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1532,15 +1370,15 @@
       "tier": "opportunity"
     },
     {
-      "id": "support-transcripts-integrations-for-intercom-zendesk-basecamp-teamw",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "Integrations for Intercom, Zendesk, Basecamp, Teamwork and Wrike",
+      "id": "solo-crm-salesforce-connector",
+      "nicheId": "solo-crm",
+      "nicheLabel": "CRM complexity for solo founders",
+      "title": "Salesforce connector",
       "score": 26,
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 14.7,
+        "recency": 15,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1550,21 +1388,21 @@
       ],
       "signals": [],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-19T08:23:07.000Z",
+      "lastSeen": "2026-12-20T04:27:11.000Z",
       "evidence": [
         {
-          "title": "Integrations for Intercom, Zendesk, Basecamp, Teamwork and Wrike",
-          "url": "https://github.com/tellfix/tellfix/issues/8",
+          "title": "Salesforce connector",
+          "url": "https://github.com/dexraflow/dexraflow/issues/37",
           "source": "github",
-          "createdAt": "2026-12-19T08:23:07.000Z",
-          "excerpt": "Part of the roadmap tracker #19. The public line is on tellfix.app/roadmap; order lives in #19. **Roadmap** > We will add integrations for Intercom, Zendesk, Basecamp, Teamwork and Wrike. Group \"Later\" (\"Planned, with no"
+          "createdAt": "2026-12-01T03:27:06.000Z",
+          "excerpt": "A Salesforce connector is on the \"What is planned\" list. Many teams run demo requests through Salesforce instead of HubSpot. **What to do** (follow CONNECTORS.md and AGENTS.md) 1. Scaffold it: `dexraflow connector new sa"
         },
         {
-          "title": "Integrations for Intercom, Zendesk, Basecamp, Teamwork and Wrike",
-          "url": "https://github.com/tellfix/tellfix/issues/8",
+          "title": "Connector: Salesforce",
+          "url": "https://github.com/shekharmaheshwari/intelligent-search-platform/issues/44",
           "source": "github",
-          "createdAt": "2026-12-19T08:23:07.000Z",
-          "excerpt": "Part of the roadmap tracker #19. The public line is on tellfix.app/roadmap; order lives in #19. **Roadmap** > We will add integrations for Intercom, Zendesk, Basecamp, Teamwork and Wrike. Group \"Later\" (\"Planned, with no"
+          "createdAt": "2026-12-20T04:27:11.000Z",
+          "excerpt": "## Goal Add a **Salesforce** connector so its content can be indexed in ISP. ## Source Salesforce REST API (SOQL `query`/`queryMore`) for objects such as Knowledge articles, Cases, Products. ## Authentication OAuth 2.0 ("
         }
       ],
       "opportunityCard": {
@@ -1582,7 +1420,7 @@
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
         "total": 22,
-        "audience": "support",
+        "audience": "solo",
         "validation": "interview",
         "riskFlags": [
           "single-source",
@@ -1591,24 +1429,24 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "gm4eq7:v1",
+      "cardKey": "bqjd17:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "support-team",
+        "persona": "solo-founder",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Integrations for Intercom, Zendesk, Basecamp, Teamwork and W」：给客服团队把这个麻烦解决掉",
-          "en": "Re: \"Integrations for Intercom, Zendesk, Basecamp, Te\" — remove this friction for support teams"
+          "zh": "关于「Salesforce connector」：给一个人干全部活的独立创业者把这个麻烦解决掉",
+          "en": "Re: \"Salesforce connector\" — remove this friction for solo founders doing everything themselves"
         },
         "who": {
-          "zh": "客服团队",
-          "en": "support teams"
+          "zh": "一个人干全部活的独立创业者",
+          "en": "solo founders doing everything themselves"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Integrations for Intercom, Zendesk, Basecamp, Teamwork and W」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Integrations for Intercom, Zendesk, Basecamp, Teamwork and W\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Salesforce connector」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Salesforce connector\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -1626,7 +1464,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 12.2,
+        "recency": 12,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1707,7 +1545,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14,
+        "recency": 13.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1788,7 +1626,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14,
+        "recency": 13.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1869,7 +1707,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 13.7,
+        "recency": 13.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1938,92 +1776,6 @@
         "why": {
           "zh": "公开讨论里有人在问「Multi-currency payroll slab support」，现有做法还不省心；具体价值需点开原帖判断。",
           "en": "Someone raised \"Multi-currency payroll slab support\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "scheduling-gmail-send-as-for-third-party-accounts-is-stayin",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "score": 25,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 14.5,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "hn"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-18T20:40:56.000Z",
-      "evidence": [
-        {
-          "title": "Gmail \"Send as\" for third-party accounts is staying",
-          "url": "https://news.ycombinator.com/item?id=50952323",
-          "source": "hn",
-          "createdAt": "2026-12-18T14:55:48.000Z",
-          "excerpt": "I switched to Thunderbird because of the impending end of POP support in Gmail. - The filter support is so bad. It constantly just \"forgets\" to run filters on my email and I have to go to tools > run filters on folder. A"
-        },
-        {
-          "title": "Gmail \"Send as\" for third-party accounts is staying",
-          "url": "https://news.ycombinator.com/item?id=50957031",
-          "source": "hn",
-          "createdAt": "2026-12-18T20:40:56.000Z",
-          "excerpt": "Well, we use a shared calendar, and I don't think about it. It just works. I looked at it, and it's owned by my wife's GMail account. I can subscribe to that read-only with my \"new\"/real address, but I lose R+W. I can ju"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "fbeoth:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Gmail \"Send as\" for third-party accounts is staying」：给天天排期、约时间的人把这个麻烦解决掉",
-          "en": "Re: \"Gmail \"Send as\" for third-party accounts is stay\" — remove this friction for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Gmail \"Send as\" for third-party accounts is staying」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Gmail \"Send as\" for third-party accounts is staying\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -3364,11 +3116,92 @@
         }
       },
       "tier": "lead"
+    },
+    {
+      "id": "support-transcripts-a-zendesk-host-that-can-t-be-reached-ends-zendes",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "A Zendesk host that can't be reached ends zendesk_auth_unavailable",
+      "score": 24,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 9.7,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-09T16:27:19.000Z",
+      "evidence": [
+        {
+          "title": "A Zendesk host that can't be reached ends zendesk_auth_unavailable",
+          "url": "https://github.com/hoangluongtran0309/ReleaseFlow/issues/182",
+          "source": "github",
+          "createdAt": "2026-12-09T16:27:19.000Z",
+          "excerpt": "An unreachable Zendesk host fails at the first call, the token request, and is recorded as `FAILED zendesk_auth_unavailable`. The status is right, since nothing was published. But the code reads like an authentication fa"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "wrwd1v:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「A Zendesk host that can't be reached ends zendesk_auth_unava」：给客服团队把这个老出错的环节做稳",
+          "en": "Re: \"A Zendesk host that can't be reached ends zendes\" — make this failing step reliable for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「A Zendesk host that can't be reached ends zendesk_auth_unava」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"A Zendesk host that can't be reached ends zendesk_auth_unava\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
     }
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2026-12-19T21:17:15.302Z",
+    "at": "2026-12-20T04:57:19.964Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -3391,16 +3224,16 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2026-12-19T21:17:23.636Z",
+    "at": "2026-12-20T04:57:29.020Z",
     "model": "hy-mt2-plus",
     "status": "partial",
     "enabled": true,
     "total": 60,
-    "cached": 40,
-    "pending": 20,
+    "cached": 42,
+    "pending": 18,
     "judged": 0,
-    "kept": 38,
-    "rejected": 22,
+    "kept": 36,
+    "rejected": 24,
     "requests": 0,
     "ratioGuard": false,
     "forceKeepIds": 2,
@@ -3415,14 +3248,14 @@
   "ideaSummary": {
     "version": 4,
     "model": "hy-mt2-plus",
-    "at": "2026-12-19T21:17:46.406Z",
+    "at": "2026-12-20T04:57:49.360Z",
     "enabled": true,
     "status": "partial",
-    "total": 38,
+    "total": 36,
     "cached": 1,
     "generated": 0,
-    "templated": 13,
-    "leads": 24,
+    "templated": 10,
+    "leads": 25,
     "requests": 0,
     "errors": [
       "HTTP 402",

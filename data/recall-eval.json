@@ -1,11 +1,9 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-12-20T21:30:41.636Z",
-  "verdict": "fallback",
-  "method": "legacy",
-  "reasons": [
-    "finalTitleRate 58% < 60%"
-  ],
+  "evaluatedAt": "2026-12-21T05:28:32.641Z",
+  "verdict": "adopt",
+  "method": "relevance",
+  "reasons": [],
   "thresholds": {
     "minFinalTitleRate": 0.6,
     "minItems": 24
@@ -17,20 +15,20 @@
   },
   "global": {
     "relevance": {
-      "raw": 1065,
+      "raw": 1066,
       "itemCount": 60,
-      "recallHits": 446,
-      "finalHits": 35,
-      "recallTitleRate": 0.4187793427230047,
-      "finalTitleRate": 0.5833333333333334
+      "recallHits": 445,
+      "finalHits": 36,
+      "recallTitleRate": 0.4174484052532833,
+      "finalTitleRate": 0.6
     },
     "legacy": {
-      "raw": 1039,
+      "raw": 1067,
       "itemCount": 60,
-      "recallHits": 136,
-      "finalHits": 27,
-      "recallTitleRate": 0.13089509143407121,
-      "finalTitleRate": 0.45
+      "recallHits": 137,
+      "finalHits": 28,
+      "recallTitleRate": 0.12839737582005623,
+      "finalTitleRate": 0.4666666666666667
     }
   },
   "perNiche": {
@@ -110,37 +108,37 @@
       {
         "niche": "support-transcripts",
         "raw": 151,
-        "itemCount": 3,
-        "recallTitleRate": 0.3509933774834437,
-        "finalTitleRate": 0.6666666666666666,
+        "itemCount": 2,
+        "recallTitleRate": 0.3443708609271523,
+        "finalTitleRate": 0.5,
         "stats": {
           "raw": 151,
-          "complaintRecords": 6,
-          "items": 3
+          "complaintRecords": 5,
+          "items": 2
         }
       },
       {
         "niche": "scheduling",
         "raw": 161,
-        "itemCount": 17,
+        "itemCount": 18,
         "recallTitleRate": 0.5838509316770186,
-        "finalTitleRate": 0.5882352941176471,
+        "finalTitleRate": 0.5555555555555556,
         "stats": {
           "raw": 161,
-          "complaintRecords": 23,
-          "items": 17
+          "complaintRecords": 24,
+          "items": 18
         }
       },
       {
         "niche": "dev-workflow",
-        "raw": 163,
-        "itemCount": 2,
-        "recallTitleRate": 0.43558282208588955,
-        "finalTitleRate": 0.5,
+        "raw": 164,
+        "itemCount": 3,
+        "recallTitleRate": 0.4329268292682927,
+        "finalTitleRate": 0.6666666666666666,
         "stats": {
-          "raw": 163,
-          "complaintRecords": 3,
-          "items": 2
+          "raw": 164,
+          "complaintRecords": 4,
+          "items": 3
         }
       },
       {
@@ -220,35 +218,35 @@
       {
         "niche": "solo-crm",
         "raw": 143,
-        "itemCount": 6,
-        "recallTitleRate": 0.06293706293706294,
-        "finalTitleRate": 0.16666666666666666,
+        "itemCount": 1,
+        "recallTitleRate": 0.06993006993006994,
+        "finalTitleRate": 0,
         "stats": {
           "raw": 143,
-          "complaintRecords": 6,
-          "items": 6
+          "complaintRecords": 1,
+          "items": 1
         }
       },
       {
         "niche": "invoice-export",
-        "raw": 108,
-        "itemCount": 9,
-        "recallTitleRate": 0.18518518518518517,
-        "finalTitleRate": 0.1111111111111111,
+        "raw": 124,
+        "itemCount": 14,
+        "recallTitleRate": 0.13709677419354838,
+        "finalTitleRate": 0.14285714285714285,
         "stats": {
-          "raw": 108,
-          "complaintRecords": 9,
-          "items": 9
+          "raw": 124,
+          "complaintRecords": 14,
+          "items": 14
         }
       },
       {
         "niche": "support-transcripts",
-        "raw": 140,
+        "raw": 151,
         "itemCount": 7,
-        "recallTitleRate": 0.07857142857142857,
-        "finalTitleRate": 0.2857142857142857,
+        "recallTitleRate": 0.046357615894039736,
+        "finalTitleRate": 0.14285714285714285,
         "stats": {
-          "raw": 140,
+          "raw": 151,
           "complaintRecords": 7,
           "items": 7
         }
@@ -256,25 +254,25 @@
       {
         "niche": "scheduling",
         "raw": 161,
-        "itemCount": 17,
-        "recallTitleRate": 0.049689440993788817,
-        "finalTitleRate": 0.058823529411764705,
+        "itemCount": 22,
+        "recallTitleRate": 0.07453416149068323,
+        "finalTitleRate": 0.09090909090909091,
         "stats": {
           "raw": 161,
-          "complaintRecords": 19,
-          "items": 17
+          "complaintRecords": 24,
+          "items": 22
         }
       },
       {
         "niche": "dev-workflow",
-        "raw": 163,
-        "itemCount": 13,
-        "recallTitleRate": 0.0736196319018405,
-        "finalTitleRate": 0.07692307692307693,
+        "raw": 164,
+        "itemCount": 8,
+        "recallTitleRate": 0.09146341463414634,
+        "finalTitleRate": 0.25,
         "stats": {
-          "raw": 163,
-          "complaintRecords": 14,
-          "items": 13
+          "raw": 164,
+          "complaintRecords": 9,
+          "items": 8
         }
       },
       {
@@ -316,11 +314,6 @@
         "titleHit": false
       },
       {
-        "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-        "niche": "support-transcripts",
-        "titleHit": false
-      },
-      {
         "title": "how do you verify your household budget?",
         "niche": "everyday-money",
         "titleHit": true
@@ -344,6 +337,11 @@
         "title": "How are business travel expenses usually reported when using the Dutch public transport system?",
         "niche": "everyday-money",
         "titleHit": false
+      },
+      {
+        "title": "Reports E2E fails live: run_expense_report_query returns 0 rows (Sync pending) while mock…",
+        "niche": "invoice-export",
+        "titleHit": true
       }
     ],
     "legacy": [
@@ -368,24 +366,24 @@
         "titleHit": false
       },
       {
-        "title": "Bug: Fix 4080 worker dependencies, PS 5.1 stderr crash-log buffering, and missing CI exit-code…",
+        "title": "Flaky e2e: WebhooksCustomServerTest::testWebhookNameWithLineBreaksIsDelivered gets no…",
         "niche": "dev-workflow",
-        "titleHit": false
-      },
-      {
-        "title": "Wire --control-socket into the mount lifecycle",
-        "niche": "dev-workflow",
-        "titleHit": false
-      },
-      {
-        "title": "Searching by total amount does not return split transactions",
-        "niche": "invoice-export",
         "titleHit": false
       },
       {
         "title": "Export personal Outlook 2016 contacts, excluding the global address list",
         "niche": "personal-admin",
         "titleHit": true
+      },
+      {
+        "title": "Home energy: 0 W cycles do not advance the home collector, so the next reading covers the whole…",
+        "niche": "scheduling",
+        "titleHit": false
+      },
+      {
+        "title": "Long chat title hover preview gets its own background",
+        "niche": "support-transcripts",
+        "titleHit": false
       }
     ]
   },

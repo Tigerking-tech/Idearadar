@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T05:31:17.664Z",
+  "generatedAt": "2026-12-21T15:04:57.623Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
@@ -53,40 +53,40 @@
         "method": "relevance",
         "raw": 244,
         "itemCount": 12,
-        "recallTitleRate": 0.5040983606557377,
+        "recallTitleRate": 0.5122950819672131,
         "finalTitleRate": 1
       },
       {
         "niche": "invoice-export",
         "method": "relevance",
-        "raw": 208,
-        "itemCount": 28,
-        "recallTitleRate": 0.6298076923076923,
-        "finalTitleRate": 0.8571428571428571
+        "raw": 224,
+        "itemCount": 26,
+        "recallTitleRate": 0.5803571428571429,
+        "finalTitleRate": 0.8846153846153846
       },
       {
         "niche": "support-transcripts",
         "method": "relevance",
         "raw": 240,
         "itemCount": 17,
-        "recallTitleRate": 0.43333333333333335,
+        "recallTitleRate": 0.4375,
         "finalTitleRate": 0.8823529411764706
       },
       {
         "niche": "scheduling",
         "method": "relevance",
-        "raw": 251,
-        "itemCount": 22,
-        "recallTitleRate": 0.6294820717131474,
-        "finalTitleRate": 0.6363636363636364
+        "raw": 249,
+        "itemCount": 23,
+        "recallTitleRate": 0.5903614457831325,
+        "finalTitleRate": 0.6521739130434783
       },
       {
         "niche": "dev-workflow",
         "method": "relevance",
-        "raw": 225,
-        "itemCount": 4,
-        "recallTitleRate": 0.43555555555555553,
-        "finalTitleRate": 0.5
+        "raw": 226,
+        "itemCount": 3,
+        "recallTitleRate": 0.4469026548672566,
+        "finalTitleRate": 0.3333333333333333
       }
     ]
   },
@@ -95,13 +95,13 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 605
+      "rows": 619
     },
     {
       "id": "so",
       "label": "Stack Exchange / Stack Overflow (official API)",
       "enabled": true,
-      "rows": 35
+      "rows": 36
     },
     {
       "id": "github",
@@ -135,8 +135,8 @@
     }
   ],
   "totals": {
-    "rawRecords": 1491,
-    "complaintRecords": 235,
+    "rawRecords": 1506,
+    "complaintRecords": 238,
     "opportunities": 36
   },
   "errors": [],
@@ -150,7 +150,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 8.4,
+        "recency": 8.2,
         "corroboration": 5,
         "willingnessToPay": 15
       },
@@ -273,7 +273,7 @@
       "breakdown": {
         "frequency": 15,
         "intensity": 4,
-        "recency": 10,
+        "recency": 9.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -377,11 +377,11 @@
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
       "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
-      "score": 31,
+      "score": 30,
       "breakdown": {
         "frequency": 6,
         "intensity": 6,
-        "recency": 13.7,
+        "recency": 13.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -452,6 +452,98 @@
         "why": {
           "zh": "公开讨论里有人在问「UK House of Lords to be scrapped in Burnham's 10-year plan」，现有做法还不省心；具体价值需点开原帖判断。",
           "en": "Someone raised \"UK House of Lords to be scrapped in Burnham's 10-year plan\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "scheduling-adhd-simulator",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "ADHD Simulator",
+      "score": 29,
+      "breakdown": {
+        "frequency": 9,
+        "intensity": 0,
+        "recency": 14.7,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 3,
+      "sources": [
+        "hn"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-21T01:38:47.000Z",
+      "evidence": [
+        {
+          "title": "ADHD Simulator",
+          "url": "https://news.ycombinator.com/item?id=50984095",
+          "source": "hn",
+          "createdAt": "2026-12-21T01:38:47.000Z",
+          "excerpt": "From my psychiatrist, the meds are not very tolerance forming in a chemical sense but absolutely are mentally. You get used to the new normal. So changing meds does nothing since it's the same effect, same mindset. Perso"
+        },
+        {
+          "title": "ADHD Simulator",
+          "url": "https://news.ycombinator.com/item?id=50984095",
+          "source": "hn",
+          "createdAt": "2026-12-21T01:38:47.000Z",
+          "excerpt": "From my psychiatrist, the meds are not very tolerance forming in a chemical sense but absolutely are mentally. You get used to the new normal. So changing meds does nothing since it's the same effect, same mindset. Perso"
+        },
+        {
+          "title": "ADHD Simulator",
+          "url": "https://news.ycombinator.com/item?id=50984095",
+          "source": "hn",
+          "createdAt": "2026-12-21T01:38:47.000Z",
+          "excerpt": "From my psychiatrist, the meds are not very tolerance forming in a chemical sense but absolutely are mentally. You get used to the new normal. So changing meds does nothing since it's the same effect, same mindset. Perso"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 5,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 26,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1yc4t3s:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「ADHD Simulator」：给天天排期、约时间的人把这个麻烦解决掉",
+          "en": "Re: \"ADHD Simulator\" — remove this friction for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「ADHD Simulator」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"ADHD Simulator\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -547,87 +639,6 @@
       "tier": "lead"
     },
     {
-      "id": "scheduling-cloudflare-blocks-users-who-try-to-avoid-being-f",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.7,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "hn"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-20T12:51:54.000Z",
-      "evidence": [
-        {
-          "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-          "url": "https://news.ycombinator.com/item?id=50976366",
-          "source": "hn",
-          "createdAt": "2026-12-20T12:51:54.000Z",
-          "excerpt": "Good luck booking a hotel room on bestwestern.fr! (It's behind cloudflare, but not the static resources, only the XHRs). When the room/rate XHR fails, the site simply shows \"no rooms available\", because you can't solve C"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "ysybfh:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Cloudflare blocks users who try to avoid being fingerprinted」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Cloudflare blocks users who try to avoid being f\" — make this failing step reliable for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Cloudflare blocks users who try to avoid being fingerprinted」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Cloudflare blocks users who try to avoid being fingerprinted\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
       "id": "invoice-export-reports-e2e-fails-live-run-expense-report-query-",
       "nicheId": "invoice-export",
       "nicheLabel": "Invoicing and expense export failures",
@@ -636,7 +647,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.2,
+        "recency": 14,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -709,6 +720,87 @@
       "tier": "opportunity"
     },
     {
+      "id": "scheduling-cloudflare-blocks-users-who-try-to-avoid-being-f",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "score": 28,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 14.5,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "hn"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-20T12:51:54.000Z",
+      "evidence": [
+        {
+          "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+          "url": "https://news.ycombinator.com/item?id=50976366",
+          "source": "hn",
+          "createdAt": "2026-12-20T12:51:54.000Z",
+          "excerpt": "Good luck booking a hotel room on bestwestern.fr! (It's behind cloudflare, but not the static resources, only the XHRs). When the room/rate XHR fails, the site simply shows \"no rooms available\", because you can't solve C"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "ysybfh:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Cloudflare blocks users who try to avoid being fingerprinted」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Cloudflare blocks users who try to avoid being f\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Cloudflare blocks users who try to avoid being fingerprinted」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Cloudflare blocks users who try to avoid being fingerprinted\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "scheduling-calendly-oauth2-api-credential-fails-to-connect-",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -717,7 +809,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 13.1,
+        "recency": 12.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -790,6 +882,87 @@
       "tier": "lead"
     },
     {
+      "id": "scheduling-scheduling-appointments",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Scheduling: appointments",
+      "score": 27,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 4,
+        "recency": 14.9,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-21T11:50:23.000Z",
+      "evidence": [
+        {
+          "title": "Scheduling: appointments",
+          "url": "https://github.com/hunterlan/VetClinic/issues/4",
+          "source": "github",
+          "createdAt": "2026-12-21T11:50:23.000Z",
+          "excerpt": "## Goal Let the clinic offer, book, cancel and reschedule appointments with vets — with no double-booking, ever. ## Why it matters Scheduling is where concurrency bugs become customer-facing. It is also a *supporting* do"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "4ld3t5:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Scheduling: appointments」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Scheduling: appointments\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Scheduling: appointments」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Scheduling: appointments\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
       "id": "support-transcripts-intermittent-initial-transcript-row-timeout-in-c",
       "nicheId": "support-transcripts",
       "nicheLabel": "Support tooling and transcript exports",
@@ -798,7 +971,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 13.5,
+        "recency": 13.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -879,7 +1052,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 13.4,
+        "recency": 13.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -952,173 +1125,6 @@
       "tier": "lead"
     },
     {
-      "id": "scheduling-adhd-simulator",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "ADHD Simulator",
-      "score": 26,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 14.9,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "hn"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-21T01:38:47.000Z",
-      "evidence": [
-        {
-          "title": "ADHD Simulator",
-          "url": "https://news.ycombinator.com/item?id=50984095",
-          "source": "hn",
-          "createdAt": "2026-12-21T01:38:47.000Z",
-          "excerpt": "From my psychiatrist, the meds are not very tolerance forming in a chemical sense but absolutely are mentally. You get used to the new normal. So changing meds does nothing since it's the same effect, same mindset. Perso"
-        },
-        {
-          "title": "ADHD Simulator",
-          "url": "https://news.ycombinator.com/item?id=50984095",
-          "source": "hn",
-          "createdAt": "2026-12-21T01:38:47.000Z",
-          "excerpt": "From my psychiatrist, the meds are not very tolerance forming in a chemical sense but absolutely are mentally. You get used to the new normal. So changing meds does nothing since it's the same effect, same mindset. Perso"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1yc4t3s:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「ADHD Simulator」：给天天排期、约时间的人把这个麻烦解决掉",
-          "en": "Re: \"ADHD Simulator\" — remove this friction for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「ADHD Simulator」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"ADHD Simulator\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "dev-workflow-ai-hulud-a-live-malicious-campaign-targeting-ai-",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-      "score": 26,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 11.5,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "hn"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-14T05:58:34.000Z",
-      "evidence": [
-        {
-          "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-          "url": "https://news.ycombinator.com/item?id=50885930",
-          "source": "hn",
-          "createdAt": "2026-12-14T05:58:34.000Z",
-          "excerpt": "But then that’s a bug in the security sandbox, not “expected behavior of a CI pipeline/package manager”, which is much more straightforward to understand how to fix in theory, if not in practice, yet. I don’t think anyon"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 5,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "unknown",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "105wc85:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "indie-dev",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「AI Hulud: A Live Malicious Campaign Targeting AI Agents Is S」：给独立开发者把这个老出错的环节做稳",
-          "en": "Re: \"AI Hulud: A Live Malicious Campaign Targeting AI\" — make this failing step reliable for indie developers"
-        },
-        "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「AI Hulud: A Live Malicious Campaign Targeting AI Agents Is S」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"AI Hulud: A Live Malicious Campaign Targeting AI Agents Is S\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
       "id": "scheduling-appointment-details",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -1127,7 +1133,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.3,
+        "recency": 14.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1208,7 +1214,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.3,
+        "recency": 14.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1289,7 +1295,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.1,
+        "recency": 13.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1370,7 +1376,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 14.3,
+        "recency": 14.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1456,7 +1462,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 14.5,
+        "recency": 14.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1532,6 +1538,87 @@
         }
       },
       "tier": "opportunity"
+    },
+    {
+      "id": "dev-workflow-ai-hulud-a-live-malicious-campaign-targeting-ai-",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "score": 25,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 11.3,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "hn"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-14T05:58:34.000Z",
+      "evidence": [
+        {
+          "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+          "url": "https://news.ycombinator.com/item?id=50885930",
+          "source": "hn",
+          "createdAt": "2026-12-14T05:58:34.000Z",
+          "excerpt": "But then that’s a bug in the security sandbox, not “expected behavior of a CI pipeline/package manager”, which is much more straightforward to understand how to fix in theory, if not in practice, yet. I don’t think anyon"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "105wc85:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "indie-dev",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「AI Hulud: A Live Malicious Campaign Targeting AI Agents Is S」：给独立开发者把这个老出错的环节做稳",
+          "en": "Re: \"AI Hulud: A Live Malicious Campaign Targeting AI\" — make this failing step reliable for indie developers"
+        },
+        "who": {
+          "zh": "独立开发者",
+          "en": "indie developers"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「AI Hulud: A Live Malicious Campaign Targeting AI Agents Is S」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"AI Hulud: A Live Malicious Campaign Targeting AI Agents Is S\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
     },
     {
       "id": "everyday-money-good-application-for-tracking-member-subscriptio",
@@ -2793,7 +2880,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 13.4,
+        "recency": 13.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2874,7 +2961,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 13,
+        "recency": 12.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3034,15 +3121,15 @@
       "tier": "lead"
     },
     {
-      "id": "scheduling-manually-booking",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Manually booking",
+      "id": "invoice-export-delete-an-expense",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Delete an expense",
       "score": 23,
       "breakdown": {
         "frequency": 3,
         "intensity": 0,
-        "recency": 14.8,
+        "recency": 15,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3052,14 +3139,14 @@
       ],
       "signals": [],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-20T21:31:09.000Z",
+      "lastSeen": "2026-12-21T13:50:40.000Z",
       "evidence": [
         {
-          "title": "Manually booking",
-          "url": "https://github.com/danm1989/spoolio-orcaslicer/issues/24",
+          "title": "Delete an expense",
+          "url": "https://github.com/iamkayleb/splitwise/issues/13",
           "source": "github",
-          "createdAt": "2026-12-20T21:31:09.000Z",
-          "excerpt": "### Your idea or improvement suggestion Hello, I'm currently running a Spoolman server on my PC. Sometimes my PC is off when the printer finishes a print. I'm not sure exactly what has to happen, or in what order, but Sp"
+          "createdAt": "2026-12-21T13:50:40.000Z",
+          "excerpt": "## Why People make mistakes when they record an expense: the wrong amount, the wrong payer, or the same dinner entered twice. Today an expense can never be removed, so one typo makes the group's balances and settle-up wr"
         }
       ],
       "opportunityCard": {
@@ -3086,105 +3173,24 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "cp9i7n:v1",
+      "cardKey": "uf5ul0:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "scheduler",
+        "persona": "bookkeeper",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Manually booking」：给天天排期、约时间的人把这个麻烦解决掉",
-          "en": "Re: \"Manually booking\" — remove this friction for people scheduling appointments"
+          "zh": "关于「Delete an expense」：给代账会计和管报销的财务把这个麻烦解决掉",
+          "en": "Re: \"Delete an expense\" — remove this friction for bookkeepers and finance staff"
         },
         "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Manually booking」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Manually booking\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
-      "id": "support-transcripts-a-zendesk-host-that-can-t-be-reached-ends-zendes",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "A Zendesk host that can't be reached ends zendesk_auth_unavailable",
-      "score": 23,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 9.2,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-09T16:27:19.000Z",
-      "evidence": [
-        {
-          "title": "A Zendesk host that can't be reached ends zendesk_auth_unavailable",
-          "url": "https://github.com/hoangluongtran0309/ReleaseFlow/issues/182",
-          "source": "github",
-          "createdAt": "2026-12-09T16:27:19.000Z",
-          "excerpt": "An unreachable Zendesk host fails at the first call, the token request, and is recorded as `FAILED zendesk_auth_unavailable`. The status is right, since nothing was published. But the code reads like an authentication fa"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 5,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "wrwd1v:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「A Zendesk host that can't be reached ends zendesk_auth_unava」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"A Zendesk host that can't be reached ends zendes\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「A Zendesk host that can't be reached ends zendesk_auth_unava」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"A Zendesk host that can't be reached ends zendesk_auth_unava\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Delete an expense」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Delete an expense\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -3196,7 +3202,7 @@
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2026-12-21T05:32:41.057Z",
+    "at": "2026-12-21T15:06:22.333Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -3219,7 +3225,7 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2026-12-21T05:32:49.716Z",
+    "at": "2026-12-21T15:06:30.379Z",
     "model": "hy-mt2-plus",
     "status": "partial",
     "enabled": true,
@@ -3243,7 +3249,7 @@
   "ideaSummary": {
     "version": 4,
     "model": "hy-mt2-plus",
-    "at": "2026-12-21T05:33:04.020Z",
+    "at": "2026-12-21T15:06:44.241Z",
     "enabled": true,
     "status": "partial",
     "total": 36,

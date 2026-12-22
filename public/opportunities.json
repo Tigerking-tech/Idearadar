@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:57:20.550Z",
+  "generatedAt": "2026-12-22T23:05:18.722Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
@@ -51,41 +51,41 @@
       {
         "niche": "solo-crm",
         "method": "relevance",
-        "raw": 236,
+        "raw": 245,
         "itemCount": 5,
-        "recallTitleRate": 0.5254237288135594,
+        "recallTitleRate": 0.5061224489795918,
         "finalTitleRate": 0.8
       },
       {
         "niche": "invoice-export",
         "method": "relevance",
-        "raw": 224,
+        "raw": 225,
         "itemCount": 9,
-        "recallTitleRate": 0.5669642857142857,
+        "recallTitleRate": 0.5511111111111111,
         "finalTitleRate": 0.5555555555555556
       },
       {
         "niche": "support-transcripts",
         "method": "relevance",
-        "raw": 239,
-        "itemCount": 9,
-        "recallTitleRate": 0.4476987447698745,
-        "finalTitleRate": 0.7777777777777778
+        "raw": 236,
+        "itemCount": 10,
+        "recallTitleRate": 0.461864406779661,
+        "finalTitleRate": 0.8
       },
       {
         "niche": "scheduling",
         "method": "relevance",
-        "raw": 252,
-        "itemCount": 18,
-        "recallTitleRate": 0.6468253968253969,
-        "finalTitleRate": 0.6666666666666666
+        "raw": 250,
+        "itemCount": 17,
+        "recallTitleRate": 0.644,
+        "finalTitleRate": 0.6470588235294118
       },
       {
         "niche": "dev-workflow",
         "method": "relevance",
-        "raw": 227,
+        "raw": 228,
         "itemCount": 4,
-        "recallTitleRate": 0.43612334801762115,
+        "recallTitleRate": 0.43859649122807015,
         "finalTitleRate": 0.5
       }
     ]
@@ -95,7 +95,7 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 614
+      "rows": 618
     },
     {
       "id": "so",
@@ -119,7 +119,7 @@
       "id": "rss",
       "label": "Configured RSS / Atom feeds",
       "enabled": true,
-      "rows": 3
+      "rows": 5
     },
     {
       "id": "firstParty",
@@ -135,8 +135,8 @@
     }
   ],
   "totals": {
-    "rawRecords": 1501,
-    "complaintRecords": 203,
+    "rawRecords": 1507,
+    "complaintRecords": 195,
     "opportunities": 36
   },
   "errors": [],
@@ -146,11 +146,11 @@
       "nicheId": "invoice-export",
       "nicheLabel": "Invoicing and expense export failures",
       "title": "So all software is free as in money now?",
-      "score": 38,
+      "score": 37,
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 7.7,
+        "recency": 7.5,
         "corroboration": 5,
         "willingnessToPay": 15
       },
@@ -273,7 +273,7 @@
       "breakdown": {
         "frequency": 12,
         "intensity": 4,
-        "recency": 14.8,
+        "recency": 14.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -357,94 +357,6 @@
         "why": {
           "zh": "公开讨论里有人在问「Appointment Booking」，现有做法还不省心；具体价值需点开原帖判断。",
           "en": "Someone raised \"Appointment Booking\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "scheduling-uk-house-of-lords-to-be-scrapped-in-burnham-s-10",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
-      "score": 30,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 6,
-        "recency": 13,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "hn"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-18T14:11:09.000Z",
-      "evidence": [
-        {
-          "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
-          "url": "https://news.ycombinator.com/item?id=50944437",
-          "source": "hn",
-          "createdAt": "2026-12-17T23:14:56.000Z",
-          "excerpt": "It's not working very well, but what makes you think an appointment based system would be any better? Are you familiar with the history and role of the house of lords that everyone is romanticizing? Appointed positions a"
-        },
-        {
-          "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
-          "url": "https://news.ycombinator.com/item?id=50951717",
-          "source": "hn",
-          "createdAt": "2026-12-18T14:11:09.000Z",
-          "excerpt": "I disagree strongly with your dismissal here. In the sense that I don't argue with the substantive point about qualification but I don't agree with your tone. To be clear, I personaly differ with Owen politically, and I "
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 5,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 34,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "90ac8:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「UK House of Lords to be scrapped in Burnham's 10-year plan」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"UK House of Lords to be scrapped in Burnham's 10\" — make this failing step reliable for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「UK House of Lords to be scrapped in Burnham's 10-year plan」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"UK House of Lords to be scrapped in Burnham's 10-year plan\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -540,34 +452,34 @@
       "tier": "lead"
     },
     {
-      "id": "scheduling-cloudflare-blocks-users-who-try-to-avoid-being-f",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "score": 28,
+      "id": "support-transcripts-mac-chat-freezes-the-app-transcript-layout-never",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "Mac chat freezes the app: transcript layout never settles",
+      "score": 29,
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14,
+        "recency": 15,
         "corroboration": 5,
         "willingnessToPay": 0
       },
       "mentions": 1,
       "sources": [
-        "hn"
+        "github"
       ],
       "signals": [
         "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-20T12:51:54.000Z",
+      "lastSeen": "2026-12-22T22:06:11.000Z",
       "evidence": [
         {
-          "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-          "url": "https://news.ycombinator.com/item?id=50976366",
-          "source": "hn",
-          "createdAt": "2026-12-20T12:51:54.000Z",
-          "excerpt": "Good luck booking a hotel room on bestwestern.fr! (It's behind cloudflare, but not the static resources, only the XHRs). When the room/rate XHR fails, the site simply shows \"no rooms available\", because you can't solve C"
+          "title": "Mac chat freezes the app: transcript layout never settles",
+          "url": "https://github.com/lorenjphillips/airship/issues/285",
+          "source": "github",
+          "createdAt": "2026-12-22T22:06:11.000Z",
+          "excerpt": "The Mac app stopped responding and had to be force quit from the Dock. It was not a crash and nothing else closed it. Evidence: - macOS recorded 90 s of CPU over 90 s (100%) on the main thread. All 35 samples are inside "
         }
       ],
       "opportunityCard": {
@@ -585,7 +497,7 @@
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
         "total": 32,
-        "audience": "ops",
+        "audience": "support",
         "validation": "interview",
         "riskFlags": [
           "single-source",
@@ -594,24 +506,24 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "ysybfh:v1",
+      "cardKey": "16x9w8y:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "scheduler",
+        "persona": "support-team",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Cloudflare blocks users who try to avoid being fingerprinted」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Cloudflare blocks users who try to avoid being f\" — make this failing step reliable for people scheduling appointments"
+          "zh": "关于「Mac chat freezes the app: transcript layout never settles」：给客服团队把这个老出错的环节做稳",
+          "en": "Re: \"Mac chat freezes the app: transcript layout neve\" — make this failing step reliable for support teams"
         },
         "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
+          "zh": "客服团队",
+          "en": "support teams"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Cloudflare blocks users who try to avoid being fingerprinted」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Cloudflare blocks users who try to avoid being fingerprinted\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Mac chat freezes the app: transcript layout never settles」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Mac chat freezes the app: transcript layout never settles\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -629,7 +541,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 13.5,
+        "recency": 13.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -710,7 +622,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 12.8,
+        "recency": 12.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -791,7 +703,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 12.7,
+        "recency": 12.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -872,7 +784,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 12.9,
+        "recency": 12.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -945,87 +857,6 @@
       "tier": "lead"
     },
     {
-      "id": "scheduling-bookings-list-booking-detail-and-create-booking",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Bookings list, booking detail and create booking",
-      "score": 26,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 4,
-        "recency": 13.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "churn"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-19T19:02:29.000Z",
-      "evidence": [
-        {
-          "title": "Bookings list, booking detail and create booking",
-          "url": "https://github.com/ArtisanPack-UI/bookings/issues/212",
-          "source": "github",
-          "createdAt": "2026-12-19T19:02:29.000Z",
-          "excerpt": "## Task Description The list with filters, search, detail panel and bulk actions (cancel, reassign, erase, CSV export), and the staff create form."
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 3,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "fgn6lb:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Bookings list, booking detail and create booking」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Bookings list, booking detail and create booking\" — make this failing step reliable for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Bookings list, booking detail and create booking」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Bookings list, booking detail and create booking\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
       "id": "scheduling-scheduling-appointments",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -1034,7 +865,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.5,
+        "recency": 14.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1115,7 +946,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 12.4,
+        "recency": 12.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1188,178 +1019,6 @@
       "tier": "lead"
     },
     {
-      "id": "scheduling-adhd-simulator",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "ADHD Simulator",
-      "score": 25,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 14.2,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "hn"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-21T01:38:47.000Z",
-      "evidence": [
-        {
-          "title": "ADHD Simulator",
-          "url": "https://news.ycombinator.com/item?id=50984095",
-          "source": "hn",
-          "createdAt": "2026-12-21T01:38:47.000Z",
-          "excerpt": "From my psychiatrist, the meds are not very tolerance forming in a chemical sense but absolutely are mentally. You get used to the new normal. So changing meds does nothing since it's the same effect, same mindset. Perso"
-        },
-        {
-          "title": "ADHD Simulator",
-          "url": "https://news.ycombinator.com/item?id=50984095",
-          "source": "hn",
-          "createdAt": "2026-12-21T01:38:47.000Z",
-          "excerpt": "From my psychiatrist, the meds are not very tolerance forming in a chemical sense but absolutely are mentally. You get used to the new normal. So changing meds does nothing since it's the same effect, same mindset. Perso"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1yc4t3s:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「ADHD Simulator」：给天天排期、约时间的人把这个麻烦解决掉",
-          "en": "Re: \"ADHD Simulator\" — remove this friction for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「ADHD Simulator」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"ADHD Simulator\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "scheduling-how-to-prevent-loss-of-valid-pricing-data-across",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "How to prevent loss of valid pricing data across a multi-stage LLM extraction pipeline in…",
-      "score": 25,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 13.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "so"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-19T17:57:15.000Z",
-      "evidence": [
-        {
-          "title": "How to prevent loss of valid pricing data across a multi-stage LLM extraction pipeline in Python?",
-          "url": "https://stackoverflow.com/questions/80023887/how-to-prevent-loss-of-valid-pricing-data-across-a-multi-stage-llm-extraction-pi",
-          "source": "so",
-          "createdAt": "2026-12-19T17:57:15.000Z",
-          "excerpt": "I am working on an international service price comparison application. For confidentiality, I will use automotive repair services as an illustrative example, but the technical architecture and issues described below refl"
-        },
-        {
-          "title": "How to prevent loss of valid pricing data across a multi-stage LLM extraction pipeline in Python?",
-          "url": "https://stackoverflow.com/questions/80023887/how-to-prevent-loss-of-valid-pricing-data-across-a-multi-stage-llm-extraction-pi",
-          "source": "so",
-          "createdAt": "2026-12-19T17:57:15.000Z",
-          "excerpt": "I am working on an international service price comparison application. For confidentiality, I will use automotive repair services as an illustrative example, but the technical architecture and issues described below refl"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "oyfsp8:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「How to prevent loss of valid pricing data across a multi-sta」：给天天排期、约时间的人把这个麻烦解决掉",
-          "en": "Re: \"How to prevent loss of valid pricing data across\" — remove this friction for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「How to prevent loss of valid pricing data across a multi-sta」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"How to prevent loss of valid pricing data across a multi-sta\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
       "id": "solo-crm-salesforce-connector",
       "nicheId": "solo-crm",
       "nicheLabel": "CRM complexity for solo founders",
@@ -1368,7 +1027,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 13.8,
+        "recency": 13.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1454,7 +1113,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 10.8,
+        "recency": 10.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2778,6 +2437,87 @@
       "tier": "lead"
     },
     {
+      "id": "scheduling-bookings-list-booking-detail-and-create-booking",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Bookings list, booking detail and create booking",
+      "score": 25,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 4,
+        "recency": 13.4,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-19T19:02:29.000Z",
+      "evidence": [
+        {
+          "title": "Bookings list, booking detail and create booking",
+          "url": "https://github.com/ArtisanPack-UI/bookings/issues/212",
+          "source": "github",
+          "createdAt": "2026-12-19T19:02:29.000Z",
+          "excerpt": "## Task Description The list with filters, search, detail panel and bulk actions (cancel, reassign, erase, CSV export), and the staff create form."
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "fgn6lb:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Bookings list, booking detail and create booking」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Bookings list, booking detail and create booking\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Bookings list, booking detail and create booking」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Bookings list, booking detail and create booking\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
       "id": "scheduling-cancel-appointment-api",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -2786,7 +2526,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 13.4,
+        "recency": 13.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2859,41 +2599,46 @@
       "tier": "lead"
     },
     {
-      "id": "scheduling-cancel-booking",
+      "id": "scheduling-how-to-prevent-loss-of-valid-pricing-data-across",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
-      "title": "Cancel booking",
-      "score": 25,
+      "title": "How to prevent loss of valid pricing data across a multi-stage LLM extraction pipeline in…",
+      "score": 24,
       "breakdown": {
-        "frequency": 3,
-        "intensity": 4,
-        "recency": 12.7,
+        "frequency": 6,
+        "intensity": 0,
+        "recency": 13.4,
         "corroboration": 5,
         "willingnessToPay": 0
       },
-      "mentions": 1,
+      "mentions": 2,
       "sources": [
-        "github"
+        "so"
       ],
-      "signals": [
-        "churn"
-      ],
+      "signals": [],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-17T23:01:44.000Z",
+      "lastSeen": "2026-12-19T17:57:15.000Z",
       "evidence": [
         {
-          "title": "Cancel booking",
-          "url": "https://github.com/paulo-benedet/ipswich-rail-link/issues/6",
-          "source": "github",
-          "createdAt": "2026-12-17T23:01:44.000Z",
-          "excerpt": "As a passenger, I want to cancel my booking so that I can release a seat I no longer need. - The available seat count increases by one following cancellation."
+          "title": "How to prevent loss of valid pricing data across a multi-stage LLM extraction pipeline in Python?",
+          "url": "https://stackoverflow.com/questions/80023887/how-to-prevent-loss-of-valid-pricing-data-across-a-multi-stage-llm-extraction-pi",
+          "source": "so",
+          "createdAt": "2026-12-19T17:57:15.000Z",
+          "excerpt": "I am working on an international service price comparison application. For confidentiality, I will use automotive repair services as an illustrative example, but the technical architecture and issues described below refl"
+        },
+        {
+          "title": "How to prevent loss of valid pricing data across a multi-stage LLM extraction pipeline in Python?",
+          "url": "https://stackoverflow.com/questions/80023887/how-to-prevent-loss-of-valid-pricing-data-across-a-multi-stage-llm-extraction-pi",
+          "source": "so",
+          "createdAt": "2026-12-19T17:57:15.000Z",
+          "excerpt": "I am working on an international service price comparison application. For confidentiality, I will use automotive repair services as an illustrative example, but the technical architecture and issues described below refl"
         }
       ],
       "opportunityCard": {
         "version": 1,
         "dimensions": {
-          "demand": 3,
-          "urgency": 6,
+          "demand": 2,
+          "urgency": 3,
           "feasibility": 2,
           "monetization": 0,
           "confidence": 4,
@@ -2903,7 +2648,7 @@
         },
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
-        "total": 30,
+        "total": 22,
         "audience": "ops",
         "validation": "interview",
         "riskFlags": [
@@ -2913,7 +2658,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "xsu614:v1",
+      "cardKey": "oyfsp8:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -2921,23 +2666,23 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Cancel booking」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Cancel booking\" — make this failing step reliable for people scheduling appointments"
+          "zh": "关于「How to prevent loss of valid pricing data across a multi-sta」：给天天排期、约时间的人把这个麻烦解决掉",
+          "en": "Re: \"How to prevent loss of valid pricing data across\" — remove this friction for people scheduling appointments"
         },
         "who": {
           "zh": "天天排期、约时间的人",
           "en": "people scheduling appointments"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Cancel booking」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Cancel booking\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「How to prevent loss of valid pricing data across a multi-sta」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"How to prevent loss of valid pricing data across a multi-sta\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
           "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
         }
       },
-      "tier": "lead"
+      "tier": "opportunity"
     },
     {
       "id": "support-transcripts-integrations-for-intercom-zendesk-basecamp-teamw",
@@ -2948,7 +2693,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 13.4,
+        "recency": 13.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3108,6 +2853,87 @@
       "tier": "lead"
     },
     {
+      "id": "scheduling-cancel-booking",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Cancel booking",
+      "score": 24,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 4,
+        "recency": 12.5,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-17T23:01:44.000Z",
+      "evidence": [
+        {
+          "title": "Cancel booking",
+          "url": "https://github.com/paulo-benedet/ipswich-rail-link/issues/6",
+          "source": "github",
+          "createdAt": "2026-12-17T23:01:44.000Z",
+          "excerpt": "As a passenger, I want to cancel my booking so that I can release a seat I no longer need. - The available seat count increases by one following cancellation."
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "xsu614:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Cancel booking」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Cancel booking\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Cancel booking」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Cancel booking\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
       "id": "scheduling-room-booking",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -3116,7 +2942,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 12,
+        "recency": 11.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3187,11 +3013,176 @@
         }
       },
       "tier": "lead"
+    },
+    {
+      "id": "invoice-export-multi-currency-payroll-slab-support",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Multi-currency payroll slab support",
+      "score": 23,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 0,
+        "recency": 12.2,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-17T07:46:44.000Z",
+      "evidence": [
+        {
+          "title": "Multi-currency payroll slab support",
+          "url": "https://github.com/Mobioos/hrms/issues/3834",
+          "source": "github",
+          "createdAt": "2026-12-11T13:49:56.000Z",
+          "excerpt": "> Issue d'origine : `https://github.com/frappe/hrms/issues/3834` > Ouverte par `skywalker282` le 2025-12-10 --- ### Is your feature request related to a problem? Please describe. Payroll slabs are a very useful feature i"
+        },
+        {
+          "title": "Multi-currency payroll slab support",
+          "url": "https://github.com/Mobioos/hrmsmob/issues/3834",
+          "source": "github",
+          "createdAt": "2026-12-17T07:46:44.000Z",
+          "excerpt": "> Issue d'origine : `https://github.com/frappe/hrms/issues/3834` > Ouverte par `skywalker282` le 2025-12-10 --- ### Is your feature request related to a problem? Please describe. Payroll slabs are a very useful feature i"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 2,
+          "urgency": 2,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 20,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1g0h9mp:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "bookkeeper",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Multi-currency payroll slab support」：给代账会计和管报销的财务把这个麻烦解决掉",
+          "en": "Re: \"Multi-currency payroll slab support\" — remove this friction for bookkeepers and finance staff"
+        },
+        "who": {
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Multi-currency payroll slab support」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Multi-currency payroll slab support\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "dev-workflow-stripe-webhook",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "Stripe webhook",
+      "score": 23,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 0,
+        "recency": 14.8,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-22T12:22:16.000Z",
+      "evidence": [
+        {
+          "title": "Stripe webhook",
+          "url": "https://github.com/petyaferreira/hodommarch/issues/40",
+          "source": "github",
+          "createdAt": "2026-12-22T12:22:16.000Z",
+          "excerpt": "Waits for #35, #39. **Goal:** `POST /api/stripe/webhook`: read raw body, verify signature with STRIPE_WEBHOOK_SECRET, handle `checkout.session.completed`: find order by session id; if it is not paid yet, in one transacti"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 1,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 20,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "16uqlf8:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "indie-dev",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Stripe webhook」：给独立开发者把这个麻烦解决掉",
+          "en": "Re: \"Stripe webhook\" — remove this friction for indie developers"
+        },
+        "who": {
+          "zh": "独立开发者",
+          "en": "indie developers"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Stripe webhook」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Stripe webhook\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
     }
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2026-12-22T13:58:44.104Z",
+    "at": "2026-12-22T23:06:52.025Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -3214,7 +3205,7 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2026-12-22T13:58:52.553Z",
+    "at": "2026-12-22T23:07:00.777Z",
     "model": "hy-mt2-plus",
     "status": "partial",
     "enabled": true,
@@ -3238,14 +3229,14 @@
   "ideaSummary": {
     "version": 4,
     "model": "hy-mt2-plus",
-    "at": "2026-12-22T13:59:04.519Z",
+    "at": "2026-12-22T23:07:11.311Z",
     "enabled": true,
     "status": "partial",
     "total": 36,
     "cached": 1,
     "generated": 0,
-    "templated": 7,
-    "leads": 28,
+    "templated": 6,
+    "leads": 29,
     "requests": 0,
     "errors": [
       "HTTP 402",

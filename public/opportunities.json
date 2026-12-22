@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:04:57.623Z",
+  "generatedAt": "2026-12-22T00:31:56.175Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
@@ -51,42 +51,42 @@
       {
         "niche": "solo-crm",
         "method": "relevance",
-        "raw": 244,
-        "itemCount": 12,
-        "recallTitleRate": 0.5122950819672131,
+        "raw": 245,
+        "itemCount": 13,
+        "recallTitleRate": 0.5102040816326531,
         "finalTitleRate": 1
       },
       {
         "niche": "invoice-export",
         "method": "relevance",
-        "raw": 224,
-        "itemCount": 26,
-        "recallTitleRate": 0.5803571428571429,
-        "finalTitleRate": 0.8846153846153846
+        "raw": 213,
+        "itemCount": 25,
+        "recallTitleRate": 0.6103286384976526,
+        "finalTitleRate": 0.88
       },
       {
         "niche": "support-transcripts",
         "method": "relevance",
         "raw": 240,
-        "itemCount": 17,
-        "recallTitleRate": 0.4375,
-        "finalTitleRate": 0.8823529411764706
+        "itemCount": 16,
+        "recallTitleRate": 0.44583333333333336,
+        "finalTitleRate": 0.875
       },
       {
         "niche": "scheduling",
         "method": "relevance",
-        "raw": 249,
-        "itemCount": 23,
-        "recallTitleRate": 0.5903614457831325,
-        "finalTitleRate": 0.6521739130434783
+        "raw": 246,
+        "itemCount": 21,
+        "recallTitleRate": 0.6626016260162602,
+        "finalTitleRate": 0.7142857142857143
       },
       {
         "niche": "dev-workflow",
         "method": "relevance",
-        "raw": 226,
-        "itemCount": 3,
-        "recallTitleRate": 0.4469026548672566,
-        "finalTitleRate": 0.3333333333333333
+        "raw": 229,
+        "itemCount": 4,
+        "recallTitleRate": 0.43231441048034935,
+        "finalTitleRate": 0.25
       }
     ]
   },
@@ -95,13 +95,13 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 619
+      "rows": 606
     },
     {
       "id": "so",
       "label": "Stack Exchange / Stack Overflow (official API)",
       "enabled": true,
-      "rows": 36
+      "rows": 40
     },
     {
       "id": "github",
@@ -119,7 +119,7 @@
       "id": "rss",
       "label": "Configured RSS / Atom feeds",
       "enabled": true,
-      "rows": 4
+      "rows": 3
     },
     {
       "id": "firstParty",
@@ -135,8 +135,8 @@
     }
   ],
   "totals": {
-    "rawRecords": 1506,
-    "complaintRecords": 238,
+    "rawRecords": 1496,
+    "complaintRecords": 235,
     "opportunities": 36
   },
   "errors": [],
@@ -150,7 +150,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 8.2,
+        "recency": 8,
         "corroboration": 5,
         "willingnessToPay": 15
       },
@@ -269,15 +269,15 @@
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
       "title": "Appointment Booking",
-      "score": 34,
+      "score": 31,
       "breakdown": {
-        "frequency": 15,
+        "frequency": 12,
         "intensity": 4,
-        "recency": 9.8,
+        "recency": 9.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
-      "mentions": 5,
+      "mentions": 4,
       "sources": [
         "github"
       ],
@@ -287,13 +287,6 @@
       "willingnessToPay": false,
       "lastSeen": "2026-12-11T07:13:39.000Z",
       "evidence": [
-        {
-          "title": "Appointment Booking",
-          "url": "https://github.com/Yalamurimonish/Hospital-Appointment-Booking-System/issues/3",
-          "source": "github",
-          "createdAt": "2026-12-01T11:43:21.000Z",
-          "excerpt": "Allow Patients to cancel appointments."
-        },
         {
           "title": "Appointment Booking",
           "url": "https://github.com/AjayK-Yadav/Hospital-Management-System/issues/3",
@@ -326,18 +319,18 @@
       "opportunityCard": {
         "version": 1,
         "dimensions": {
-          "demand": 7,
+          "demand": 6,
           "urgency": 5,
           "feasibility": 2,
           "monetization": 0,
-          "confidence": 6,
+          "confidence": 5,
           "competition": null,
           "marketSize": null,
           "retention": null
         },
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
-        "total": 40,
+        "total": 36,
         "audience": "ops",
         "validation": "interview",
         "riskFlags": [
@@ -346,7 +339,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "8v0t09:v1",
+      "cardKey": "1kqa2le:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -381,7 +374,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 6,
-        "recency": 13.5,
+        "recency": 13.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -452,98 +445,6 @@
         "why": {
           "zh": "公开讨论里有人在问「UK House of Lords to be scrapped in Burnham's 10-year plan」，现有做法还不省心；具体价值需点开原帖判断。",
           "en": "Someone raised \"UK House of Lords to be scrapped in Burnham's 10-year plan\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "scheduling-adhd-simulator",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "ADHD Simulator",
-      "score": 29,
-      "breakdown": {
-        "frequency": 9,
-        "intensity": 0,
-        "recency": 14.7,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 3,
-      "sources": [
-        "hn"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-21T01:38:47.000Z",
-      "evidence": [
-        {
-          "title": "ADHD Simulator",
-          "url": "https://news.ycombinator.com/item?id=50984095",
-          "source": "hn",
-          "createdAt": "2026-12-21T01:38:47.000Z",
-          "excerpt": "From my psychiatrist, the meds are not very tolerance forming in a chemical sense but absolutely are mentally. You get used to the new normal. So changing meds does nothing since it's the same effect, same mindset. Perso"
-        },
-        {
-          "title": "ADHD Simulator",
-          "url": "https://news.ycombinator.com/item?id=50984095",
-          "source": "hn",
-          "createdAt": "2026-12-21T01:38:47.000Z",
-          "excerpt": "From my psychiatrist, the meds are not very tolerance forming in a chemical sense but absolutely are mentally. You get used to the new normal. So changing meds does nothing since it's the same effect, same mindset. Perso"
-        },
-        {
-          "title": "ADHD Simulator",
-          "url": "https://news.ycombinator.com/item?id=50984095",
-          "source": "hn",
-          "createdAt": "2026-12-21T01:38:47.000Z",
-          "excerpt": "From my psychiatrist, the meds are not very tolerance forming in a chemical sense but absolutely are mentally. You get used to the new normal. So changing meds does nothing since it's the same effect, same mindset. Perso"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 3,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 5,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 26,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1yc4t3s:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「ADHD Simulator」：给天天排期、约时间的人把这个麻烦解决掉",
-          "en": "Re: \"ADHD Simulator\" — remove this friction for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「ADHD Simulator」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"ADHD Simulator\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -647,7 +548,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14,
+        "recency": 13.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -728,7 +629,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.5,
+        "recency": 14.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -809,7 +710,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 12.9,
+        "recency": 12.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -890,7 +791,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.9,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -971,7 +872,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 13.3,
+        "recency": 13.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1052,7 +953,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 13.2,
+        "recency": 13,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1125,6 +1026,92 @@
       "tier": "lead"
     },
     {
+      "id": "scheduling-adhd-simulator",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "ADHD Simulator",
+      "score": 26,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 0,
+        "recency": 14.5,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "hn"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-21T01:38:47.000Z",
+      "evidence": [
+        {
+          "title": "ADHD Simulator",
+          "url": "https://news.ycombinator.com/item?id=50984095",
+          "source": "hn",
+          "createdAt": "2026-12-21T01:38:47.000Z",
+          "excerpt": "From my psychiatrist, the meds are not very tolerance forming in a chemical sense but absolutely are mentally. You get used to the new normal. So changing meds does nothing since it's the same effect, same mindset. Perso"
+        },
+        {
+          "title": "ADHD Simulator",
+          "url": "https://news.ycombinator.com/item?id=50984095",
+          "source": "hn",
+          "createdAt": "2026-12-21T01:38:47.000Z",
+          "excerpt": "From my psychiatrist, the meds are not very tolerance forming in a chemical sense but absolutely are mentally. You get used to the new normal. So changing meds does nothing since it's the same effect, same mindset. Perso"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 2,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 22,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1yc4t3s:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「ADHD Simulator」：给天天排期、约时间的人把这个麻烦解决掉",
+          "en": "Re: \"ADHD Simulator\" — remove this friction for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「ADHD Simulator」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"ADHD Simulator\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "scheduling-appointment-details",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -1133,7 +1120,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.1,
+        "recency": 13.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1214,7 +1201,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.1,
+        "recency": 13.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1295,7 +1282,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 13.9,
+        "recency": 13.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1368,6 +1355,87 @@
       "tier": "lead"
     },
     {
+      "id": "scheduling-design-manage-booking-my-bookings-and-email-sign",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Design manage booking, my bookings and email sign-in",
+      "score": 26,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 4,
+        "recency": 13.9,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-19T18:59:16.000Z",
+      "evidence": [
+        {
+          "title": "Design manage booking, my bookings and email sign-in",
+          "url": "https://github.com/ArtisanPack-UI/bookings/issues/160",
+          "source": "github",
+          "createdAt": "2026-12-19T18:59:16.000Z",
+          "excerpt": "## Task Description The page behind a manage link (view, cancel, reschedule, and the no-changes-allowed state), the list of a customer's upcoming and past bookings with rebook, the \"email me my bookings\" request and its "
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "pba8zz:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Design manage booking, my bookings and email sign-in」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Design manage booking, my bookings and email sig\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Design manage booking, my bookings and email sign-in」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Design manage booking, my bookings and email sign-in\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
       "id": "scheduling-how-to-prevent-loss-of-valid-pricing-data-across",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -1376,7 +1444,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 14.1,
+        "recency": 13.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1462,7 +1530,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 14.3,
+        "recency": 14.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1548,7 +1616,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 11.3,
+        "recency": 11.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2880,7 +2948,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 13.2,
+        "recency": 13,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2961,7 +3029,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 12.8,
+        "recency": 12.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3119,90 +3187,11 @@
         }
       },
       "tier": "lead"
-    },
-    {
-      "id": "invoice-export-delete-an-expense",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "Delete an expense",
-      "score": 23,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 0,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-21T13:50:40.000Z",
-      "evidence": [
-        {
-          "title": "Delete an expense",
-          "url": "https://github.com/iamkayleb/splitwise/issues/13",
-          "source": "github",
-          "createdAt": "2026-12-21T13:50:40.000Z",
-          "excerpt": "## Why People make mistakes when they record an expense: the wrong amount, the wrong payer, or the same dinner entered twice. Today an expense can never be removed, so one typo makes the group's balances and settle-up wr"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 1,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 20,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "uf5ul0:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "bookkeeper",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Delete an expense」：给代账会计和管报销的财务把这个麻烦解决掉",
-          "en": "Re: \"Delete an expense\" — remove this friction for bookkeepers and finance staff"
-        },
-        "who": {
-          "zh": "代账会计和管报销的财务",
-          "en": "bookkeepers and finance staff"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Delete an expense」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Delete an expense\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
     }
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2026-12-21T15:06:22.333Z",
+    "at": "2026-12-22T00:33:22.582Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -3225,13 +3214,13 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2026-12-21T15:06:30.379Z",
+    "at": "2026-12-22T00:33:31.203Z",
     "model": "hy-mt2-plus",
     "status": "partial",
     "enabled": true,
     "total": 60,
-    "cached": 42,
-    "pending": 18,
+    "cached": 41,
+    "pending": 19,
     "judged": 0,
     "kept": 36,
     "rejected": 24,
@@ -3249,7 +3238,7 @@
   "ideaSummary": {
     "version": 4,
     "model": "hy-mt2-plus",
-    "at": "2026-12-21T15:06:44.241Z",
+    "at": "2026-12-22T00:33:44.765Z",
     "enabled": true,
     "status": "partial",
     "total": 36,

@@ -1,11 +1,9 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-12-23T13:39:21.872Z",
-  "verdict": "fallback",
-  "method": "legacy",
-  "reasons": [
-    "finalTitleRate 58% < 60%"
-  ],
+  "evaluatedAt": "2026-12-23T22:52:42.712Z",
+  "verdict": "adopt",
+  "method": "relevance",
+  "reasons": [],
   "thresholds": {
     "minFinalTitleRate": 0.6,
     "minItems": 24
@@ -19,18 +17,18 @@
     "relevance": {
       "raw": 1061,
       "itemCount": 60,
-      "recallHits": 455,
-      "finalHits": 35,
-      "recallTitleRate": 0.4288407163053723,
-      "finalTitleRate": 0.5833333333333334
+      "recallHits": 449,
+      "finalHits": 36,
+      "recallTitleRate": 0.4231856738925542,
+      "finalTitleRate": 0.6
     },
     "legacy": {
-      "raw": 1071,
+      "raw": 1059,
       "itemCount": 60,
-      "recallHits": 145,
-      "finalHits": 27,
-      "recallTitleRate": 0.1353874883286648,
-      "finalTitleRate": 0.45
+      "recallHits": 156,
+      "finalHits": 28,
+      "recallTitleRate": 0.14730878186968838,
+      "finalTitleRate": 0.4666666666666667
     }
   },
   "perNiche": {
@@ -87,7 +85,7 @@
         "niche": "solo-crm",
         "raw": 144,
         "itemCount": 1,
-        "recallTitleRate": 0.4027777777777778,
+        "recallTitleRate": 0.3888888888888889,
         "finalTitleRate": 0,
         "stats": {
           "raw": 144,
@@ -97,12 +95,12 @@
       },
       {
         "niche": "invoice-export",
-        "raw": 116,
+        "raw": 115,
         "itemCount": 7,
-        "recallTitleRate": 0.5862068965517241,
+        "recallTitleRate": 0.5826086956521739,
         "finalTitleRate": 0.5714285714285714,
         "stats": {
-          "raw": 116,
+          "raw": 115,
           "complaintRecords": 9,
           "items": 7
         }
@@ -110,20 +108,20 @@
       {
         "niche": "support-transcripts",
         "raw": 151,
-        "itemCount": 3,
-        "recallTitleRate": 0.39072847682119205,
-        "finalTitleRate": 0.3333333333333333,
+        "itemCount": 2,
+        "recallTitleRate": 0.37748344370860926,
+        "finalTitleRate": 0,
         "stats": {
           "raw": 151,
-          "complaintRecords": 6,
-          "items": 3
+          "complaintRecords": 5,
+          "items": 2
         }
       },
       {
         "niche": "scheduling",
         "raw": 163,
         "itemCount": 13,
-        "recallTitleRate": 0.5828220858895705,
+        "recallTitleRate": 0.5766871165644172,
         "finalTitleRate": 0.5384615384615384,
         "stats": {
           "raw": 163,
@@ -133,14 +131,14 @@
       },
       {
         "niche": "dev-workflow",
-        "raw": 164,
-        "itemCount": 6,
-        "recallTitleRate": 0.4573170731707317,
-        "finalTitleRate": 0.5,
+        "raw": 165,
+        "itemCount": 7,
+        "recallTitleRate": 0.45454545454545453,
+        "finalTitleRate": 0.5714285714285714,
         "stats": {
-          "raw": 164,
-          "complaintRecords": 7,
-          "items": 6
+          "raw": 165,
+          "complaintRecords": 8,
+          "items": 7
         }
       },
       {
@@ -221,7 +219,7 @@
         "niche": "solo-crm",
         "raw": 144,
         "itemCount": 4,
-        "recallTitleRate": 0.05555555555555555,
+        "recallTitleRate": 0.04861111111111111,
         "finalTitleRate": 0,
         "stats": {
           "raw": 144,
@@ -231,50 +229,50 @@
       },
       {
         "niche": "invoice-export",
-        "raw": 125,
-        "itemCount": 10,
-        "recallTitleRate": 0.144,
-        "finalTitleRate": 0.1,
+        "raw": 112,
+        "itemCount": 16,
+        "recallTitleRate": 0.15178571428571427,
+        "finalTitleRate": 0.3125,
         "stats": {
-          "raw": 125,
-          "complaintRecords": 10,
-          "items": 10
+          "raw": 112,
+          "complaintRecords": 16,
+          "items": 16
         }
       },
       {
         "niche": "support-transcripts",
         "raw": 151,
-        "itemCount": 7,
-        "recallTitleRate": 0.09933774834437085,
+        "itemCount": 10,
+        "recallTitleRate": 0.07947019867549669,
         "finalTitleRate": 0,
         "stats": {
           "raw": 151,
-          "complaintRecords": 7,
-          "items": 7
+          "complaintRecords": 10,
+          "items": 10
         }
       },
       {
         "niche": "scheduling",
         "raw": 163,
-        "itemCount": 29,
-        "recallTitleRate": 0.07975460122699386,
-        "finalTitleRate": 0.10344827586206896,
+        "itemCount": 22,
+        "recallTitleRate": 0.147239263803681,
+        "finalTitleRate": 0.22727272727272727,
         "stats": {
           "raw": 163,
-          "complaintRecords": 31,
-          "items": 29
+          "complaintRecords": 24,
+          "items": 22
         }
       },
       {
         "niche": "dev-workflow",
-        "raw": 164,
-        "itemCount": 13,
-        "recallTitleRate": 0.09146341463414634,
-        "finalTitleRate": 0.07692307692307693,
+        "raw": 165,
+        "itemCount": 21,
+        "recallTitleRate": 0.11515151515151516,
+        "finalTitleRate": 0.14285714285714285,
         "stats": {
-          "raw": 164,
-          "complaintRecords": 14,
-          "items": 13
+          "raw": 165,
+          "complaintRecords": 23,
+          "items": 21
         }
       },
       {
@@ -292,13 +290,13 @@
       {
         "niche": "auto-6c3c0d95be",
         "raw": 126,
-        "itemCount": 0,
-        "recallTitleRate": 0,
+        "itemCount": 3,
+        "recallTitleRate": 0.007936507936507936,
         "finalTitleRate": 0,
         "stats": {
           "raw": 126,
-          "complaintRecords": 0,
-          "items": 0
+          "complaintRecords": 3,
+          "items": 3
         }
       }
     ]
@@ -321,6 +319,16 @@
         "titleHit": false
       },
       {
+        "title": "OAuth AuthorizationServerMismatchError",
+        "niche": "dev-workflow",
+        "titleHit": true
+      },
+      {
+        "title": "We are entering the software singularity",
+        "niche": "dev-workflow",
+        "titleHit": false
+      },
+      {
         "title": "Export personal Outlook 2016 contacts, excluding the global address list",
         "niche": "personal-admin",
         "titleHit": true
@@ -334,16 +342,6 @@
         "title": "Can I get UK visa appointment fees refund before my appointment date?",
         "niche": "local-service-booking",
         "titleHit": true
-      },
-      {
-        "title": "Set specific date and time as reminder in Outlook for an appointment",
-        "niche": "local-service-booking",
-        "titleHit": true
-      },
-      {
-        "title": "What is the Cancellation fee for UK visa application?",
-        "niche": "local-service-booking",
-        "titleHit": false
       }
     ],
     "legacy": [
@@ -353,14 +351,19 @@
         "titleHit": false
       },
       {
+        "title": "Security: malware in this repository and 2 other repositories of this account",
+        "niche": "dev-workflow",
+        "titleHit": false
+      },
+      {
         "title": "how do you verify your household budget?",
         "niche": "everyday-money",
         "titleHit": true
       },
       {
-        "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+        "title": "Free booking's cancel text says the deposit will be retained",
         "niche": "scheduling",
-        "titleHit": false
+        "titleHit": true
       },
       {
         "title": "What functions can I use to track subscriptions?",
@@ -368,23 +371,18 @@
         "titleHit": false
       },
       {
-        "title": "GitLab L2: run on a GitLab repository up to a ready merge request",
+        "title": "dbranch: offer to retry a CI job whose script failed on salsa or the network",
         "niche": "dev-workflow",
         "titleHit": false
       },
       {
-        "title": "event-broker-expense-reports: flaky a_cursor_above_the_head_resets_both_consumers_then_delivers_…",
-        "niche": "invoice-export",
-        "titleHit": true
+        "title": "Strava's MCP refuses to register C-LINK as a client",
+        "niche": "dev-workflow",
+        "titleHit": false
       },
       {
-        "title": "Export personal Outlook 2016 contacts, excluding the global address list",
-        "niche": "personal-admin",
-        "titleHit": true
-      },
-      {
-        "title": "blingfire sentence tokenizer cuts German dates in two (\"am 3. | Dezember\")",
-        "niche": "scheduling",
+        "title": "Testing gate never gets coverage, lint or security numbers from CI",
+        "niche": "dev-workflow",
         "titleHit": false
       }
     ]

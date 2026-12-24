@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:58.581Z",
+  "generatedAt": "2026-12-24T22:51:53.754Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
     "version": 2,
-    "rejected": 1,
+    "rejected": 2,
     "pinned": 0,
     "cards": 36,
     "activeNiches": 9
@@ -51,42 +51,42 @@
       {
         "niche": "solo-crm",
         "method": "relevance",
-        "raw": 247,
-        "itemCount": 4,
-        "recallTitleRate": 0.48582995951417,
-        "finalTitleRate": 0.75
+        "raw": 245,
+        "itemCount": 3,
+        "recallTitleRate": 0.4897959183673469,
+        "finalTitleRate": 0.6666666666666666
       },
       {
         "niche": "invoice-export",
         "method": "relevance",
-        "raw": 221,
-        "itemCount": 8,
-        "recallTitleRate": 0.5610859728506787,
-        "finalTitleRate": 0.5
+        "raw": 224,
+        "itemCount": 10,
+        "recallTitleRate": 0.5535714285714286,
+        "finalTitleRate": 0.6363636363636364
       },
       {
         "niche": "support-transcripts",
         "method": "relevance",
-        "raw": 244,
+        "raw": 230,
         "itemCount": 6,
-        "recallTitleRate": 0.5,
+        "recallTitleRate": 0.508695652173913,
         "finalTitleRate": 0.6666666666666666
       },
       {
         "niche": "scheduling",
         "method": "relevance",
-        "raw": 249,
-        "itemCount": 14,
-        "recallTitleRate": 0.6305220883534136,
-        "finalTitleRate": 0.7142857142857143
+        "raw": 244,
+        "itemCount": 11,
+        "recallTitleRate": 0.639344262295082,
+        "finalTitleRate": 0.7272727272727273
       },
       {
         "niche": "dev-workflow",
         "method": "relevance",
-        "raw": 219,
-        "itemCount": 5,
-        "recallTitleRate": 0.45662100456621,
-        "finalTitleRate": 0.4
+        "raw": 221,
+        "itemCount": 6,
+        "recallTitleRate": 0.45701357466063347,
+        "finalTitleRate": 0.3333333333333333
       }
     ]
   },
@@ -95,7 +95,7 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 622
+      "rows": 604
     },
     {
       "id": "so",
@@ -107,7 +107,7 @@
       "id": "github",
       "label": "GitHub Issues (public REST API)",
       "enabled": true,
-      "rows": 699
+      "rows": 700
     },
     {
       "id": "consumerQa",
@@ -119,7 +119,7 @@
       "id": "rss",
       "label": "Configured RSS / Atom feeds",
       "enabled": true,
-      "rows": 3
+      "rows": 4
     },
     {
       "id": "firstParty",
@@ -135,22 +135,130 @@
     }
   ],
   "totals": {
-    "rawRecords": 1504,
-    "complaintRecords": 192,
+    "rawRecords": 1488,
+    "complaintRecords": 194,
     "opportunities": 36
   },
   "errors": [],
   "items": [
     {
+      "id": "scheduling-appointment-booking",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Appointment Booking",
+      "score": 38,
+      "breakdown": {
+        "frequency": 15,
+        "intensity": 4,
+        "recency": 13.6,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 5,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-22T04:36:49.000Z",
+      "evidence": [
+        {
+          "title": "Appointment Booking",
+          "url": "https://github.com/AjayK-Yadav/Hospital-Management-System/issues/3",
+          "source": "github",
+          "createdAt": "2026-12-02T06:43:01.000Z",
+          "excerpt": "Develop a feature that allows patients to book, cancel and view appointments with doctors."
+        },
+        {
+          "title": "Appointment Booking",
+          "url": "https://github.com/umana200525/hospital-management-system/issues/3",
+          "source": "github",
+          "createdAt": "2026-12-02T07:14:28.000Z",
+          "excerpt": "Allow patients to book, view and cancel doctor appointments online."
+        },
+        {
+          "title": "Appointment Booking",
+          "url": "https://github.com/JayasriM2005/hospital-management-system/issues/4",
+          "source": "github",
+          "createdAt": "2026-12-11T07:13:39.000Z",
+          "excerpt": "Develop the appointment booking module for the Hospital Management System. Tasks: - Book new patient appointments. - Select doctor for appointments. - Set appointment date and time. - View appointment details. - Edit and"
+        },
+        {
+          "title": "Appointment Booking",
+          "url": "https://github.com/JayasriM2005/hospital-management-system/issues/4",
+          "source": "github",
+          "createdAt": "2026-12-11T07:13:39.000Z",
+          "excerpt": "Develop the appointment booking module for the Hospital Management System. Tasks: - Book new patient appointments. - Select doctor for appointments. - Set appointment date and time. - View appointment details. - Edit and"
+        },
+        {
+          "title": "Appointment booking (#4, #6)",
+          "url": "https://github.com/1012nehal/clinic-system/issues/5",
+          "source": "github",
+          "createdAt": "2026-12-22T04:36:49.000Z",
+          "excerpt": "[ ] Book, reschedule and cancel based on doctor timings [ ] No overbooking of a slot"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 7,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 6,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 42,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1kqa2le:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Appointment Booking」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Appointment Booking\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Appointment Booking」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Appointment Booking\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "invoice-export-so-all-software-is-free-as-in-money-now",
       "nicheId": "invoice-export",
       "nicheLabel": "Invoicing and expense export failures",
       "title": "So all software is free as in money now?",
-      "score": 37,
+      "score": 36,
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 6.7,
+        "recency": 6.5,
         "corroboration": 5,
         "willingnessToPay": 15
       },
@@ -265,107 +373,6 @@
       "tier": "opportunity"
     },
     {
-      "id": "scheduling-appointment-booking",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Appointment Booking",
-      "score": 35,
-      "breakdown": {
-        "frequency": 12,
-        "intensity": 4,
-        "recency": 13.8,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 4,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "churn"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-22T04:36:49.000Z",
-      "evidence": [
-        {
-          "title": "Appointment Booking",
-          "url": "https://github.com/umana200525/hospital-management-system/issues/3",
-          "source": "github",
-          "createdAt": "2026-12-02T07:14:28.000Z",
-          "excerpt": "Allow patients to book, view and cancel doctor appointments online."
-        },
-        {
-          "title": "Appointment Booking",
-          "url": "https://github.com/JayasriM2005/hospital-management-system/issues/4",
-          "source": "github",
-          "createdAt": "2026-12-11T07:13:39.000Z",
-          "excerpt": "Develop the appointment booking module for the Hospital Management System. Tasks: - Book new patient appointments. - Select doctor for appointments. - Set appointment date and time. - View appointment details. - Edit and"
-        },
-        {
-          "title": "Appointment Booking",
-          "url": "https://github.com/JayasriM2005/hospital-management-system/issues/4",
-          "source": "github",
-          "createdAt": "2026-12-11T07:13:39.000Z",
-          "excerpt": "Develop the appointment booking module for the Hospital Management System. Tasks: - Book new patient appointments. - Select doctor for appointments. - Set appointment date and time. - View appointment details. - Edit and"
-        },
-        {
-          "title": "Appointment booking (#4, #6)",
-          "url": "https://github.com/1012nehal/clinic-system/issues/5",
-          "source": "github",
-          "createdAt": "2026-12-22T04:36:49.000Z",
-          "excerpt": "[ ] Book, reschedule and cancel based on doctor timings [ ] No overbooking of a slot"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 6,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 5,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 38,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "12ll4yo:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Appointment Booking」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Appointment Booking\" — make this failing step reliable for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Appointment Booking」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Appointment Booking\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
       "id": "dev-workflow-we-are-entering-the-software-singularity",
       "nicheId": "dev-workflow",
       "nicheLabel": "Developer workflow and integration friction",
@@ -374,7 +381,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 6,
-        "recency": 14.9,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -445,87 +452,6 @@
         "why": {
           "zh": "公开讨论里有人在问「We are entering the software singularity」，现有做法还不省心；具体价值需点开原帖判断。",
           "en": "Someone raised \"We are entering the software singularity\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "dev-workflow-oauth-authorizationservermismatcherror",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "OAuth AuthorizationServerMismatchError",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-23T19:01:11.000Z",
-      "evidence": [
-        {
-          "title": "OAuth AuthorizationServerMismatchError",
-          "url": "https://github.com/samanhappy/mcphub/issues/1967",
-          "source": "github",
-          "createdAt": "2026-12-23T19:01:11.000Z",
-          "excerpt": "**Bug Description / 问题描述** What happened? / 发生了什么 I tried to authorize Google calendar MCP and got an AuthrizationServerMidmatchError **Steps to Reproduce / 复现步骤** 1. Set up an Google Workspace personal project 2. Add th"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "unknown",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "hu2i1t:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "indie-dev",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「OAuth AuthorizationServerMismatchError」：给独立开发者把这个老出错的环节做稳",
-          "en": "Re: \"OAuth AuthorizationServerMismatchError\" — make this failing step reliable for indie developers"
-        },
-        "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「OAuth AuthorizationServerMismatchError」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"OAuth AuthorizationServerMismatchError\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -621,15 +547,177 @@
       "tier": "lead"
     },
     {
+      "id": "dev-workflow-oauth-authorizationservermismatcherror",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "OAuth AuthorizationServerMismatchError",
+      "score": 28,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 14.4,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-23T19:01:11.000Z",
+      "evidence": [
+        {
+          "title": "OAuth AuthorizationServerMismatchError",
+          "url": "https://github.com/samanhappy/mcphub/issues/1967",
+          "source": "github",
+          "createdAt": "2026-12-23T19:01:11.000Z",
+          "excerpt": "**Bug Description / 问题描述** What happened? / 发生了什么 I tried to authorize Google calendar MCP and got an AuthrizationServerMidmatchError **Steps to Reproduce / 复现步骤** 1. Set up an Google Workspace personal project 2. Add th"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "hu2i1t:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "indie-dev",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「OAuth AuthorizationServerMismatchError」：给独立开发者把这个老出错的环节做稳",
+          "en": "Re: \"OAuth AuthorizationServerMismatchError\" — make this failing step reliable for indie developers"
+        },
+        "who": {
+          "zh": "独立开发者",
+          "en": "indie developers"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「OAuth AuthorizationServerMismatchError」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"OAuth AuthorizationServerMismatchError\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "dev-workflow-openai-codex-now-refuses-to-compose-original-mus",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "score": 27,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 4,
+        "recency": 15,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "hn"
+      ],
+      "signals": [
+        "manual"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-24T20:46:59.000Z",
+      "evidence": [
+        {
+          "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "url": "https://news.ycombinator.com/item?id=51042586",
+          "source": "hn",
+          "createdAt": "2026-12-24T20:46:59.000Z",
+          "excerpt": "As far as I'm aware, OpenAI still doesn't manually inject your system prompt if you're using a custom harness via the responses/OAuth API. So you can bypass this there."
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 3,
+          "feasibility": 6,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "cj67ya:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "indie-dev",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「OpenAI Codex now refuses to compose original music via MIDI,」：给独立开发者把这件反复手动折腾的事一步做完",
+          "en": "Re: \"OpenAI Codex now refuses to compose original mus\" — turn this repeated manual chore into one step for indie developers"
+        },
+        "who": {
+          "zh": "独立开发者",
+          "en": "indie developers"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「OpenAI Codex now refuses to compose original music via MIDI,」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"OpenAI Codex now refuses to compose original music via MIDI,\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
       "id": "invoice-export-reports-e2e-fails-live-run-expense-report-query-",
       "nicheId": "invoice-export",
       "nicheLabel": "Invoicing and expense export failures",
       "title": "Reports E2E fails live: run_expense_report_query returns 0 rows (Sync pending) while mock…",
-      "score": 27,
+      "score": 26,
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 12.5,
+        "recency": 12.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -655,7 +743,7 @@
         "version": 1,
         "dimensions": {
           "demand": 4,
-          "urgency": 6,
+          "urgency": 5,
           "feasibility": 2,
           "monetization": 0,
           "confidence": 4,
@@ -665,7 +753,7 @@
         },
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
-        "total": 32,
+        "total": 30,
         "audience": "ops",
         "validation": "interview",
         "riskFlags": [
@@ -710,7 +798,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 11.7,
+        "recency": 11.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -791,7 +879,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 11.9,
+        "recency": 11.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2115,87 +2203,6 @@
       "tier": "lead"
     },
     {
-      "id": "scheduling-bookings-list-booking-detail-and-create-booking",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Bookings list, booking detail and create booking",
-      "score": 25,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 4,
-        "recency": 12.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "churn"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-19T19:02:29.000Z",
-      "evidence": [
-        {
-          "title": "Bookings list, booking detail and create booking",
-          "url": "https://github.com/ArtisanPack-UI/bookings/issues/212",
-          "source": "github",
-          "createdAt": "2026-12-19T19:02:29.000Z",
-          "excerpt": "## Task Description The list with filters, search, detail panel and bulk actions (cancel, reassign, erase, CSV export), and the staff create form."
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 3,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "fgn6lb:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Bookings list, booking detail and create booking」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Bookings list, booking detail and create booking\" — make this failing step reliable for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Bookings list, booking detail and create booking」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Bookings list, booking detail and create booking\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
       "id": "scheduling-scheduling-appointments",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -2204,7 +2211,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 13.5,
+        "recency": 13.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2285,7 +2292,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 11.4,
+        "recency": 11.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2358,92 +2365,6 @@
       "tier": "lead"
     },
     {
-      "id": "scheduling-how-to-prevent-loss-of-valid-pricing-data-across",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "How to prevent loss of valid pricing data across a multi-stage LLM extraction pipeline in…",
-      "score": 24,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 12.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "so"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-19T17:57:15.000Z",
-      "evidence": [
-        {
-          "title": "How to prevent loss of valid pricing data across a multi-stage LLM extraction pipeline in Python?",
-          "url": "https://stackoverflow.com/questions/80023887/how-to-prevent-loss-of-valid-pricing-data-across-a-multi-stage-llm-extraction-pi",
-          "source": "so",
-          "createdAt": "2026-12-19T17:57:15.000Z",
-          "excerpt": "I am working on an international service price comparison application. For confidentiality, I will use automotive repair services as an illustrative example, but the technical architecture and issues described below refl"
-        },
-        {
-          "title": "How to prevent loss of valid pricing data across a multi-stage LLM extraction pipeline in Python?",
-          "url": "https://stackoverflow.com/questions/80023887/how-to-prevent-loss-of-valid-pricing-data-across-a-multi-stage-llm-extraction-pi",
-          "source": "so",
-          "createdAt": "2026-12-19T17:57:15.000Z",
-          "excerpt": "I am working on an international service price comparison application. For confidentiality, I will use automotive repair services as an illustrative example, but the technical architecture and issues described below refl"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "oyfsp8:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「How to prevent loss of valid pricing data across a multi-sta」：给天天排期、约时间的人把这个麻烦解决掉",
-          "en": "Re: \"How to prevent loss of valid pricing data across\" — remove this friction for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「How to prevent loss of valid pricing data across a multi-sta」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"How to prevent loss of valid pricing data across a multi-sta\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
       "id": "solo-crm-salesforce-connector",
       "nicheId": "solo-crm",
       "nicheLabel": "CRM complexity for solo founders",
@@ -2452,7 +2373,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 12.8,
+        "recency": 12.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2538,7 +2459,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 9.8,
+        "recency": 9.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2693,6 +2614,87 @@
       "tier": "lead"
     },
     {
+      "id": "scheduling-bookings-list-booking-detail-and-create-booking",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Bookings list, booking detail and create booking",
+      "score": 24,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 4,
+        "recency": 12.4,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-19T19:02:29.000Z",
+      "evidence": [
+        {
+          "title": "Bookings list, booking detail and create booking",
+          "url": "https://github.com/ArtisanPack-UI/bookings/issues/212",
+          "source": "github",
+          "createdAt": "2026-12-19T19:02:29.000Z",
+          "excerpt": "## Task Description The list with filters, search, detail panel and bulk actions (cancel, reassign, erase, CSV export), and the staff create form."
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 28,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "fgn6lb:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Bookings list, booking detail and create booking」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Bookings list, booking detail and create booking\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Bookings list, booking detail and create booking」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Bookings list, booking detail and create booking\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
       "id": "scheduling-cancel-appointment-api",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -2701,7 +2703,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 12.4,
+        "recency": 12.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2782,7 +2784,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 11.7,
+        "recency": 11.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2855,6 +2857,92 @@
       "tier": "lead"
     },
     {
+      "id": "scheduling-how-to-prevent-loss-of-valid-pricing-data-across",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "How to prevent loss of valid pricing data across a multi-stage LLM extraction pipeline in…",
+      "score": 23,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 0,
+        "recency": 12.4,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "so"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-19T17:57:15.000Z",
+      "evidence": [
+        {
+          "title": "How to prevent loss of valid pricing data across a multi-stage LLM extraction pipeline in Python?",
+          "url": "https://stackoverflow.com/questions/80023887/how-to-prevent-loss-of-valid-pricing-data-across-a-multi-stage-llm-extraction-pi",
+          "source": "so",
+          "createdAt": "2026-12-19T17:57:15.000Z",
+          "excerpt": "I am working on an international service price comparison application. For confidentiality, I will use automotive repair services as an illustrative example, but the technical architecture and issues described below refl"
+        },
+        {
+          "title": "How to prevent loss of valid pricing data across a multi-stage LLM extraction pipeline in Python?",
+          "url": "https://stackoverflow.com/questions/80023887/how-to-prevent-loss-of-valid-pricing-data-across-a-multi-stage-llm-extraction-pi",
+          "source": "so",
+          "createdAt": "2026-12-19T17:57:15.000Z",
+          "excerpt": "I am working on an international service price comparison application. For confidentiality, I will use automotive repair services as an illustrative example, but the technical architecture and issues described below refl"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 2,
+          "urgency": 2,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 20,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "oyfsp8:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「How to prevent loss of valid pricing data across a multi-sta」：给天天排期、约时间的人把这个麻烦解决掉",
+          "en": "Re: \"How to prevent loss of valid pricing data across\" — remove this friction for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「How to prevent loss of valid pricing data across a multi-sta」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"How to prevent loss of valid pricing data across a multi-sta\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "support-transcripts-integrations-for-intercom-zendesk-basecamp-teamw",
       "nicheId": "support-transcripts",
       "nicheLabel": "Support tooling and transcript exports",
@@ -2863,7 +2951,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 12.4,
+        "recency": 12.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2949,7 +3037,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 0,
-        "recency": 14.9,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3020,15 +3108,15 @@
       "tier": "lead"
     },
     {
-      "id": "invoice-export-expense-per-diem-tab-disappears-after-selecting-",
+      "id": "invoice-export-a-family-can-have-an-order-shipped-and-pay-for-t",
       "nicheId": "invoice-export",
       "nicheLabel": "Invoicing and expense export failures",
-      "title": "Expense - Per diem tab disappears after selecting workspace report",
+      "title": "A family can have an order shipped and pay for the shipping on its QuickBooks invoice (store…",
       "score": 23,
       "breakdown": {
         "frequency": 3,
         "intensity": 0,
-        "recency": 14.7,
+        "recency": 15,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3038,14 +3126,14 @@
       ],
       "signals": [],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-23T22:29:01.000Z",
+      "lastSeen": "2026-12-24T22:07:45.000Z",
       "evidence": [
         {
-          "title": "Expense - Per diem tab disappears after selecting workspace report",
-          "url": "https://github.com/Expensify/App/issues/111141",
+          "title": "A family can have an order shipped and pay for the shipping on its QuickBooks invoice (store shipping, slice H4)",
+          "url": "https://github.com/bmsimp/boosters-rocket/issues/469",
           "source": "github",
-          "createdAt": "2026-12-23T22:29:01.000Z",
-          "excerpt": "___ **Version Number:** 9.5.68-1 **Reproducible in staging?:** Yes **Reproducible in production?:** N/A - new feature, doesn't exist in prod **If this was caught during regression testing, add the test name, ID and link "
+          "createdAt": "2026-12-24T22:07:45.000Z",
+          "excerpt": "Part of #354. Slice H4 of 4 of `docs/superpowers/specs/2026-12-22-store-shipping-design.md`, which the owner approved on 2026-12-22. **This is built against the test stub and is held.** Open the pull request, get CI gree"
         }
       ],
       "opportunityCard": {
@@ -3072,7 +3160,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "1pxevp4:v1",
+      "cardKey": "1lv5nav:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -3080,95 +3168,16 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Expense - Per diem tab disappears after selecting workspace 」：给代账会计和管报销的财务把这个麻烦解决掉",
-          "en": "Re: \"Expense - Per diem tab disappears after selectin\" — remove this friction for bookkeepers and finance staff"
+          "zh": "关于「A family can have an order shipped and pay for the shipping 」：给代账会计和管报销的财务把这个麻烦解决掉",
+          "en": "Re: \"A family can have an order shipped and pay for t\" — remove this friction for bookkeepers and finance staff"
         },
         "who": {
           "zh": "代账会计和管报销的财务",
           "en": "bookkeepers and finance staff"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Expense - Per diem tab disappears after selecting workspace 」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Expense - Per diem tab disappears after selecting workspace \" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
-      "id": "scheduling-beating-optimized-cuda-with-ordinary-rust",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "score": 23,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 0,
-        "recency": 14.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "hn"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-23T19:19:23.000Z",
-      "evidence": [
-        {
-          "title": "Beating optimized CUDA with ordinary Rust",
-          "url": "https://news.ycombinator.com/item?id=51027621",
-          "source": "hn",
-          "createdAt": "2026-12-23T19:19:23.000Z",
-          "excerpt": "> The advice for making a program fast on a modern CPU is well known True and those are generally useful high-level approaches you can take, but there's much, much more you can do once you start considering the specifics"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 1,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 20,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "a5wkqa:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Beating optimized CUDA with ordinary Rust」：给天天排期、约时间的人把这个麻烦解决掉",
-          "en": "Re: \"Beating optimized CUDA with ordinary Rust\" — remove this friction for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Beating optimized CUDA with ordinary Rust」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Beating optimized CUDA with ordinary Rust\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「A family can have an order shipped and pay for the shipping 」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"A family can have an order shipped and pay for the shipping \" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -3180,7 +3189,7 @@
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2026-12-24T13:49:21.656Z",
+    "at": "2026-12-24T22:53:15.403Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -3203,7 +3212,7 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2026-12-24T13:49:30.404Z",
+    "at": "2026-12-24T22:53:23.686Z",
     "model": "hy-mt2-plus",
     "status": "partial",
     "enabled": true,
@@ -3227,7 +3236,7 @@
   "ideaSummary": {
     "version": 4,
     "model": "hy-mt2-plus",
-    "at": "2026-12-24T13:49:40.519Z",
+    "at": "2026-12-24T22:53:33.464Z",
     "enabled": true,
     "status": "partial",
     "total": 36,

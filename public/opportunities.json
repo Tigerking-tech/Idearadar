@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T06:00:35.909Z",
+  "generatedAt": "2026-12-24T13:47:58.581Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
@@ -51,42 +51,42 @@
       {
         "niche": "solo-crm",
         "method": "relevance",
-        "raw": 234,
-        "itemCount": 5,
-        "recallTitleRate": 0.5128205128205128,
-        "finalTitleRate": 0.8
+        "raw": 247,
+        "itemCount": 4,
+        "recallTitleRate": 0.48582995951417,
+        "finalTitleRate": 0.75
       },
       {
         "niche": "invoice-export",
         "method": "relevance",
-        "raw": 212,
-        "itemCount": 10,
-        "recallTitleRate": 0.5754716981132075,
+        "raw": 221,
+        "itemCount": 8,
+        "recallTitleRate": 0.5610859728506787,
         "finalTitleRate": 0.5
       },
       {
         "niche": "support-transcripts",
         "method": "relevance",
-        "raw": 243,
-        "itemCount": 7,
-        "recallTitleRate": 0.49794238683127573,
-        "finalTitleRate": 0.7142857142857143
+        "raw": 244,
+        "itemCount": 6,
+        "recallTitleRate": 0.5,
+        "finalTitleRate": 0.6666666666666666
       },
       {
         "niche": "scheduling",
         "method": "relevance",
         "raw": 249,
-        "itemCount": 15,
-        "recallTitleRate": 0.5863453815261044,
-        "finalTitleRate": 0.6666666666666666
+        "itemCount": 14,
+        "recallTitleRate": 0.6305220883534136,
+        "finalTitleRate": 0.7142857142857143
       },
       {
         "niche": "dev-workflow",
         "method": "relevance",
         "raw": 219,
-        "itemCount": 7,
-        "recallTitleRate": 0.4657534246575342,
-        "finalTitleRate": 0.5714285714285714
+        "itemCount": 5,
+        "recallTitleRate": 0.45662100456621,
+        "finalTitleRate": 0.4
       }
     ]
   },
@@ -95,7 +95,7 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 599
+      "rows": 622
     },
     {
       "id": "so",
@@ -107,7 +107,7 @@
       "id": "github",
       "label": "GitHub Issues (public REST API)",
       "enabled": true,
-      "rows": 700
+      "rows": 699
     },
     {
       "id": "consumerQa",
@@ -119,7 +119,7 @@
       "id": "rss",
       "label": "Configured RSS / Atom feeds",
       "enabled": true,
-      "rows": 2
+      "rows": 3
     },
     {
       "id": "firstParty",
@@ -135,8 +135,8 @@
     }
   ],
   "totals": {
-    "rawRecords": 1481,
-    "complaintRecords": 196,
+    "rawRecords": 1504,
+    "complaintRecords": 192,
     "opportunities": 36
   },
   "errors": [],
@@ -150,7 +150,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 6.8,
+        "recency": 6.7,
         "corroboration": 5,
         "willingnessToPay": 15
       },
@@ -273,7 +273,7 @@
       "breakdown": {
         "frequency": 12,
         "intensity": 4,
-        "recency": 14,
+        "recency": 13.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -366,6 +366,94 @@
       "tier": "opportunity"
     },
     {
+      "id": "dev-workflow-we-are-entering-the-software-singularity",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "We are entering the software singularity",
+      "score": 32,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 6,
+        "recency": 14.9,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "hn"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-24T10:12:01.000Z",
+      "evidence": [
+        {
+          "title": "We are entering the software singularity",
+          "url": "https://news.ycombinator.com/item?id=51029896",
+          "source": "hn",
+          "createdAt": "2026-12-23T22:27:09.000Z",
+          "excerpt": "Just yesterday Opus 5.6 suggested commenting out a failing test so the CI pipeline would succeed. What’s singular is the collective grand delusion."
+        },
+        {
+          "title": "We are entering the software singularity",
+          "url": "https://news.ycombinator.com/item?id=51035589",
+          "source": "hn",
+          "createdAt": "2026-12-24T10:12:01.000Z",
+          "excerpt": "I see your first paragraph at my company, and it annoys me so much. People spend more time complaining the CI pipeline is slow/buggy and trying to find who should fix it than they would spend asking Claude what the issue"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 5,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 34,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "59jop2:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "indie-dev",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「We are entering the software singularity」：给独立开发者把这个老出错的环节做稳",
+          "en": "Re: \"We are entering the software singularity\" — make this failing step reliable for indie developers"
+        },
+        "who": {
+          "zh": "独立开发者",
+          "en": "indie developers"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「We are entering the software singularity」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"We are entering the software singularity\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "dev-workflow-oauth-authorizationservermismatcherror",
       "nicheId": "dev-workflow",
       "nicheLabel": "Developer workflow and integration friction",
@@ -374,7 +462,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.8,
+        "recency": 14.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -438,168 +526,6 @@
         "why": {
           "zh": "公开讨论里有人在问「OAuth AuthorizationServerMismatchError」，现有做法还不省心；具体价值需点开原帖判断。",
           "en": "Someone raised \"OAuth AuthorizationServerMismatchError\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "dev-workflow-we-are-entering-the-software-singularity",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "We are entering the software singularity",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.8,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "hn"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-23T22:27:09.000Z",
-      "evidence": [
-        {
-          "title": "We are entering the software singularity",
-          "url": "https://news.ycombinator.com/item?id=51029896",
-          "source": "hn",
-          "createdAt": "2026-12-23T22:27:09.000Z",
-          "excerpt": "Just yesterday Opus 5.6 suggested commenting out a failing test so the CI pipeline would succeed. What’s singular is the collective grand delusion."
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "unknown",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "59jop2:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "indie-dev",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「We are entering the software singularity」：给独立开发者把这个老出错的环节做稳",
-          "en": "Re: \"We are entering the software singularity\" — make this failing step reliable for indie developers"
-        },
-        "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「We are entering the software singularity」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"We are entering the software singularity\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "invoice-export-advanced-tests-prove-each-order-reaches-quickboo",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "Advanced tests prove each order reaches QuickBooks exactly once",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-23T10:24:22.000Z",
-      "evidence": [
-        {
-          "title": "Advanced tests prove each order reaches QuickBooks exactly once",
-          "url": "https://github.com/alzproducts/alz-core/issues/1659",
-          "source": "github",
-          "createdAt": "2026-12-23T10:24:22.000Z",
-          "excerpt": "Short name: advanced-order-sync-once Type: feature ## Goal The weekly advanced run checks that every ShopWired order ends up in QuickBooks exactly once, whatever crashes, timeouts, retries and overlapping runs happen on "
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "14y9rjl:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "bookkeeper",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Advanced tests prove each order reaches QuickBooks exactly o」：给代账会计和管报销的财务把这个老出错的环节做稳",
-          "en": "Re: \"Advanced tests prove each order reaches QuickBoo\" — make this failing step reliable for bookkeepers and finance staff"
-        },
-        "who": {
-          "zh": "代账会计和管报销的财务",
-          "en": "bookkeepers and finance staff"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Advanced tests prove each order reaches QuickBooks exactly o」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Advanced tests prove each order reaches QuickBooks exactly o\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -703,7 +629,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 12.7,
+        "recency": 12.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -776,168 +702,6 @@
       "tier": "lead"
     },
     {
-      "id": "scheduling-scheduling-appointments",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Scheduling: appointments",
-      "score": 26,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 4,
-        "recency": 13.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "churn"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-21T11:50:23.000Z",
-      "evidence": [
-        {
-          "title": "Scheduling: appointments",
-          "url": "https://github.com/hunterlan/VetClinic/issues/4",
-          "source": "github",
-          "createdAt": "2026-12-21T11:50:23.000Z",
-          "excerpt": "## Goal Let the clinic offer, book, cancel and reschedule appointments with vets — with no double-booking, ever. ## Why it matters Scheduling is where concurrency bugs become customer-facing. It is also a *supporting* do"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 3,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "4ld3t5:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Scheduling: appointments」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Scheduling: appointments\" — make this failing step reliable for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Scheduling: appointments」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Scheduling: appointments\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
-      "id": "support-transcripts-zendesk-calls-are-not-retried-when-the-connectio",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "Zendesk calls are not retried when the connection drops",
-      "score": 26,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 11.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-17T10:50:29.000Z",
-      "evidence": [
-        {
-          "title": "Zendesk calls are not retried when the connection drops",
-          "url": "https://github.com/DFE-Digital/check-performance-data/issues/1105",
-          "source": "github",
-          "createdAt": "2026-12-17T10:50:29.000Z",
-          "excerpt": "It does not. The call fails at the first dropped connection. - **Amendments and results enquiries:** the queue tries the whole message again later, so the request is delayed, and one of its five attempts is used. - **Evi"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 5,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "12m7js5:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Zendesk calls are not retried when the connection drops」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"Zendesk calls are not retried when the connectio\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Zendesk calls are not retried when the connection drops」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Zendesk calls are not retried when the connection drops\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
       "id": "support-transcripts-zendesk-integration-connect-with-an-oauth-client",
       "nicheId": "support-transcripts",
       "nicheLabel": "Support tooling and transcript exports",
@@ -946,7 +710,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 11.9,
+        "recency": 11.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1027,7 +791,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 12.1,
+        "recency": 11.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2359,7 +2123,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 12.8,
+        "recency": 12.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2432,15 +2196,15 @@
       "tier": "lead"
     },
     {
-      "id": "scheduling-cancel-appointment-api",
+      "id": "scheduling-scheduling-appointments",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
-      "title": "Cancel Appointment API",
+      "title": "Scheduling: appointments",
       "score": 25,
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 12.6,
+        "recency": 13.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2452,14 +2216,14 @@
         "churn"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-19T10:16:42.000Z",
+      "lastSeen": "2026-12-21T11:50:23.000Z",
       "evidence": [
         {
-          "title": "Cancel Appointment API",
-          "url": "https://github.com/vandetthea01-art/group08-clinic-appointments-frontend/issues/39",
+          "title": "Scheduling: appointments",
+          "url": "https://github.com/hunterlan/VetClinic/issues/4",
           "source": "github",
-          "createdAt": "2026-12-19T10:16:42.000Z",
-          "excerpt": "| Cancel appointments -- | --"
+          "createdAt": "2026-12-21T11:50:23.000Z",
+          "excerpt": "## Goal Let the clinic offer, book, cancel and reschedule appointments with vets — with no double-booking, ever. ## Why it matters Scheduling is where concurrency bugs become customer-facing. It is also a *supporting* do"
         }
       ],
       "opportunityCard": {
@@ -2486,7 +2250,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "1xz43cg:v1",
+      "cardKey": "4ld3t5:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -2494,16 +2258,97 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Cancel Appointment API」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Cancel Appointment API\" — make this failing step reliable for people scheduling appointments"
+          "zh": "关于「Scheduling: appointments」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Scheduling: appointments\" — make this failing step reliable for people scheduling appointments"
         },
         "who": {
           "zh": "天天排期、约时间的人",
           "en": "people scheduling appointments"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Cancel Appointment API」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Cancel Appointment API\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Scheduling: appointments」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Scheduling: appointments\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "support-transcripts-zendesk-calls-are-not-retried-when-the-connectio",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "Zendesk calls are not retried when the connection drops",
+      "score": 25,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 11.4,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-17T10:50:29.000Z",
+      "evidence": [
+        {
+          "title": "Zendesk calls are not retried when the connection drops",
+          "url": "https://github.com/DFE-Digital/check-performance-data/issues/1105",
+          "source": "github",
+          "createdAt": "2026-12-17T10:50:29.000Z",
+          "excerpt": "It does not. The call fails at the first dropped connection. - **Amendments and results enquiries:** the queue tries the whole message again later, so the request is delayed, and one of its five attempts is used. - **Evi"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "12m7js5:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Zendesk calls are not retried when the connection drops」：给客服团队把这个老出错的环节做稳",
+          "en": "Re: \"Zendesk calls are not retried when the connectio\" — make this failing step reliable for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Zendesk calls are not retried when the connection drops」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Zendesk calls are not retried when the connection drops\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -2521,7 +2366,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 12.7,
+        "recency": 12.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2607,7 +2452,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 13,
+        "recency": 12.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2685,92 +2530,6 @@
       "tier": "opportunity"
     },
     {
-      "id": "support-transcripts-integrations-for-intercom-zendesk-basecamp-teamw",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "Integrations for Intercom, Zendesk, Basecamp, Teamwork and Wrike",
-      "score": 24,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 12.5,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-19T08:23:07.000Z",
-      "evidence": [
-        {
-          "title": "Integrations for Intercom, Zendesk, Basecamp, Teamwork and Wrike",
-          "url": "https://github.com/tellfix/tellfix/issues/8",
-          "source": "github",
-          "createdAt": "2026-12-19T08:23:07.000Z",
-          "excerpt": "Part of the roadmap tracker #19. The public line is on tellfix.app/roadmap; order lives in #19. **Roadmap** > We will add integrations for Intercom, Zendesk, Basecamp, Teamwork and Wrike. Group \"Later\" (\"Planned, with no"
-        },
-        {
-          "title": "Integrations for Intercom, Zendesk, Basecamp, Teamwork and Wrike",
-          "url": "https://github.com/tellfix/tellfix/issues/8",
-          "source": "github",
-          "createdAt": "2026-12-19T08:23:07.000Z",
-          "excerpt": "Part of the roadmap tracker #19. The public line is on tellfix.app/roadmap; order lives in #19. **Roadmap** > We will add integrations for Intercom, Zendesk, Basecamp, Teamwork and Wrike. Group \"Later\" (\"Planned, with no"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "gm4eq7:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Integrations for Intercom, Zendesk, Basecamp, Teamwork and W」：给客服团队把这个麻烦解决掉",
-          "en": "Re: \"Integrations for Intercom, Zendesk, Basecamp, Te\" — remove this friction for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Integrations for Intercom, Zendesk, Basecamp, Teamwork and W」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Integrations for Intercom, Zendesk, Basecamp, Teamwork and W\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
       "id": "dev-workflow-ai-hulud-a-live-malicious-campaign-targeting-ai-",
       "nicheId": "dev-workflow",
       "nicheLabel": "Developer workflow and integration friction",
@@ -2779,7 +2538,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 10,
+        "recency": 9.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2934,6 +2693,87 @@
       "tier": "lead"
     },
     {
+      "id": "scheduling-cancel-appointment-api",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Cancel Appointment API",
+      "score": 24,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 4,
+        "recency": 12.4,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-19T10:16:42.000Z",
+      "evidence": [
+        {
+          "title": "Cancel Appointment API",
+          "url": "https://github.com/vandetthea01-art/group08-clinic-appointments-frontend/issues/39",
+          "source": "github",
+          "createdAt": "2026-12-19T10:16:42.000Z",
+          "excerpt": "| Cancel appointments -- | --"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 28,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1xz43cg:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Cancel Appointment API」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Cancel Appointment API\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Cancel Appointment API」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Cancel Appointment API\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
       "id": "scheduling-cancel-booking",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -2942,7 +2782,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 11.9,
+        "recency": 11.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3015,15 +2855,15 @@
       "tier": "lead"
     },
     {
-      "id": "invoice-export-multi-currency-payroll-slab-support",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "Multi-currency payroll slab support",
+      "id": "support-transcripts-integrations-for-intercom-zendesk-basecamp-teamw",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "Integrations for Intercom, Zendesk, Basecamp, Teamwork and Wrike",
       "score": 23,
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 11.5,
+        "recency": 12.4,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3033,21 +2873,21 @@
       ],
       "signals": [],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-17T07:46:44.000Z",
+      "lastSeen": "2026-12-19T08:23:07.000Z",
       "evidence": [
         {
-          "title": "Multi-currency payroll slab support",
-          "url": "https://github.com/Mobioos/hrms/issues/3834",
+          "title": "Integrations for Intercom, Zendesk, Basecamp, Teamwork and Wrike",
+          "url": "https://github.com/tellfix/tellfix/issues/8",
           "source": "github",
-          "createdAt": "2026-12-11T13:49:56.000Z",
-          "excerpt": "> Issue d'origine : `https://github.com/frappe/hrms/issues/3834` > Ouverte par `skywalker282` le 2025-12-10 --- ### Is your feature request related to a problem? Please describe. Payroll slabs are a very useful feature i"
+          "createdAt": "2026-12-19T08:23:07.000Z",
+          "excerpt": "Part of the roadmap tracker #19. The public line is on tellfix.app/roadmap; order lives in #19. **Roadmap** > We will add integrations for Intercom, Zendesk, Basecamp, Teamwork and Wrike. Group \"Later\" (\"Planned, with no"
         },
         {
-          "title": "Multi-currency payroll slab support",
-          "url": "https://github.com/Mobioos/hrmsmob/issues/3834",
+          "title": "Integrations for Intercom, Zendesk, Basecamp, Teamwork and Wrike",
+          "url": "https://github.com/tellfix/tellfix/issues/8",
           "source": "github",
-          "createdAt": "2026-12-17T07:46:44.000Z",
-          "excerpt": "> Issue d'origine : `https://github.com/frappe/hrms/issues/3834` > Ouverte par `skywalker282` le 2025-12-10 --- ### Is your feature request related to a problem? Please describe. Payroll slabs are a very useful feature i"
+          "createdAt": "2026-12-19T08:23:07.000Z",
+          "excerpt": "Part of the roadmap tracker #19. The public line is on tellfix.app/roadmap; order lives in #19. **Roadmap** > We will add integrations for Intercom, Zendesk, Basecamp, Teamwork and Wrike. Group \"Later\" (\"Planned, with no"
         }
       ],
       "opportunityCard": {
@@ -3055,6 +2895,85 @@
         "dimensions": {
           "demand": 2,
           "urgency": 2,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 20,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "gm4eq7:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Integrations for Intercom, Zendesk, Basecamp, Teamwork and W」：给客服团队把这个麻烦解决掉",
+          "en": "Re: \"Integrations for Intercom, Zendesk, Basecamp, Te\" — remove this friction for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Integrations for Intercom, Zendesk, Basecamp, Teamwork and W」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Integrations for Intercom, Zendesk, Basecamp, Teamwork and W\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "invoice-export-175-175-report-field-is-not-locked-in-expense-wi",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "$175 | [$175] Report field is not locked in expense with only 1 existing open report",
+      "score": 23,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 0,
+        "recency": 14.9,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-24T07:53:42.000Z",
+      "evidence": [
+        {
+          "title": "$175 | [$175] Report field is not locked in expense with only 1 existing open report",
+          "url": "https://github.com/xamimran/expensify-bounty-alert/issues/37",
+          "source": "github",
+          "createdAt": "2026-12-24T07:53:42.000Z",
+          "excerpt": "@xamimran New bounty **$175**: [[$175] Report field is not locked in expense with only 1 existing open report](https://github.com/Expensify/App/issues/111165) - Proposals so far (people, not bots): 2 - Labels: External, "
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 1,
+          "urgency": 3,
           "feasibility": 2,
           "monetization": 0,
           "confidence": 4,
@@ -3074,7 +2993,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "1g0h9mp:v1",
+      "cardKey": "e6tidb:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -3082,51 +3001,51 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Multi-currency payroll slab support」：给代账会计和管报销的财务把这个麻烦解决掉",
-          "en": "Re: \"Multi-currency payroll slab support\" — remove this friction for bookkeepers and finance staff"
+          "zh": "关于「$175 | [$175] Report field is not locked in expense with onl」：给代账会计和管报销的财务把这个麻烦解决掉",
+          "en": "Re: \"$175 | [$175] Report field is not locked in expe\" — remove this friction for bookkeepers and finance staff"
         },
         "who": {
           "zh": "代账会计和管报销的财务",
           "en": "bookkeepers and finance staff"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Multi-currency payroll slab support」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Multi-currency payroll slab support\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「$175 | [$175] Report field is not locked in expense with onl」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"$175 | [$175] Report field is not locked in expense with onl\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
           "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
         }
       },
-      "tier": "opportunity"
+      "tier": "lead"
     },
     {
-      "id": "dev-workflow-openai-plugins-mcp-server-shows-endpoint-unavail",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "OpenAI Plugins MCP Server shows Endpoint unavailable and fails to reconnect/rescan (null app…",
+      "id": "invoice-export-expense-per-diem-tab-disappears-after-selecting-",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Expense - Per diem tab disappears after selecting workspace report",
       "score": 23,
       "breakdown": {
         "frequency": 3,
         "intensity": 0,
-        "recency": 14.6,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
       "mentions": 1,
       "sources": [
-        "so"
+        "github"
       ],
       "signals": [],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-23T09:51:35.000Z",
+      "lastSeen": "2026-12-23T22:29:01.000Z",
       "evidence": [
         {
-          "title": "OpenAI Plugins MCP Server shows Endpoint unavailable and fails to reconnect/rescan (null app configuration)",
-          "url": "https://stackoverflow.com/questions/80024376/openai-plugins-mcp-server-shows-endpoint-unavailable-and-fails-to-reconnect-resc",
-          "source": "so",
-          "createdAt": "2026-12-23T09:51:35.000Z",
-          "excerpt": "We have an approved OpenAI plugin using an MCP server called flow, and in the developer portal under Plugins, FLOW, MCP it currently shows Needs attention with the endpoint, auth, and domain verification all unavailable."
+          "title": "Expense - Per diem tab disappears after selecting workspace report",
+          "url": "https://github.com/Expensify/App/issues/111141",
+          "source": "github",
+          "createdAt": "2026-12-23T22:29:01.000Z",
+          "excerpt": "___ **Version Number:** 9.5.68-1 **Reproducible in staging?:** Yes **Reproducible in production?:** N/A - new feature, doesn't exist in prod **If this was caught during regression testing, add the test name, ID and link "
         }
       ],
       "opportunityCard": {
@@ -3144,7 +3063,7 @@
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
         "total": 20,
-        "audience": "unknown",
+        "audience": "ops",
         "validation": "interview",
         "riskFlags": [
           "single-source",
@@ -3153,24 +3072,103 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "aipvin:v1",
+      "cardKey": "1pxevp4:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "indie-dev",
+        "persona": "bookkeeper",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「OpenAI Plugins MCP Server shows Endpoint unavailable and fai」：给独立开发者把这个麻烦解决掉",
-          "en": "Re: \"OpenAI Plugins MCP Server shows Endpoint unavail\" — remove this friction for indie developers"
+          "zh": "关于「Expense - Per diem tab disappears after selecting workspace 」：给代账会计和管报销的财务把这个麻烦解决掉",
+          "en": "Re: \"Expense - Per diem tab disappears after selectin\" — remove this friction for bookkeepers and finance staff"
         },
         "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
         },
         "why": {
-          "zh": "公开讨论里有人在问「OpenAI Plugins MCP Server shows Endpoint unavailable and fai」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"OpenAI Plugins MCP Server shows Endpoint unavailable and fai\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Expense - Per diem tab disappears after selecting workspace 」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Expense - Per diem tab disappears after selecting workspace \" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "scheduling-beating-optimized-cuda-with-ordinary-rust",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "score": 23,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 0,
+        "recency": 14.6,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "hn"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-23T19:19:23.000Z",
+      "evidence": [
+        {
+          "title": "Beating optimized CUDA with ordinary Rust",
+          "url": "https://news.ycombinator.com/item?id=51027621",
+          "source": "hn",
+          "createdAt": "2026-12-23T19:19:23.000Z",
+          "excerpt": "> The advice for making a program fast on a modern CPU is well known True and those are generally useful high-level approaches you can take, but there's much, much more you can do once you start considering the specifics"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 1,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 20,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "a5wkqa:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Beating optimized CUDA with ordinary Rust」：给天天排期、约时间的人把这个麻烦解决掉",
+          "en": "Re: \"Beating optimized CUDA with ordinary Rust\" — remove this friction for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Beating optimized CUDA with ordinary Rust」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Beating optimized CUDA with ordinary Rust\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -3182,7 +3180,7 @@
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2026-12-24T06:04:38.966Z",
+    "at": "2026-12-24T13:49:21.656Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -3205,7 +3203,7 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2026-12-24T06:04:47.920Z",
+    "at": "2026-12-24T13:49:30.404Z",
     "model": "hy-mt2-plus",
     "status": "partial",
     "enabled": true,
@@ -3229,14 +3227,14 @@
   "ideaSummary": {
     "version": 4,
     "model": "hy-mt2-plus",
-    "at": "2026-12-24T06:05:01.567Z",
+    "at": "2026-12-24T13:49:40.519Z",
     "enabled": true,
     "status": "partial",
     "total": 36,
     "cached": 1,
     "generated": 0,
-    "templated": 8,
-    "leads": 27,
+    "templated": 6,
+    "leads": 29,
     "requests": 0,
     "errors": [
       "HTTP 402",

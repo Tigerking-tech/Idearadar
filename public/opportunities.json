@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:41:22.860Z",
+  "generatedAt": "2026-12-25T22:51:44.823Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
@@ -51,41 +51,41 @@
       {
         "niche": "solo-crm",
         "method": "relevance",
-        "raw": 247,
+        "raw": 246,
         "itemCount": 2,
-        "recallTitleRate": 0.4817813765182186,
+        "recallTitleRate": 0.483739837398374,
         "finalTitleRate": 0.5
       },
       {
         "niche": "invoice-export",
         "method": "relevance",
-        "raw": 204,
+        "raw": 224,
         "itemCount": 10,
-        "recallTitleRate": 0.6078431372549019,
-        "finalTitleRate": 0.7272727272727273
+        "recallTitleRate": 0.5535714285714286,
+        "finalTitleRate": 0.8181818181818182
       },
       {
         "niche": "support-transcripts",
         "method": "relevance",
-        "raw": 228,
+        "raw": 238,
         "itemCount": 6,
-        "recallTitleRate": 0.5087719298245614,
+        "recallTitleRate": 0.48739495798319327,
         "finalTitleRate": 0.6666666666666666
       },
       {
         "niche": "scheduling",
         "method": "relevance",
-        "raw": 247,
-        "itemCount": 11,
-        "recallTitleRate": 0.5748987854251012,
-        "finalTitleRate": 0.7272727272727273
+        "raw": 243,
+        "itemCount": 14,
+        "recallTitleRate": 0.5843621399176955,
+        "finalTitleRate": 0.7857142857142857
       },
       {
         "niche": "dev-workflow",
         "method": "relevance",
-        "raw": 223,
+        "raw": 220,
         "itemCount": 7,
-        "recallTitleRate": 0.452914798206278,
+        "recallTitleRate": 0.4590909090909091,
         "finalTitleRate": 0.2857142857142857
       }
     ]
@@ -95,13 +95,13 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 586
+      "rows": 612
     },
     {
       "id": "so",
       "label": "Stack Exchange / Stack Overflow (official API)",
       "enabled": true,
-      "rows": 33
+      "rows": 34
     },
     {
       "id": "github",
@@ -119,7 +119,7 @@
       "id": "rss",
       "label": "Configured RSS / Atom feeds",
       "enabled": true,
-      "rows": 6
+      "rows": 1
     },
     {
       "id": "firstParty",
@@ -135,8 +135,8 @@
     }
   ],
   "totals": {
-    "rawRecords": 1473,
-    "complaintRecords": 195,
+    "rawRecords": 1495,
+    "complaintRecords": 197,
     "opportunities": 36
   },
   "errors": [],
@@ -150,7 +150,7 @@
       "breakdown": {
         "frequency": 15,
         "intensity": 4,
-        "recency": 13.3,
+        "recency": 13.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -258,7 +258,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 6.2,
+        "recency": 6,
         "corroboration": 5,
         "willingnessToPay": 15
       },
@@ -373,6 +373,88 @@
       "tier": "opportunity"
     },
     {
+      "id": "scheduling-d1-scheduling",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "D1: Scheduling",
+      "score": 33,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 10,
+        "recency": 14.8,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken",
+        "manual"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-25T15:04:16.000Z",
+      "evidence": [
+        {
+          "title": "D1: Scheduling",
+          "url": "https://github.com/puneeth-grinds/devOps-Lab/issues/186",
+          "source": "github",
+          "createdAt": "2026-12-25T15:04:16.000Z",
+          "excerpt": "## Description Allow the scanner to run automatically on an interval instead of manually every time. network hiccup) doesn't crash the whole process"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 6,
+          "urgency": 6,
+          "feasibility": 6,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 44,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "2rreje:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「D1: Scheduling」：给天天排期、约时间的人把这件反复手动折腾的事一步做完",
+          "en": "Re: \"D1: Scheduling\" — turn this repeated manual chore into one step for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「D1: Scheduling」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"D1: Scheduling\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "dev-workflow-we-are-entering-the-software-singularity",
       "nicheId": "dev-workflow",
       "nicheLabel": "Developer workflow and integration friction",
@@ -381,7 +463,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 6,
-        "recency": 14.4,
+        "recency": 14.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -469,7 +551,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.8,
+        "recency": 14.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -550,7 +632,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.7,
+        "recency": 14.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -717,7 +799,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.1,
+        "recency": 13.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -790,15 +872,15 @@
       "tier": "opportunity"
     },
     {
-      "id": "dev-workflow-openai-codex-now-refuses-to-compose-original-mus",
+      "id": "dev-workflow-opus-disagreed-with-my-decisions-changed-my-proj",
       "nicheId": "dev-workflow",
       "nicheLabel": "Developer workflow and integration friction",
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
       "score": 27,
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.6,
+        "recency": 14.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -810,14 +892,14 @@
         "manual"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-24T20:46:59.000Z",
+      "lastSeen": "2026-12-25T16:26:22.000Z",
       "evidence": [
         {
-          "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-          "url": "https://news.ycombinator.com/item?id=51042586",
+          "title": "Opus disagreed with my decisions changed my project and lied about it",
+          "url": "https://news.ycombinator.com/item?id=51051031",
           "source": "hn",
-          "createdAt": "2026-12-24T20:46:59.000Z",
-          "excerpt": "As far as I'm aware, OpenAI still doesn't manually inject your system prompt if you're using a custom harness via the responses/OAuth API. So you can bypass this there."
+          "createdAt": "2026-12-25T16:26:22.000Z",
+          "excerpt": "I have it make commits under a feature branch under its own identity, which then runs the CI pipeline giving feedback to the agent. If it \"thinks\" it’s all good it creates a merge request I manually review. If I think it"
         }
       ],
       "opportunityCard": {
@@ -844,7 +926,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "cj67ya:v1",
+      "cardKey": "1mgbarz:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -852,16 +934,16 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「OpenAI Codex now refuses to compose original music via MIDI,」：给独立开发者把这件反复手动折腾的事一步做完",
-          "en": "Re: \"OpenAI Codex now refuses to compose original mus\" — turn this repeated manual chore into one step for indie developers"
+          "zh": "关于「Opus disagreed with my decisions changed my project and lied」：给独立开发者把这件反复手动折腾的事一步做完",
+          "en": "Re: \"Opus disagreed with my decisions changed my proj\" — turn this repeated manual chore into one step for indie developers"
         },
         "who": {
           "zh": "独立开发者",
           "en": "indie developers"
         },
         "why": {
-          "zh": "公开讨论里有人在问「OpenAI Codex now refuses to compose original music via MIDI,」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"OpenAI Codex now refuses to compose original music via MIDI,\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Opus disagreed with my decisions changed my project and lied」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Opus disagreed with my decisions changed my project and lied\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -879,7 +961,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.9,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -952,6 +1034,87 @@
       "tier": "lead"
     },
     {
+      "id": "scheduling-view-appointment-calendar",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "View Appointment Calendar",
+      "score": 27,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 4,
+        "recency": 14.8,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-25T15:12:53.000Z",
+      "evidence": [
+        {
+          "title": "View Appointment Calendar",
+          "url": "https://github.com/BhanuRathore21/java-database-capstone/issues/13",
+          "source": "github",
+          "createdAt": "2026-12-25T15:12:53.000Z",
+          "excerpt": "Shows scheduled appointments grouped by date/time 2. Filters out other doctors' bookings 3. Reflects newly booked or cancelled slots **Priority:** High **Story Points:** 3 **Notes:** - Smart Clinic Management System caps"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "w844si:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「View Appointment Calendar」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"View Appointment Calendar\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「View Appointment Calendar」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"View Appointment Calendar\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
       "id": "invoice-export-reports-e2e-fails-live-run-expense-report-query-",
       "nicheId": "invoice-export",
       "nicheLabel": "Invoicing and expense export failures",
@@ -960,7 +1123,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 12,
+        "recency": 11.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2292,7 +2455,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 13,
+        "recency": 12.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2373,7 +2536,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 10.9,
+        "recency": 10.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2454,7 +2617,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 11.2,
+        "recency": 11,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2535,7 +2698,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 11.4,
+        "recency": 11.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2698,7 +2861,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 12.1,
+        "recency": 11.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2779,7 +2942,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 11.9,
+        "recency": 11.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2860,7 +3023,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 12.1,
+        "recency": 11.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2938,92 +3101,6 @@
       "tier": "opportunity"
     },
     {
-      "id": "solo-crm-salesforce-connector",
-      "nicheId": "solo-crm",
-      "nicheLabel": "CRM complexity for solo founders",
-      "title": "Salesforce connector",
-      "score": 23,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 12.3,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-20T04:27:11.000Z",
-      "evidence": [
-        {
-          "title": "Salesforce connector",
-          "url": "https://github.com/dexraflow/dexraflow/issues/37",
-          "source": "github",
-          "createdAt": "2026-12-01T03:27:06.000Z",
-          "excerpt": "A Salesforce connector is on the \"What is planned\" list. Many teams run demo requests through Salesforce instead of HubSpot. **What to do** (follow CONNECTORS.md and AGENTS.md) 1. Scaffold it: `dexraflow connector new sa"
-        },
-        {
-          "title": "Connector: Salesforce",
-          "url": "https://github.com/shekharmaheshwari/intelligent-search-platform/issues/44",
-          "source": "github",
-          "createdAt": "2026-12-20T04:27:11.000Z",
-          "excerpt": "## Goal Add a **Salesforce** connector so its content can be indexed in ISP. ## Source Salesforce REST API (SOQL `query`/`queryMore`) for objects such as Knowledge articles, Cases, Products. ## Authentication OAuth 2.0 ("
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 2,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 20,
-        "audience": "solo",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "bqjd17:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "solo-founder",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Salesforce connector」：给一个人干全部活的独立创业者把这个麻烦解决掉",
-          "en": "Re: \"Salesforce connector\" — remove this friction for solo founders doing everything themselves"
-        },
-        "who": {
-          "zh": "一个人干全部活的独立创业者",
-          "en": "solo founders doing everything themselves"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Salesforce connector」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Salesforce connector\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
       "id": "support-transcripts-integrations-for-intercom-zendesk-basecamp-teamw",
       "nicheId": "support-transcripts",
       "nicheLabel": "Support tooling and transcript exports",
@@ -3032,7 +3109,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 11.9,
+        "recency": 11.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3108,92 +3185,11 @@
         }
       },
       "tier": "opportunity"
-    },
-    {
-      "id": "dev-workflow-ai-hulud-a-live-malicious-campaign-targeting-ai-",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-      "score": 23,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 9.3,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "hn"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-14T05:58:34.000Z",
-      "evidence": [
-        {
-          "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-          "url": "https://news.ycombinator.com/item?id=50885930",
-          "source": "hn",
-          "createdAt": "2026-12-14T05:58:34.000Z",
-          "excerpt": "But then that’s a bug in the security sandbox, not “expected behavior of a CI pipeline/package manager”, which is much more straightforward to understand how to fix in theory, if not in practice, yet. I don’t think anyon"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 5,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "unknown",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "105wc85:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "indie-dev",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「AI Hulud: A Live Malicious Campaign Targeting AI Agents Is S」：给独立开发者把这个老出错的环节做稳",
-          "en": "Re: \"AI Hulud: A Live Malicious Campaign Targeting AI\" — make this failing step reliable for indie developers"
-        },
-        "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「AI Hulud: A Live Malicious Campaign Targeting AI Agents Is S」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"AI Hulud: A Live Malicious Campaign Targeting AI Agents Is S\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
     }
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2026-12-25T13:42:48.277Z",
+    "at": "2026-12-25T22:53:07.138Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -3216,7 +3212,7 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2026-12-25T13:42:56.243Z",
+    "at": "2026-12-25T22:53:15.863Z",
     "model": "hy-mt2-plus",
     "status": "partial",
     "enabled": true,
@@ -3240,7 +3236,7 @@
   "ideaSummary": {
     "version": 4,
     "model": "hy-mt2-plus",
-    "at": "2026-12-25T13:43:09.601Z",
+    "at": "2026-12-25T22:53:29.284Z",
     "enabled": true,
     "status": "partial",
     "total": 36,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T22:51:53.754Z",
+  "generatedAt": "2026-12-25T05:56:13.480Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
@@ -51,42 +51,42 @@
       {
         "niche": "solo-crm",
         "method": "relevance",
-        "raw": 245,
-        "itemCount": 3,
-        "recallTitleRate": 0.4897959183673469,
-        "finalTitleRate": 0.6666666666666666
+        "raw": 247,
+        "itemCount": 2,
+        "recallTitleRate": 0.4817813765182186,
+        "finalTitleRate": 0.5
       },
       {
         "niche": "invoice-export",
         "method": "relevance",
         "raw": 224,
         "itemCount": 10,
-        "recallTitleRate": 0.5535714285714286,
+        "recallTitleRate": 0.5491071428571429,
         "finalTitleRate": 0.6363636363636364
       },
       {
         "niche": "support-transcripts",
         "method": "relevance",
-        "raw": 230,
+        "raw": 238,
         "itemCount": 6,
-        "recallTitleRate": 0.508695652173913,
+        "recallTitleRate": 0.48739495798319327,
         "finalTitleRate": 0.6666666666666666
       },
       {
         "niche": "scheduling",
         "method": "relevance",
-        "raw": 244,
+        "raw": 248,
         "itemCount": 11,
-        "recallTitleRate": 0.639344262295082,
+        "recallTitleRate": 0.625,
         "finalTitleRate": 0.7272727272727273
       },
       {
         "niche": "dev-workflow",
         "method": "relevance",
-        "raw": 221,
-        "itemCount": 6,
-        "recallTitleRate": 0.45701357466063347,
-        "finalTitleRate": 0.3333333333333333
+        "raw": 223,
+        "itemCount": 7,
+        "recallTitleRate": 0.452914798206278,
+        "finalTitleRate": 0.2857142857142857
       }
     ]
   },
@@ -95,13 +95,13 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 604
+      "rows": 617
     },
     {
       "id": "so",
       "label": "Stack Exchange / Stack Overflow (official API)",
       "enabled": true,
-      "rows": 32
+      "rows": 33
     },
     {
       "id": "github",
@@ -119,7 +119,7 @@
       "id": "rss",
       "label": "Configured RSS / Atom feeds",
       "enabled": true,
-      "rows": 4
+      "rows": 6
     },
     {
       "id": "firstParty",
@@ -135,8 +135,8 @@
     }
   ],
   "totals": {
-    "rawRecords": 1488,
-    "complaintRecords": 194,
+    "rawRecords": 1504,
+    "complaintRecords": 193,
     "opportunities": 36
   },
   "errors": [],
@@ -146,11 +146,11 @@
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
       "title": "Appointment Booking",
-      "score": 38,
+      "score": 37,
       "breakdown": {
         "frequency": 15,
         "intensity": 4,
-        "recency": 13.6,
+        "recency": 13.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -258,7 +258,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 6.5,
+        "recency": 6.3,
         "corroboration": 5,
         "willingnessToPay": 15
       },
@@ -381,7 +381,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 6,
-        "recency": 14.7,
+        "recency": 14.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -452,6 +452,168 @@
         "why": {
           "zh": "公开讨论里有人在问「We are entering the software singularity」，现有做法还不省心；具体价值需点开原帖判断。",
           "en": "Someone raised \"We are entering the software singularity\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "dev-workflow-backdoor-in-upstream-anacron-since-dec-2025",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "score": 29,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 15,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "hn"
+      ],
+      "signals": [
+        "frustration"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-25T04:06:05.000Z",
+      "evidence": [
+        {
+          "title": "Backdoor in upstream anacron since Dec 2025",
+          "url": "https://news.ycombinator.com/item?id=51046010",
+          "source": "hn",
+          "createdAt": "2026-12-25T04:06:05.000Z",
+          "excerpt": "Nearly any modern development, PR workflow would have caught this. The entire OSS ecosystems needs to abandon many outdated practices. 1. Mailing lists just suck. I absolutely HATE having to read through 12 part patch se"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "6ynw2s:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "indie-dev",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Backdoor in upstream anacron since Dec 2025」：给独立开发者把这个麻烦解决掉",
+          "en": "Re: \"Backdoor in upstream anacron since Dec 2025\" — remove this friction for indie developers"
+        },
+        "who": {
+          "zh": "独立开发者",
+          "en": "indie developers"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Backdoor in upstream anacron since Dec 2025」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Backdoor in upstream anacron since Dec 2025\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "invoice-export-bug-expense-descriptions-are-missing-from-export",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Bug: Expense descriptions are missing from exported reports",
+      "score": 29,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 14.9,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-24T23:58:25.000Z",
+      "evidence": [
+        {
+          "title": "Bug: Expense descriptions are missing from exported reports",
+          "url": "https://github.com/skj-skj/Money-Swield/issues/2",
+          "source": "github",
+          "createdAt": "2026-12-24T23:58:25.000Z",
+          "excerpt": "Bug: Expense descriptions are missing from exported reports Application: Money Swield Issue: When creating an expense, the application provides a field called \"Description (optional)\". The description is successfully sav"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "15bljyp:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "bookkeeper",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Bug: Expense descriptions are missing from exported reports」：给代账会计和管报销的财务把这个老出错的环节做稳",
+          "en": "Re: \"Bug: Expense descriptions are missing from expor\" — make this failing step reliable for bookkeepers and finance staff"
+        },
+        "who": {
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Bug: Expense descriptions are missing from exported reports」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Bug: Expense descriptions are missing from exported reports\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -555,7 +717,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.4,
+        "recency": 14.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -636,7 +798,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 15,
+        "recency": 14.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -717,7 +879,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 12.3,
+        "recency": 12.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -790,87 +952,6 @@
       "tier": "lead"
     },
     {
-      "id": "support-transcripts-zendesk-integration-connect-with-an-oauth-client",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "Zendesk integration: Connect with an OAuth client",
-      "score": 26,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 11.5,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-18T00:31:50.000Z",
-      "evidence": [
-        {
-          "title": "Zendesk integration: Connect with an OAuth client",
-          "url": "https://github.com/fleetdm/fleet/issues/62253",
-          "source": "github",
-          "createdAt": "2026-12-18T00:31:50.000Z",
-          "excerpt": "## Goal | User story | |:---------------------------------------------------------------------------| | As an IT admin who creates Zendesk tickets for failing policies and vulnerabilities, | I want to connect Fleet to Ze"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 5,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "pdxb35:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Zendesk integration: Connect with an OAuth client」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"Zendesk integration: Connect with an OAuth clien\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Zendesk integration: Connect with an OAuth client」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Zendesk integration: Connect with an OAuth client\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
       "id": "support-transcripts-zendesk-py-uses-a-star-import-from-pyspark-sql-t",
       "nicheId": "support-transcripts",
       "nicheLabel": "Support tooling and transcript exports",
@@ -879,7 +960,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 11.7,
+        "recency": 11.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2211,7 +2292,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 13.3,
+        "recency": 13.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2292,7 +2373,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 11.2,
+        "recency": 11.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2365,46 +2446,41 @@
       "tier": "lead"
     },
     {
-      "id": "solo-crm-salesforce-connector",
-      "nicheId": "solo-crm",
-      "nicheLabel": "CRM complexity for solo founders",
-      "title": "Salesforce connector",
-      "score": 24,
+      "id": "support-transcripts-zendesk-integration-connect-with-an-oauth-client",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "Zendesk integration: Connect with an OAuth client",
+      "score": 25,
       "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 12.6,
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 11.4,
         "corroboration": 5,
         "willingnessToPay": 0
       },
-      "mentions": 2,
+      "mentions": 1,
       "sources": [
         "github"
       ],
-      "signals": [],
+      "signals": [
+        "broken"
+      ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-20T04:27:11.000Z",
+      "lastSeen": "2026-12-18T00:31:50.000Z",
       "evidence": [
         {
-          "title": "Salesforce connector",
-          "url": "https://github.com/dexraflow/dexraflow/issues/37",
+          "title": "Zendesk integration: Connect with an OAuth client",
+          "url": "https://github.com/fleetdm/fleet/issues/62253",
           "source": "github",
-          "createdAt": "2026-12-01T03:27:06.000Z",
-          "excerpt": "A Salesforce connector is on the \"What is planned\" list. Many teams run demo requests through Salesforce instead of HubSpot. **What to do** (follow CONNECTORS.md and AGENTS.md) 1. Scaffold it: `dexraflow connector new sa"
-        },
-        {
-          "title": "Connector: Salesforce",
-          "url": "https://github.com/shekharmaheshwari/intelligent-search-platform/issues/44",
-          "source": "github",
-          "createdAt": "2026-12-20T04:27:11.000Z",
-          "excerpt": "## Goal Add a **Salesforce** connector so its content can be indexed in ISP. ## Source Salesforce REST API (SOQL `query`/`queryMore`) for objects such as Knowledge articles, Cases, Products. ## Authentication OAuth 2.0 ("
+          "createdAt": "2026-12-18T00:31:50.000Z",
+          "excerpt": "## Goal | User story | |:---------------------------------------------------------------------------| | As an IT admin who creates Zendesk tickets for failing policies and vulnerabilities, | I want to connect Fleet to Ze"
         }
       ],
       "opportunityCard": {
         "version": 1,
         "dimensions": {
-          "demand": 2,
-          "urgency": 3,
+          "demand": 4,
+          "urgency": 5,
           "feasibility": 2,
           "monetization": 0,
           "confidence": 4,
@@ -2414,8 +2490,8 @@
         },
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
-        "total": 22,
-        "audience": "solo",
+        "total": 30,
+        "audience": "support",
         "validation": "interview",
         "riskFlags": [
           "single-source",
@@ -2424,31 +2500,31 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "bqjd17:v1",
+      "cardKey": "pdxb35:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "solo-founder",
+        "persona": "support-team",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Salesforce connector」：给一个人干全部活的独立创业者把这个麻烦解决掉",
-          "en": "Re: \"Salesforce connector\" — remove this friction for solo founders doing everything themselves"
+          "zh": "关于「Zendesk integration: Connect with an OAuth client」：给客服团队把这个老出错的环节做稳",
+          "en": "Re: \"Zendesk integration: Connect with an OAuth clien\" — make this failing step reliable for support teams"
         },
         "who": {
-          "zh": "一个人干全部活的独立创业者",
-          "en": "solo founders doing everything themselves"
+          "zh": "客服团队",
+          "en": "support teams"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Salesforce connector」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Salesforce connector\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Zendesk integration: Connect with an OAuth client」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Zendesk integration: Connect with an OAuth client\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
           "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
         }
       },
-      "tier": "opportunity"
+      "tier": "lead"
     },
     {
       "id": "dev-workflow-ai-hulud-a-live-malicious-campaign-targeting-ai-",
@@ -2459,7 +2535,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 9.6,
+        "recency": 9.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2622,7 +2698,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 12.4,
+        "recency": 12.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2703,7 +2779,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 12.2,
+        "recency": 12.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2776,87 +2852,6 @@
       "tier": "lead"
     },
     {
-      "id": "scheduling-cancel-booking",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Cancel booking",
-      "score": 24,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 4,
-        "recency": 11.5,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "churn"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-17T23:01:44.000Z",
-      "evidence": [
-        {
-          "title": "Cancel booking",
-          "url": "https://github.com/paulo-benedet/ipswich-rail-link/issues/6",
-          "source": "github",
-          "createdAt": "2026-12-17T23:01:44.000Z",
-          "excerpt": "As a passenger, I want to cancel my booking so that I can release a seat I no longer need. - The available seat count increases by one following cancellation."
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 3,
-          "urgency": 5,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 28,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "xsu614:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Cancel booking」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Cancel booking\" — make this failing step reliable for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Cancel booking」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Cancel booking\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
       "id": "scheduling-how-to-prevent-loss-of-valid-pricing-data-across",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -2865,7 +2860,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 12.4,
+        "recency": 12.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2943,6 +2938,92 @@
       "tier": "opportunity"
     },
     {
+      "id": "solo-crm-salesforce-connector",
+      "nicheId": "solo-crm",
+      "nicheLabel": "CRM complexity for solo founders",
+      "title": "Salesforce connector",
+      "score": 23,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 0,
+        "recency": 12.5,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-20T04:27:11.000Z",
+      "evidence": [
+        {
+          "title": "Salesforce connector",
+          "url": "https://github.com/dexraflow/dexraflow/issues/37",
+          "source": "github",
+          "createdAt": "2026-12-01T03:27:06.000Z",
+          "excerpt": "A Salesforce connector is on the \"What is planned\" list. Many teams run demo requests through Salesforce instead of HubSpot. **What to do** (follow CONNECTORS.md and AGENTS.md) 1. Scaffold it: `dexraflow connector new sa"
+        },
+        {
+          "title": "Connector: Salesforce",
+          "url": "https://github.com/shekharmaheshwari/intelligent-search-platform/issues/44",
+          "source": "github",
+          "createdAt": "2026-12-20T04:27:11.000Z",
+          "excerpt": "## Goal Add a **Salesforce** connector so its content can be indexed in ISP. ## Source Salesforce REST API (SOQL `query`/`queryMore`) for objects such as Knowledge articles, Cases, Products. ## Authentication OAuth 2.0 ("
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 2,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 22,
+        "audience": "solo",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "bqjd17:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "solo-founder",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Salesforce connector」：给一个人干全部活的独立创业者把这个麻烦解决掉",
+          "en": "Re: \"Salesforce connector\" — remove this friction for solo founders doing everything themselves"
+        },
+        "who": {
+          "zh": "一个人干全部活的独立创业者",
+          "en": "solo founders doing everything themselves"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Salesforce connector」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Salesforce connector\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "support-transcripts-integrations-for-intercom-zendesk-basecamp-teamw",
       "nicheId": "support-transcripts",
       "nicheLabel": "Support tooling and transcript exports",
@@ -2951,7 +3032,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 12.2,
+        "recency": 12.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3037,7 +3118,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 0,
-        "recency": 14.7,
+        "recency": 14.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3106,90 +3187,11 @@
         }
       },
       "tier": "lead"
-    },
-    {
-      "id": "invoice-export-a-family-can-have-an-order-shipped-and-pay-for-t",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "A family can have an order shipped and pay for the shipping on its QuickBooks invoice (store…",
-      "score": 23,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 0,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-24T22:07:45.000Z",
-      "evidence": [
-        {
-          "title": "A family can have an order shipped and pay for the shipping on its QuickBooks invoice (store shipping, slice H4)",
-          "url": "https://github.com/bmsimp/boosters-rocket/issues/469",
-          "source": "github",
-          "createdAt": "2026-12-24T22:07:45.000Z",
-          "excerpt": "Part of #354. Slice H4 of 4 of `docs/superpowers/specs/2026-12-22-store-shipping-design.md`, which the owner approved on 2026-12-22. **This is built against the test stub and is held.** Open the pull request, get CI gree"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 1,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 20,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1lv5nav:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "bookkeeper",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「A family can have an order shipped and pay for the shipping 」：给代账会计和管报销的财务把这个麻烦解决掉",
-          "en": "Re: \"A family can have an order shipped and pay for t\" — remove this friction for bookkeepers and finance staff"
-        },
-        "who": {
-          "zh": "代账会计和管报销的财务",
-          "en": "bookkeepers and finance staff"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「A family can have an order shipped and pay for the shipping 」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"A family can have an order shipped and pay for the shipping \" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
     }
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2026-12-24T22:53:15.403Z",
+    "at": "2026-12-25T05:57:36.994Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -3212,7 +3214,7 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2026-12-24T22:53:23.686Z",
+    "at": "2026-12-25T05:57:45.009Z",
     "model": "hy-mt2-plus",
     "status": "partial",
     "enabled": true,
@@ -3236,14 +3238,14 @@
   "ideaSummary": {
     "version": 4,
     "model": "hy-mt2-plus",
-    "at": "2026-12-24T22:53:33.464Z",
+    "at": "2026-12-25T05:57:58.539Z",
     "enabled": true,
     "status": "partial",
     "total": 36,
     "cached": 1,
     "generated": 0,
-    "templated": 6,
-    "leads": 29,
+    "templated": 8,
+    "leads": 27,
     "requests": 0,
     "errors": [
       "HTTP 402",

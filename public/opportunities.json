@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T05:56:13.480Z",
+  "generatedAt": "2026-12-25T13:41:22.860Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
@@ -59,25 +59,25 @@
       {
         "niche": "invoice-export",
         "method": "relevance",
-        "raw": 224,
+        "raw": 204,
         "itemCount": 10,
-        "recallTitleRate": 0.5491071428571429,
-        "finalTitleRate": 0.6363636363636364
+        "recallTitleRate": 0.6078431372549019,
+        "finalTitleRate": 0.7272727272727273
       },
       {
         "niche": "support-transcripts",
         "method": "relevance",
-        "raw": 238,
+        "raw": 228,
         "itemCount": 6,
-        "recallTitleRate": 0.48739495798319327,
+        "recallTitleRate": 0.5087719298245614,
         "finalTitleRate": 0.6666666666666666
       },
       {
         "niche": "scheduling",
         "method": "relevance",
-        "raw": 248,
+        "raw": 247,
         "itemCount": 11,
-        "recallTitleRate": 0.625,
+        "recallTitleRate": 0.5748987854251012,
         "finalTitleRate": 0.7272727272727273
       },
       {
@@ -95,7 +95,7 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 617
+      "rows": 586
     },
     {
       "id": "so",
@@ -135,8 +135,8 @@
     }
   ],
   "totals": {
-    "rawRecords": 1504,
-    "complaintRecords": 193,
+    "rawRecords": 1473,
+    "complaintRecords": 195,
     "opportunities": 36
   },
   "errors": [],
@@ -150,7 +150,7 @@
       "breakdown": {
         "frequency": 15,
         "intensity": 4,
-        "recency": 13.5,
+        "recency": 13.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -258,7 +258,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 6.3,
+        "recency": 6.2,
         "corroboration": 5,
         "willingnessToPay": 15
       },
@@ -377,11 +377,11 @@
       "nicheId": "dev-workflow",
       "nicheLabel": "Developer workflow and integration friction",
       "title": "We are entering the software singularity",
-      "score": 32,
+      "score": 31,
       "breakdown": {
         "frequency": 6,
         "intensity": 6,
-        "recency": 14.6,
+        "recency": 14.4,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -469,7 +469,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 15,
+        "recency": 14.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -550,7 +550,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.9,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -717,7 +717,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.3,
+        "recency": 14.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -798,7 +798,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.8,
+        "recency": 14.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -871,6 +871,87 @@
       "tier": "lead"
     },
     {
+      "id": "scheduling-3-create-a-booking-without-double-booking",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "3. Create a booking without double booking",
+      "score": 27,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 4,
+        "recency": 14.9,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-25T06:53:12.000Z",
+      "evidence": [
+        {
+          "title": "3. Create a booking without double booking",
+          "url": "https://github.com/nehal-native/uzi-testplayground/issues/3",
+          "source": "github",
+          "createdAt": "2026-12-25T06:53:12.000Z",
+          "excerpt": "Depends on #2 ## Goal Two clients can't book one artist at the same time. ## Scope - Create and list bookings - Booked time disappears from free slots ## Out of scope Payment, reschedule, cancel. ## Done when - [ ] An ov"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1krghxk:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「3. Create a booking without double booking」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"3. Create a booking without double booking\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「3. Create a booking without double booking」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"3. Create a booking without double booking\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
       "id": "invoice-export-reports-e2e-fails-live-run-expense-report-query-",
       "nicheId": "invoice-export",
       "nicheLabel": "Invoicing and expense export failures",
@@ -879,7 +960,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 12.2,
+        "recency": 12,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -943,87 +1024,6 @@
         "why": {
           "zh": "公开讨论里有人在问「Reports E2E fails live: run_expense_report_query returns 0 r」，现有做法还不省心；具体价值需点开原帖判断。",
           "en": "Someone raised \"Reports E2E fails live: run_expense_report_query returns 0 r\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
-      "id": "support-transcripts-zendesk-py-uses-a-star-import-from-pyspark-sql-t",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "zendesk.py uses a star import from pyspark.sql.types",
-      "score": 26,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 11.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-18T08:47:26.000Z",
-      "evidence": [
-        {
-          "title": "zendesk.py uses a star import from pyspark.sql.types",
-          "url": "https://github.com/databrickslabs/lakeflow-community-connectors/issues/399",
-          "source": "github",
-          "createdAt": "2026-12-18T08:47:26.000Z",
-          "excerpt": "the star import hides which names the module uses. pylint reports it as `W0401` and `W0614`, but ci disables the `W` class, so nothing fails. ## evidence - `sources/zendesk/zendesk.py:6`: `from pyspark.sql.types import *"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 5,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "19eyzao:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「zendesk.py uses a star import from pyspark.sql.types」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"zendesk.py uses a star import from pyspark.sql.t\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「zendesk.py uses a star import from pyspark.sql.types」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"zendesk.py uses a star import from pyspark.sql.types\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -2292,7 +2292,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 13.1,
+        "recency": 13,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2373,7 +2373,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 11.1,
+        "recency": 10.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2454,7 +2454,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 11.4,
+        "recency": 11.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2527,34 +2527,34 @@
       "tier": "lead"
     },
     {
-      "id": "dev-workflow-ai-hulud-a-live-malicious-campaign-targeting-ai-",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-      "score": 24,
+      "id": "support-transcripts-zendesk-py-uses-a-star-import-from-pyspark-sql-t",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "zendesk.py uses a star import from pyspark.sql.types",
+      "score": 25,
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 9.5,
+        "recency": 11.4,
         "corroboration": 5,
         "willingnessToPay": 0
       },
       "mentions": 1,
       "sources": [
-        "hn"
+        "github"
       ],
       "signals": [
         "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-14T05:58:34.000Z",
+      "lastSeen": "2026-12-18T08:47:26.000Z",
       "evidence": [
         {
-          "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-          "url": "https://news.ycombinator.com/item?id=50885930",
-          "source": "hn",
-          "createdAt": "2026-12-14T05:58:34.000Z",
-          "excerpt": "But then that’s a bug in the security sandbox, not “expected behavior of a CI pipeline/package manager”, which is much more straightforward to understand how to fix in theory, if not in practice, yet. I don’t think anyon"
+          "title": "zendesk.py uses a star import from pyspark.sql.types",
+          "url": "https://github.com/databrickslabs/lakeflow-community-connectors/issues/399",
+          "source": "github",
+          "createdAt": "2026-12-18T08:47:26.000Z",
+          "excerpt": "the star import hides which names the module uses. pylint reports it as `W0401` and `W0614`, but ci disables the `W` class, so nothing fails. ## evidence - `sources/zendesk/zendesk.py:6`: `from pyspark.sql.types import *"
         }
       ],
       "opportunityCard": {
@@ -2572,7 +2572,7 @@
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
         "total": 30,
-        "audience": "unknown",
+        "audience": "support",
         "validation": "interview",
         "riskFlags": [
           "single-source",
@@ -2581,24 +2581,24 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "105wc85:v1",
+      "cardKey": "19eyzao:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "indie-dev",
+        "persona": "support-team",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「AI Hulud: A Live Malicious Campaign Targeting AI Agents Is S」：给独立开发者把这个老出错的环节做稳",
-          "en": "Re: \"AI Hulud: A Live Malicious Campaign Targeting AI\" — make this failing step reliable for indie developers"
+          "zh": "关于「zendesk.py uses a star import from pyspark.sql.types」：给客服团队把这个老出错的环节做稳",
+          "en": "Re: \"zendesk.py uses a star import from pyspark.sql.t\" — make this failing step reliable for support teams"
         },
         "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
+          "zh": "客服团队",
+          "en": "support teams"
         },
         "why": {
-          "zh": "公开讨论里有人在问「AI Hulud: A Live Malicious Campaign Targeting AI Agents Is S」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"AI Hulud: A Live Malicious Campaign Targeting AI Agents Is S\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「zendesk.py uses a star import from pyspark.sql.types」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"zendesk.py uses a star import from pyspark.sql.types\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -2698,7 +2698,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 12.3,
+        "recency": 12.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2779,7 +2779,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 12.1,
+        "recency": 11.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2860,7 +2860,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 12.3,
+        "recency": 12.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2946,7 +2946,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 12.5,
+        "recency": 12.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2977,7 +2977,7 @@
         "version": 1,
         "dimensions": {
           "demand": 2,
-          "urgency": 3,
+          "urgency": 2,
           "feasibility": 2,
           "monetization": 0,
           "confidence": 4,
@@ -2987,7 +2987,7 @@
         },
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
-        "total": 22,
+        "total": 20,
         "audience": "solo",
         "validation": "interview",
         "riskFlags": [
@@ -3032,7 +3032,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 12.1,
+        "recency": 11.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3110,39 +3110,41 @@
       "tier": "opportunity"
     },
     {
-      "id": "invoice-export-175-175-report-field-is-not-locked-in-expense-wi",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "$175 | [$175] Report field is not locked in expense with only 1 existing open report",
+      "id": "dev-workflow-ai-hulud-a-live-malicious-campaign-targeting-ai-",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
       "score": 23,
       "breakdown": {
         "frequency": 3,
-        "intensity": 0,
-        "recency": 14.5,
+        "intensity": 6,
+        "recency": 9.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
       "mentions": 1,
       "sources": [
-        "github"
+        "hn"
       ],
-      "signals": [],
+      "signals": [
+        "broken"
+      ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-24T07:53:42.000Z",
+      "lastSeen": "2026-12-14T05:58:34.000Z",
       "evidence": [
         {
-          "title": "$175 | [$175] Report field is not locked in expense with only 1 existing open report",
-          "url": "https://github.com/xamimran/expensify-bounty-alert/issues/37",
-          "source": "github",
-          "createdAt": "2026-12-24T07:53:42.000Z",
-          "excerpt": "@xamimran New bounty **$175**: [[$175] Report field is not locked in expense with only 1 existing open report](https://github.com/Expensify/App/issues/111165) - Proposals so far (people, not bots): 2 - Labels: External, "
+          "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+          "url": "https://news.ycombinator.com/item?id=50885930",
+          "source": "hn",
+          "createdAt": "2026-12-14T05:58:34.000Z",
+          "excerpt": "But then that’s a bug in the security sandbox, not “expected behavior of a CI pipeline/package manager”, which is much more straightforward to understand how to fix in theory, if not in practice, yet. I don’t think anyon"
         }
       ],
       "opportunityCard": {
         "version": 1,
         "dimensions": {
-          "demand": 1,
-          "urgency": 3,
+          "demand": 4,
+          "urgency": 5,
           "feasibility": 2,
           "monetization": 0,
           "confidence": 4,
@@ -3152,8 +3154,8 @@
         },
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
-        "total": 20,
-        "audience": "ops",
+        "total": 30,
+        "audience": "unknown",
         "validation": "interview",
         "riskFlags": [
           "single-source",
@@ -3162,24 +3164,24 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "e6tidb:v1",
+      "cardKey": "105wc85:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "bookkeeper",
+        "persona": "indie-dev",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「$175 | [$175] Report field is not locked in expense with onl」：给代账会计和管报销的财务把这个麻烦解决掉",
-          "en": "Re: \"$175 | [$175] Report field is not locked in expe\" — remove this friction for bookkeepers and finance staff"
+          "zh": "关于「AI Hulud: A Live Malicious Campaign Targeting AI Agents Is S」：给独立开发者把这个老出错的环节做稳",
+          "en": "Re: \"AI Hulud: A Live Malicious Campaign Targeting AI\" — make this failing step reliable for indie developers"
         },
         "who": {
-          "zh": "代账会计和管报销的财务",
-          "en": "bookkeepers and finance staff"
+          "zh": "独立开发者",
+          "en": "indie developers"
         },
         "why": {
-          "zh": "公开讨论里有人在问「$175 | [$175] Report field is not locked in expense with onl」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"$175 | [$175] Report field is not locked in expense with onl\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「AI Hulud: A Live Malicious Campaign Targeting AI Agents Is S」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"AI Hulud: A Live Malicious Campaign Targeting AI Agents Is S\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -3191,7 +3193,7 @@
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2026-12-25T05:57:36.994Z",
+    "at": "2026-12-25T13:42:48.277Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -3214,7 +3216,7 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2026-12-25T05:57:45.009Z",
+    "at": "2026-12-25T13:42:56.243Z",
     "model": "hy-mt2-plus",
     "status": "partial",
     "enabled": true,
@@ -3238,7 +3240,7 @@
   "ideaSummary": {
     "version": 4,
     "model": "hy-mt2-plus",
-    "at": "2026-12-25T05:57:58.539Z",
+    "at": "2026-12-25T13:43:09.601Z",
     "enabled": true,
     "status": "partial",
     "total": 36,

@@ -1,9 +1,11 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-12-26T05:45:44.602Z",
-  "verdict": "adopt",
-  "method": "relevance",
-  "reasons": [],
+  "evaluatedAt": "2026-12-26T12:54:49.784Z",
+  "verdict": "fallback",
+  "method": "legacy",
+  "reasons": [
+    "finalTitleRate 58% < 60%"
+  ],
   "thresholds": {
     "minFinalTitleRate": 0.6,
     "minItems": 24
@@ -15,20 +17,20 @@
   },
   "global": {
     "relevance": {
-      "raw": 1069,
+      "raw": 1070,
       "itemCount": 60,
-      "recallHits": 446,
-      "finalHits": 37,
-      "recallTitleRate": 0.41721234798877455,
-      "finalTitleRate": 0.6166666666666667
+      "recallHits": 445,
+      "finalHits": 35,
+      "recallTitleRate": 0.4158878504672897,
+      "finalTitleRate": 0.5833333333333334
     },
     "legacy": {
-      "raw": 1062,
+      "raw": 1070,
       "itemCount": 60,
-      "recallHits": 145,
-      "finalHits": 25,
-      "recallTitleRate": 0.13653483992467044,
-      "finalTitleRate": 0.4166666666666667
+      "recallHits": 137,
+      "finalHits": 28,
+      "recallTitleRate": 0.1280373831775701,
+      "finalTitleRate": 0.4666666666666667
     }
   },
   "perNiche": {
@@ -84,13 +86,13 @@
       {
         "niche": "solo-crm",
         "raw": 146,
-        "itemCount": 1,
+        "itemCount": 3,
         "recallTitleRate": 0.363013698630137,
         "finalTitleRate": 0,
         "stats": {
           "raw": 146,
-          "complaintRecords": 3,
-          "items": 1
+          "complaintRecords": 5,
+          "items": 3
         }
       },
       {
@@ -101,7 +103,7 @@
         "finalTitleRate": 0.8571428571428571,
         "stats": {
           "raw": 124,
-          "complaintRecords": 11,
+          "complaintRecords": 10,
           "items": 7
         }
       },
@@ -109,11 +111,11 @@
         "niche": "support-transcripts",
         "raw": 151,
         "itemCount": 1,
-        "recallTitleRate": 0.3973509933774834,
+        "recallTitleRate": 0.39072847682119205,
         "finalTitleRate": 0,
         "stats": {
           "raw": 151,
-          "complaintRecords": 3,
+          "complaintRecords": 2,
           "items": 1
         }
       },
@@ -131,14 +133,14 @@
       },
       {
         "niche": "dev-workflow",
-        "raw": 161,
-        "itemCount": 7,
-        "recallTitleRate": 0.45962732919254656,
-        "finalTitleRate": 0.2857142857142857,
+        "raw": 162,
+        "itemCount": 6,
+        "recallTitleRate": 0.4567901234567901,
+        "finalTitleRate": 0.16666666666666666,
         "stats": {
-          "raw": 161,
-          "complaintRecords": 9,
-          "items": 7
+          "raw": 162,
+          "complaintRecords": 8,
+          "items": 6
         }
       },
       {
@@ -218,35 +220,35 @@
       {
         "niche": "solo-crm",
         "raw": 146,
-        "itemCount": 2,
-        "recallTitleRate": 0.06164383561643835,
-        "finalTitleRate": 0.5,
+        "itemCount": 6,
+        "recallTitleRate": 0.0684931506849315,
+        "finalTitleRate": 0.3333333333333333,
         "stats": {
           "raw": 146,
-          "complaintRecords": 2,
-          "items": 2
+          "complaintRecords": 6,
+          "items": 6
         }
       },
       {
         "niche": "invoice-export",
         "raw": 124,
-        "itemCount": 10,
-        "recallTitleRate": 0.10483870967741936,
-        "finalTitleRate": 0.1,
+        "itemCount": 11,
+        "recallTitleRate": 0.06451612903225806,
+        "finalTitleRate": 0.18181818181818182,
         "stats": {
           "raw": 124,
           "complaintRecords": 12,
-          "items": 10
+          "items": 11
         }
       },
       {
         "niche": "support-transcripts",
-        "raw": 144,
+        "raw": 151,
         "itemCount": 10,
-        "recallTitleRate": 0.14583333333333334,
-        "finalTitleRate": 0.1,
+        "recallTitleRate": 0.09933774834437085,
+        "finalTitleRate": 0,
         "stats": {
-          "raw": 144,
+          "raw": 151,
           "complaintRecords": 10,
           "items": 10
         }
@@ -254,25 +256,25 @@
       {
         "niche": "scheduling",
         "raw": 163,
-        "itemCount": 21,
-        "recallTitleRate": 0.10429447852760736,
-        "finalTitleRate": 0.23809523809523808,
+        "itemCount": 22,
+        "recallTitleRate": 0.05521472392638037,
+        "finalTitleRate": 0.13636363636363635,
         "stats": {
           "raw": 163,
-          "complaintRecords": 22,
-          "items": 21
+          "complaintRecords": 23,
+          "items": 22
         }
       },
       {
         "niche": "dev-workflow",
-        "raw": 161,
-        "itemCount": 12,
-        "recallTitleRate": 0.055900621118012424,
-        "finalTitleRate": 0.08333333333333333,
+        "raw": 162,
+        "itemCount": 18,
+        "recallTitleRate": 0.11728395061728394,
+        "finalTitleRate": 0.3333333333333333,
         "stats": {
-          "raw": 161,
-          "complaintRecords": 14,
-          "items": 12
+          "raw": 162,
+          "complaintRecords": 21,
+          "items": 18
         }
       },
       {
@@ -339,8 +341,8 @@
         "titleHit": false
       },
       {
-        "title": "Backdoor in upstream anacron since Dec 2025",
-        "niche": "dev-workflow",
+        "title": "You Are Not Google",
+        "niche": "solo-crm",
         "titleHit": false
       }
     ],
@@ -366,24 +368,24 @@
         "titleHit": false
       },
       {
-        "title": "Let a session follow its pull request and fix what fails",
+        "title": "VA-API over WebSockets: a second page joining takes the exact still picture off the first one…",
         "niche": "dev-workflow",
         "titleHit": false
       },
       {
-        "title": "Nightly: a failed real-claude turn never prints its error text",
-        "niche": "dev-workflow",
-        "titleHit": false
-      },
-      {
-        "title": "Keep the desktop alive when a GPU drawing driver exits",
+        "title": "A subscription whose price or items change can no longer be collected",
         "niche": "invoice-export",
         "titleHit": false
       },
       {
-        "title": "MCP query_transactions with account_name drops transfers into that account (total_count…",
+        "title": "Writes discarded inside transactions are reported as success (expense shares, gamification…",
         "niche": "invoice-export",
-        "titleHit": false
+        "titleHit": true
+      },
+      {
+        "title": "Export personal Outlook 2016 contacts, excluding the global address list",
+        "niche": "personal-admin",
+        "titleHit": true
       }
     ]
   },

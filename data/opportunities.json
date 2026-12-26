@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T22:51:44.823Z",
+  "generatedAt": "2026-12-26T05:48:28.107Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
@@ -67,25 +67,25 @@
       {
         "niche": "support-transcripts",
         "method": "relevance",
-        "raw": 238,
+        "raw": 239,
         "itemCount": 6,
-        "recallTitleRate": 0.48739495798319327,
+        "recallTitleRate": 0.4895397489539749,
         "finalTitleRate": 0.6666666666666666
       },
       {
         "niche": "scheduling",
         "method": "relevance",
-        "raw": 243,
-        "itemCount": 14,
-        "recallTitleRate": 0.5843621399176955,
-        "finalTitleRate": 0.7857142857142857
+        "raw": 248,
+        "itemCount": 15,
+        "recallTitleRate": 0.5685483870967742,
+        "finalTitleRate": 0.7333333333333333
       },
       {
         "niche": "dev-workflow",
         "method": "relevance",
-        "raw": 220,
+        "raw": 218,
         "itemCount": 7,
-        "recallTitleRate": 0.4590909090909091,
+        "recallTitleRate": 0.463302752293578,
         "finalTitleRate": 0.2857142857142857
       }
     ]
@@ -95,13 +95,13 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 612
+      "rows": 618
     },
     {
       "id": "so",
       "label": "Stack Exchange / Stack Overflow (official API)",
       "enabled": true,
-      "rows": 34
+      "rows": 33
     },
     {
       "id": "github",
@@ -119,7 +119,7 @@
       "id": "rss",
       "label": "Configured RSS / Atom feeds",
       "enabled": true,
-      "rows": 1
+      "rows": 0
     },
     {
       "id": "firstParty",
@@ -135,8 +135,8 @@
     }
   ],
   "totals": {
-    "rawRecords": 1495,
-    "complaintRecords": 197,
+    "rawRecords": 1499,
+    "complaintRecords": 198,
     "opportunities": 36
   },
   "errors": [],
@@ -150,7 +150,7 @@
       "breakdown": {
         "frequency": 15,
         "intensity": 4,
-        "recency": 13.1,
+        "recency": 13,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -258,7 +258,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 6,
+        "recency": 5.8,
         "corroboration": 5,
         "willingnessToPay": 15
       },
@@ -381,7 +381,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 10,
-        "recency": 14.8,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -463,7 +463,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 6,
-        "recency": 14.2,
+        "recency": 14.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -534,168 +534,6 @@
         "why": {
           "zh": "公开讨论里有人在问「We are entering the software singularity」，现有做法还不省心；具体价值需点开原帖判断。",
           "en": "Someone raised \"We are entering the software singularity\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "dev-workflow-backdoor-in-upstream-anacron-since-dec-2025",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "hn"
-      ],
-      "signals": [
-        "frustration"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-25T04:06:05.000Z",
-      "evidence": [
-        {
-          "title": "Backdoor in upstream anacron since Dec 2025",
-          "url": "https://news.ycombinator.com/item?id=51046010",
-          "source": "hn",
-          "createdAt": "2026-12-25T04:06:05.000Z",
-          "excerpt": "Nearly any modern development, PR workflow would have caught this. The entire OSS ecosystems needs to abandon many outdated practices. 1. Mailing lists just suck. I absolutely HATE having to read through 12 part patch se"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 5,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "unknown",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "6ynw2s:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "indie-dev",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Backdoor in upstream anacron since Dec 2025」：给独立开发者把这个麻烦解决掉",
-          "en": "Re: \"Backdoor in upstream anacron since Dec 2025\" — remove this friction for indie developers"
-        },
-        "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Backdoor in upstream anacron since Dec 2025」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Backdoor in upstream anacron since Dec 2025\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "invoice-export-bug-expense-descriptions-are-missing-from-export",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "Bug: Expense descriptions are missing from exported reports",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.5,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-24T23:58:25.000Z",
-      "evidence": [
-        {
-          "title": "Bug: Expense descriptions are missing from exported reports",
-          "url": "https://github.com/skj-skj/Money-Swield/issues/2",
-          "source": "github",
-          "createdAt": "2026-12-24T23:58:25.000Z",
-          "excerpt": "Bug: Expense descriptions are missing from exported reports Application: Money Swield Issue: When creating an expense, the application provides a field called \"Description (optional)\". The description is successfully sav"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "15bljyp:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "bookkeeper",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Bug: Expense descriptions are missing from exported reports」：给代账会计和管报销的财务把这个老出错的环节做稳",
-          "en": "Re: \"Bug: Expense descriptions are missing from expor\" — make this failing step reliable for bookkeepers and finance staff"
-        },
-        "who": {
-          "zh": "代账会计和管报销的财务",
-          "en": "bookkeepers and finance staff"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Bug: Expense descriptions are missing from exported reports」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Bug: Expense descriptions are missing from exported reports\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -791,6 +629,168 @@
       "tier": "lead"
     },
     {
+      "id": "scheduling-end-of-an-era",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "End of an Era",
+      "score": 29,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 14.9,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "hn"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-25T23:49:40.000Z",
+      "evidence": [
+        {
+          "title": "End of an Era",
+          "url": "https://news.ycombinator.com/item?id=51055287",
+          "source": "hn",
+          "createdAt": "2026-12-25T23:49:40.000Z",
+          "excerpt": "So much unbelievable software yet making an online booking or reservation has become as buggy and unreliable as it was in 2001. Despite the fact that they all have everyone's personal data by now, their robots insist eve"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "ft6lkq:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「End of an Era」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"End of an Era\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「End of an Era」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"End of an Era\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "dev-workflow-backdoor-in-upstream-anacron-since-dec-2025",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "score": 28,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 14.5,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "hn"
+      ],
+      "signals": [
+        "frustration"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-25T04:06:05.000Z",
+      "evidence": [
+        {
+          "title": "Backdoor in upstream anacron since Dec 2025",
+          "url": "https://news.ycombinator.com/item?id=51046010",
+          "source": "hn",
+          "createdAt": "2026-12-25T04:06:05.000Z",
+          "excerpt": "Nearly any modern development, PR workflow would have caught this. The entire OSS ecosystems needs to abandon many outdated practices. 1. Mailing lists just suck. I absolutely HATE having to read through 12 part patch se"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "6ynw2s:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "indie-dev",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Backdoor in upstream anacron since Dec 2025」：给独立开发者把这个麻烦解决掉",
+          "en": "Re: \"Backdoor in upstream anacron since Dec 2025\" — remove this friction for indie developers"
+        },
+        "who": {
+          "zh": "独立开发者",
+          "en": "indie developers"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Backdoor in upstream anacron since Dec 2025」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Backdoor in upstream anacron since Dec 2025\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "dev-workflow-oauth-authorizationservermismatcherror",
       "nicheId": "dev-workflow",
       "nicheLabel": "Developer workflow and integration friction",
@@ -799,7 +799,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 13.9,
+        "recency": 13.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -872,6 +872,87 @@
       "tier": "opportunity"
     },
     {
+      "id": "invoice-export-bug-expense-descriptions-are-missing-from-export",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Bug: Expense descriptions are missing from exported reports",
+      "score": 28,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 14.4,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-24T23:58:25.000Z",
+      "evidence": [
+        {
+          "title": "Bug: Expense descriptions are missing from exported reports",
+          "url": "https://github.com/skj-skj/Money-Swield/issues/2",
+          "source": "github",
+          "createdAt": "2026-12-24T23:58:25.000Z",
+          "excerpt": "Bug: Expense descriptions are missing from exported reports Application: Money Swield Issue: When creating an expense, the application provides a field called \"Description (optional)\". The description is successfully sav"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "15bljyp:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "bookkeeper",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Bug: Expense descriptions are missing from exported reports」：给代账会计和管报销的财务把这个老出错的环节做稳",
+          "en": "Re: \"Bug: Expense descriptions are missing from expor\" — make this failing step reliable for bookkeepers and finance staff"
+        },
+        "who": {
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Bug: Expense descriptions are missing from exported reports」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Bug: Expense descriptions are missing from exported reports\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "dev-workflow-opus-disagreed-with-my-decisions-changed-my-proj",
       "nicheId": "dev-workflow",
       "nicheLabel": "Developer workflow and integration friction",
@@ -880,7 +961,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.9,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -961,7 +1042,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.7,
+        "recency": 14.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1042,7 +1123,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.8,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1123,7 +1204,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 11.8,
+        "recency": 11.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2455,7 +2536,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 12.8,
+        "recency": 12.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2536,7 +2617,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 10.7,
+        "recency": 10.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2617,7 +2698,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 11,
+        "recency": 10.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2698,7 +2779,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 11.2,
+        "recency": 11.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2861,7 +2942,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 11.9,
+        "recency": 11.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2942,7 +3023,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 11.7,
+        "recency": 11.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3023,7 +3104,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 11.9,
+        "recency": 11.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3099,97 +3180,11 @@
         }
       },
       "tier": "opportunity"
-    },
-    {
-      "id": "support-transcripts-integrations-for-intercom-zendesk-basecamp-teamw",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "Integrations for Intercom, Zendesk, Basecamp, Teamwork and Wrike",
-      "score": 23,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 11.7,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-19T08:23:07.000Z",
-      "evidence": [
-        {
-          "title": "Integrations for Intercom, Zendesk, Basecamp, Teamwork and Wrike",
-          "url": "https://github.com/tellfix/tellfix/issues/8",
-          "source": "github",
-          "createdAt": "2026-12-19T08:23:07.000Z",
-          "excerpt": "Part of the roadmap tracker #19. The public line is on tellfix.app/roadmap; order lives in #19. **Roadmap** > We will add integrations for Intercom, Zendesk, Basecamp, Teamwork and Wrike. Group \"Later\" (\"Planned, with no"
-        },
-        {
-          "title": "Integrations for Intercom, Zendesk, Basecamp, Teamwork and Wrike",
-          "url": "https://github.com/tellfix/tellfix/issues/8",
-          "source": "github",
-          "createdAt": "2026-12-19T08:23:07.000Z",
-          "excerpt": "Part of the roadmap tracker #19. The public line is on tellfix.app/roadmap; order lives in #19. **Roadmap** > We will add integrations for Intercom, Zendesk, Basecamp, Teamwork and Wrike. Group \"Later\" (\"Planned, with no"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 2,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 20,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "gm4eq7:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Integrations for Intercom, Zendesk, Basecamp, Teamwork and W」：给客服团队把这个麻烦解决掉",
-          "en": "Re: \"Integrations for Intercom, Zendesk, Basecamp, Te\" — remove this friction for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Integrations for Intercom, Zendesk, Basecamp, Teamwork and W」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Integrations for Intercom, Zendesk, Basecamp, Teamwork and W\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
     }
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2026-12-25T22:53:07.138Z",
+    "at": "2026-12-26T05:49:51.061Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -3212,7 +3207,7 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2026-12-25T22:53:15.863Z",
+    "at": "2026-12-26T05:49:58.993Z",
     "model": "hy-mt2-plus",
     "status": "partial",
     "enabled": true,
@@ -3236,7 +3231,7 @@
   "ideaSummary": {
     "version": 4,
     "model": "hy-mt2-plus",
-    "at": "2026-12-25T22:53:29.284Z",
+    "at": "2026-12-26T05:50:12.300Z",
     "enabled": true,
     "status": "partial",
     "total": 36,

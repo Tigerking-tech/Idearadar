@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T21:47:24.629Z",
+  "generatedAt": "2026-12-27T05:40:36.143Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
@@ -51,42 +51,42 @@
       {
         "niche": "solo-crm",
         "method": "relevance",
-        "raw": 246,
-        "itemCount": 4,
-        "recallTitleRate": 0.483739837398374,
-        "finalTitleRate": 0.25
+        "raw": 237,
+        "itemCount": 3,
+        "recallTitleRate": 0.4936708860759494,
+        "finalTitleRate": 0.3333333333333333
       },
       {
         "niche": "invoice-export",
         "method": "relevance",
-        "raw": 224,
-        "itemCount": 10,
-        "recallTitleRate": 0.5491071428571429,
-        "finalTitleRate": 0.7272727272727273
+        "raw": 209,
+        "itemCount": 11,
+        "recallTitleRate": 0.583732057416268,
+        "finalTitleRate": 0.6666666666666666
       },
       {
         "niche": "support-transcripts",
         "method": "relevance",
         "raw": 237,
         "itemCount": 6,
-        "recallTitleRate": 0.48945147679324896,
+        "recallTitleRate": 0.4810126582278481,
         "finalTitleRate": 0.6666666666666666
       },
       {
         "niche": "scheduling",
         "method": "relevance",
-        "raw": 248,
-        "itemCount": 16,
-        "recallTitleRate": 0.6169354838709677,
-        "finalTitleRate": 0.75
+        "raw": 247,
+        "itemCount": 15,
+        "recallTitleRate": 0.6194331983805668,
+        "finalTitleRate": 0.7333333333333333
       },
       {
         "niche": "dev-workflow",
         "method": "relevance",
-        "raw": 221,
-        "itemCount": 6,
-        "recallTitleRate": 0.45248868778280543,
-        "finalTitleRate": 0.16666666666666666
+        "raw": 219,
+        "itemCount": 7,
+        "recallTitleRate": 0.45662100456621,
+        "finalTitleRate": 0.2857142857142857
       }
     ]
   },
@@ -95,13 +95,13 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 616
+      "rows": 592
     },
     {
       "id": "so",
       "label": "Stack Exchange / Stack Overflow (official API)",
       "enabled": true,
-      "rows": 33
+      "rows": 32
     },
     {
       "id": "github",
@@ -119,7 +119,7 @@
       "id": "rss",
       "label": "Configured RSS / Atom feeds",
       "enabled": true,
-      "rows": 3
+      "rows": 1
     },
     {
       "id": "firstParty",
@@ -135,8 +135,8 @@
     }
   ],
   "totals": {
-    "rawRecords": 1500,
-    "complaintRecords": 198,
+    "rawRecords": 1473,
+    "complaintRecords": 199,
     "opportunities": 36
   },
   "errors": [],
@@ -146,11 +146,11 @@
       "nicheId": "invoice-export",
       "nicheLabel": "Invoicing and expense export failures",
       "title": "So all software is free as in money now?",
-      "score": 36,
+      "score": 35,
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 5.5,
+        "recency": 5.3,
         "corroboration": 5,
         "willingnessToPay": 15
       },
@@ -265,6 +265,100 @@
       "tier": "opportunity"
     },
     {
+      "id": "invoice-export-export-the-invoices-to-csv",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Export the invoices to CSV",
+      "score": 33,
+      "breakdown": {
+        "frequency": 9,
+        "intensity": 4,
+        "recency": 15,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 3,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "manual"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-27T03:19:48.000Z",
+      "evidence": [
+        {
+          "title": "Export the invoices to CSV",
+          "url": "https://github.com/skuggi-demo/invoice-tracker/issues/21",
+          "source": "github",
+          "createdAt": "2026-12-10T22:36:16.000Z",
+          "excerpt": "Our accountant asks for a spreadsheet every month. Add: ```bash python -m invoices export invoices.csv ``` One row per invoice: number, customer, issued date, due date, total, status."
+        },
+        {
+          "title": "Export invoices as CSV",
+          "url": "https://github.com/trankhacvy/factory-pilot/issues/4",
+          "source": "github",
+          "createdAt": "2026-12-25T03:55:19.000Z",
+          "excerpt": "Accounting copies invoices into a spreadsheet by hand. ## Done when - [ ] `GET /invoices.csv` returns one row per invoice: id, customer, status, due date, subtotal, tax, total. - [ ] Amounts are decimal, such as 110.00. "
+        },
+        {
+          "title": "Export invoices as CSV",
+          "url": "https://github.com/m12n-org/dexcode-sample-app/issues/2",
+          "source": "github",
+          "createdAt": "2026-12-27T03:19:48.000Z",
+          "excerpt": "Studios send their invoice list to their accountant every month. Today they copy the table on `/invoices` into a spreadsheet by hand, which loses the amounts' format and is easy to get wrong. They want a CSV file of the "
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 5,
+          "urgency": 3,
+          "feasibility": 6,
+          "monetization": 0,
+          "confidence": 5,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 38,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "14g2p94:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "bookkeeper",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Export the invoices to CSV」：给代账会计和管报销的财务把这件反复手动折腾的事一步做完",
+          "en": "Re: \"Export the invoices to CSV\" — turn this repeated manual chore into one step for bookkeepers and finance staff"
+        },
+        "who": {
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Export the invoices to CSV」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Export the invoices to CSV\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "scheduling-d1-scheduling",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -273,7 +367,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 10,
-        "recency": 14.4,
+        "recency": 14.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -355,7 +449,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 6,
-        "recency": 13.8,
+        "recency": 13.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -443,7 +537,7 @@
       "breakdown": {
         "frequency": 9,
         "intensity": 0,
-        "recency": 14.8,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -613,168 +707,6 @@
       "tier": "lead"
     },
     {
-      "id": "scheduling-end-of-an-era",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "End of an Era",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.5,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "hn"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-25T23:49:40.000Z",
-      "evidence": [
-        {
-          "title": "End of an Era",
-          "url": "https://news.ycombinator.com/item?id=51055287",
-          "source": "hn",
-          "createdAt": "2026-12-25T23:49:40.000Z",
-          "excerpt": "So much unbelievable software yet making an online booking or reservation has become as buggy and unreliable as it was in 2001. Despite the fact that they all have everyone's personal data by now, their robots insist eve"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "ft6lkq:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「End of an Era」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"End of an Era\" — make this failing step reliable for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「End of an Era」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"End of an Era\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "solo-crm-you-are-not-google",
-      "nicheId": "solo-crm",
-      "nicheLabel": "CRM complexity for solo founders",
-      "title": "You Are Not Google",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.7,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "hn"
-      ],
-      "signals": [
-        "frustration"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-26T07:42:04.000Z",
-      "evidence": [
-        {
-          "title": "You Are Not Google",
-          "url": "https://news.ycombinator.com/item?id=51058539",
-          "source": "hn",
-          "createdAt": "2026-12-26T07:42:04.000Z",
-          "excerpt": "This is where it's going to get interesting. \"The business software\" has been an idea forever. Why can't i just have something that does all my core business needs? Why do I have to navigate the nightmare of 365 and then"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 5,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "solo",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "dcw2g8:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "solo-founder",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「You Are Not Google」：给一个人干全部活的独立创业者把这个麻烦解决掉",
-          "en": "Re: \"You Are Not Google\" — remove this friction for solo founders doing everything themselves"
-        },
-        "who": {
-          "zh": "一个人干全部活的独立创业者",
-          "en": "solo founders doing everything themselves"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「You Are Not Google」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"You Are Not Google\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
       "id": "scheduling-appointment-booking",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -783,7 +715,7 @@
       "breakdown": {
         "frequency": 12,
         "intensity": 4,
-        "recency": 7.2,
+        "recency": 7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -884,7 +816,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.1,
+        "recency": 14,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -965,7 +897,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14,
+        "recency": 13.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1038,6 +970,87 @@
       "tier": "opportunity"
     },
     {
+      "id": "scheduling-end-of-an-era",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "End of an Era",
+      "score": 28,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 14.4,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "hn"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-25T23:49:40.000Z",
+      "evidence": [
+        {
+          "title": "End of an Era",
+          "url": "https://news.ycombinator.com/item?id=51055287",
+          "source": "hn",
+          "createdAt": "2026-12-25T23:49:40.000Z",
+          "excerpt": "So much unbelievable software yet making an online booking or reservation has become as buggy and unreliable as it was in 2001. Despite the fact that they all have everyone's personal data by now, their robots insist eve"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "ft6lkq:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「End of an Era」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"End of an Era\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「End of an Era」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"End of an Era\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "dev-workflow-opus-disagreed-with-my-decisions-changed-my-proj",
       "nicheId": "dev-workflow",
       "nicheLabel": "Developer workflow and integration friction",
@@ -1046,7 +1059,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.4,
+        "recency": 14.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1127,7 +1140,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.2,
+        "recency": 14,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1208,7 +1221,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.4,
+        "recency": 14.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1544,7 +1557,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 11.3,
+        "recency": 11.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2613,87 +2626,6 @@
       "tier": "lead"
     },
     {
-      "id": "support-transcripts-zendesk-integration-connect-with-an-oauth-client",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "Zendesk integration: Connect with an OAuth client",
-      "score": 25,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 10.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-18T00:31:50.000Z",
-      "evidence": [
-        {
-          "title": "Zendesk integration: Connect with an OAuth client",
-          "url": "https://github.com/fleetdm/fleet/issues/62253",
-          "source": "github",
-          "createdAt": "2026-12-18T00:31:50.000Z",
-          "excerpt": "## Goal | User story | |:---------------------------------------------------------------------------| | As an IT admin who creates Zendesk tickets for failing policies and vulnerabilities, | I want to connect Fleet to Ze"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 5,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "pdxb35:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Zendesk integration: Connect with an OAuth client」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"Zendesk integration: Connect with an OAuth clien\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Zendesk integration: Connect with an OAuth client」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Zendesk integration: Connect with an OAuth client\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
       "id": "support-transcripts-zendesk-py-uses-a-star-import-from-pyspark-sql-t",
       "nicheId": "support-transcripts",
       "nicheLabel": "Support tooling and transcript exports",
@@ -2702,7 +2634,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 10.7,
+        "recency": 10.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2865,7 +2797,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 12.3,
+        "recency": 12.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2946,7 +2878,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 10.3,
+        "recency": 10.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3019,6 +2951,166 @@
       "tier": "lead"
     },
     {
+      "id": "support-transcripts-zendesk-integration-connect-with-an-oauth-client",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "Zendesk integration: Connect with an OAuth client",
+      "score": 24,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 10.4,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-18T00:31:50.000Z",
+      "evidence": [
+        {
+          "title": "Zendesk integration: Connect with an OAuth client",
+          "url": "https://github.com/fleetdm/fleet/issues/62253",
+          "source": "github",
+          "createdAt": "2026-12-18T00:31:50.000Z",
+          "excerpt": "## Goal | User story | |:---------------------------------------------------------------------------| | As an IT admin who creates Zendesk tickets for failing policies and vulnerabilities, | I want to connect Fleet to Ze"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "pdxb35:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Zendesk integration: Connect with an OAuth client」：给客服团队把这个老出错的环节做稳",
+          "en": "Re: \"Zendesk integration: Connect with an OAuth clien\" — make this failing step reliable for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Zendesk integration: Connect with an OAuth client」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Zendesk integration: Connect with an OAuth client\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "dev-workflow-provision-identity-webhook-certificates-and-gate",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "Provision identity webhook certificates and gate webhook readiness",
+      "score": 23,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 0,
+        "recency": 14.9,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-26T23:35:04.000Z",
+      "evidence": [
+        {
+          "title": "Provision identity webhook certificates and gate webhook readiness",
+          "url": "https://github.com/tpantelis/ovn-kubernetes/issues/9",
+          "source": "github",
+          "createdAt": "2026-12-26T23:35:04.000Z",
+          "excerpt": "## Summary Provision the serving certificate and CA bundle required by the `ovnkubeIdentity` webhook before the operator enables the webhook. Its DaemonSet mounts the `ovnkube-webhook-cert` Secret, but the current operat"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 1,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 20,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "osv3ua:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "indie-dev",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Provision identity webhook certificates and gate webhook rea」：给独立开发者把这个麻烦解决掉",
+          "en": "Re: \"Provision identity webhook certificates and gate\" — remove this friction for indie developers"
+        },
+        "who": {
+          "zh": "独立开发者",
+          "en": "indie developers"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Provision identity webhook certificates and gate webhook rea」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Provision identity webhook certificates and gate webhook rea\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
       "id": "invoice-export-250-250-android-ios-report-creating-an-expense-f",
       "nicheId": "invoice-export",
       "nicheLabel": "Invoicing and expense export failures",
@@ -3027,7 +3119,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 0,
-        "recency": 15,
+        "recency": 14.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3096,90 +3188,11 @@
         }
       },
       "tier": "lead"
-    },
-    {
-      "id": "invoice-export-end-of-an-era",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "End of an Era",
-      "score": 23,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 0,
-        "recency": 14.8,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "hn"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-26T13:59:37.000Z",
-      "evidence": [
-        {
-          "title": "End of an Era",
-          "url": "https://news.ycombinator.com/item?id=51061061",
-          "source": "hn",
-          "createdAt": "2026-12-26T13:59:37.000Z",
-          "excerpt": "Spot on, from top to bottom I'll add that if any corporation spends more in a monthly subscription for a SAAS than the time it takes to replicate it, they're throwing money away. And I am talking about Slack, Jira, Sales"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 1,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 20,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1r8aikj:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "bookkeeper",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「End of an Era」：给代账会计和管报销的财务把这个麻烦解决掉",
-          "en": "Re: \"End of an Era\" — remove this friction for bookkeepers and finance staff"
-        },
-        "who": {
-          "zh": "代账会计和管报销的财务",
-          "en": "bookkeepers and finance staff"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「End of an Era」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"End of an Era\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
     }
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2026-12-26T21:48:46.165Z",
+    "at": "2026-12-27T05:41:59.429Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -3202,7 +3215,7 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2026-12-26T21:48:54.689Z",
+    "at": "2026-12-27T05:42:07.971Z",
     "model": "hy-mt2-plus",
     "status": "partial",
     "enabled": true,
@@ -3226,7 +3239,7 @@
   "ideaSummary": {
     "version": 4,
     "model": "hy-mt2-plus",
-    "at": "2026-12-26T21:49:08.190Z",
+    "at": "2026-12-27T05:42:21.767Z",
     "enabled": true,
     "status": "partial",
     "total": 36,

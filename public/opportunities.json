@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T01:51:43.184Z",
+  "generatedAt": "2026-12-29T14:59:18.541Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
@@ -52,41 +52,41 @@
         "niche": "solo-crm",
         "method": "relevance",
         "raw": 245,
-        "itemCount": 4,
-        "recallTitleRate": 0.4857142857142857,
-        "finalTitleRate": 0.5
+        "itemCount": 6,
+        "recallTitleRate": 0.4897959183673469,
+        "finalTitleRate": 0.6666666666666666
       },
       {
         "niche": "invoice-export",
         "method": "relevance",
-        "raw": 229,
-        "itemCount": 12,
-        "recallTitleRate": 0.5327510917030568,
-        "finalTitleRate": 0.6923076923076923
+        "raw": 221,
+        "itemCount": 10,
+        "recallTitleRate": 0.5475113122171946,
+        "finalTitleRate": 0.6363636363636364
       },
       {
         "niche": "support-transcripts",
         "method": "relevance",
-        "raw": 236,
-        "itemCount": 9,
-        "recallTitleRate": 0.4745762711864407,
-        "finalTitleRate": 0.8888888888888888
+        "raw": 242,
+        "itemCount": 8,
+        "recallTitleRate": 0.5247933884297521,
+        "finalTitleRate": 0.875
       },
       {
         "niche": "scheduling",
         "method": "relevance",
-        "raw": 240,
-        "itemCount": 16,
-        "recallTitleRate": 0.5791666666666667,
-        "finalTitleRate": 0.8125
+        "raw": 249,
+        "itemCount": 14,
+        "recallTitleRate": 0.5582329317269076,
+        "finalTitleRate": 0.7857142857142857
       },
       {
         "niche": "dev-workflow",
         "method": "relevance",
-        "raw": 219,
-        "itemCount": 7,
-        "recallTitleRate": 0.4611872146118721,
-        "finalTitleRate": 0.42857142857142855
+        "raw": 216,
+        "itemCount": 6,
+        "recallTitleRate": 0.46296296296296297,
+        "finalTitleRate": 0.5
       }
     ]
   },
@@ -95,13 +95,13 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 610
+      "rows": 618
     },
     {
       "id": "so",
       "label": "Stack Exchange / Stack Overflow (official API)",
       "enabled": true,
-      "rows": 31
+      "rows": 29
     },
     {
       "id": "github",
@@ -119,7 +119,7 @@
       "id": "rss",
       "label": "Configured RSS / Atom feeds",
       "enabled": true,
-      "rows": 4
+      "rows": 5
     },
     {
       "id": "firstParty",
@@ -135,8 +135,8 @@
     }
   ],
   "totals": {
-    "rawRecords": 1493,
-    "complaintRecords": 202,
+    "rawRecords": 1500,
+    "complaintRecords": 200,
     "opportunities": 36
   },
   "errors": [],
@@ -150,7 +150,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 4.4,
+        "recency": 4.2,
         "corroboration": 5,
         "willingnessToPay": 15
       },
@@ -274,7 +274,7 @@
       "breakdown": {
         "frequency": 9,
         "intensity": 4,
-        "recency": 14,
+        "recency": 13.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -360,6 +360,94 @@
       "tier": "opportunity"
     },
     {
+      "id": "scheduling-humane",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Humane",
+      "score": 32,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 6,
+        "recency": 14.8,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "hn"
+      ],
+      "signals": [
+        "frustration"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-29T05:30:46.000Z",
+      "evidence": [
+        {
+          "title": "Humane",
+          "url": "https://news.ycombinator.com/item?id=51099374",
+          "source": "hn",
+          "createdAt": "2026-12-29T05:30:46.000Z",
+          "excerpt": "As much as I hate the idea of always-on AI wearables and many AI products in general, I think there could be such demand. Not mainstream as is anyone on the street, but in the area of business people who want good produc"
+        },
+        {
+          "title": "Humane",
+          "url": "https://news.ycombinator.com/item?id=51099374",
+          "source": "hn",
+          "createdAt": "2026-12-29T05:30:46.000Z",
+          "excerpt": "As much as I hate the idea of always-on AI wearables and many AI products in general, I think there could be such demand. Not mainstream as is anyone on the street, but in the area of business people who want good produc"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 5,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1mw94i7:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Humane」：给天天排期、约时间的人把这个麻烦解决掉",
+          "en": "Re: \"Humane\" — remove this friction for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Humane」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Humane\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "scheduling-d1-scheduling",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -368,7 +456,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 10,
-        "recency": 13.3,
+        "recency": 13,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -446,11 +534,11 @@
       "nicheId": "dev-workflow",
       "nicheLabel": "Developer workflow and integration friction",
       "title": "We are entering the software singularity",
-      "score": 30,
+      "score": 29,
       "breakdown": {
         "frequency": 6,
         "intensity": 6,
-        "recency": 12.7,
+        "recency": 12.4,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -483,7 +571,7 @@
         "version": 1,
         "dimensions": {
           "demand": 5,
-          "urgency": 6,
+          "urgency": 5,
           "feasibility": 2,
           "monetization": 0,
           "confidence": 4,
@@ -493,7 +581,7 @@
         },
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
-        "total": 34,
+        "total": 32,
         "audience": "unknown",
         "validation": "interview",
         "riskFlags": [
@@ -616,168 +704,6 @@
       "tier": "lead"
     },
     {
-      "id": "support-transcripts-cannot-add-unifi-intercom-g3",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "Cannot add UniFi Intercom G3",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-28T07:31:19.000Z",
-      "evidence": [
-        {
-          "title": "Cannot add UniFi Intercom G3",
-          "url": "https://github.com/steffjenl/com-homey-unifiprotect/issues/88",
-          "source": "github",
-          "createdAt": "2026-12-28T07:31:19.000Z",
-          "excerpt": "**Describe the bug** The Intercom G3 in my UniFi setup is not discovered, even though it is exposed through the access API correctly **To Reproduce** Steps to reproduce the behavior: - Try to add new device - Select UniF"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "wgiy6m:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Cannot add UniFi Intercom G3」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"Cannot add UniFi Intercom G3\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Cannot add UniFi Intercom G3」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Cannot add UniFi Intercom G3\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "support-transcripts-helpdesk-add-ticket-types-to-classify-and-report",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "Helpdesk: add ticket types to classify and report on tickets",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.8,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-28T16:39:43.000Z",
-      "evidence": [
-        {
-          "title": "Helpdesk: add ticket types to classify and report on tickets",
-          "url": "https://github.com/IndoERP/ERPForAll/issues/395",
-          "source": "github",
-          "createdAt": "2026-12-28T16:39:43.000Z",
-          "excerpt": "There is no way to record what kind of request a ticket is (for example a question, a bug or a change), so tickets cannot be filtered, grouped or reported by that classification. Odoo 16 Helpdesk has this as a standard f"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "blr3ii:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Helpdesk: add ticket types to classify and report on tickets」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"Helpdesk: add ticket types to classify and repor\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Helpdesk: add ticket types to classify and report on tickets」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Helpdesk: add ticket types to classify and report on tickets\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
       "id": "support-transcripts-saving-helpdesk-responses-fails-if-the-question-",
       "nicheId": "support-transcripts",
       "nicheLabel": "Support tooling and transcript exports",
@@ -786,7 +712,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.8,
+        "recency": 14.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -859,6 +785,87 @@
       "tier": "opportunity"
     },
     {
+      "id": "support-transcripts-cannot-add-unifi-intercom-g3",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "Cannot add UniFi Intercom G3",
+      "score": 28,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 14.3,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-28T07:31:19.000Z",
+      "evidence": [
+        {
+          "title": "Cannot add UniFi Intercom G3",
+          "url": "https://github.com/steffjenl/com-homey-unifiprotect/issues/88",
+          "source": "github",
+          "createdAt": "2026-12-28T07:31:19.000Z",
+          "excerpt": "**Describe the bug** The Intercom G3 in my UniFi setup is not discovered, even though it is exposed through the access API correctly **To Reproduce** Steps to reproduce the behavior: - Try to add new device - Select UniF"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "wgiy6m:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Cannot add UniFi Intercom G3」：给客服团队把这个老出错的环节做稳",
+          "en": "Re: \"Cannot add UniFi Intercom G3\" — make this failing step reliable for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Cannot add UniFi Intercom G3」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Cannot add UniFi Intercom G3\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "scheduling-appointment-booking",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -867,7 +874,7 @@
       "breakdown": {
         "frequency": 12,
         "intensity": 4,
-        "recency": 6.1,
+        "recency": 5.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -968,7 +975,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 13,
+        "recency": 12.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1049,7 +1056,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 13,
+        "recency": 12.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1122,15 +1129,96 @@
       "tier": "lead"
     },
     {
-      "id": "scheduling-view-doctor-appointment-calender",
+      "id": "scheduling-what-an-appointment-is",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
-      "title": "View Doctor Appointment Calender",
+      "title": "What an Appointment is",
       "score": 27,
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.8,
+        "recency": 14.9,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-29T09:47:13.000Z",
+      "evidence": [
+        {
+          "title": "What an Appointment is",
+          "url": "https://github.com/larakaplan-dev/lara-kaplan-nursing/issues/49",
+          "source": "github",
+          "createdAt": "2026-12-29T09:47:13.000Z",
+          "excerpt": "## Question What is an Appointment in this practice? Settle: the kinds of consult and their usual length, whether one Appointment can cover several Patients of one Parent, its statuses (booked, done, cancelled, no-show.."
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "9t47wt:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「What an Appointment is」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"What an Appointment is\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「What an Appointment is」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"What an Appointment is\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "scheduling-view-doctor-appointment-calender",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "View Doctor Appointment Calender",
+      "score": 26,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 4,
+        "recency": 14.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1203,92 +1291,6 @@
       "tier": "lead"
     },
     {
-      "id": "solo-crm-end-of-an-era",
-      "nicheId": "solo-crm",
-      "nicheLabel": "CRM complexity for solo founders",
-      "title": "End of an Era",
-      "score": 25,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 13.8,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "hn"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-26T13:59:37.000Z",
-      "evidence": [
-        {
-          "title": "End of an Era",
-          "url": "https://news.ycombinator.com/item?id=51059557",
-          "source": "hn",
-          "createdAt": "2026-12-26T10:30:45.000Z",
-          "excerpt": "I think software developers have been running mostly business accountability-free for the past 2 decades and now they feel \"lost\" because finally companies can pay for outcomes, not technical mastery. I paid 4,000 euros "
-        },
-        {
-          "title": "End of an Era",
-          "url": "https://news.ycombinator.com/item?id=51061061",
-          "source": "hn",
-          "createdAt": "2026-12-26T13:59:37.000Z",
-          "excerpt": "Spot on, from top to bottom I'll add that if any corporation spends more in a monthly subscription for a SAAS than the time it takes to replicate it, they're throwing money away. And I am talking about Slack, Jira, Sales"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "solo",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "mp2qbp:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "solo-founder",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「End of an Era」：给一个人干全部活的独立创业者把这个麻烦解决掉",
-          "en": "Re: \"End of an Era\" — remove this friction for solo founders doing everything themselves"
-        },
-        "who": {
-          "zh": "一个人干全部活的独立创业者",
-          "en": "solo founders doing everything themselves"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「End of an Era」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"End of an Era\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
       "id": "dev-workflow-opus-disagreed-with-my-decisions-changed-my-proj",
       "nicheId": "dev-workflow",
       "nicheLabel": "Developer workflow and integration friction",
@@ -1297,7 +1299,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 13.3,
+        "recency": 13,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2629,7 +2631,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 13.1,
+        "recency": 12.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2710,7 +2712,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 13.3,
+        "recency": 13,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2783,6 +2785,92 @@
       "tier": "lead"
     },
     {
+      "id": "solo-crm-end-of-an-era",
+      "nicheId": "solo-crm",
+      "nicheLabel": "CRM complexity for solo founders",
+      "title": "End of an Era",
+      "score": 24,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 0,
+        "recency": 13.5,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "hn"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-26T13:59:37.000Z",
+      "evidence": [
+        {
+          "title": "End of an Era",
+          "url": "https://news.ycombinator.com/item?id=51059557",
+          "source": "hn",
+          "createdAt": "2026-12-26T10:30:45.000Z",
+          "excerpt": "I think software developers have been running mostly business accountability-free for the past 2 decades and now they feel \"lost\" because finally companies can pay for outcomes, not technical mastery. I paid 4,000 euros "
+        },
+        {
+          "title": "End of an Era",
+          "url": "https://news.ycombinator.com/item?id=51061061",
+          "source": "hn",
+          "createdAt": "2026-12-26T13:59:37.000Z",
+          "excerpt": "Spot on, from top to bottom I'll add that if any corporation spends more in a monthly subscription for a SAAS than the time it takes to replicate it, they're throwing money away. And I am talking about Slack, Jira, Sales"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 2,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 22,
+        "audience": "solo",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "mp2qbp:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "solo-founder",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「End of an Era」：给一个人干全部活的独立创业者把这个麻烦解决掉",
+          "en": "Re: \"End of an Era\" — remove this friction for solo founders doing everything themselves"
+        },
+        "who": {
+          "zh": "一个人干全部活的独立创业者",
+          "en": "solo founders doing everything themselves"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「End of an Era」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"End of an Era\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "invoice-export-reports-e2e-fails-live-run-expense-report-query-",
       "nicheId": "invoice-export",
       "nicheLabel": "Invoicing and expense export failures",
@@ -2791,7 +2879,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 10.2,
+        "recency": 10,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2954,7 +3042,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 12.1,
+        "recency": 11.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3027,96 +3115,15 @@
       "tier": "lead"
     },
     {
-      "id": "support-transcripts-zendesk-py-uses-a-star-import-from-pyspark-sql-t",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "zendesk.py uses a star import from pyspark.sql.types",
-      "score": 24,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 9.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-18T08:47:26.000Z",
-      "evidence": [
-        {
-          "title": "zendesk.py uses a star import from pyspark.sql.types",
-          "url": "https://github.com/databrickslabs/lakeflow-community-connectors/issues/399",
-          "source": "github",
-          "createdAt": "2026-12-18T08:47:26.000Z",
-          "excerpt": "the star import hides which names the module uses. pylint reports it as `W0401` and `W0614`, but ci disables the `W` class, so nothing fails. ## evidence - `sources/zendesk/zendesk.py:6`: `from pyspark.sql.types import *"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 5,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "19eyzao:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「zendesk.py uses a star import from pyspark.sql.types」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"zendesk.py uses a star import from pyspark.sql.t\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「zendesk.py uses a star import from pyspark.sql.types」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"zendesk.py uses a star import from pyspark.sql.types\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
-      "id": "invoice-export-report-posted-field-isn-t-visible-in-card-expens",
+      "id": "invoice-export-perf-return-early-from-the-report-preview-submit",
       "nicheId": "invoice-export",
       "nicheLabel": "Invoicing and expense export failures",
-      "title": "Report-\"Posted\" field isn't visible in card expense report view",
+      "title": "Perf: return early from the report preview Submit check for reports the current user can't…",
       "score": 23,
       "breakdown": {
         "frequency": 3,
         "intensity": 0,
-        "recency": 14.8,
+        "recency": 14.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3126,14 +3133,14 @@
       ],
       "signals": [],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-28T18:36:00.000Z",
+      "lastSeen": "2026-12-29T11:51:11.000Z",
       "evidence": [
         {
-          "title": "Report-\"Posted\" field isn't visible in card expense report view",
-          "url": "https://github.com/Expensify/App/issues/111371",
+          "title": "Perf: return early from the report preview Submit check for reports the current user can't submit",
+          "url": "https://github.com/Expensify/App/issues/111447",
           "source": "github",
-          "createdAt": "2026-12-28T18:36:00.000Z",
-          "excerpt": "___ **Version Number:** 9.5.69-0 **Reproducible in staging?:** Yes **Reproducible in production?:** No **If this was caught during regression testing, add the test name, ID and link from BrowserStack:** https://github.co"
+          "createdAt": "2026-12-29T11:51:11.000Z",
+          "excerpt": "It runs for every report preview in a chat, and it checks each expense for scanning receipts, SmartScan errors, pending card expenses and violations that block submitting (`hasSubmissionBlockingViolations`). Only its [fi"
         }
       ],
       "opportunityCard": {
@@ -3160,7 +3167,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "ndfty6:v1",
+      "cardKey": "1250h01:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -3168,16 +3175,16 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Report-\"Posted\" field isn't visible in card expense report v」：给代账会计和管报销的财务把这个麻烦解决掉",
-          "en": "Re: \"Report-\"Posted\" field isn't visible in card expe\" — remove this friction for bookkeepers and finance staff"
+          "zh": "关于「Perf: return early from the report preview Submit check for 」：给代账会计和管报销的财务把这个麻烦解决掉",
+          "en": "Re: \"Perf: return early from the report preview Submi\" — remove this friction for bookkeepers and finance staff"
         },
         "who": {
           "zh": "代账会计和管报销的财务",
           "en": "bookkeepers and finance staff"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Report-\"Posted\" field isn't visible in card expense report v」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Report-\"Posted\" field isn't visible in card expense report v\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Perf: return early from the report preview Submit check for 」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Perf: return early from the report preview Submit check for \" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -3189,7 +3196,7 @@
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2026-12-29T01:53:06.321Z",
+    "at": "2026-12-29T15:01:58.724Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -3212,7 +3219,7 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2026-12-29T01:53:14.899Z",
+    "at": "2026-12-29T15:02:07.606Z",
     "model": "hy-mt2-plus",
     "status": "partial",
     "enabled": true,
@@ -3236,7 +3243,7 @@
   "ideaSummary": {
     "version": 4,
     "model": "hy-mt2-plus",
-    "at": "2026-12-29T01:53:28.526Z",
+    "at": "2026-12-29T15:02:21.718Z",
     "enabled": true,
     "status": "partial",
     "total": 36,

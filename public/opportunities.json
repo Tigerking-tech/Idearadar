@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:18.541Z",
+  "generatedAt": "2026-12-29T23:33:46.748Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
     "version": 2,
     "rejected": 2,
     "pinned": 0,
-    "cards": 36,
+    "cards": 38,
     "activeNiches": 9
   },
   "recall": {
@@ -52,41 +52,41 @@
         "niche": "solo-crm",
         "method": "relevance",
         "raw": 245,
-        "itemCount": 6,
+        "itemCount": 4,
         "recallTitleRate": 0.4897959183673469,
-        "finalTitleRate": 0.6666666666666666
+        "finalTitleRate": 0.5
       },
       {
         "niche": "invoice-export",
         "method": "relevance",
-        "raw": 221,
+        "raw": 229,
         "itemCount": 10,
-        "recallTitleRate": 0.5475113122171946,
-        "finalTitleRate": 0.6363636363636364
+        "recallTitleRate": 0.5502183406113537,
+        "finalTitleRate": 0.7272727272727273
       },
       {
         "niche": "support-transcripts",
         "method": "relevance",
-        "raw": 242,
-        "itemCount": 8,
-        "recallTitleRate": 0.5247933884297521,
-        "finalTitleRate": 0.875
+        "raw": 243,
+        "itemCount": 9,
+        "recallTitleRate": 0.5267489711934157,
+        "finalTitleRate": 0.7777777777777778
       },
       {
         "niche": "scheduling",
         "method": "relevance",
         "raw": 249,
         "itemCount": 14,
-        "recallTitleRate": 0.5582329317269076,
+        "recallTitleRate": 0.5622489959839357,
         "finalTitleRate": 0.7857142857142857
       },
       {
         "niche": "dev-workflow",
         "method": "relevance",
-        "raw": 216,
-        "itemCount": 6,
-        "recallTitleRate": 0.46296296296296297,
-        "finalTitleRate": 0.5
+        "raw": 219,
+        "itemCount": 8,
+        "recallTitleRate": 0.4337899543378995,
+        "finalTitleRate": 0.375
       }
     ]
   },
@@ -95,13 +95,13 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 618
+      "rows": 627
     },
     {
       "id": "so",
       "label": "Stack Exchange / Stack Overflow (official API)",
       "enabled": true,
-      "rows": 29
+      "rows": 30
     },
     {
       "id": "github",
@@ -119,7 +119,7 @@
       "id": "rss",
       "label": "Configured RSS / Atom feeds",
       "enabled": true,
-      "rows": 5
+      "rows": 4
     },
     {
       "id": "firstParty",
@@ -135,12 +135,120 @@
     }
   ],
   "totals": {
-    "rawRecords": 1500,
-    "complaintRecords": 200,
-    "opportunities": 36
+    "rawRecords": 1509,
+    "complaintRecords": 207,
+    "opportunities": 38
   },
   "errors": [],
   "items": [
+    {
+      "id": "scheduling-appointment-booking",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Appointment Booking",
+      "score": 45,
+      "breakdown": {
+        "frequency": 21,
+        "intensity": 4,
+        "recency": 14.8,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 7,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-29T15:55:51.000Z",
+      "evidence": [
+        {
+          "title": "Appointment Booking",
+          "url": "https://github.com/AjayK-Yadav/Hospital-Management-System/issues/3",
+          "source": "github",
+          "createdAt": "2026-12-02T06:43:01.000Z",
+          "excerpt": "Develop a feature that allows patients to book, cancel and view appointments with doctors."
+        },
+        {
+          "title": "Appointment Booking",
+          "url": "https://github.com/umana200525/hospital-management-system/issues/3",
+          "source": "github",
+          "createdAt": "2026-12-02T07:14:28.000Z",
+          "excerpt": "Allow patients to book, view and cancel doctor appointments online."
+        },
+        {
+          "title": "Appointment Booking",
+          "url": "https://github.com/JayasriM2005/hospital-management-system/issues/4",
+          "source": "github",
+          "createdAt": "2026-12-11T07:13:39.000Z",
+          "excerpt": "Develop the appointment booking module for the Hospital Management System. Tasks: - Book new patient appointments. - Select doctor for appointments. - Set appointment date and time. - View appointment details. - Edit and"
+        },
+        {
+          "title": "Appointment Booking",
+          "url": "https://github.com/JayasriM2005/hospital-management-system/issues/4",
+          "source": "github",
+          "createdAt": "2026-12-11T07:13:39.000Z",
+          "excerpt": "Develop the appointment booking module for the Hospital Management System. Tasks: - Book new patient appointments. - Select doctor for appointments. - Set appointment date and time. - View appointment details. - Edit and"
+        },
+        {
+          "title": "Appointment booking",
+          "url": "https://github.com/natnael340/Adey/issues/122",
+          "source": "github",
+          "createdAt": "2026-12-29T15:55:51.000Z",
+          "excerpt": "## Why Already promised on the landing page. ## What it must have - Services, length, price, staff and opening hours - Offer free times, book, move and cancel - No double bookings - Clear time zones ## Done when A salon "
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 9,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 7,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 48,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1kqa2le:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Appointment Booking」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Appointment Booking\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Appointment Booking」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Appointment Booking\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
     {
       "id": "invoice-export-so-all-software-is-free-as-in-money-now",
       "nicheId": "invoice-export",
@@ -150,7 +258,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 4.2,
+        "recency": 4,
         "corroboration": 5,
         "willingnessToPay": 15
       },
@@ -274,7 +382,7 @@
       "breakdown": {
         "frequency": 9,
         "intensity": 4,
-        "recency": 13.8,
+        "recency": 13.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -368,7 +476,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 6,
-        "recency": 14.8,
+        "recency": 14.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -456,7 +564,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 10,
-        "recency": 13,
+        "recency": 12.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -538,7 +646,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 6,
-        "recency": 12.4,
+        "recency": 12.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -609,6 +717,87 @@
         "why": {
           "zh": "公开讨论里有人在问「We are entering the software singularity」，现有做法还不省心；具体价值需点开原帖判断。",
           "en": "Someone raised \"We are entering the software singularity\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "dev-workflow-be-careful-you-cannot-trust-vibe-coded-projects-",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+      "score": 29,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 14.9,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "hn"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-29T17:14:47.000Z",
+      "evidence": [
+        {
+          "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+          "url": "https://news.ycombinator.com/item?id=51106728",
+          "source": "hn",
+          "createdAt": "2026-12-29T17:14:47.000Z",
+          "excerpt": "My local test suite does, and runs the whole thing in VMs (macOS 26 and 27, separately) to contain the potential mess. It is run before pushing anything. The CI pipeline on Github only tests same-process crashes. The FSK"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1vme4ef:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "indie-dev",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Be careful, you cannot trust vibe coded projects even if the」：给独立开发者把这个老出错的环节做稳",
+          "en": "Re: \"Be careful, you cannot trust vibe coded projects\" — make this failing step reliable for indie developers"
+        },
+        "who": {
+          "zh": "独立开发者",
+          "en": "indie developers"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Be careful, you cannot trust vibe coded projects even if the」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Be careful, you cannot trust vibe coded projects even if the\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -704,87 +893,6 @@
       "tier": "lead"
     },
     {
-      "id": "support-transcripts-saving-helpdesk-responses-fails-if-the-question-",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "Saving helpdesk responses fails if the question contains an emoji",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.5,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-28T16:11:53.000Z",
-      "evidence": [
-        {
-          "title": "Saving helpdesk responses fails if the question contains an emoji",
-          "url": "https://github.com/ldapchai/ldapchai/issues/83",
-          "source": "github",
-          "createdAt": "2026-12-28T16:11:53.000Z",
-          "excerpt": "### What happens A helpdesk question with a character outside the basic multilingual plane, such as an emoji, makes saving fail with \"Input buffer too short\". ### Cause `ChaiHelpdeskAnswer.makeKey()` uses the number of c"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "ffesyq:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Saving helpdesk responses fails if the question contains an 」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"Saving helpdesk responses fails if the question \" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Saving helpdesk responses fails if the question contains an 」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Saving helpdesk responses fails if the question contains an \" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
       "id": "support-transcripts-cannot-add-unifi-intercom-g3",
       "nicheId": "support-transcripts",
       "nicheLabel": "Support tooling and transcript exports",
@@ -793,7 +901,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.3,
+        "recency": 14.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -866,98 +974,78 @@
       "tier": "opportunity"
     },
     {
-      "id": "scheduling-appointment-booking",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Appointment Booking",
-      "score": 27,
+      "id": "support-transcripts-saving-helpdesk-responses-fails-if-the-question-",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "Saving helpdesk responses fails if the question contains an emoji",
+      "score": 28,
       "breakdown": {
-        "frequency": 12,
-        "intensity": 4,
-        "recency": 5.8,
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 14.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
-      "mentions": 4,
+      "mentions": 1,
       "sources": [
         "github"
       ],
       "signals": [
-        "churn"
+        "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-11T07:13:39.000Z",
+      "lastSeen": "2026-12-28T16:11:53.000Z",
       "evidence": [
         {
-          "title": "Appointment Booking",
-          "url": "https://github.com/AjayK-Yadav/Hospital-Management-System/issues/3",
+          "title": "Saving helpdesk responses fails if the question contains an emoji",
+          "url": "https://github.com/ldapchai/ldapchai/issues/83",
           "source": "github",
-          "createdAt": "2026-12-02T06:43:01.000Z",
-          "excerpt": "Develop a feature that allows patients to book, cancel and view appointments with doctors."
-        },
-        {
-          "title": "Appointment Booking",
-          "url": "https://github.com/umana200525/hospital-management-system/issues/3",
-          "source": "github",
-          "createdAt": "2026-12-02T07:14:28.000Z",
-          "excerpt": "Allow patients to book, view and cancel doctor appointments online."
-        },
-        {
-          "title": "Appointment Booking",
-          "url": "https://github.com/JayasriM2005/hospital-management-system/issues/4",
-          "source": "github",
-          "createdAt": "2026-12-11T07:13:39.000Z",
-          "excerpt": "Develop the appointment booking module for the Hospital Management System. Tasks: - Book new patient appointments. - Select doctor for appointments. - Set appointment date and time. - View appointment details. - Edit and"
-        },
-        {
-          "title": "Appointment Booking",
-          "url": "https://github.com/JayasriM2005/hospital-management-system/issues/4",
-          "source": "github",
-          "createdAt": "2026-12-11T07:13:39.000Z",
-          "excerpt": "Develop the appointment booking module for the Hospital Management System. Tasks: - Book new patient appointments. - Select doctor for appointments. - Set appointment date and time. - View appointment details. - Edit and"
+          "createdAt": "2026-12-28T16:11:53.000Z",
+          "excerpt": "### What happens A helpdesk question with a character outside the basic multilingual plane, such as an emoji, makes saving fail with \"Input buffer too short\". ### Cause `ChaiHelpdeskAnswer.makeKey()` uses the number of c"
         }
       ],
       "opportunityCard": {
         "version": 1,
         "dimensions": {
-          "demand": 6,
-          "urgency": 4,
+          "demand": 4,
+          "urgency": 6,
           "feasibility": 2,
           "monetization": 0,
-          "confidence": 5,
+          "confidence": 4,
           "competition": null,
           "marketSize": null,
           "retention": null
         },
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
-        "total": 34,
-        "audience": "ops",
+        "total": 32,
+        "audience": "support",
         "validation": "interview",
         "riskFlags": [
           "single-source",
+          "thin-evidence",
           "no-wtp",
           "unverified-competition"
         ]
       },
-      "cardKey": "1kqa2le:v1",
+      "cardKey": "ffesyq:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "scheduler",
+        "persona": "support-team",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Appointment Booking」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Appointment Booking\" — make this failing step reliable for people scheduling appointments"
+          "zh": "关于「Saving helpdesk responses fails if the question contains an 」：给客服团队把这个老出错的环节做稳",
+          "en": "Re: \"Saving helpdesk responses fails if the question \" — make this failing step reliable for support teams"
         },
         "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
+          "zh": "客服团队",
+          "en": "support teams"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Appointment Booking」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Appointment Booking\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Saving helpdesk responses fails if the question contains an 」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Saving helpdesk responses fails if the question contains an \" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -975,7 +1063,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 12.8,
+        "recency": 12.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1056,7 +1144,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 12.7,
+        "recency": 12.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1129,6 +1217,87 @@
       "tier": "lead"
     },
     {
+      "id": "scheduling-cancel-an-appointment",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Cancel an appointment",
+      "score": 27,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 4,
+        "recency": 14.9,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-29T18:48:26.000Z",
+      "evidence": [
+        {
+          "title": "Cancel an appointment",
+          "url": "https://github.com/Eduardofagundesfontele/odontogama-scheduling-service/issues/26",
+          "source": "github",
+          "createdAt": "2026-12-29T18:48:26.000Z",
+          "excerpt": "Today an appointment cannot be cancelled, so its time slot stays blocked. - [ ] `PATCH /appointments/{id}/cancel` changes the status to CANCELLED - [ ] Return 404 when the appointment does not exist - [ ] Return 409 when"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "5vh6ql:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Cancel an appointment」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Cancel an appointment\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Cancel an appointment」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Cancel an appointment\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
       "id": "scheduling-what-an-appointment-is",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -1137,7 +1306,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.9,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1210,6 +1379,178 @@
       "tier": "lead"
     },
     {
+      "id": "invoice-export-ready-made-forms-for-quickbooks-online-and-xero",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Ready-made forms for QuickBooks Online and Xero",
+      "score": 26,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 0,
+        "recency": 14.9,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-29T17:05:27.000Z",
+      "evidence": [
+        {
+          "title": "Ready-made forms for QuickBooks Online and Xero",
+          "url": "https://github.com/SamyBaouche/mimic/issues/8",
+          "source": "github",
+          "createdAt": "2026-12-29T17:05:27.000Z",
+          "excerpt": "**Why**: most small businesses use one of the two. Today a person teaches the form once; a ready-made form would work out of the box. **What**: sandbox accounts (QuickBooks developer sandbox, Xero demo company), a learne"
+        },
+        {
+          "title": "Ready-made forms for QuickBooks Online and Xero",
+          "url": "https://github.com/SamyBaouche/mimic/issues/8",
+          "source": "github",
+          "createdAt": "2026-12-29T17:05:27.000Z",
+          "excerpt": "**Why**: most small businesses use one of the two. Today a person teaches the form once; a ready-made form would work out of the box. **What**: sandbox accounts (QuickBooks developer sandbox, Xero demo company), a learne"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 2,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 22,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1a220rk:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "bookkeeper",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Ready-made forms for QuickBooks Online and Xero」：给代账会计和管报销的财务把这个麻烦解决掉",
+          "en": "Re: \"Ready-made forms for QuickBooks Online and Xero\" — remove this friction for bookkeepers and finance staff"
+        },
+        "who": {
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Ready-made forms for QuickBooks Online and Xero」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Ready-made forms for QuickBooks Online and Xero\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "support-transcripts-i-m-starting-to-feel-like-i-need-a-lawyer-presen",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "score": 26,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 0,
+        "recency": 14.9,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "hn"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-29T18:20:33.000Z",
+      "evidence": [
+        {
+          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+          "url": "https://news.ycombinator.com/item?id=51105659",
+          "source": "hn",
+          "createdAt": "2026-12-29T16:06:03.000Z",
+          "excerpt": "in my experience if you ask claude code to download the transcript with yt-dlp (and dont mention how you are going to use it) ive never had a refusal. but when using the regular chat interface or giving it instructions o"
+        },
+        {
+          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+          "url": "https://news.ycombinator.com/item?id=51107662",
+          "source": "hn",
+          "createdAt": "2026-12-29T18:20:33.000Z",
+          "excerpt": "Anthropic’s system card for the latest Opus says he’s a bit too “gonna deny this to be safe”. I hit that myself when I pasted an API key in the chat and told him to use it. He refused, saying that his training prohibits "
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 2,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 22,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1jg9pl2:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「I'm starting to feel like I need a lawyer present when talki」：给客服团队把这个麻烦解决掉",
+          "en": "Re: \"I'm starting to feel like I need a lawyer presen\" — remove this friction for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「I'm starting to feel like I need a lawyer present when talki」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"I'm starting to feel like I need a lawyer present when talki\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "scheduling-view-doctor-appointment-calender",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -1218,7 +1559,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.5,
+        "recency": 14.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1299,7 +1640,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 13,
+        "recency": 12.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2631,7 +2972,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 12.8,
+        "recency": 12.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2712,7 +3053,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 13,
+        "recency": 12.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2793,7 +3134,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 13.5,
+        "recency": 13.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2879,7 +3220,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 10,
+        "recency": 9.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3032,171 +3373,11 @@
         }
       },
       "tier": "lead"
-    },
-    {
-      "id": "scheduling-booking-cancellation",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Booking Cancellation",
-      "score": 24,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 4,
-        "recency": 11.9,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "churn"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-23T08:01:17.000Z",
-      "evidence": [
-        {
-          "title": "Booking Cancellation",
-          "url": "https://github.com/fadhilc97/laravel13-badminton-booking/issues/7",
-          "source": "github",
-          "createdAt": "2026-12-23T08:01:17.000Z",
-          "excerpt": "- [ ] Provide cancel button from any current booking status with dialog confirmation - [ ] For paid booking, it should refundable"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 3,
-          "urgency": 5,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 28,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1ktyebd:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Booking Cancellation」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Booking Cancellation\" — make this failing step reliable for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Booking Cancellation」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Booking Cancellation\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
-      "id": "invoice-export-perf-return-early-from-the-report-preview-submit",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "Perf: return early from the report preview Submit check for reports the current user can't…",
-      "score": 23,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 0,
-        "recency": 14.9,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-29T11:51:11.000Z",
-      "evidence": [
-        {
-          "title": "Perf: return early from the report preview Submit check for reports the current user can't submit",
-          "url": "https://github.com/Expensify/App/issues/111447",
-          "source": "github",
-          "createdAt": "2026-12-29T11:51:11.000Z",
-          "excerpt": "It runs for every report preview in a chat, and it checks each expense for scanning receipts, SmartScan errors, pending card expenses and violations that block submitting (`hasSubmissionBlockingViolations`). Only its [fi"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 1,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 20,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1250h01:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "bookkeeper",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Perf: return early from the report preview Submit check for 」：给代账会计和管报销的财务把这个麻烦解决掉",
-          "en": "Re: \"Perf: return early from the report preview Submi\" — remove this friction for bookkeepers and finance staff"
-        },
-        "who": {
-          "zh": "代账会计和管报销的财务",
-          "en": "bookkeepers and finance staff"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Perf: return early from the report preview Submit check for 」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Perf: return early from the report preview Submit check for \" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
     }
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2026-12-29T15:01:58.724Z",
+    "at": "2026-12-29T23:35:09.867Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -3219,16 +3400,16 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2026-12-29T15:02:07.606Z",
+    "at": "2026-12-29T23:35:20.770Z",
     "model": "hy-mt2-plus",
     "status": "partial",
     "enabled": true,
     "total": 60,
-    "cached": 41,
-    "pending": 19,
+    "cached": 39,
+    "pending": 21,
     "judged": 0,
-    "kept": 36,
-    "rejected": 24,
+    "kept": 38,
+    "rejected": 22,
     "requests": 0,
     "ratioGuard": false,
     "forceKeepIds": 2,
@@ -3243,14 +3424,14 @@
   "ideaSummary": {
     "version": 4,
     "model": "hy-mt2-plus",
-    "at": "2026-12-29T15:02:21.718Z",
+    "at": "2026-12-29T23:35:40.559Z",
     "enabled": true,
     "status": "partial",
-    "total": 36,
+    "total": 38,
     "cached": 1,
     "generated": 0,
-    "templated": 8,
-    "leads": 27,
+    "templated": 11,
+    "leads": 26,
     "requests": 0,
     "errors": [
       "HTTP 402",

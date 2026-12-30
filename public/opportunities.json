@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:15:22.713Z",
+  "generatedAt": "2026-12-30T23:37:58.266Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
     "version": 2,
     "rejected": 1,
     "pinned": 0,
-    "cards": 42,
-    "activeNiches": 9
+    "cards": 40,
+    "activeNiches": 10
   },
   "recall": {
     "method": "legacy",
@@ -52,41 +52,49 @@
         "niche": "solo-crm",
         "method": "legacy",
         "raw": 246,
-        "itemCount": 14,
-        "recallTitleRate": 0.10569105691056911,
-        "finalTitleRate": 0.14285714285714285
+        "itemCount": 20,
+        "recallTitleRate": 0.07723577235772358,
+        "finalTitleRate": 0.15
       },
       {
         "niche": "invoice-export",
         "method": "legacy",
-        "raw": 229,
-        "itemCount": 18,
-        "recallTitleRate": 0.14847161572052403,
-        "finalTitleRate": 0.16666666666666666
+        "raw": 218,
+        "itemCount": 20,
+        "recallTitleRate": 0.15137614678899083,
+        "finalTitleRate": 0.15
       },
       {
         "niche": "support-transcripts",
         "method": "legacy",
-        "raw": 239,
-        "itemCount": 14,
-        "recallTitleRate": 0.15481171548117154,
-        "finalTitleRate": 0.14285714285714285
+        "raw": 240,
+        "itemCount": 15,
+        "recallTitleRate": 0.13333333333333333,
+        "finalTitleRate": 0.2
       },
       {
         "niche": "scheduling",
         "method": "legacy",
-        "raw": 232,
-        "itemCount": 26,
-        "recallTitleRate": 0.1724137931034483,
-        "finalTitleRate": 0.2692307692307692
+        "raw": 242,
+        "itemCount": 17,
+        "recallTitleRate": 0.09917355371900827,
+        "finalTitleRate": 0
       },
       {
         "niche": "dev-workflow",
         "method": "legacy",
-        "raw": 216,
-        "itemCount": 14,
-        "recallTitleRate": 0.1712962962962963,
-        "finalTitleRate": 0.21428571428571427
+        "raw": 217,
+        "itemCount": 16,
+        "recallTitleRate": 0.09216589861751152,
+        "finalTitleRate": 0.125
+      },
+      {
+        "niche": "auto-6c3c0d95be",
+        "method": "legacy",
+        "raw": 126,
+        "itemCount": 1,
+        "recallTitleRate": 0.007936507936507936,
+        "finalTitleRate": 0
       }
     ]
   },
@@ -119,7 +127,7 @@
       "id": "rss",
       "label": "Configured RSS / Atom feeds",
       "enabled": true,
-      "rows": 1
+      "rows": 2
     },
     {
       "id": "firstParty",
@@ -135,9 +143,9 @@
     }
   ],
   "totals": {
-    "rawRecords": 1486,
-    "complaintRecords": 227,
-    "opportunities": 42
+    "rawRecords": 1487,
+    "complaintRecords": 230,
+    "opportunities": 40
   },
   "errors": [],
   "items": [
@@ -146,11 +154,11 @@
       "nicheId": "invoice-export",
       "nicheLabel": "Invoicing and expense export failures",
       "title": "So all software is free as in money now?",
-      "score": 34,
+      "score": 33,
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 3.7,
+        "recency": 3.5,
         "corroboration": 5,
         "willingnessToPay": 15
       },
@@ -266,6 +274,100 @@
       "tier": "opportunity"
     },
     {
+      "id": "support-transcripts-i-m-starting-to-feel-like-i-need-a-lawyer-presen",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "score": 32,
+      "breakdown": {
+        "frequency": 9,
+        "intensity": 4,
+        "recency": 14.4,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 3,
+      "sources": [
+        "hn"
+      ],
+      "signals": [
+        "manual"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-29T18:20:33.000Z",
+      "evidence": [
+        {
+          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+          "url": "https://news.ycombinator.com/item?id=51105104",
+          "source": "hn",
+          "createdAt": "2026-12-29T15:30:33.000Z",
+          "excerpt": "> Out of frustration, I told Claude I'd just get the transcript myself through another service and manually add it to the project. > This is where I should've exercised my right to remain silent. > Claude essentially tol"
+        },
+        {
+          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+          "url": "https://news.ycombinator.com/item?id=51105659",
+          "source": "hn",
+          "createdAt": "2026-12-29T16:06:03.000Z",
+          "excerpt": "in my experience if you ask claude code to download the transcript with yt-dlp (and dont mention how you are going to use it) ive never had a refusal. but when using the regular chat interface or giving it instructions o"
+        },
+        {
+          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+          "url": "https://news.ycombinator.com/item?id=51107662",
+          "source": "hn",
+          "createdAt": "2026-12-29T18:20:33.000Z",
+          "excerpt": "Anthropic’s system card for the latest Opus says he’s a bit too “gonna deny this to be safe”. I hit that myself when I pasted an API key in the chat and told him to use it. He refused, saying that his training prohibits "
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 5,
+          "urgency": 3,
+          "feasibility": 6,
+          "monetization": 0,
+          "confidence": 5,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 38,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1rqenlk:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「I'm starting to feel like I need a lawyer present when talki」：给客服团队把这件反复手动折腾的事一步做完",
+          "en": "Re: \"I'm starting to feel like I need a lawyer presen\" — turn this repeated manual chore into one step for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「I'm starting to feel like I need a lawyer present when talki」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"I'm starting to feel like I need a lawyer present when talki\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "dev-workflow-we-are-entering-the-software-singularity",
       "nicheId": "dev-workflow",
       "nicheLabel": "Developer workflow and integration friction",
@@ -274,7 +376,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 6,
-        "recency": 11.9,
+        "recency": 11.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -354,34 +456,34 @@
       "tier": "opportunity"
     },
     {
-      "id": "dev-workflow-be-careful-you-cannot-trust-vibe-coded-projects-",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+      "id": "auto-6c3c0d95be-one-failed-read-of-the-organization-s-market-mak",
+      "nicheId": "auto-6c3c0d95be",
+      "nicheLabel": "宠物寄养",
+      "title": "One failed read of the organization's market makes the whole status board fail",
       "score": 29,
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.6,
+        "recency": 14.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
       "mentions": 1,
       "sources": [
-        "hn"
+        "github"
       ],
       "signals": [
         "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-29T17:14:47.000Z",
+      "lastSeen": "2026-12-30T14:56:10.000Z",
       "evidence": [
         {
-          "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
-          "url": "https://news.ycombinator.com/item?id=51106728",
-          "source": "hn",
-          "createdAt": "2026-12-29T17:14:47.000Z",
-          "excerpt": "My local test suite does, and runs the whole thing in VMs (macOS 26 and 27, separately) to contain the potential mess. It is run before pushing anything. The CI pipeline on Github only tests same-process crashes. The FSK"
+          "title": "One failed read of the organization's market makes the whole status board fail",
+          "url": "https://github.com/sentdm-examples/10dlc-onboarding/issues/11",
+          "source": "github",
+          "createdAt": "2026-12-30T14:56:10.000Z",
+          "excerpt": "## Summary The status board reads every market with GET requests and keeps going when one read fails: a failed read of a sender profile's market gives a row with an `error` text, and the other rows are still shown. The o"
         }
       ],
       "opportunityCard": {
@@ -408,24 +510,24 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "1vme4ef:v1",
+      "cardKey": "kurlr3:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "indie-dev",
+        "persona": "general",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Be careful, you cannot trust vibe coded projects even if the」：给独立开发者把这个老出错的环节做稳",
-          "en": "Re: \"Be careful, you cannot trust vibe coded projects\" — make this failing step reliable for indie developers"
+          "zh": "关于「One failed read of the organization's market makes the whole」：给有这类麻烦的人把这个老出错的环节做稳",
+          "en": "Re: \"One failed read of the organization's market mak\" — make this failing step reliable for people running into this"
         },
         "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
+          "zh": "有这类麻烦的人",
+          "en": "people running into this"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Be careful, you cannot trust vibe coded projects even if the」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Be careful, you cannot trust vibe coded projects even if the\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「One failed read of the organization's market makes the whole」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"One failed read of the organization's market makes the whole\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -435,10 +537,10 @@
       "tier": "opportunity"
     },
     {
-      "id": "dev-workflow-quick-check-run-every-test-that-reads-a-workflow",
+      "id": "dev-workflow-packages-silpo-oauth-2-1-client-encrypted-tokens",
       "nicheId": "dev-workflow",
       "nicheLabel": "Developer workflow and integration friction",
-      "title": "Quick check: run every test that reads a workflow when a workflow changes",
+      "title": "packages/silpo: OAuth 2.1 client, encrypted tokens, default-deny allowlist, cart diff and undo",
       "score": 29,
       "breakdown": {
         "frequency": 3,
@@ -455,14 +557,14 @@
         "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-30T14:03:38.000Z",
+      "lastSeen": "2026-12-30T23:35:14.000Z",
       "evidence": [
         {
-          "title": "Quick check: run every test that reads a workflow when a workflow changes",
-          "url": "https://github.com/UseYourActive/timetable-pilot/issues/969",
+          "title": "packages/silpo: OAuth 2.1 client, encrypted tokens, default-deny allowlist, cart diff and undo",
+          "url": "https://github.com/mrRedSun/refood/issues/16",
           "source": "github",
-          "createdAt": "2026-12-30T14:03:38.000Z",
-          "excerpt": "## Goal When a file in `.github/workflows/` changes, `node tools/workspace/check.mjs` runs every test that reads a workflow, and still ends within its minute. An agent then sees a broken guard of `ci.yml` before the push"
+          "createdAt": "2026-12-30T23:35:14.000Z",
+          "excerpt": "## Goal Build `packages/silpo`, the only code that talks to Silpo's MCP server at `https://mcp.silpo.ua/mcp`: a Member-owned OAuth 2.1 connection with encrypted tokens and crash-safe refresh, a default-deny tool allowlis"
         }
       ],
       "opportunityCard": {
@@ -489,7 +591,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "14zqzkt:v1",
+      "cardKey": "x3rywe:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -497,16 +599,16 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Quick check: run every test that reads a workflow when a wor」：给独立开发者把这个老出错的环节做稳",
-          "en": "Re: \"Quick check: run every test that reads a workflo\" — make this failing step reliable for indie developers"
+          "zh": "关于「packages/silpo: OAuth 2.1 client, encrypted tokens, default-」：给独立开发者把这个老出错的环节做稳",
+          "en": "Re: \"packages/silpo: OAuth 2.1 client, encrypted toke\" — make this failing step reliable for indie developers"
         },
         "who": {
           "zh": "独立开发者",
           "en": "indie developers"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Quick check: run every test that reads a workflow when a wor」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Quick check: run every test that reads a workflow when a wor\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「packages/silpo: OAuth 2.1 client, encrypted tokens, default-」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"packages/silpo: OAuth 2.1 client, encrypted tokens, default-\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -516,10 +618,10 @@
       "tier": "opportunity"
     },
     {
-      "id": "invoice-export-resolve-the-react-hook-dependency-warnings",
+      "id": "invoice-export-splitpro-refuses-a-repayment-that-covers-several",
       "nicheId": "invoice-export",
       "nicheLabel": "Invoicing and expense export failures",
-      "title": "Resolve the React hook dependency warnings",
+      "title": "SplitPro refuses a repayment that covers several people",
       "score": 29,
       "breakdown": {
         "frequency": 3,
@@ -536,14 +638,14 @@
         "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-30T11:59:17.000Z",
+      "lastSeen": "2026-12-30T21:51:53.000Z",
       "evidence": [
         {
-          "title": "Resolve the React hook dependency warnings",
-          "url": "https://github.com/niyasnext/Open-Fieldwork/issues/7",
+          "title": "SplitPro refuses a repayment that covers several people",
+          "url": "https://github.com/abhijeet-reddy/master-of-coin/issues/370",
           "source": "github",
-          "createdAt": "2026-12-30T11:59:17.000Z",
-          "excerpt": "## Context `pnpm lint` reports 17 warnings of the rule `react-hooks/exhaustive-deps`. The `lint` script accepts exactly that many, so that no new ones appear. Each one is either a possible bug with outdated values or an "
+          "createdAt": "2026-12-30T21:51:53.000Z",
+          "excerpt": "## What happens A payment that covers two or more people on SplitPro is not synced. The sync fails with \"SplitPro allows one payer per expense, but 2 people paid for this one\", and the split shows as Failed. Splitwise ta"
         }
       ],
       "opportunityCard": {
@@ -570,7 +672,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "1ns8bf7:v1",
+      "cardKey": "1ytxu06:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -578,16 +680,16 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Resolve the React hook dependency warnings」：给代账会计和管报销的财务把这个老出错的环节做稳",
-          "en": "Re: \"Resolve the React hook dependency warnings\" — make this failing step reliable for bookkeepers and finance staff"
+          "zh": "关于「SplitPro refuses a repayment that covers several people」：给代账会计和管报销的财务把这个老出错的环节做稳",
+          "en": "Re: \"SplitPro refuses a repayment that covers several\" — make this failing step reliable for bookkeepers and finance staff"
         },
         "who": {
           "zh": "代账会计和管报销的财务",
           "en": "bookkeepers and finance staff"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Resolve the React hook dependency warnings」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Resolve the React hook dependency warnings\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「SplitPro refuses a repayment that covers several people」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"SplitPro refuses a repayment that covers several people\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -683,6 +785,87 @@
       "tier": "lead"
     },
     {
+      "id": "scheduling-dotted-usernames-produce-false-positives-on-four",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Dotted usernames produce false positives on four sites",
+      "score": 29,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 14.9,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-30T20:34:30.000Z",
+      "evidence": [
+        {
+          "title": "Dotted usernames produce false positives on four sites",
+          "url": "https://github.com/soxoj/maigret/issues/4032",
+          "source": "github",
+          "createdAt": "2026-12-30T20:34:30.000Z",
+          "excerpt": "## Checklist - [x] I'm reporting a bug in Maigret functionality - [x] I've checked for similar bug reports including closed ones - [x] I've checked for pull requests that attempt to fix this bug ## Description ### Enviro"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "t6ewvb:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Dotted usernames produce false positives on four sites」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Dotted usernames produce false positives on four\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Dotted usernames produce false positives on four sites」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Dotted usernames produce false positives on four sites\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "scheduling-the-setup-texts-of-the-adapters-name-what-the-se",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -691,7 +874,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.7,
+        "recency": 14.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -764,10 +947,10 @@
       "tier": "opportunity"
     },
     {
-      "id": "solo-crm-paypal-express-on-the-product-page-a-refused-pay",
+      "id": "solo-crm-changing-the-attendees-of-a-meeting-removes-its-",
       "nicheId": "solo-crm",
       "nicheLabel": "CRM complexity for solo founders",
-      "title": "PayPal Express on the product page: a refused payment deletes the shopper's existing cart",
+      "title": "Changing the attendees of a meeting removes its linked contacts when Shared Activities is on",
       "score": 29,
       "breakdown": {
         "frequency": 3,
@@ -784,14 +967,14 @@
         "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-30T10:39:30.000Z",
+      "lastSeen": "2026-12-30T20:54:07.000Z",
       "evidence": [
         {
-          "title": "PayPal Express on the product page: a refused payment deletes the shopper's existing cart",
-          "url": "https://github.com/Adyen/adyen-salesforce-headless-commerce-pwa/issues/384",
+          "title": "Changing the attendees of a meeting removes its linked contacts when Shared Activities is on",
+          "url": "https://github.com/BlueRival/gimble-salesforce-connector/issues/58",
           "source": "github",
-          "createdAt": "2026-12-30T10:39:30.000Z",
-          "excerpt": "**Describe the bug** When PayPal Express is used on a product page (`type=\"pdp\"`, without `enableReview`) and the payment is refused, or the `/payments/details` call fails, the shopper's normal cart is deleted. The order"
+          "createdAt": "2026-12-30T20:54:07.000Z",
+          "excerpt": "Type: bug. With Shared Activities on, Salesforce also stores the contacts an event is about as `EventRelation` rows (`IsParent: true`, `Status: null`), next to the invitees (`IsInvitee: true`, a status). `attending` in `"
         }
       ],
       "opportunityCard": {
@@ -818,7 +1001,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "13xoicn:v1",
+      "cardKey": "e51461:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -826,16 +1009,16 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「PayPal Express on the product page: a refused payment delete」：给一个人干全部活的独立创业者把这个老出错的环节做稳",
-          "en": "Re: \"PayPal Express on the product page: a refused pa\" — make this failing step reliable for solo founders doing everything themselves"
+          "zh": "关于「Changing the attendees of a meeting removes its linked conta」：给一个人干全部活的独立创业者把这个老出错的环节做稳",
+          "en": "Re: \"Changing the attendees of a meeting removes its \" — make this failing step reliable for solo founders doing everything themselves"
         },
         "who": {
           "zh": "一个人干全部活的独立创业者",
           "en": "solo founders doing everything themselves"
         },
         "why": {
-          "zh": "公开讨论里有人在问「PayPal Express on the product page: a refused payment delete」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"PayPal Express on the product page: a refused payment delete\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Changing the attendees of a meeting removes its linked conta」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Changing the attendees of a meeting removes its linked conta\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -845,10 +1028,10 @@
       "tier": "opportunity"
     },
     {
-      "id": "solo-crm-paypal-express-the-payer-s-name-is-saved-on-the-",
+      "id": "solo-crm-direct-writes-can-be-sent-twice-after-a-network-",
       "nicheId": "solo-crm",
       "nicheLabel": "CRM complexity for solo founders",
-      "title": "PayPal express: the payer's name is saved on the shipping address instead of the recipient's…",
+      "title": "Direct writes can be sent twice after a network failure",
       "score": 29,
       "breakdown": {
         "frequency": 3,
@@ -865,14 +1048,14 @@
         "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-30T10:07:40.000Z",
+      "lastSeen": "2026-12-30T20:19:24.000Z",
       "evidence": [
         {
-          "title": "PayPal express: the payer's name is saved on the shipping address instead of the recipient's name",
-          "url": "https://github.com/Adyen/adyen-salesforce-headless-commerce-pwa/issues/383",
+          "title": "Direct writes can be sent twice after a network failure",
+          "url": "https://github.com/bct8925/sftools/issues/184",
           "source": "github",
-          "createdAt": "2026-12-30T10:07:40.000Z",
-          "excerpt": "**Describe the bug** When a shopper picks a PayPal address with another person's name, such as a gift, the Salesforce shipping address gets the right street but the payer's name. The recipient's name is lost. PayPal send"
+          "createdAt": "2026-12-30T20:19:24.000Z",
+          "excerpt": "#179 covers the same problem for requests that go through the proxy. The user is told that it may have gone through. ## Current Behavior When a direct request fails with a network error, sftools checks whether it can rea"
         }
       ],
       "opportunityCard": {
@@ -899,7 +1082,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "zm79n3:v1",
+      "cardKey": "dmu8ev:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -907,16 +1090,16 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「PayPal express: the payer's name is saved on the shipping ad」：给一个人干全部活的独立创业者把这个老出错的环节做稳",
-          "en": "Re: \"PayPal express: the payer's name is saved on the\" — make this failing step reliable for solo founders doing everything themselves"
+          "zh": "关于「Direct writes can be sent twice after a network failure」：给一个人干全部活的独立创业者把这个老出错的环节做稳",
+          "en": "Re: \"Direct writes can be sent twice after a network \" — make this failing step reliable for solo founders doing everything themselves"
         },
         "who": {
           "zh": "一个人干全部活的独立创业者",
           "en": "solo founders doing everything themselves"
         },
         "why": {
-          "zh": "公开讨论里有人在问「PayPal express: the payer's name is saved on the shipping ad」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"PayPal express: the payer's name is saved on the shipping ad\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Direct writes can be sent twice after a network failure」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Direct writes can be sent twice after a network failure\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -926,10 +1109,10 @@
       "tier": "opportunity"
     },
     {
-      "id": "solo-crm-production-readiness-part-2-function-limit-resto",
+      "id": "solo-crm-internal-trimsuffixtoend-panics-with-slice-bound",
       "nicheId": "solo-crm",
       "nicheLabel": "CRM complexity for solo founders",
-      "title": "Production readiness, part 2: function limit, restore drill, monitoring, tenancy, dead intake…",
+      "title": "internal.TrimSuffixToEnd panics with slice bounds out of range when suffix is absent",
       "score": 29,
       "breakdown": {
         "frequency": 3,
@@ -946,14 +1129,14 @@
         "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-30T11:50:17.000Z",
+      "lastSeen": "2026-12-30T19:55:54.000Z",
       "evidence": [
         {
-          "title": "Production readiness, part 2: function limit, restore drill, monitoring, tenancy, dead intake code",
-          "url": "https://github.com/dssg-nyc/nonprofit-success-ai/issues/137",
+          "title": "internal.TrimSuffixToEnd panics with slice bounds out of range when suffix is absent",
+          "url": "https://github.com/ForceCLI/force-md/issues/251",
           "source": "github",
-          "createdAt": "2026-12-30T11:50:17.000Z",
-          "excerpt": "What is left of #99 (closed 2026-12-30), plus the deploy failure that followed #134. A release gate before the pilot (#100). ## Now - [x] *(#138, merged 2026-12-30)* **Deploys fail: 13 serverless functions, and the Hobby"
+          "createdAt": "2026-12-30T19:55:54.000Z",
+          "excerpt": "Thanks for maintaining `force-md` — it's a really handy CLI for working with Salesforce metadata XML. ### Bug `internal.TrimSuffixToEnd` in `internal/strings.go:6-8` slices `s` directly with the result of `strings.LastIn"
         }
       ],
       "opportunityCard": {
@@ -980,7 +1163,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "2t4g7s:v1",
+      "cardKey": "1a92icc:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -988,16 +1171,16 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Production readiness, part 2: function limit, restore drill,」：给一个人干全部活的独立创业者把这个老出错的环节做稳",
-          "en": "Re: \"Production readiness, part 2: function limit, re\" — make this failing step reliable for solo founders doing everything themselves"
+          "zh": "关于「internal.TrimSuffixToEnd panics with slice bounds out of ran」：给一个人干全部活的独立创业者把这个老出错的环节做稳",
+          "en": "Re: \"internal.TrimSuffixToEnd panics with slice bound\" — make this failing step reliable for solo founders doing everything themselves"
         },
         "who": {
           "zh": "一个人干全部活的独立创业者",
           "en": "solo founders doing everything themselves"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Production readiness, part 2: function limit, restore drill,」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Production readiness, part 2: function limit, restore drill,\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「internal.TrimSuffixToEnd panics with slice bounds out of ran」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"internal.TrimSuffixToEnd panics with slice bounds out of ran\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -1007,10 +1190,10 @@
       "tier": "opportunity"
     },
     {
-      "id": "solo-crm-try-an-offer-again-after-a-transient-model-error",
+      "id": "solo-crm-query-keeps-saved-rows-marked-as-unsaved-after-a",
       "nicheId": "solo-crm",
       "nicheLabel": "CRM complexity for solo founders",
-      "title": "Try an offer again after a transient model error in CRM",
+      "title": "Query keeps saved rows marked as unsaved after a partial save",
       "score": 29,
       "breakdown": {
         "frequency": 3,
@@ -1027,14 +1210,14 @@
         "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-30T13:46:33.000Z",
+      "lastSeen": "2026-12-30T21:28:13.000Z",
       "evidence": [
         {
-          "title": "Try an offer again after a transient model error in CRM",
-          "url": "https://github.com/acme-insurance/acme-insurance/issues/939",
+          "title": "Query keeps saved rows marked as unsaved after a partial save",
+          "url": "https://github.com/bct8925/sftools/issues/205",
           "source": "github",
-          "createdAt": "2026-12-30T13:46:33.000Z",
-          "excerpt": "### Context When `OfferAgent` fails, `DecidedClaimRecorder` logs the error and the message is acknowledged: one rate limit loses the offer. The Kafka connector has a delayed retry topic that can redeliver the message. CR"
+          "createdAt": "2026-12-30T21:28:13.000Z",
+          "excerpt": "The user can't tell which rows need fixing. ## Current Behavior The unsaved marks are cleared only if every row saves. If one row fails, all of them stay marked, and the next save sends the saved rows again. Run a query "
         }
       ],
       "opportunityCard": {
@@ -1061,7 +1244,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "1sa0krw:v1",
+      "cardKey": "x320nu:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -1069,16 +1252,16 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Try an offer again after a transient model error in CRM」：给一个人干全部活的独立创业者把这个老出错的环节做稳",
-          "en": "Re: \"Try an offer again after a transient model error\" — make this failing step reliable for solo founders doing everything themselves"
+          "zh": "关于「Query keeps saved rows marked as unsaved after a partial sav」：给一个人干全部活的独立创业者把这个老出错的环节做稳",
+          "en": "Re: \"Query keeps saved rows marked as unsaved after a\" — make this failing step reliable for solo founders doing everything themselves"
         },
         "who": {
           "zh": "一个人干全部活的独立创业者",
           "en": "solo founders doing everything themselves"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Try an offer again after a transient model error in CRM」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Try an offer again after a transient model error in CRM\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Query keeps saved rows marked as unsaved after a partial sav」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Query keeps saved rows marked as unsaved after a partial sav\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -1088,10 +1271,10 @@
       "tier": "opportunity"
     },
     {
-      "id": "solo-crm-workspace-lift-extend-workspace-scoping-to-comme",
+      "id": "solo-crm-redesign-the-organization-overview-around-the-cu",
       "nicheId": "solo-crm",
       "nicheLabel": "CRM complexity for solo founders",
-      "title": "Workspace lift: extend workspace scoping to commercial documents and the Reporting module on…",
+      "title": "Redesign the organization overview around the customer",
       "score": 29,
       "breakdown": {
         "frequency": 3,
@@ -1108,14 +1291,14 @@
         "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-30T13:45:42.000Z",
+      "lastSeen": "2026-12-30T21:17:16.000Z",
       "evidence": [
         {
-          "title": "Workspace lift: extend workspace scoping to commercial documents and the Reporting module on current main",
-          "url": "https://github.com/KoalixSwitzerland/koalixcrm/issues/495",
+          "title": "Redesign the organization overview around the customer",
+          "url": "https://github.com/datum-cloud/staff-portal/issues/1066",
           "source": "github",
-          "createdAt": "2026-12-30T13:45:42.000Z",
-          "excerpt": "**Describe the bug** While working with this locally, I found that I ran into this while testing: ## Summary The recent introduction of workspaces (CR-9 / CR-002) added a NOT NULL `workspace_id` column on `crm_commercial"
+          "createdAt": "2026-12-30T21:17:16.000Z",
+          "excerpt": "Staff open an organization to understand the customer: who they are, who looks after them, how they pay and what they've asked for. The overview answers \"what is broken?\" instead, and customer details sit in the last car"
         }
       ],
       "opportunityCard": {
@@ -1142,7 +1325,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "1rqfyy0:v1",
+      "cardKey": "1ry3a0m:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -1150,16 +1333,16 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Workspace lift: extend workspace scoping to commercial docum」：给一个人干全部活的独立创业者把这个老出错的环节做稳",
-          "en": "Re: \"Workspace lift: extend workspace scoping to comm\" — make this failing step reliable for solo founders doing everything themselves"
+          "zh": "关于「Redesign the organization overview around the customer」：给一个人干全部活的独立创业者把这个老出错的环节做稳",
+          "en": "Re: \"Redesign the organization overview around the cu\" — make this failing step reliable for solo founders doing everything themselves"
         },
         "who": {
           "zh": "一个人干全部活的独立创业者",
           "en": "solo founders doing everything themselves"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Workspace lift: extend workspace scoping to commercial docum」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Workspace lift: extend workspace scoping to commercial docum\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Redesign the organization overview around the customer」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Redesign the organization overview around the customer\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -1169,15 +1352,96 @@
       "tier": "opportunity"
     },
     {
-      "id": "support-transcripts-a-chat-says-bean-didn-t-finish-this-when-bean-di",
+      "id": "solo-crm-try-hubspot-deals-on-a-real-account",
+      "nicheId": "solo-crm",
+      "nicheLabel": "CRM complexity for solo founders",
+      "title": "Try HubSpot deals on a real account",
+      "score": 29,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 15,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-30T22:22:26.000Z",
+      "evidence": [
+        {
+          "title": "Try HubSpot deals on a real account",
+          "url": "https://github.com/getsphericon/integrations/issues/100",
+          "source": "github",
+          "createdAt": "2026-12-30T22:22:26.000Z",
+          "excerpt": "## What to do Try the reading of deals (#77, #93) on a real HubSpot account and correct the adapter where the documentation did not say enough. A record that fails for good is skipped with its reason and does not hold up"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "solo",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1uc1my9:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "solo-founder",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Try HubSpot deals on a real account」：给一个人干全部活的独立创业者把这个老出错的环节做稳",
+          "en": "Re: \"Try HubSpot deals on a real account\" — make this failing step reliable for solo founders doing everything themselves"
+        },
+        "who": {
+          "zh": "一个人干全部活的独立创业者",
+          "en": "solo founders doing everything themselves"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Try HubSpot deals on a real account」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Try HubSpot deals on a real account\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "support-transcripts-false-flag-of-correct-yaml-anchor-breaks-templat",
       "nicheId": "support-transcripts",
       "nicheLabel": "Support tooling and transcript exports",
-      "title": "A chat says \"Bean didn't finish this\" when Bean did the job but answered without words",
+      "title": "false flag of correct yaml anchor breaks template",
       "score": 29,
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 15,
+        "recency": 14.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1189,14 +1453,14 @@
         "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-30T14:11:40.000Z",
+      "lastSeen": "2026-12-30T20:51:14.000Z",
       "evidence": [
         {
-          "title": "A chat says \"Bean didn't finish this\" when Bean did the job but answered without words",
-          "url": "https://github.com/ScenK/Bean/issues/1939",
+          "title": "false flag of correct yaml anchor breaks template",
+          "url": "https://github.com/home-assistant/core/issues/200750",
           "source": "github",
-          "createdAt": "2026-12-30T14:11:40.000Z",
-          "excerpt": "If a turn ends with no text, the chat shows nothing at first. When the chat is opened again later, it shows a red \"Bean didn't finish this\", as if Bean had crashed. In one test Bean had set the reminder it was asked for,"
+          "createdAt": "2026-12-30T20:51:14.000Z",
+          "excerpt": "### The problem correct yaml anchor is flagged and because f that template integration fails to intialize ### What version of Home Assistant Core has the issue? 2027.1.0b0 ### What was the last working version of Home As"
         }
       ],
       "opportunityCard": {
@@ -1223,7 +1487,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "vi3aym:v1",
+      "cardKey": "kp8qzg:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -1231,16 +1495,16 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「A chat says \"Bean didn't finish this\" when Bean did the job 」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"A chat says \"Bean didn't finish this\" when Bean \" — make this failing step reliable for support teams"
+          "zh": "关于「false flag of correct yaml anchor breaks template」：给客服团队把这个老出错的环节做稳",
+          "en": "Re: \"false flag of correct yaml anchor breaks templat\" — make this failing step reliable for support teams"
         },
         "who": {
           "zh": "客服团队",
           "en": "support teams"
         },
         "why": {
-          "zh": "公开讨论里有人在问「A chat says \"Bean didn't finish this\" when Bean did the job 」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"A chat says \"Bean didn't finish this\" when Bean did the job \" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「false flag of correct yaml anchor breaks template」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"false flag of correct yaml anchor breaks template\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -1250,15 +1514,15 @@
       "tier": "opportunity"
     },
     {
-      "id": "support-transcripts-alert-bar-saves-links-with-extra-quotes-after-wo",
+      "id": "support-transcripts-let-go-of-intercom-s-decoder-and-the-camera-s-en",
       "nicheId": "support-transcripts",
       "nicheLabel": "Support tooling and transcript exports",
-      "title": "Alert bar saves links with extra quotes after WordPress 7.2 (Somerville NJ, Zendesk 8185)",
+      "title": "Let go of Intercom's decoder and the camera's encoder before the app restarts",
       "score": 29,
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.5,
+        "recency": 14.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1270,14 +1534,14 @@
         "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-29T14:48:51.000Z",
+      "lastSeen": "2026-12-30T19:13:29.000Z",
       "evidence": [
         {
-          "title": "Alert bar saves links with extra quotes after WordPress 7.2 (Somerville NJ, Zendesk 8185)",
-          "url": "https://github.com/proudcity/wp-proudcity/issues/3058",
+          "title": "Let go of Intercom's decoder and the camera's encoder before the app restarts",
+          "url": "https://github.com/GlassworksHQ/glassworks/issues/5539",
           "source": "github",
-          "createdAt": "2026-12-29T14:48:51.000Z",
-          "excerpt": "## Source - Zendesk: https://proudcity.zendesk.com/agent/tickets/8185 - Customer: Borough of Somerville, NJ (Patty Hunt) - Customer-facing: yes. Broken links show to residents in any alert saved since the WordPress 7.2 r"
+          "createdAt": "2026-12-30T19:13:29.000Z",
+          "excerpt": "When the app restarts itself, it will soon let go of its cameras' and players' video decoders before its process ends (PR to follow). Two kinds of video in the app, and Java crashes, aren't part of that. **Why it matters"
         }
       ],
       "opportunityCard": {
@@ -1304,7 +1568,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "c4dcbs:v1",
+      "cardKey": "155lsj7:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -1312,16 +1576,16 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Alert bar saves links with extra quotes after WordPress 7.2 」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"Alert bar saves links with extra quotes after Wo\" — make this failing step reliable for support teams"
+          "zh": "关于「Let go of Intercom's decoder and the camera's encoder before」：给客服团队把这个老出错的环节做稳",
+          "en": "Re: \"Let go of Intercom's decoder and the camera's en\" — make this failing step reliable for support teams"
         },
         "who": {
           "zh": "客服团队",
           "en": "support teams"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Alert bar saves links with extra quotes after WordPress 7.2 」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Alert bar saves links with extra quotes after WordPress 7.2 \" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Let go of Intercom's decoder and the camera's encoder before」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Let go of Intercom's decoder and the camera's encoder before\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -1331,115 +1595,34 @@
       "tier": "opportunity"
     },
     {
-      "id": "support-transcripts-antigravity-session-rotate-starts-successor-on-h",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "Antigravity SESSION_ROTATE starts successor on High instead of Extra High reasoning effort",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-30T14:06:30.000Z",
-      "evidence": [
-        {
-          "title": "Antigravity SESSION_ROTATE starts successor on High instead of Extra High reasoning effort",
-          "url": "https://github.com/neomjs/neo-agent-brain/issues/3074",
-          "source": "github",
-          "createdAt": "2026-12-30T14:06:30.000Z",
-          "excerpt": "Not a `good first issue` / `help wanted`: operator-reported live Antigravity `SESSION_ROTATE` / loopback `ConversationService` bug in host wake-sidecar internals. ## Context Operator Friction → Gold report (`2026-12-30`,"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "km0bby:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Antigravity SESSION_ROTATE starts successor on High instead 」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"Antigravity SESSION_ROTATE starts successor on H\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Antigravity SESSION_ROTATE starts successor on High instead 」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Antigravity SESSION_ROTATE starts successor on High instead \" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "scheduling-booking-link-is-broken",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Booking link is broken",
+      "id": "dev-workflow-be-careful-you-cannot-trust-vibe-coded-projects-",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
       "score": 28,
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.2,
+        "recency": 14.4,
         "corroboration": 5,
         "willingnessToPay": 0
       },
       "mentions": 1,
       "sources": [
-        "github"
+        "hn"
       ],
       "signals": [
         "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-29T01:53:46.000Z",
+      "lastSeen": "2026-12-29T17:14:47.000Z",
       "evidence": [
         {
-          "title": "Booking link is broken",
-          "url": "https://github.com/chaseyoselowitz-ship-it/hmnaide-website/issues/28",
-          "source": "github",
-          "createdAt": "2026-12-29T01:53:46.000Z",
-          "excerpt": "@chaseyoselowitz-ship-it @lizyoselowitz-a11y the booking link on the site is not working, so visitors cannot book their first visit. ``` ✗ Davie: Calendly /users/me returned 401 ✗ East Boca: Calendly /users/me returned 4"
+          "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+          "url": "https://news.ycombinator.com/item?id=51106728",
+          "source": "hn",
+          "createdAt": "2026-12-29T17:14:47.000Z",
+          "excerpt": "My local test suite does, and runs the whole thing in VMs (macOS 26 and 27, separately) to contain the potential mess. It is run before pushing anything. The CI pipeline on Github only tests same-process crashes. The FSK"
         }
       ],
       "opportunityCard": {
@@ -1457,7 +1640,7 @@
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
         "total": 32,
-        "audience": "ops",
+        "audience": "unknown",
         "validation": "interview",
         "riskFlags": [
           "single-source",
@@ -1466,24 +1649,24 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "12e8idp:v1",
+      "cardKey": "1vme4ef:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "scheduler",
+        "persona": "indie-dev",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Booking link is broken」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Booking link is broken\" — make this failing step reliable for people scheduling appointments"
+          "zh": "关于「Be careful, you cannot trust vibe coded projects even if the」：给独立开发者把这个老出错的环节做稳",
+          "en": "Re: \"Be careful, you cannot trust vibe coded projects\" — make this failing step reliable for indie developers"
         },
         "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
+          "zh": "独立开发者",
+          "en": "indie developers"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Booking link is broken」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Booking link is broken\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Be careful, you cannot trust vibe coded projects even if the」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Be careful, you cannot trust vibe coded projects even if the\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -1501,7 +1684,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.3,
+        "recency": 14.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1574,15 +1757,15 @@
       "tier": "opportunity"
     },
     {
-      "id": "support-transcripts-micromodal-typeerror-on-filtered-wordpress-plugi",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "MicroModal TypeError on filtered WordPress Plugins screens",
-      "score": 28,
+      "id": "scheduling-find-what-breaks-in-use-what-can-be-attacked-and",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Find what breaks in use, what can be attacked, and where personal data goes, in the review of…",
+      "score": 27,
       "breakdown": {
         "frequency": 3,
-        "intensity": 6,
-        "recency": 14.4,
+        "intensity": 4,
+        "recency": 15,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1591,23 +1774,23 @@
         "github"
       ],
       "signals": [
-        "broken"
+        "churn"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-29T09:11:58.000Z",
+      "lastSeen": "2026-12-30T23:10:36.000Z",
       "evidence": [
         {
-          "title": "MicroModal TypeError on filtered WordPress Plugins screens",
-          "url": "https://github.com/wp-media/wp-rocket/issues/9447",
+          "title": "Find what breaks in use, what can be attacked, and where personal data goes, in the review of construction issues",
+          "url": "https://github.com/tacsotai/sotaispace/issues/62",
           "source": "github",
-          "createdAt": "2026-12-29T09:11:58.000Z",
-          "excerpt": "**Describe the bug** A JavaScript error appear in Chrome console on filtered WordPress Plugins screens: `Uncaught TypeError: Cannot read properties of null (reading 'addEventListener') at micromodal-js-after:3:51` Once w"
+          "createdAt": "2026-12-30T23:10:36.000Z",
+          "excerpt": "In a trial with a local model, the review at the end of inception passed nine construction issues with one minor finding. Three real problems were still in them: 1. **A cancelled booking blocks its time for good.** The u"
         }
       ],
       "opportunityCard": {
         "version": 1,
         "dimensions": {
-          "demand": 4,
+          "demand": 3,
           "urgency": 6,
           "feasibility": 2,
           "monetization": 0,
@@ -1618,88 +1801,7 @@
         },
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1bh9n4:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「MicroModal TypeError on filtered WordPress Plugins screens」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"MicroModal TypeError on filtered WordPress Plugi\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「MicroModal TypeError on filtered WordPress Plugins screens」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"MicroModal TypeError on filtered WordPress Plugins screens\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "scheduling-end-of-an-era",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "End of an Era",
-      "score": 27,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 12.7,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "hn"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-25T23:49:40.000Z",
-      "evidence": [
-        {
-          "title": "End of an Era",
-          "url": "https://news.ycombinator.com/item?id=51055287",
-          "source": "hn",
-          "createdAt": "2026-12-25T23:49:40.000Z",
-          "excerpt": "So much unbelievable software yet making an online booking or reservation has become as buggy and unreliable as it was in 2001. Despite the fact that they all have everyone's personal data by now, their robots insist eve"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
+        "total": 30,
         "audience": "ops",
         "validation": "interview",
         "riskFlags": [
@@ -1709,7 +1811,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "ft6lkq:v1",
+      "cardKey": "9w8y0t:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -1717,16 +1819,16 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「End of an Era」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"End of an Era\" — make this failing step reliable for people scheduling appointments"
+          "zh": "关于「Find what breaks in use, what can be attacked, and where per」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Find what breaks in use, what can be attacked, a\" — make this failing step reliable for people scheduling appointments"
         },
         "who": {
           "zh": "天天排期、约时间的人",
           "en": "people scheduling appointments"
         },
         "why": {
-          "zh": "公开讨论里有人在问「End of an Era」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"End of an Era\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Find what breaks in use, what can be attacked, and where per」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Find what breaks in use, what can be attacked, and where per\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -1736,10 +1838,10 @@
       "tier": "lead"
     },
     {
-      "id": "dev-workflow-the-great-de-skilling-of-tech-workers",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "The great de-skilling of tech workers",
+      "id": "invoice-export-invoice-import-scan-and-mark-as-paid-for-sales-i",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Invoice import: scan and mark as paid for sales invoices and bills",
       "score": 26,
       "breakdown": {
         "frequency": 6,
@@ -1750,111 +1852,25 @@
       },
       "mentions": 2,
       "sources": [
-        "hn"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-30T10:06:39.000Z",
-      "evidence": [
-        {
-          "title": "The great de-skilling of tech workers",
-          "url": "https://news.ycombinator.com/item?id=51111382",
-          "source": "hn",
-          "createdAt": "2026-12-29T22:46:07.000Z",
-          "excerpt": "I don't really think you're the kind of customer that makes or breaks a software company's bottom line, to be honest. But, just to be specific, I think iOS currently lacks meaningfully good integration with AI. There are"
-        },
-        {
-          "title": "The great de-skilling of tech workers",
-          "url": "https://news.ycombinator.com/item?id=51116916",
-          "source": "hn",
-          "createdAt": "2026-12-30T10:06:39.000Z",
-          "excerpt": ">Security incidents and outages will get worse the more we rely on slop solutions on top of slop solutions. In the world of electricity, anyone can build a lamp. My Dad did it once when I was a kid. He wanted a few Chris"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "unknown",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1cik4w6:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "indie-dev",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「The great de-skilling of tech workers」：给独立开发者把这个麻烦解决掉",
-          "en": "Re: \"The great de-skilling of tech workers\" — remove this friction for indie developers"
-        },
-        "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「The great de-skilling of tech workers」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"The great de-skilling of tech workers\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "invoice-export-bundle-e99-decided-not-work-3-44",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "Bundle: E99 decided-not-work 3/44",
-      "score": 26,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
         "github"
       ],
       "signals": [],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-30T13:06:02.000Z",
+      "lastSeen": "2026-12-30T20:34:36.000Z",
       "evidence": [
         {
-          "title": "Bundle: E99 decided-not-work 3/44",
-          "url": "https://github.com/n0safe-labs/deployer/issues/818",
+          "title": "Invoice import: scan and mark as paid for sales invoices and bills",
+          "url": "https://github.com/jeevan-vj/ledger-craft-app/issues/314",
           "source": "github",
-          "createdAt": "2026-12-30T13:05:22.000Z",
-          "excerpt": "Part of epic #88. Rows from the catalogue; see the catalogue doc in docs/delivery/reports/ for the full table. | cluster | title | state | priority | evidence | missing | target | |---|---|---|---|---|---|---| | CL-6655 "
+          "createdAt": "2026-12-30T20:34:36.000Z",
+          "excerpt": "## Summary Add an optional **Already paid** section to the invoice import review screen on web and mobile. The user reviews the scanned document and, in one request, saves it together with a recorded payment: **money rec"
         },
         {
-          "title": "Bundle: E99 decided-not-work 27/44",
-          "url": "https://github.com/n0safe-labs/deployer/issues/842",
+          "title": "Invoice import: scan and mark as paid for sales invoices and bills",
+          "url": "https://github.com/jeevan-vj/ledger-craft-app/issues/314",
           "source": "github",
-          "createdAt": "2026-12-30T13:06:02.000Z",
-          "excerpt": "Part of epic #88. Rows from the catalogue; see the catalogue doc in docs/delivery/reports/ for the full table. | cluster | title | state | priority | evidence | missing | target | |---|---|---|---|---|---|---| | CL-11219"
+          "createdAt": "2026-12-30T20:34:36.000Z",
+          "excerpt": "## Summary Add an optional **Already paid** section to the invoice import review screen on web and mobile. The user reviews the scanned document and, in one request, saves it together with a recorded payment: **money rec"
         }
       ],
       "opportunityCard": {
@@ -1881,7 +1897,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "1o1sw0l:v1",
+      "cardKey": "1gdroi5:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -1889,274 +1905,16 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Bundle: E99 decided-not-work 3/44」：给代账会计和管报销的财务把这个麻烦解决掉",
-          "en": "Re: \"Bundle: E99 decided-not-work 3/44\" — remove this friction for bookkeepers and finance staff"
+          "zh": "关于「Invoice import: scan and mark as paid for sales invoices and」：给代账会计和管报销的财务把这个麻烦解决掉",
+          "en": "Re: \"Invoice import: scan and mark as paid for sales \" — remove this friction for bookkeepers and finance staff"
         },
         "who": {
           "zh": "代账会计和管报销的财务",
           "en": "bookkeepers and finance staff"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Bundle: E99 decided-not-work 3/44」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Bundle: E99 decided-not-work 3/44\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "solo-crm-nvd-digest-85-new-high-critical-cves-to-triage",
-      "nicheId": "solo-crm",
-      "nicheLabel": "CRM complexity for solo founders",
-      "title": "NVD digest: 85 new high/critical CVEs to triage",
-      "score": 26,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-30T14:10:22.000Z",
-      "evidence": [
-        {
-          "title": "NVD digest: 85 new high/critical CVEs to triage",
-          "url": "https://github.com/ashrafiucse/security-audit-skills/issues/250",
-          "source": "github",
-          "createdAt": "2026-12-30T14:10:22.000Z",
-          "excerpt": "👀 cc @ashrafiucse — daily critical-CVE digest ready (85 new). (bot-created issues don't trigger workflows — this mention IS the notification) 85 new HIGH/CRITICAL-severity CVEs published in the last 3 days (KEV-listed f"
-        },
-        {
-          "title": "NVD digest: 85 new high/critical CVEs to triage",
-          "url": "https://github.com/ashrafiucse/security-audit-skills/issues/250",
-          "source": "github",
-          "createdAt": "2026-12-30T14:10:22.000Z",
-          "excerpt": "👀 cc @ashrafiucse — daily critical-CVE digest ready (85 new). (bot-created issues don't trigger workflows — this mention IS the notification) 85 new HIGH/CRITICAL-severity CVEs published in the last 3 days (KEV-listed f"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "solo",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1wqls6s:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "solo-founder",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「NVD digest: 85 new high/critical CVEs to triage」：给一个人干全部活的独立创业者把这个麻烦解决掉",
-          "en": "Re: \"NVD digest: 85 new high/critical CVEs to triage\" — remove this friction for solo founders doing everything themselves"
-        },
-        "who": {
-          "zh": "一个人干全部活的独立创业者",
-          "en": "solo founders doing everything themselves"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「NVD digest: 85 new high/critical CVEs to triage」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"NVD digest: 85 new high/critical CVEs to triage\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "support-transcripts-i-m-starting-to-feel-like-i-need-a-lawyer-presen",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-      "score": 26,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 14.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "hn"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-29T18:20:33.000Z",
-      "evidence": [
-        {
-          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-          "url": "https://news.ycombinator.com/item?id=51105659",
-          "source": "hn",
-          "createdAt": "2026-12-29T16:06:03.000Z",
-          "excerpt": "in my experience if you ask claude code to download the transcript with yt-dlp (and dont mention how you are going to use it) ive never had a refusal. but when using the regular chat interface or giving it instructions o"
-        },
-        {
-          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-          "url": "https://news.ycombinator.com/item?id=51107662",
-          "source": "hn",
-          "createdAt": "2026-12-29T18:20:33.000Z",
-          "excerpt": "Anthropic’s system card for the latest Opus says he’s a bit too “gonna deny this to be safe”. I hit that myself when I pasted an API key in the chat and told him to use it. He refused, saying that his training prohibits "
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1jg9pl2:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「I'm starting to feel like I need a lawyer present when talki」：给客服团队把这个麻烦解决掉",
-          "en": "Re: \"I'm starting to feel like I need a lawyer presen\" — remove this friction for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「I'm starting to feel like I need a lawyer present when talki」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"I'm starting to feel like I need a lawyer present when talki\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "support-transcripts-metadata-audit-broken-404-source-urls-89-service",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "Metadata audit: broken/404 source URLs (89 service entries + 1 guidance file)",
-      "score": 26,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 14.8,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-30T06:21:59.000Z",
-      "evidence": [
-        {
-          "title": "Metadata audit: broken/404 source URLs (89 service entries + 1 guidance file)",
-          "url": "https://github.com/veronalabs/cookiehold-services/issues/361",
-          "source": "github",
-          "createdAt": "2026-12-30T06:21:59.000Z",
-          "excerpt": "Found during the full 962-service + 86-guidance live URL verification. ### Guidance files (1) - [ ] `guidance/heyflow.json`: `https://help.heyflow.com/en/articles/12182457-cookie-consent-intro` returns HTTP 404 ### Servi"
-        },
-        {
-          "title": "Metadata audit: broken/404 source URLs (89 service entries + 1 guidance file)",
-          "url": "https://github.com/veronalabs/cookiehold-services/issues/361",
-          "source": "github",
-          "createdAt": "2026-12-30T06:21:59.000Z",
-          "excerpt": "Found during the full 962-service + 86-guidance live URL verification. ### Guidance files (1) - [ ] `guidance/heyflow.json`: `https://help.heyflow.com/en/articles/12182457-cookie-consent-intro` returns HTTP 404 ### Servi"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "cuu50x:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Metadata audit: broken/404 source URLs (89 service entries +」：给客服团队把这个麻烦解决掉",
-          "en": "Re: \"Metadata audit: broken/404 source URLs (89 servi\" — remove this friction for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Metadata audit: broken/404 source URLs (89 service entries +」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Metadata audit: broken/404 source URLs (89 service entries +\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Invoice import: scan and mark as paid for sales invoices and」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Invoice import: scan and mark as paid for sales invoices and\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -2174,7 +1932,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 12.3,
+        "recency": 12.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2238,87 +1996,6 @@
         "why": {
           "zh": "公开讨论里有人在问「Backdoor in upstream anacron since Dec 2025」，现有做法还不省心；具体价值需点开原帖判断。",
           "en": "Someone raised \"Backdoor in upstream anacron since Dec 2025\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
-      "id": "dev-workflow-opus-disagreed-with-my-decisions-changed-my-proj",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "Opus disagreed with my decisions changed my project and lied about it",
-      "score": 25,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 4,
-        "recency": 12.5,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "hn"
-      ],
-      "signals": [
-        "manual"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-25T16:26:22.000Z",
-      "evidence": [
-        {
-          "title": "Opus disagreed with my decisions changed my project and lied about it",
-          "url": "https://news.ycombinator.com/item?id=51051031",
-          "source": "hn",
-          "createdAt": "2026-12-25T16:26:22.000Z",
-          "excerpt": "I have it make commits under a feature branch under its own identity, which then runs the CI pipeline giving feedback to the agent. If it \"thinks\" it’s all good it creates a merge request I manually review. If I think it"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 3,
-          "urgency": 3,
-          "feasibility": 6,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "unknown",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1mgbarz:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "indie-dev",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Opus disagreed with my decisions changed my project and lied」：给独立开发者把这件反复手动折腾的事一步做完",
-          "en": "Re: \"Opus disagreed with my decisions changed my proj\" — turn this repeated manual chore into one step for indie developers"
-        },
-        "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Opus disagreed with my decisions changed my project and lied」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Opus disagreed with my decisions changed my project and lied\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -3587,7 +3264,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 13,
+        "recency": 12.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3663,11 +3340,174 @@
         }
       },
       "tier": "opportunity"
+    },
+    {
+      "id": "dev-workflow-opus-disagreed-with-my-decisions-changed-my-proj",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "score": 24,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 4,
+        "recency": 12.4,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "hn"
+      ],
+      "signals": [
+        "manual"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-25T16:26:22.000Z",
+      "evidence": [
+        {
+          "title": "Opus disagreed with my decisions changed my project and lied about it",
+          "url": "https://news.ycombinator.com/item?id=51051031",
+          "source": "hn",
+          "createdAt": "2026-12-25T16:26:22.000Z",
+          "excerpt": "I have it make commits under a feature branch under its own identity, which then runs the CI pipeline giving feedback to the agent. If it \"thinks\" it’s all good it creates a merge request I manually review. If I think it"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 2,
+          "feasibility": 6,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1mgbarz:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "indie-dev",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Opus disagreed with my decisions changed my project and lied」：给独立开发者把这件反复手动折腾的事一步做完",
+          "en": "Re: \"Opus disagreed with my decisions changed my proj\" — turn this repeated manual chore into one step for indie developers"
+        },
+        "who": {
+          "zh": "独立开发者",
+          "en": "indie developers"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Opus disagreed with my decisions changed my project and lied」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Opus disagreed with my decisions changed my project and lied\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "personal-admin-automatically-run-find-merge-duplicates-in-gmail",
+      "nicheId": "personal-admin",
+      "nicheLabel": "Personal admin: documents, photos and contacts",
+      "title": "Automatically run Find & Merge duplicates in Gmail contacts",
+      "score": 24,
+      "breakdown": {
+        "frequency": 5,
+        "intensity": 3,
+        "recency": 8,
+        "corroboration": 8,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "consumerQa"
+      ],
+      "signals": [
+        "question"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2015-01-04T23:03:40.000Z",
+      "evidence": [
+        {
+          "title": "Automatically run Find & Merge duplicates in Gmail contacts",
+          "url": "https://webapps.stackexchange.com/questions/67272/automatically-run-find-merge-duplicates-in-gmail-contacts",
+          "source": "consumerQa",
+          "createdAt": "2015-01-04T23:03:40.000Z",
+          "excerpt": "I frequently use the function Find & Merge duplicates in Gmail Contacts. Can this function somehow be automatised to be run periodically without manual user execution?"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 2,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 22,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "1rchuwc:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "home-organizer",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Automatically run Find & Merge duplicates in Gmail contacts」：给要整理通讯录、照片、文件的人把这件反复手动折腾的事一步做完",
+          "en": "Re: \"Automatically run Find & Merge duplicates in Gma\" — turn this repeated manual chore into one step for people organizing contacts, photos and files"
+        },
+        "who": {
+          "zh": "要整理通讯录、照片、文件的人",
+          "en": "people organizing contacts, photos and files"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Automatically run Find & Merge duplicates in Gmail contacts」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Automatically run Find & Merge duplicates in Gmail contacts\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
     }
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2026-12-30T14:16:57.903Z",
+    "at": "2026-12-30T23:39:23.329Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -3690,16 +3530,16 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2026-12-30T14:17:11.421Z",
+    "at": "2026-12-30T23:39:33.555Z",
     "model": "hy-mt2-plus",
     "status": "partial",
     "enabled": true,
     "total": 60,
-    "cached": 34,
-    "pending": 26,
+    "cached": 37,
+    "pending": 23,
     "judged": 0,
-    "kept": 42,
-    "rejected": 18,
+    "kept": 40,
+    "rejected": 20,
     "requests": 0,
     "ratioGuard": false,
     "forceKeepIds": 2,
@@ -3714,14 +3554,14 @@
   "ideaSummary": {
     "version": 4,
     "model": "hy-mt2-plus",
-    "at": "2026-12-30T14:17:50.978Z",
+    "at": "2026-12-30T23:40:07.262Z",
     "enabled": true,
     "status": "partial",
-    "total": 42,
+    "total": 40,
     "cached": 1,
     "generated": 0,
-    "templated": 22,
-    "leads": 19,
+    "templated": 19,
+    "leads": 20,
     "requests": 0,
     "errors": [
       "HTTP 402",

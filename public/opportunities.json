@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T23:33:46.748Z",
+  "generatedAt": "2026-12-30T06:13:58.469Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
@@ -51,9 +51,9 @@
       {
         "niche": "solo-crm",
         "method": "relevance",
-        "raw": 245,
+        "raw": 246,
         "itemCount": 4,
-        "recallTitleRate": 0.4897959183673469,
+        "recallTitleRate": 0.4878048780487805,
         "finalTitleRate": 0.5
       },
       {
@@ -61,31 +61,31 @@
         "method": "relevance",
         "raw": 229,
         "itemCount": 10,
-        "recallTitleRate": 0.5502183406113537,
+        "recallTitleRate": 0.5458515283842795,
         "finalTitleRate": 0.7272727272727273
       },
       {
         "niche": "support-transcripts",
         "method": "relevance",
-        "raw": 243,
-        "itemCount": 9,
-        "recallTitleRate": 0.5267489711934157,
-        "finalTitleRate": 0.7777777777777778
+        "raw": 242,
+        "itemCount": 8,
+        "recallTitleRate": 0.5289256198347108,
+        "finalTitleRate": 0.75
       },
       {
         "niche": "scheduling",
         "method": "relevance",
-        "raw": 249,
-        "itemCount": 14,
-        "recallTitleRate": 0.5622489959839357,
-        "finalTitleRate": 0.7857142857142857
+        "raw": 250,
+        "itemCount": 16,
+        "recallTitleRate": 0.624,
+        "finalTitleRate": 0.75
       },
       {
         "niche": "dev-workflow",
         "method": "relevance",
-        "raw": 219,
+        "raw": 216,
         "itemCount": 8,
-        "recallTitleRate": 0.4337899543378995,
+        "recallTitleRate": 0.4444444444444444,
         "finalTitleRate": 0.375
       }
     ]
@@ -95,13 +95,13 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 627
+      "rows": 626
     },
     {
       "id": "so",
       "label": "Stack Exchange / Stack Overflow (official API)",
       "enabled": true,
-      "rows": 30
+      "rows": 31
     },
     {
       "id": "github",
@@ -119,7 +119,7 @@
       "id": "rss",
       "label": "Configured RSS / Atom feeds",
       "enabled": true,
-      "rows": 4
+      "rows": 2
     },
     {
       "id": "firstParty",
@@ -135,7 +135,7 @@
     }
   ],
   "totals": {
-    "rawRecords": 1509,
+    "rawRecords": 1507,
     "complaintRecords": 207,
     "opportunities": 38
   },
@@ -150,7 +150,7 @@
       "breakdown": {
         "frequency": 21,
         "intensity": 4,
-        "recency": 14.8,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -258,7 +258,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 4,
+        "recency": 3.8,
         "corroboration": 5,
         "willingnessToPay": 15
       },
@@ -378,11 +378,11 @@
       "nicheId": "invoice-export",
       "nicheLabel": "Invoicing and expense export failures",
       "title": "Export the invoices to CSV",
-      "score": 32,
+      "score": 31,
       "breakdown": {
         "frequency": 9,
         "intensity": 4,
-        "recency": 13.6,
+        "recency": 13.4,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -468,94 +468,6 @@
       "tier": "opportunity"
     },
     {
-      "id": "scheduling-humane",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Humane",
-      "score": 32,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 6,
-        "recency": 14.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "hn"
-      ],
-      "signals": [
-        "frustration"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-29T05:30:46.000Z",
-      "evidence": [
-        {
-          "title": "Humane",
-          "url": "https://news.ycombinator.com/item?id=51099374",
-          "source": "hn",
-          "createdAt": "2026-12-29T05:30:46.000Z",
-          "excerpt": "As much as I hate the idea of always-on AI wearables and many AI products in general, I think there could be such demand. Not mainstream as is anyone on the street, but in the area of business people who want good produc"
-        },
-        {
-          "title": "Humane",
-          "url": "https://news.ycombinator.com/item?id=51099374",
-          "source": "hn",
-          "createdAt": "2026-12-29T05:30:46.000Z",
-          "excerpt": "As much as I hate the idea of always-on AI wearables and many AI products in general, I think there could be such demand. Not mainstream as is anyone on the street, but in the area of business people who want good produc"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 5,
-          "urgency": 5,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1mw94i7:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Humane」：给天天排期、约时间的人把这个麻烦解决掉",
-          "en": "Re: \"Humane\" — remove this friction for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Humane」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Humane\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
       "id": "scheduling-d1-scheduling",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -564,7 +476,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 10,
-        "recency": 12.8,
+        "recency": 12.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -646,7 +558,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 6,
-        "recency": 12.2,
+        "recency": 12.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -734,7 +646,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.9,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -893,6 +805,87 @@
       "tier": "lead"
     },
     {
+      "id": "scheduling-humane",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Humane",
+      "score": 28,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 14.5,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "hn"
+      ],
+      "signals": [
+        "frustration"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-29T05:30:46.000Z",
+      "evidence": [
+        {
+          "title": "Humane",
+          "url": "https://news.ycombinator.com/item?id=51099374",
+          "source": "hn",
+          "createdAt": "2026-12-29T05:30:46.000Z",
+          "excerpt": "As much as I hate the idea of always-on AI wearables and many AI products in general, I think there could be such demand. Not mainstream as is anyone on the street, but in the area of business people who want good produc"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1mw94i7:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Humane」：给天天排期、约时间的人把这个麻烦解决掉",
+          "en": "Re: \"Humane\" — remove this friction for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Humane」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Humane\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "support-transcripts-cannot-add-unifi-intercom-g3",
       "nicheId": "support-transcripts",
       "nicheLabel": "Support tooling and transcript exports",
@@ -901,7 +894,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.2,
+        "recency": 14,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -982,7 +975,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.3,
+        "recency": 14.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1055,168 +1048,6 @@
       "tier": "opportunity"
     },
     {
-      "id": "dev-workflow-backdoor-in-upstream-anacron-since-dec-2025",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "score": 27,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 12.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "hn"
-      ],
-      "signals": [
-        "frustration"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-25T04:06:05.000Z",
-      "evidence": [
-        {
-          "title": "Backdoor in upstream anacron since Dec 2025",
-          "url": "https://news.ycombinator.com/item?id=51046010",
-          "source": "hn",
-          "createdAt": "2026-12-25T04:06:05.000Z",
-          "excerpt": "Nearly any modern development, PR workflow would have caught this. The entire OSS ecosystems needs to abandon many outdated practices. 1. Mailing lists just suck. I absolutely HATE having to read through 12 part patch se"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 5,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "unknown",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "6ynw2s:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "indie-dev",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Backdoor in upstream anacron since Dec 2025」：给独立开发者把这个麻烦解决掉",
-          "en": "Re: \"Backdoor in upstream anacron since Dec 2025\" — remove this friction for indie developers"
-        },
-        "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Backdoor in upstream anacron since Dec 2025」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Backdoor in upstream anacron since Dec 2025\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
-      "id": "invoice-export-bug-expense-descriptions-are-missing-from-export",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "Bug: Expense descriptions are missing from exported reports",
-      "score": 27,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 12.5,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-24T23:58:25.000Z",
-      "evidence": [
-        {
-          "title": "Bug: Expense descriptions are missing from exported reports",
-          "url": "https://github.com/skj-skj/Money-Swield/issues/2",
-          "source": "github",
-          "createdAt": "2026-12-24T23:58:25.000Z",
-          "excerpt": "Bug: Expense descriptions are missing from exported reports Application: Money Swield Issue: When creating an expense, the application provides a field called \"Description (optional)\". The description is successfully sav"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "15bljyp:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "bookkeeper",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Bug: Expense descriptions are missing from exported reports」：给代账会计和管报销的财务把这个老出错的环节做稳",
-          "en": "Re: \"Bug: Expense descriptions are missing from expor\" — make this failing step reliable for bookkeepers and finance staff"
-        },
-        "who": {
-          "zh": "代账会计和管报销的财务",
-          "en": "bookkeepers and finance staff"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Bug: Expense descriptions are missing from exported reports」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Bug: Expense descriptions are missing from exported reports\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
       "id": "scheduling-cancel-an-appointment",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -1225,7 +1056,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.9,
+        "recency": 14.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1306,7 +1137,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.7,
+        "recency": 14.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1387,7 +1218,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 14.9,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1473,7 +1304,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 14.9,
+        "recency": 14.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1551,6 +1382,168 @@
       "tier": "opportunity"
     },
     {
+      "id": "dev-workflow-backdoor-in-upstream-anacron-since-dec-2025",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "score": 26,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 12.5,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "hn"
+      ],
+      "signals": [
+        "frustration"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-25T04:06:05.000Z",
+      "evidence": [
+        {
+          "title": "Backdoor in upstream anacron since Dec 2025",
+          "url": "https://news.ycombinator.com/item?id=51046010",
+          "source": "hn",
+          "createdAt": "2026-12-25T04:06:05.000Z",
+          "excerpt": "Nearly any modern development, PR workflow would have caught this. The entire OSS ecosystems needs to abandon many outdated practices. 1. Mailing lists just suck. I absolutely HATE having to read through 12 part patch se"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "6ynw2s:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "indie-dev",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Backdoor in upstream anacron since Dec 2025」：给独立开发者把这个麻烦解决掉",
+          "en": "Re: \"Backdoor in upstream anacron since Dec 2025\" — remove this friction for indie developers"
+        },
+        "who": {
+          "zh": "独立开发者",
+          "en": "indie developers"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Backdoor in upstream anacron since Dec 2025」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Backdoor in upstream anacron since Dec 2025\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "invoice-export-bug-expense-descriptions-are-missing-from-export",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Bug: Expense descriptions are missing from exported reports",
+      "score": 26,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 12.4,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-24T23:58:25.000Z",
+      "evidence": [
+        {
+          "title": "Bug: Expense descriptions are missing from exported reports",
+          "url": "https://github.com/skj-skj/Money-Swield/issues/2",
+          "source": "github",
+          "createdAt": "2026-12-24T23:58:25.000Z",
+          "excerpt": "Bug: Expense descriptions are missing from exported reports Application: Money Swield Issue: When creating an expense, the application provides a field called \"Description (optional)\". The description is successfully sav"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "15bljyp:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "bookkeeper",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Bug: Expense descriptions are missing from exported reports」：给代账会计和管报销的财务把这个老出错的环节做稳",
+          "en": "Re: \"Bug: Expense descriptions are missing from expor\" — make this failing step reliable for bookkeepers and finance staff"
+        },
+        "who": {
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Bug: Expense descriptions are missing from exported reports」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Bug: Expense descriptions are missing from exported reports\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
       "id": "scheduling-view-doctor-appointment-calender",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -1559,7 +1552,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.3,
+        "recency": 14.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1640,7 +1633,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 12.9,
+        "recency": 12.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2972,7 +2965,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 12.7,
+        "recency": 12.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3053,7 +3046,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 12.8,
+        "recency": 12.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3134,7 +3127,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 13.3,
+        "recency": 13.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3220,7 +3213,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 9.8,
+        "recency": 9.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3377,7 +3370,7 @@
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2026-12-29T23:35:09.867Z",
+    "at": "2026-12-30T06:15:20.404Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -3400,7 +3393,7 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2026-12-29T23:35:20.770Z",
+    "at": "2026-12-30T06:15:31.138Z",
     "model": "hy-mt2-plus",
     "status": "partial",
     "enabled": true,
@@ -3424,7 +3417,7 @@
   "ideaSummary": {
     "version": 4,
     "model": "hy-mt2-plus",
-    "at": "2026-12-29T23:35:40.559Z",
+    "at": "2026-12-30T06:15:51.083Z",
     "enabled": true,
     "status": "partial",
     "total": 38,

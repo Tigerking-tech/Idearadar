@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T06:13:33.240Z",
+  "generatedAt": "2026-12-31T14:28:31.349Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
@@ -52,40 +52,40 @@
         "niche": "solo-crm",
         "method": "relevance",
         "raw": 246,
-        "itemCount": 6,
-        "recallTitleRate": 0.491869918699187,
-        "finalTitleRate": 0.6666666666666666
+        "itemCount": 7,
+        "recallTitleRate": 0.4878048780487805,
+        "finalTitleRate": 0.5714285714285714
       },
       {
         "niche": "invoice-export",
         "method": "relevance",
-        "raw": 225,
-        "itemCount": 11,
-        "recallTitleRate": 0.5377777777777778,
-        "finalTitleRate": 0.6363636363636364
+        "raw": 223,
+        "itemCount": 12,
+        "recallTitleRate": 0.5381165919282511,
+        "finalTitleRate": 0.6666666666666666
       },
       {
         "niche": "support-transcripts",
         "method": "relevance",
-        "raw": 238,
-        "itemCount": 8,
-        "recallTitleRate": 0.5294117647058824,
-        "finalTitleRate": 0.75
+        "raw": 239,
+        "itemCount": 9,
+        "recallTitleRate": 0.5271966527196653,
+        "finalTitleRate": 0.7777777777777778
       },
       {
         "niche": "scheduling",
         "method": "relevance",
-        "raw": 250,
+        "raw": 245,
         "itemCount": 16,
-        "recallTitleRate": 0.624,
+        "recallTitleRate": 0.636734693877551,
         "finalTitleRate": 0.75
       },
       {
         "niche": "dev-workflow",
         "method": "relevance",
-        "raw": 216,
+        "raw": 217,
         "itemCount": 9,
-        "recallTitleRate": 0.4398148148148148,
+        "recallTitleRate": 0.4377880184331797,
         "finalTitleRate": 0.4444444444444444
       }
     ]
@@ -95,13 +95,13 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 619
+      "rows": 612
     },
     {
       "id": "so",
       "label": "Stack Exchange / Stack Overflow (official API)",
       "enabled": true,
-      "rows": 31
+      "rows": 32
     },
     {
       "id": "github",
@@ -119,7 +119,7 @@
       "id": "rss",
       "label": "Configured RSS / Atom feeds",
       "enabled": true,
-      "rows": 1
+      "rows": 2
     },
     {
       "id": "firstParty",
@@ -135,8 +135,8 @@
     }
   ],
   "totals": {
-    "rawRecords": 1499,
-    "complaintRecords": 215,
+    "rawRecords": 1494,
+    "complaintRecords": 220,
     "opportunities": 37
   },
   "errors": [],
@@ -150,7 +150,7 @@
       "breakdown": {
         "frequency": 27,
         "intensity": 4,
-        "recency": 14.2,
+        "recency": 14,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -258,7 +258,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 3.3,
+        "recency": 3.2,
         "corroboration": 5,
         "willingnessToPay": 15
       },
@@ -382,7 +382,7 @@
       "breakdown": {
         "frequency": 9,
         "intensity": 4,
-        "recency": 12.9,
+        "recency": 12.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -476,7 +476,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 15,
+        "recency": 14.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -564,7 +564,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 15,
+        "recency": 14.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -652,7 +652,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 10,
-        "recency": 12.2,
+        "recency": 12,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -726,48 +726,41 @@
       "tier": "opportunity"
     },
     {
-      "id": "dev-workflow-we-are-entering-the-software-singularity",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "We are entering the software singularity",
+      "id": "invoice-export-quickbooks-reconnect-can-keep-serving-the-old-ac",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "QuickBooks reconnect can keep serving the old access token",
       "score": 29,
       "breakdown": {
-        "frequency": 6,
+        "frequency": 3,
         "intensity": 6,
-        "recency": 11.6,
+        "recency": 14.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
-      "mentions": 2,
+      "mentions": 1,
       "sources": [
-        "hn"
+        "github"
       ],
       "signals": [
         "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-24T10:12:01.000Z",
+      "lastSeen": "2026-12-31T07:18:55.000Z",
       "evidence": [
         {
-          "title": "We are entering the software singularity",
-          "url": "https://news.ycombinator.com/item?id=51029896",
-          "source": "hn",
-          "createdAt": "2026-12-23T22:27:09.000Z",
-          "excerpt": "Just yesterday Opus 5.6 suggested commenting out a failing test so the CI pipeline would succeed. What’s singular is the collective grand delusion."
-        },
-        {
-          "title": "We are entering the software singularity",
-          "url": "https://news.ycombinator.com/item?id=51035589",
-          "source": "hn",
-          "createdAt": "2026-12-24T10:12:01.000Z",
-          "excerpt": "I see your first paragraph at my company, and it annoys me so much. People spend more time complaining the CI pipeline is slow/buggy and trying to find who should fix it than they would spend asking Claude what the issue"
+          "title": "QuickBooks reconnect can keep serving the old access token",
+          "url": "https://github.com/alzproducts/alz-core/issues/1835",
+          "source": "github",
+          "createdAt": "2026-12-31T07:18:55.000Z",
+          "excerpt": "Short name: qb-reconnect-old-access-token Type: bug-fix ## Goal After a QuickBooks reconnect, alz-core never hands out an access token that was granted under the replaced connection. ## Context * Found by the advanced su"
         }
       ],
       "opportunityCard": {
         "version": 1,
         "dimensions": {
-          "demand": 5,
-          "urgency": 5,
+          "demand": 4,
+          "urgency": 6,
           "feasibility": 2,
           "monetization": 0,
           "confidence": 4,
@@ -778,7 +771,7 @@
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
         "total": 32,
-        "audience": "unknown",
+        "audience": "ops",
         "validation": "interview",
         "riskFlags": [
           "single-source",
@@ -787,24 +780,24 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "59jop2:v1",
+      "cardKey": "12tbtrb:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "indie-dev",
+        "persona": "bookkeeper",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「We are entering the software singularity」：给独立开发者把这个老出错的环节做稳",
-          "en": "Re: \"We are entering the software singularity\" — make this failing step reliable for indie developers"
+          "zh": "关于「QuickBooks reconnect can keep serving the old access token」：给代账会计和管报销的财务把这个老出错的环节做稳",
+          "en": "Re: \"QuickBooks reconnect can keep serving the old ac\" — make this failing step reliable for bookkeepers and finance staff"
         },
         "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
         },
         "why": {
-          "zh": "公开讨论里有人在问「We are entering the software singularity」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"We are entering the software singularity\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「QuickBooks reconnect can keep serving the old access token」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"QuickBooks reconnect can keep serving the old access token\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -908,7 +901,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.8,
+        "recency": 14.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -981,6 +974,94 @@
       "tier": "opportunity"
     },
     {
+      "id": "dev-workflow-we-are-entering-the-software-singularity",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "We are entering the software singularity",
+      "score": 28,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 6,
+        "recency": 11.4,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "hn"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-24T10:12:01.000Z",
+      "evidence": [
+        {
+          "title": "We are entering the software singularity",
+          "url": "https://news.ycombinator.com/item?id=51029896",
+          "source": "hn",
+          "createdAt": "2026-12-23T22:27:09.000Z",
+          "excerpt": "Just yesterday Opus 5.6 suggested commenting out a failing test so the CI pipeline would succeed. What’s singular is the collective grand delusion."
+        },
+        {
+          "title": "We are entering the software singularity",
+          "url": "https://news.ycombinator.com/item?id=51035589",
+          "source": "hn",
+          "createdAt": "2026-12-24T10:12:01.000Z",
+          "excerpt": "I see your first paragraph at my company, and it annoys me so much. People spend more time complaining the CI pipeline is slow/buggy and trying to find who should fix it than they would spend asking Claude what the issue"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 5,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "59jop2:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "indie-dev",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「We are entering the software singularity」：给独立开发者把这个老出错的环节做稳",
+          "en": "Re: \"We are entering the software singularity\" — make this failing step reliable for indie developers"
+        },
+        "who": {
+          "zh": "独立开发者",
+          "en": "indie developers"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「We are entering the software singularity」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"We are entering the software singularity\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "dev-workflow-be-careful-you-cannot-trust-vibe-coded-projects-",
       "nicheId": "dev-workflow",
       "nicheLabel": "Developer workflow and integration friction",
@@ -989,7 +1070,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.2,
+        "recency": 14.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1070,7 +1151,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14,
+        "recency": 13.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1143,87 +1224,6 @@
       "tier": "opportunity"
     },
     {
-      "id": "support-transcripts-cannot-add-unifi-intercom-g3",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "Cannot add UniFi Intercom G3",
-      "score": 28,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 13.5,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-28T07:31:19.000Z",
-      "evidence": [
-        {
-          "title": "Cannot add UniFi Intercom G3",
-          "url": "https://github.com/steffjenl/com-homey-unifiprotect/issues/88",
-          "source": "github",
-          "createdAt": "2026-12-28T07:31:19.000Z",
-          "excerpt": "**Describe the bug** The Intercom G3 in my UniFi setup is not discovered, even though it is exposed through the access API correctly **To Reproduce** Steps to reproduce the behavior: - Try to add new device - Select UniF"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "wgiy6m:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Cannot add UniFi Intercom G3」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"Cannot add UniFi Intercom G3\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Cannot add UniFi Intercom G3」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Cannot add UniFi Intercom G3\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
       "id": "scheduling-booking-management",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -1232,7 +1232,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 15,
+        "recency": 14.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1305,6 +1305,168 @@
       "tier": "lead"
     },
     {
+      "id": "scheduling-us06-cancel-appointment",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "US06 - Cancel Appointment",
+      "score": 27,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 4,
+        "recency": 14.9,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-31T09:27:18.000Z",
+      "evidence": [
+        {
+          "title": "US06 - Cancel Appointment",
+          "url": "https://github.com/Saibabaclg/Online-Hospital-Appointment-Management-System/issues/6",
+          "source": "github",
+          "createdAt": "2026-12-31T09:27:18.000Z",
+          "excerpt": "### User Story As a patient, I want to cancel my appointment, so that I can free the appointment slot when needed. ### Priority High ### Status Backlog"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "vjvmct:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「US06 - Cancel Appointment」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"US06 - Cancel Appointment\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「US06 - Cancel Appointment」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"US06 - Cancel Appointment\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "support-transcripts-cannot-add-unifi-intercom-g3",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "Cannot add UniFi Intercom G3",
+      "score": 27,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 13.4,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-28T07:31:19.000Z",
+      "evidence": [
+        {
+          "title": "Cannot add UniFi Intercom G3",
+          "url": "https://github.com/steffjenl/com-homey-unifiprotect/issues/88",
+          "source": "github",
+          "createdAt": "2026-12-28T07:31:19.000Z",
+          "excerpt": "**Describe the bug** The Intercom G3 in my UniFi setup is not discovered, even though it is exposed through the access API correctly **To Reproduce** Steps to reproduce the behavior: - Try to add new device - Select UniF"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "wgiy6m:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Cannot add UniFi Intercom G3」：给客服团队把这个老出错的环节做稳",
+          "en": "Re: \"Cannot add UniFi Intercom G3\" — make this failing step reliable for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Cannot add UniFi Intercom G3」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Cannot add UniFi Intercom G3\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
       "id": "dev-workflow-backdoor-in-upstream-anacron-since-dec-2025",
       "nicheId": "dev-workflow",
       "nicheLabel": "Developer workflow and integration friction",
@@ -1313,7 +1475,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 12,
+        "recency": 11.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1394,7 +1556,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 11.9,
+        "recency": 11.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1475,7 +1637,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.3,
+        "recency": 14.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1556,7 +1718,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 14.2,
+        "recency": 14.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1642,7 +1804,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 14.3,
+        "recency": 14.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2971,92 +3133,6 @@
       "tier": "lead"
     },
     {
-      "id": "solo-crm-end-of-an-era",
-      "nicheId": "solo-crm",
-      "nicheLabel": "CRM complexity for solo founders",
-      "title": "End of an Era",
-      "score": 24,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 12.7,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "hn"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-26T13:59:37.000Z",
-      "evidence": [
-        {
-          "title": "End of an Era",
-          "url": "https://news.ycombinator.com/item?id=51059557",
-          "source": "hn",
-          "createdAt": "2026-12-26T10:30:45.000Z",
-          "excerpt": "I think software developers have been running mostly business accountability-free for the past 2 decades and now they feel \"lost\" because finally companies can pay for outcomes, not technical mastery. I paid 4,000 euros "
-        },
-        {
-          "title": "End of an Era",
-          "url": "https://news.ycombinator.com/item?id=51061061",
-          "source": "hn",
-          "createdAt": "2026-12-26T13:59:37.000Z",
-          "excerpt": "Spot on, from top to bottom I'll add that if any corporation spends more in a monthly subscription for a SAAS than the time it takes to replicate it, they're throwing money away. And I am talking about Slack, Jira, Sales"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "solo",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "mp2qbp:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "solo-founder",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「End of an Era」：给一个人干全部活的独立创业者把这个麻烦解决掉",
-          "en": "Re: \"End of an Era\" — remove this friction for solo founders doing everything themselves"
-        },
-        "who": {
-          "zh": "一个人干全部活的独立创业者",
-          "en": "solo founders doing everything themselves"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「End of an Era」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"End of an Era\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
       "id": "dev-workflow-opus-disagreed-with-my-decisions-changed-my-proj",
       "nicheId": "dev-workflow",
       "nicheLabel": "Developer workflow and integration friction",
@@ -3065,7 +3141,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 12.2,
+        "recency": 12,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3218,92 +3294,11 @@
         }
       },
       "tier": "lead"
-    },
-    {
-      "id": "scheduling-3-create-a-booking-without-double-booking",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "3. Create a booking without double booking",
-      "score": 24,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 4,
-        "recency": 12,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "churn"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-25T06:53:12.000Z",
-      "evidence": [
-        {
-          "title": "3. Create a booking without double booking",
-          "url": "https://github.com/nehal-native/uzi-testplayground/issues/3",
-          "source": "github",
-          "createdAt": "2026-12-25T06:53:12.000Z",
-          "excerpt": "Depends on #2 ## Goal Two clients can't book one artist at the same time. ## Scope - Create and list bookings - Booked time disappears from free slots ## Out of scope Payment, reschedule, cancel. ## Done when - [ ] An ov"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 3,
-          "urgency": 5,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 28,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1krghxk:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「3. Create a booking without double booking」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"3. Create a booking without double booking\" — make this failing step reliable for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「3. Create a booking without double booking」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"3. Create a booking without double booking\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
     }
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2026-12-31T06:14:58.463Z",
+    "at": "2026-12-31T14:29:55.115Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -3326,7 +3321,7 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2026-12-31T06:15:07.006Z",
+    "at": "2026-12-31T14:30:04.781Z",
     "model": "hy-mt2-plus",
     "status": "partial",
     "enabled": true,
@@ -3350,14 +3345,14 @@
   "ideaSummary": {
     "version": 4,
     "model": "hy-mt2-plus",
-    "at": "2026-12-31T06:15:30.431Z",
+    "at": "2026-12-31T14:30:25.997Z",
     "enabled": true,
     "status": "partial",
     "total": 37,
     "cached": 1,
     "generated": 0,
-    "templated": 13,
-    "leads": 23,
+    "templated": 12,
+    "leads": 24,
     "requests": 0,
     "errors": [
       "HTTP 402",

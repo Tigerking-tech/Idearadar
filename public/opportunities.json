@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T23:37:58.266Z",
+  "generatedAt": "2026-12-31T06:13:33.240Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
     "version": 2,
     "rejected": 1,
     "pinned": 0,
-    "cards": 40,
-    "activeNiches": 10
+    "cards": 37,
+    "activeNiches": 9
   },
   "recall": {
-    "method": "legacy",
-    "methodVersion": 1,
-    "verdict": "fallback",
+    "method": "relevance",
+    "methodVersion": 2,
+    "verdict": "adopt",
     "topicScope": "any",
     "nicheMetrics": [
       {
         "niche": "everyday-money",
-        "method": "legacy",
+        "method": "relevance",
         "raw": 40,
         "itemCount": 36,
         "recallTitleRate": 0.25,
@@ -26,7 +26,7 @@
       },
       {
         "niche": "pet-and-home-care",
-        "method": "legacy",
+        "method": "relevance",
         "raw": 26,
         "itemCount": 21,
         "recallTitleRate": 0.34615384615384615,
@@ -34,7 +34,7 @@
       },
       {
         "niche": "local-service-booking",
-        "method": "legacy",
+        "method": "relevance",
         "raw": 41,
         "itemCount": 33,
         "recallTitleRate": 0.6341463414634146,
@@ -42,7 +42,7 @@
       },
       {
         "niche": "personal-admin",
-        "method": "legacy",
+        "method": "relevance",
         "raw": 41,
         "itemCount": 32,
         "recallTitleRate": 0.7560975609756098,
@@ -50,51 +50,43 @@
       },
       {
         "niche": "solo-crm",
-        "method": "legacy",
+        "method": "relevance",
         "raw": 246,
-        "itemCount": 20,
-        "recallTitleRate": 0.07723577235772358,
-        "finalTitleRate": 0.15
+        "itemCount": 6,
+        "recallTitleRate": 0.491869918699187,
+        "finalTitleRate": 0.6666666666666666
       },
       {
         "niche": "invoice-export",
-        "method": "legacy",
-        "raw": 218,
-        "itemCount": 20,
-        "recallTitleRate": 0.15137614678899083,
-        "finalTitleRate": 0.15
+        "method": "relevance",
+        "raw": 225,
+        "itemCount": 11,
+        "recallTitleRate": 0.5377777777777778,
+        "finalTitleRate": 0.6363636363636364
       },
       {
         "niche": "support-transcripts",
-        "method": "legacy",
-        "raw": 240,
-        "itemCount": 15,
-        "recallTitleRate": 0.13333333333333333,
-        "finalTitleRate": 0.2
+        "method": "relevance",
+        "raw": 238,
+        "itemCount": 8,
+        "recallTitleRate": 0.5294117647058824,
+        "finalTitleRate": 0.75
       },
       {
         "niche": "scheduling",
-        "method": "legacy",
-        "raw": 242,
-        "itemCount": 17,
-        "recallTitleRate": 0.09917355371900827,
-        "finalTitleRate": 0
+        "method": "relevance",
+        "raw": 250,
+        "itemCount": 16,
+        "recallTitleRate": 0.624,
+        "finalTitleRate": 0.75
       },
       {
         "niche": "dev-workflow",
-        "method": "legacy",
-        "raw": 217,
-        "itemCount": 16,
-        "recallTitleRate": 0.09216589861751152,
-        "finalTitleRate": 0.125
-      },
-      {
-        "niche": "auto-6c3c0d95be",
-        "method": "legacy",
-        "raw": 126,
-        "itemCount": 1,
-        "recallTitleRate": 0.007936507936507936,
-        "finalTitleRate": 0
+        "method": "relevance",
+        "raw": 216,
+        "itemCount": 9,
+        "recallTitleRate": 0.4398148148148148,
+        "finalTitleRate": 0.4444444444444444
       }
     ]
   },
@@ -103,7 +95,7 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 606
+      "rows": 619
     },
     {
       "id": "so",
@@ -127,7 +119,7 @@
       "id": "rss",
       "label": "Configured RSS / Atom feeds",
       "enabled": true,
-      "rows": 2
+      "rows": 1
     },
     {
       "id": "firstParty",
@@ -143,12 +135,120 @@
     }
   ],
   "totals": {
-    "rawRecords": 1487,
-    "complaintRecords": 230,
-    "opportunities": 40
+    "rawRecords": 1499,
+    "complaintRecords": 215,
+    "opportunities": 37
   },
   "errors": [],
   "items": [
+    {
+      "id": "scheduling-appointment-booking",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Appointment Booking",
+      "score": 50,
+      "breakdown": {
+        "frequency": 27,
+        "intensity": 4,
+        "recency": 14.2,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 9,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-29T15:55:51.000Z",
+      "evidence": [
+        {
+          "title": "Appointment Booking",
+          "url": "https://github.com/AjayK-Yadav/Hospital-Management-System/issues/3",
+          "source": "github",
+          "createdAt": "2026-12-02T06:43:01.000Z",
+          "excerpt": "Develop a feature that allows patients to book, cancel and view appointments with doctors."
+        },
+        {
+          "title": "Appointment Booking",
+          "url": "https://github.com/umana200525/hospital-management-system/issues/3",
+          "source": "github",
+          "createdAt": "2026-12-02T07:14:28.000Z",
+          "excerpt": "Allow patients to book, view and cancel doctor appointments online."
+        },
+        {
+          "title": "Appointment Booking",
+          "url": "https://github.com/JayasriM2005/hospital-management-system/issues/4",
+          "source": "github",
+          "createdAt": "2026-12-11T07:13:39.000Z",
+          "excerpt": "Develop the appointment booking module for the Hospital Management System. Tasks: - Book new patient appointments. - Select doctor for appointments. - Set appointment date and time. - View appointment details. - Edit and"
+        },
+        {
+          "title": "Appointment booking",
+          "url": "https://github.com/natnael340/Adey/issues/122",
+          "source": "github",
+          "createdAt": "2026-12-29T15:55:51.000Z",
+          "excerpt": "## Why Already promised on the landing page. ## What it must have - Services, length, price, staff and opening hours - Offer free times, book, move and cancel - No double bookings - Clear time zones ## Done when A salon "
+        },
+        {
+          "title": "Appointment booking",
+          "url": "https://github.com/natnael340/Adey/issues/122",
+          "source": "github",
+          "createdAt": "2026-12-29T15:55:51.000Z",
+          "excerpt": "## Why Already promised on the landing page. ## What it must have - Services, length, price, staff and opening hours - Offer free times, book, move and cancel - No double bookings - Clear time zones ## Done when A salon "
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 10,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 7,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 50,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1kqa2le:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Appointment Booking」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Appointment Booking\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Appointment Booking」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Appointment Booking\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
     {
       "id": "invoice-export-so-all-software-is-free-as-in-money-now",
       "nicheId": "invoice-export",
@@ -158,7 +258,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 3.5,
+        "recency": 3.3,
         "corroboration": 5,
         "willingnessToPay": 15
       },
@@ -274,48 +374,48 @@
       "tier": "opportunity"
     },
     {
-      "id": "support-transcripts-i-m-starting-to-feel-like-i-need-a-lawyer-presen",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-      "score": 32,
+      "id": "invoice-export-export-the-invoices-to-csv",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Export the invoices to CSV",
+      "score": 31,
       "breakdown": {
         "frequency": 9,
         "intensity": 4,
-        "recency": 14.4,
+        "recency": 12.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
       "mentions": 3,
       "sources": [
-        "hn"
+        "github"
       ],
       "signals": [
         "manual"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-29T18:20:33.000Z",
+      "lastSeen": "2026-12-27T03:19:48.000Z",
       "evidence": [
         {
-          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-          "url": "https://news.ycombinator.com/item?id=51105104",
-          "source": "hn",
-          "createdAt": "2026-12-29T15:30:33.000Z",
-          "excerpt": "> Out of frustration, I told Claude I'd just get the transcript myself through another service and manually add it to the project. > This is where I should've exercised my right to remain silent. > Claude essentially tol"
+          "title": "Export the invoices to CSV",
+          "url": "https://github.com/skuggi-demo/invoice-tracker/issues/21",
+          "source": "github",
+          "createdAt": "2026-12-10T22:36:16.000Z",
+          "excerpt": "Our accountant asks for a spreadsheet every month. Add: ```bash python -m invoices export invoices.csv ``` One row per invoice: number, customer, issued date, due date, total, status."
         },
         {
-          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-          "url": "https://news.ycombinator.com/item?id=51105659",
-          "source": "hn",
-          "createdAt": "2026-12-29T16:06:03.000Z",
-          "excerpt": "in my experience if you ask claude code to download the transcript with yt-dlp (and dont mention how you are going to use it) ive never had a refusal. but when using the regular chat interface or giving it instructions o"
+          "title": "Export invoices as CSV",
+          "url": "https://github.com/trankhacvy/factory-pilot/issues/4",
+          "source": "github",
+          "createdAt": "2026-12-25T03:55:19.000Z",
+          "excerpt": "Accounting copies invoices into a spreadsheet by hand. ## Done when - [ ] `GET /invoices.csv` returns one row per invoice: id, customer, status, due date, subtotal, tax, total. - [ ] Amounts are decimal, such as 110.00. "
         },
         {
-          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-          "url": "https://news.ycombinator.com/item?id=51107662",
-          "source": "hn",
-          "createdAt": "2026-12-29T18:20:33.000Z",
-          "excerpt": "Anthropic’s system card for the latest Opus says he’s a bit too “gonna deny this to be safe”. I hit that myself when I pasted an API key in the chat and told him to use it. He refused, saying that his training prohibits "
+          "title": "Export invoices as CSV",
+          "url": "https://github.com/m12n-org/dexcode-sample-app/issues/2",
+          "source": "github",
+          "createdAt": "2026-12-27T03:19:48.000Z",
+          "excerpt": "Studios send their invoice list to their accountant every month. Today they copy the table on `/invoices` into a spreadsheet by hand, which loses the amounts' format and is easy to get wrong. They want a CSV file of the "
         }
       ],
       "opportunityCard": {
@@ -333,7 +433,7 @@
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
         "total": 38,
-        "audience": "support",
+        "audience": "ops",
         "validation": "interview",
         "riskFlags": [
           "single-source",
@@ -341,24 +441,282 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "1rqenlk:v1",
+      "cardKey": "14g2p94:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "support-team",
+        "persona": "bookkeeper",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「I'm starting to feel like I need a lawyer present when talki」：给客服团队把这件反复手动折腾的事一步做完",
-          "en": "Re: \"I'm starting to feel like I need a lawyer presen\" — turn this repeated manual chore into one step for support teams"
+          "zh": "关于「Export the invoices to CSV」：给代账会计和管报销的财务把这件反复手动折腾的事一步做完",
+          "en": "Re: \"Export the invoices to CSV\" — turn this repeated manual chore into one step for bookkeepers and finance staff"
         },
         "who": {
-          "zh": "客服团队",
-          "en": "support teams"
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
         },
         "why": {
-          "zh": "公开讨论里有人在问「I'm starting to feel like I need a lawyer present when talki」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"I'm starting to feel like I need a lawyer present when talki\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Export the invoices to CSV」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Export the invoices to CSV\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "scheduling-appointment-scheduling",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Appointment Scheduling",
+      "score": 30,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 4,
+        "recency": 15,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-31T05:22:43.000Z",
+      "evidence": [
+        {
+          "title": "Appointment Scheduling",
+          "url": "https://github.com/Gaurav900/Health-Care-System/issues/3",
+          "source": "github",
+          "createdAt": "2026-12-31T05:22:43.000Z",
+          "excerpt": "Problems with booking, cancelling, and managing doctor appointments."
+        },
+        {
+          "title": "Appointment Scheduling",
+          "url": "https://github.com/Gaurav900/Health-Care-System/issues/3",
+          "source": "github",
+          "createdAt": "2026-12-31T05:22:43.000Z",
+          "excerpt": "Problems with booking, cancelling, and managing doctor appointments."
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1mjc4gy:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Appointment Scheduling」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Appointment Scheduling\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Appointment Scheduling」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Appointment Scheduling\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "scheduling-appointment-scheduling-issue",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Appointment Scheduling Issue",
+      "score": 30,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 4,
+        "recency": 15,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-31T05:28:55.000Z",
+      "evidence": [
+        {
+          "title": "Appointment Scheduling Issue",
+          "url": "https://github.com/Chirantar3004/Health-Care-System/issues/3",
+          "source": "github",
+          "createdAt": "2026-12-31T05:28:55.000Z",
+          "excerpt": "Patients may face problems booking, cancelling, or rescheduling doctor appointments. The system should provide an easy appointment management facility."
+        },
+        {
+          "title": "Appointment Scheduling Issue",
+          "url": "https://github.com/Chirantar3004/Health-Care-System/issues/3",
+          "source": "github",
+          "createdAt": "2026-12-31T05:28:55.000Z",
+          "excerpt": "Patients may face problems booking, cancelling, or rescheduling doctor appointments. The system should provide an easy appointment management facility."
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "18y4wd4:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Appointment Scheduling Issue」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Appointment Scheduling Issue\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Appointment Scheduling Issue」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Appointment Scheduling Issue\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "scheduling-d1-scheduling",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "D1: Scheduling",
+      "score": 30,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 10,
+        "recency": 12.2,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken",
+        "manual"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-25T15:04:16.000Z",
+      "evidence": [
+        {
+          "title": "D1: Scheduling",
+          "url": "https://github.com/puneeth-grinds/devOps-Lab/issues/186",
+          "source": "github",
+          "createdAt": "2026-12-25T15:04:16.000Z",
+          "excerpt": "## Description Allow the scanner to run automatically on an interval instead of manually every time. network hiccup) doesn't crash the whole process"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 6,
+          "urgency": 5,
+          "feasibility": 6,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 42,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "2rreje:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「D1: Scheduling」：给天天排期、约时间的人把这件反复手动折腾的事一步做完",
+          "en": "Re: \"D1: Scheduling\" — turn this repeated manual chore into one step for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「D1: Scheduling」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"D1: Scheduling\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -376,7 +734,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 6,
-        "recency": 11.7,
+        "recency": 11.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -447,249 +805,6 @@
         "why": {
           "zh": "公开讨论里有人在问「We are entering the software singularity」，现有做法还不省心；具体价值需点开原帖判断。",
           "en": "Someone raised \"We are entering the software singularity\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "auto-6c3c0d95be-one-failed-read-of-the-organization-s-market-mak",
-      "nicheId": "auto-6c3c0d95be",
-      "nicheLabel": "宠物寄养",
-      "title": "One failed read of the organization's market makes the whole status board fail",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.8,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-30T14:56:10.000Z",
-      "evidence": [
-        {
-          "title": "One failed read of the organization's market makes the whole status board fail",
-          "url": "https://github.com/sentdm-examples/10dlc-onboarding/issues/11",
-          "source": "github",
-          "createdAt": "2026-12-30T14:56:10.000Z",
-          "excerpt": "## Summary The status board reads every market with GET requests and keeps going when one read fails: a failed read of a sender profile's market gives a row with an `error` text, and the other rows are still shown. The o"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "unknown",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "kurlr3:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "general",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「One failed read of the organization's market makes the whole」：给有这类麻烦的人把这个老出错的环节做稳",
-          "en": "Re: \"One failed read of the organization's market mak\" — make this failing step reliable for people running into this"
-        },
-        "who": {
-          "zh": "有这类麻烦的人",
-          "en": "people running into this"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「One failed read of the organization's market makes the whole」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"One failed read of the organization's market makes the whole\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "dev-workflow-packages-silpo-oauth-2-1-client-encrypted-tokens",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "packages/silpo: OAuth 2.1 client, encrypted tokens, default-deny allowlist, cart diff and undo",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-30T23:35:14.000Z",
-      "evidence": [
-        {
-          "title": "packages/silpo: OAuth 2.1 client, encrypted tokens, default-deny allowlist, cart diff and undo",
-          "url": "https://github.com/mrRedSun/refood/issues/16",
-          "source": "github",
-          "createdAt": "2026-12-30T23:35:14.000Z",
-          "excerpt": "## Goal Build `packages/silpo`, the only code that talks to Silpo's MCP server at `https://mcp.silpo.ua/mcp`: a Member-owned OAuth 2.1 connection with encrypted tokens and crash-safe refresh, a default-deny tool allowlis"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "unknown",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "x3rywe:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "indie-dev",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「packages/silpo: OAuth 2.1 client, encrypted tokens, default-」：给独立开发者把这个老出错的环节做稳",
-          "en": "Re: \"packages/silpo: OAuth 2.1 client, encrypted toke\" — make this failing step reliable for indie developers"
-        },
-        "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「packages/silpo: OAuth 2.1 client, encrypted tokens, default-」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"packages/silpo: OAuth 2.1 client, encrypted tokens, default-\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "invoice-export-splitpro-refuses-a-repayment-that-covers-several",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "SplitPro refuses a repayment that covers several people",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-30T21:51:53.000Z",
-      "evidence": [
-        {
-          "title": "SplitPro refuses a repayment that covers several people",
-          "url": "https://github.com/abhijeet-reddy/master-of-coin/issues/370",
-          "source": "github",
-          "createdAt": "2026-12-30T21:51:53.000Z",
-          "excerpt": "## What happens A payment that covers two or more people on SplitPro is not synced. The sync fails with \"SplitPro allows one payer per expense, but 2 people paid for this one\", and the split shows as Failed. Splitwise ta"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1ytxu06:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "bookkeeper",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「SplitPro refuses a repayment that covers several people」：给代账会计和管报销的财务把这个老出错的环节做稳",
-          "en": "Re: \"SplitPro refuses a repayment that covers several\" — make this failing step reliable for bookkeepers and finance staff"
-        },
-        "who": {
-          "zh": "代账会计和管报销的财务",
-          "en": "bookkeepers and finance staff"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「SplitPro refuses a repayment that covers several people」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"SplitPro refuses a repayment that covers several people\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -793,7 +908,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.9,
+        "recency": 14.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -866,735 +981,6 @@
       "tier": "opportunity"
     },
     {
-      "id": "scheduling-the-setup-texts-of-the-adapters-name-what-the-se",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "The setup texts of the adapters name what the services have today",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.5,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-30T01:42:18.000Z",
-      "evidence": [
-        {
-          "title": "The setup texts of the adapters name what the services have today",
-          "url": "https://github.com/getsphericon/integrations/issues/67",
-          "source": "github",
-          "createdAt": "2026-12-30T01:42:18.000Z",
-          "excerpt": "> *This was generated by AI during triage.* ## Agent Brief **Category:** bug **Summary:** The setup texts of some adapters name menu paths the service no longer has, or promise what does not hold. **Current behavior:** F"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "ymeeci:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「The setup texts of the adapters name what the services have 」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"The setup texts of the adapters name what the se\" — make this failing step reliable for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「The setup texts of the adapters name what the services have 」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"The setup texts of the adapters name what the services have \" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "solo-crm-changing-the-attendees-of-a-meeting-removes-its-",
-      "nicheId": "solo-crm",
-      "nicheLabel": "CRM complexity for solo founders",
-      "title": "Changing the attendees of a meeting removes its linked contacts when Shared Activities is on",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.9,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-30T20:54:07.000Z",
-      "evidence": [
-        {
-          "title": "Changing the attendees of a meeting removes its linked contacts when Shared Activities is on",
-          "url": "https://github.com/BlueRival/gimble-salesforce-connector/issues/58",
-          "source": "github",
-          "createdAt": "2026-12-30T20:54:07.000Z",
-          "excerpt": "Type: bug. With Shared Activities on, Salesforce also stores the contacts an event is about as `EventRelation` rows (`IsParent: true`, `Status: null`), next to the invitees (`IsInvitee: true`, a status). `attending` in `"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "solo",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "e51461:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "solo-founder",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Changing the attendees of a meeting removes its linked conta」：给一个人干全部活的独立创业者把这个老出错的环节做稳",
-          "en": "Re: \"Changing the attendees of a meeting removes its \" — make this failing step reliable for solo founders doing everything themselves"
-        },
-        "who": {
-          "zh": "一个人干全部活的独立创业者",
-          "en": "solo founders doing everything themselves"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Changing the attendees of a meeting removes its linked conta」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Changing the attendees of a meeting removes its linked conta\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "solo-crm-direct-writes-can-be-sent-twice-after-a-network-",
-      "nicheId": "solo-crm",
-      "nicheLabel": "CRM complexity for solo founders",
-      "title": "Direct writes can be sent twice after a network failure",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.9,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-30T20:19:24.000Z",
-      "evidence": [
-        {
-          "title": "Direct writes can be sent twice after a network failure",
-          "url": "https://github.com/bct8925/sftools/issues/184",
-          "source": "github",
-          "createdAt": "2026-12-30T20:19:24.000Z",
-          "excerpt": "#179 covers the same problem for requests that go through the proxy. The user is told that it may have gone through. ## Current Behavior When a direct request fails with a network error, sftools checks whether it can rea"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "solo",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "dmu8ev:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "solo-founder",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Direct writes can be sent twice after a network failure」：给一个人干全部活的独立创业者把这个老出错的环节做稳",
-          "en": "Re: \"Direct writes can be sent twice after a network \" — make this failing step reliable for solo founders doing everything themselves"
-        },
-        "who": {
-          "zh": "一个人干全部活的独立创业者",
-          "en": "solo founders doing everything themselves"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Direct writes can be sent twice after a network failure」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Direct writes can be sent twice after a network failure\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "solo-crm-internal-trimsuffixtoend-panics-with-slice-bound",
-      "nicheId": "solo-crm",
-      "nicheLabel": "CRM complexity for solo founders",
-      "title": "internal.TrimSuffixToEnd panics with slice bounds out of range when suffix is absent",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.9,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-30T19:55:54.000Z",
-      "evidence": [
-        {
-          "title": "internal.TrimSuffixToEnd panics with slice bounds out of range when suffix is absent",
-          "url": "https://github.com/ForceCLI/force-md/issues/251",
-          "source": "github",
-          "createdAt": "2026-12-30T19:55:54.000Z",
-          "excerpt": "Thanks for maintaining `force-md` — it's a really handy CLI for working with Salesforce metadata XML. ### Bug `internal.TrimSuffixToEnd` in `internal/strings.go:6-8` slices `s` directly with the result of `strings.LastIn"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "solo",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1a92icc:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "solo-founder",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「internal.TrimSuffixToEnd panics with slice bounds out of ran」：给一个人干全部活的独立创业者把这个老出错的环节做稳",
-          "en": "Re: \"internal.TrimSuffixToEnd panics with slice bound\" — make this failing step reliable for solo founders doing everything themselves"
-        },
-        "who": {
-          "zh": "一个人干全部活的独立创业者",
-          "en": "solo founders doing everything themselves"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「internal.TrimSuffixToEnd panics with slice bounds out of ran」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"internal.TrimSuffixToEnd panics with slice bounds out of ran\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "solo-crm-query-keeps-saved-rows-marked-as-unsaved-after-a",
-      "nicheId": "solo-crm",
-      "nicheLabel": "CRM complexity for solo founders",
-      "title": "Query keeps saved rows marked as unsaved after a partial save",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-30T21:28:13.000Z",
-      "evidence": [
-        {
-          "title": "Query keeps saved rows marked as unsaved after a partial save",
-          "url": "https://github.com/bct8925/sftools/issues/205",
-          "source": "github",
-          "createdAt": "2026-12-30T21:28:13.000Z",
-          "excerpt": "The user can't tell which rows need fixing. ## Current Behavior The unsaved marks are cleared only if every row saves. If one row fails, all of them stay marked, and the next save sends the saved rows again. Run a query "
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "solo",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "x320nu:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "solo-founder",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Query keeps saved rows marked as unsaved after a partial sav」：给一个人干全部活的独立创业者把这个老出错的环节做稳",
-          "en": "Re: \"Query keeps saved rows marked as unsaved after a\" — make this failing step reliable for solo founders doing everything themselves"
-        },
-        "who": {
-          "zh": "一个人干全部活的独立创业者",
-          "en": "solo founders doing everything themselves"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Query keeps saved rows marked as unsaved after a partial sav」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Query keeps saved rows marked as unsaved after a partial sav\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "solo-crm-redesign-the-organization-overview-around-the-cu",
-      "nicheId": "solo-crm",
-      "nicheLabel": "CRM complexity for solo founders",
-      "title": "Redesign the organization overview around the customer",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-30T21:17:16.000Z",
-      "evidence": [
-        {
-          "title": "Redesign the organization overview around the customer",
-          "url": "https://github.com/datum-cloud/staff-portal/issues/1066",
-          "source": "github",
-          "createdAt": "2026-12-30T21:17:16.000Z",
-          "excerpt": "Staff open an organization to understand the customer: who they are, who looks after them, how they pay and what they've asked for. The overview answers \"what is broken?\" instead, and customer details sit in the last car"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "solo",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1ry3a0m:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "solo-founder",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Redesign the organization overview around the customer」：给一个人干全部活的独立创业者把这个老出错的环节做稳",
-          "en": "Re: \"Redesign the organization overview around the cu\" — make this failing step reliable for solo founders doing everything themselves"
-        },
-        "who": {
-          "zh": "一个人干全部活的独立创业者",
-          "en": "solo founders doing everything themselves"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Redesign the organization overview around the customer」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Redesign the organization overview around the customer\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "solo-crm-try-hubspot-deals-on-a-real-account",
-      "nicheId": "solo-crm",
-      "nicheLabel": "CRM complexity for solo founders",
-      "title": "Try HubSpot deals on a real account",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 15,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-30T22:22:26.000Z",
-      "evidence": [
-        {
-          "title": "Try HubSpot deals on a real account",
-          "url": "https://github.com/getsphericon/integrations/issues/100",
-          "source": "github",
-          "createdAt": "2026-12-30T22:22:26.000Z",
-          "excerpt": "## What to do Try the reading of deals (#77, #93) on a real HubSpot account and correct the adapter where the documentation did not say enough. A record that fails for good is skipped with its reason and does not hold up"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "solo",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1uc1my9:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "solo-founder",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Try HubSpot deals on a real account」：给一个人干全部活的独立创业者把这个老出错的环节做稳",
-          "en": "Re: \"Try HubSpot deals on a real account\" — make this failing step reliable for solo founders doing everything themselves"
-        },
-        "who": {
-          "zh": "一个人干全部活的独立创业者",
-          "en": "solo founders doing everything themselves"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Try HubSpot deals on a real account」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Try HubSpot deals on a real account\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "support-transcripts-false-flag-of-correct-yaml-anchor-breaks-templat",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "false flag of correct yaml anchor breaks template",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.9,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-30T20:51:14.000Z",
-      "evidence": [
-        {
-          "title": "false flag of correct yaml anchor breaks template",
-          "url": "https://github.com/home-assistant/core/issues/200750",
-          "source": "github",
-          "createdAt": "2026-12-30T20:51:14.000Z",
-          "excerpt": "### The problem correct yaml anchor is flagged and because f that template integration fails to intialize ### What version of Home Assistant Core has the issue? 2027.1.0b0 ### What was the last working version of Home As"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "kp8qzg:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「false flag of correct yaml anchor breaks template」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"false flag of correct yaml anchor breaks templat\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「false flag of correct yaml anchor breaks template」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"false flag of correct yaml anchor breaks template\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "support-transcripts-let-go-of-intercom-s-decoder-and-the-camera-s-en",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "Let go of Intercom's decoder and the camera's encoder before the app restarts",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.9,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-30T19:13:29.000Z",
-      "evidence": [
-        {
-          "title": "Let go of Intercom's decoder and the camera's encoder before the app restarts",
-          "url": "https://github.com/GlassworksHQ/glassworks/issues/5539",
-          "source": "github",
-          "createdAt": "2026-12-30T19:13:29.000Z",
-          "excerpt": "When the app restarts itself, it will soon let go of its cameras' and players' video decoders before its process ends (PR to follow). Two kinds of video in the app, and Java crashes, aren't part of that. **Why it matters"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "155lsj7:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Let go of Intercom's decoder and the camera's encoder before」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"Let go of Intercom's decoder and the camera's en\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Let go of Intercom's decoder and the camera's encoder before」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Let go of Intercom's decoder and the camera's encoder before\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
       "id": "dev-workflow-be-careful-you-cannot-trust-vibe-coded-projects-",
       "nicheId": "dev-workflow",
       "nicheLabel": "Developer workflow and integration friction",
@@ -1603,7 +989,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.4,
+        "recency": 14.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1684,7 +1070,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.1,
+        "recency": 14,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1757,10 +1143,91 @@
       "tier": "opportunity"
     },
     {
-      "id": "scheduling-find-what-breaks-in-use-what-can-be-attacked-and",
+      "id": "support-transcripts-cannot-add-unifi-intercom-g3",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "Cannot add UniFi Intercom G3",
+      "score": 28,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 13.5,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-28T07:31:19.000Z",
+      "evidence": [
+        {
+          "title": "Cannot add UniFi Intercom G3",
+          "url": "https://github.com/steffjenl/com-homey-unifiprotect/issues/88",
+          "source": "github",
+          "createdAt": "2026-12-28T07:31:19.000Z",
+          "excerpt": "**Describe the bug** The Intercom G3 in my UniFi setup is not discovered, even though it is exposed through the access API correctly **To Reproduce** Steps to reproduce the behavior: - Try to add new device - Select UniF"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "wgiy6m:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Cannot add UniFi Intercom G3」：给客服团队把这个老出错的环节做稳",
+          "en": "Re: \"Cannot add UniFi Intercom G3\" — make this failing step reliable for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Cannot add UniFi Intercom G3」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Cannot add UniFi Intercom G3\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "scheduling-booking-management",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
-      "title": "Find what breaks in use, what can be attacked, and where personal data goes, in the review of…",
+      "title": "Booking Management",
       "score": 27,
       "breakdown": {
         "frequency": 3,
@@ -1777,14 +1244,14 @@
         "churn"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-30T23:10:36.000Z",
+      "lastSeen": "2026-12-31T05:36:35.000Z",
       "evidence": [
         {
-          "title": "Find what breaks in use, what can be attacked, and where personal data goes, in the review of construction issues",
-          "url": "https://github.com/tacsotai/sotaispace/issues/62",
+          "title": "Booking Management",
+          "url": "https://github.com/prajwalkorde140-collab/Agile-Process-Lab/issues/21",
           "source": "github",
-          "createdAt": "2026-12-30T23:10:36.000Z",
-          "excerpt": "In a trial with a local model, the review at the end of inception passed nine construction issues with one minor finding. Three real problems were still in them: 1. **A cancelled booking blocks its time for good.** The u"
+          "createdAt": "2026-12-31T05:36:35.000Z",
+          "excerpt": "As a Parking Owner, I want to manage customer bookings so that I can track and control parking reservations. - View booking details. - Approve or reject booking requests. - Update booking status. - Cancel bookings when r"
         }
       ],
       "opportunityCard": {
@@ -1811,7 +1278,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "9w8y0t:v1",
+      "cardKey": "173ddz4:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -1819,16 +1286,16 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Find what breaks in use, what can be attacked, and where per」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Find what breaks in use, what can be attacked, a\" — make this failing step reliable for people scheduling appointments"
+          "zh": "关于「Booking Management」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Booking Management\" — make this failing step reliable for people scheduling appointments"
         },
         "who": {
           "zh": "天天排期、约时间的人",
           "en": "people scheduling appointments"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Find what breaks in use, what can be attacked, and where per」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Find what breaks in use, what can be attacked, and where per\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Booking Management」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Booking Management\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -1836,92 +1303,6 @@
         }
       },
       "tier": "lead"
-    },
-    {
-      "id": "invoice-export-invoice-import-scan-and-mark-as-paid-for-sales-i",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "Invoice import: scan and mark as paid for sales invoices and bills",
-      "score": 26,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 14.9,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-30T20:34:36.000Z",
-      "evidence": [
-        {
-          "title": "Invoice import: scan and mark as paid for sales invoices and bills",
-          "url": "https://github.com/jeevan-vj/ledger-craft-app/issues/314",
-          "source": "github",
-          "createdAt": "2026-12-30T20:34:36.000Z",
-          "excerpt": "## Summary Add an optional **Already paid** section to the invoice import review screen on web and mobile. The user reviews the scanned document and, in one request, saves it together with a recorded payment: **money rec"
-        },
-        {
-          "title": "Invoice import: scan and mark as paid for sales invoices and bills",
-          "url": "https://github.com/jeevan-vj/ledger-craft-app/issues/314",
-          "source": "github",
-          "createdAt": "2026-12-30T20:34:36.000Z",
-          "excerpt": "## Summary Add an optional **Already paid** section to the invoice import review screen on web and mobile. The user reviews the scanned document and, in one request, saves it together with a recorded payment: **money rec"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1gdroi5:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "bookkeeper",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Invoice import: scan and mark as paid for sales invoices and」：给代账会计和管报销的财务把这个麻烦解决掉",
-          "en": "Re: \"Invoice import: scan and mark as paid for sales \" — remove this friction for bookkeepers and finance staff"
-        },
-        "who": {
-          "zh": "代账会计和管报销的财务",
-          "en": "bookkeepers and finance staff"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Invoice import: scan and mark as paid for sales invoices and」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Invoice import: scan and mark as paid for sales invoices and\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
     },
     {
       "id": "dev-workflow-backdoor-in-upstream-anacron-since-dec-2025",
@@ -1932,7 +1313,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 12.1,
+        "recency": 12,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2003,6 +1384,340 @@
         }
       },
       "tier": "lead"
+    },
+    {
+      "id": "invoice-export-bug-expense-descriptions-are-missing-from-export",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Bug: Expense descriptions are missing from exported reports",
+      "score": 26,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 11.9,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-24T23:58:25.000Z",
+      "evidence": [
+        {
+          "title": "Bug: Expense descriptions are missing from exported reports",
+          "url": "https://github.com/skj-skj/Money-Swield/issues/2",
+          "source": "github",
+          "createdAt": "2026-12-24T23:58:25.000Z",
+          "excerpt": "Bug: Expense descriptions are missing from exported reports Application: Money Swield Issue: When creating an expense, the application provides a field called \"Description (optional)\". The description is successfully sav"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "15bljyp:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "bookkeeper",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Bug: Expense descriptions are missing from exported reports」：给代账会计和管报销的财务把这个老出错的环节做稳",
+          "en": "Re: \"Bug: Expense descriptions are missing from expor\" — make this failing step reliable for bookkeepers and finance staff"
+        },
+        "who": {
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Bug: Expense descriptions are missing from exported reports」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Bug: Expense descriptions are missing from exported reports\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "scheduling-cancel-an-appointment",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Cancel an appointment",
+      "score": 26,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 4,
+        "recency": 14.3,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-29T18:48:26.000Z",
+      "evidence": [
+        {
+          "title": "Cancel an appointment",
+          "url": "https://github.com/Eduardofagundesfontele/odontogama-scheduling-service/issues/26",
+          "source": "github",
+          "createdAt": "2026-12-29T18:48:26.000Z",
+          "excerpt": "Today an appointment cannot be cancelled, so its time slot stays blocked. - [ ] `PATCH /appointments/{id}/cancel` changes the status to CANCELLED - [ ] Return 404 when the appointment does not exist - [ ] Return 409 when"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "5vh6ql:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Cancel an appointment」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Cancel an appointment\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Cancel an appointment」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Cancel an appointment\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "invoice-export-ready-made-forms-for-quickbooks-online-and-xero",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Ready-made forms for QuickBooks Online and Xero",
+      "score": 25,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 0,
+        "recency": 14.2,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-29T17:05:27.000Z",
+      "evidence": [
+        {
+          "title": "Ready-made forms for QuickBooks Online and Xero",
+          "url": "https://github.com/SamyBaouche/mimic/issues/8",
+          "source": "github",
+          "createdAt": "2026-12-29T17:05:27.000Z",
+          "excerpt": "**Why**: most small businesses use one of the two. Today a person teaches the form once; a ready-made form would work out of the box. **What**: sandbox accounts (QuickBooks developer sandbox, Xero demo company), a learne"
+        },
+        {
+          "title": "Ready-made forms for QuickBooks Online and Xero",
+          "url": "https://github.com/SamyBaouche/mimic/issues/8",
+          "source": "github",
+          "createdAt": "2026-12-29T17:05:27.000Z",
+          "excerpt": "**Why**: most small businesses use one of the two. Today a person teaches the form once; a ready-made form would work out of the box. **What**: sandbox accounts (QuickBooks developer sandbox, Xero demo company), a learne"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 2,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 22,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1a220rk:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "bookkeeper",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Ready-made forms for QuickBooks Online and Xero」：给代账会计和管报销的财务把这个麻烦解决掉",
+          "en": "Re: \"Ready-made forms for QuickBooks Online and Xero\" — remove this friction for bookkeepers and finance staff"
+        },
+        "who": {
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Ready-made forms for QuickBooks Online and Xero」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Ready-made forms for QuickBooks Online and Xero\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "support-transcripts-i-m-starting-to-feel-like-i-need-a-lawyer-presen",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "score": 25,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 0,
+        "recency": 14.3,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "hn"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-29T18:20:33.000Z",
+      "evidence": [
+        {
+          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+          "url": "https://news.ycombinator.com/item?id=51105659",
+          "source": "hn",
+          "createdAt": "2026-12-29T16:06:03.000Z",
+          "excerpt": "in my experience if you ask claude code to download the transcript with yt-dlp (and dont mention how you are going to use it) ive never had a refusal. but when using the regular chat interface or giving it instructions o"
+        },
+        {
+          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+          "url": "https://news.ycombinator.com/item?id=51107662",
+          "source": "hn",
+          "createdAt": "2026-12-29T18:20:33.000Z",
+          "excerpt": "Anthropic’s system card for the latest Opus says he’s a bit too “gonna deny this to be safe”. I hit that myself when I pasted an API key in the chat and told him to use it. He refused, saying that his training prohibits "
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 2,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 22,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1jg9pl2:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「I'm starting to feel like I need a lawyer present when talki」：给客服团队把这个麻烦解决掉",
+          "en": "Re: \"I'm starting to feel like I need a lawyer presen\" — remove this friction for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「I'm starting to feel like I need a lawyer present when talki」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"I'm starting to feel like I need a lawyer present when talki\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
     },
     {
       "id": "everyday-money-good-application-for-tracking-member-subscriptio",
@@ -3264,7 +2979,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 12.8,
+        "recency": 12.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3350,7 +3065,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 12.4,
+        "recency": 12.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3503,11 +3218,92 @@
         }
       },
       "tier": "lead"
+    },
+    {
+      "id": "scheduling-3-create-a-booking-without-double-booking",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "3. Create a booking without double booking",
+      "score": 24,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 4,
+        "recency": 12,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-25T06:53:12.000Z",
+      "evidence": [
+        {
+          "title": "3. Create a booking without double booking",
+          "url": "https://github.com/nehal-native/uzi-testplayground/issues/3",
+          "source": "github",
+          "createdAt": "2026-12-25T06:53:12.000Z",
+          "excerpt": "Depends on #2 ## Goal Two clients can't book one artist at the same time. ## Scope - Create and list bookings - Booked time disappears from free slots ## Out of scope Payment, reschedule, cancel. ## Done when - [ ] An ov"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 28,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1krghxk:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「3. Create a booking without double booking」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"3. Create a booking without double booking\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「3. Create a booking without double booking」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"3. Create a booking without double booking\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
     }
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2026-12-30T23:39:23.329Z",
+    "at": "2026-12-31T06:14:58.463Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -3530,16 +3326,16 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2026-12-30T23:39:33.555Z",
+    "at": "2026-12-31T06:15:07.006Z",
     "model": "hy-mt2-plus",
     "status": "partial",
     "enabled": true,
     "total": 60,
-    "cached": 37,
-    "pending": 23,
+    "cached": 40,
+    "pending": 20,
     "judged": 0,
-    "kept": 40,
-    "rejected": 20,
+    "kept": 37,
+    "rejected": 23,
     "requests": 0,
     "ratioGuard": false,
     "forceKeepIds": 2,
@@ -3554,14 +3350,14 @@
   "ideaSummary": {
     "version": 4,
     "model": "hy-mt2-plus",
-    "at": "2026-12-30T23:40:07.262Z",
+    "at": "2026-12-31T06:15:30.431Z",
     "enabled": true,
     "status": "partial",
-    "total": 40,
+    "total": 37,
     "cached": 1,
     "generated": 0,
-    "templated": 19,
-    "leads": 20,
+    "templated": 13,
+    "leads": 23,
     "requests": 0,
     "errors": [
       "HTTP 402",

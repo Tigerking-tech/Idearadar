@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:31.349Z",
+  "generatedAt": "2026-12-31T23:33:50.218Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
@@ -51,41 +51,41 @@
       {
         "niche": "solo-crm",
         "method": "relevance",
-        "raw": 246,
+        "raw": 240,
         "itemCount": 7,
-        "recallTitleRate": 0.4878048780487805,
+        "recallTitleRate": 0.49166666666666664,
         "finalTitleRate": 0.5714285714285714
       },
       {
         "niche": "invoice-export",
         "method": "relevance",
-        "raw": 223,
-        "itemCount": 12,
-        "recallTitleRate": 0.5381165919282511,
-        "finalTitleRate": 0.6666666666666666
+        "raw": 226,
+        "itemCount": 13,
+        "recallTitleRate": 0.5221238938053098,
+        "finalTitleRate": 0.6923076923076923
       },
       {
         "niche": "support-transcripts",
         "method": "relevance",
-        "raw": 239,
+        "raw": 243,
         "itemCount": 9,
-        "recallTitleRate": 0.5271966527196653,
+        "recallTitleRate": 0.5061728395061729,
         "finalTitleRate": 0.7777777777777778
       },
       {
         "niche": "scheduling",
         "method": "relevance",
-        "raw": 245,
+        "raw": 251,
         "itemCount": 16,
-        "recallTitleRate": 0.636734693877551,
+        "recallTitleRate": 0.5856573705179283,
         "finalTitleRate": 0.75
       },
       {
         "niche": "dev-workflow",
         "method": "relevance",
-        "raw": 217,
+        "raw": 218,
         "itemCount": 9,
-        "recallTitleRate": 0.4377880184331797,
+        "recallTitleRate": 0.44495412844036697,
         "finalTitleRate": 0.4444444444444444
       }
     ]
@@ -95,7 +95,7 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 612
+      "rows": 618
     },
     {
       "id": "so",
@@ -119,7 +119,7 @@
       "id": "rss",
       "label": "Configured RSS / Atom feeds",
       "enabled": true,
-      "rows": 2
+      "rows": 4
     },
     {
       "id": "firstParty",
@@ -135,7 +135,7 @@
     }
   ],
   "totals": {
-    "rawRecords": 1494,
+    "rawRecords": 1502,
     "complaintRecords": 220,
     "opportunities": 37
   },
@@ -150,7 +150,7 @@
       "breakdown": {
         "frequency": 27,
         "intensity": 4,
-        "recency": 14,
+        "recency": 13.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -258,7 +258,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 3.2,
+        "recency": 3,
         "corroboration": 5,
         "willingnessToPay": 15
       },
@@ -382,7 +382,7 @@
       "breakdown": {
         "frequency": 9,
         "intensity": 4,
-        "recency": 12.8,
+        "recency": 12.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -476,7 +476,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 14.8,
+        "recency": 14.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -564,7 +564,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 14.8,
+        "recency": 14.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -652,7 +652,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 10,
-        "recency": 12,
+        "recency": 11.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -734,7 +734,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.9,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -893,87 +893,6 @@
       "tier": "lead"
     },
     {
-      "id": "scheduling-dotted-usernames-produce-false-positives-on-four",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Dotted usernames produce false positives on four sites",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-30T20:34:30.000Z",
-      "evidence": [
-        {
-          "title": "Dotted usernames produce false positives on four sites",
-          "url": "https://github.com/soxoj/maigret/issues/4032",
-          "source": "github",
-          "createdAt": "2026-12-30T20:34:30.000Z",
-          "excerpt": "## Checklist - [x] I'm reporting a bug in Maigret functionality - [x] I've checked for similar bug reports including closed ones - [x] I've checked for pull requests that attempt to fix this bug ## Description ### Enviro"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "t6ewvb:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Dotted usernames produce false positives on four sites」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Dotted usernames produce false positives on four\" — make this failing step reliable for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Dotted usernames produce false positives on four sites」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Dotted usernames produce false positives on four sites\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
       "id": "dev-workflow-we-are-entering-the-software-singularity",
       "nicheId": "dev-workflow",
       "nicheLabel": "Developer workflow and integration friction",
@@ -982,7 +901,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 6,
-        "recency": 11.4,
+        "recency": 11.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1070,7 +989,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.1,
+        "recency": 13.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1143,6 +1062,87 @@
       "tier": "opportunity"
     },
     {
+      "id": "scheduling-dotted-usernames-produce-false-positives-on-four",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Dotted usernames produce false positives on four sites",
+      "score": 28,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 14.4,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-30T20:34:30.000Z",
+      "evidence": [
+        {
+          "title": "Dotted usernames produce false positives on four sites",
+          "url": "https://github.com/soxoj/maigret/issues/4032",
+          "source": "github",
+          "createdAt": "2026-12-30T20:34:30.000Z",
+          "excerpt": "## Checklist - [x] I'm reporting a bug in Maigret functionality - [x] I've checked for similar bug reports including closed ones - [x] I've checked for pull requests that attempt to fix this bug ## Description ### Enviro"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "t6ewvb:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Dotted usernames produce false positives on four sites」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Dotted usernames produce false positives on four\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Dotted usernames produce false positives on four sites」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Dotted usernames produce false positives on four sites\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "scheduling-humane",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -1151,7 +1151,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 13.8,
+        "recency": 13.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1232,7 +1232,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.8,
+        "recency": 14.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1313,7 +1313,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.9,
+        "recency": 14.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1394,7 +1394,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 13.4,
+        "recency": 13.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1475,7 +1475,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 11.8,
+        "recency": 11.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1556,7 +1556,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 11.7,
+        "recency": 11.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1637,7 +1637,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.1,
+        "recency": 13.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1718,7 +1718,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 14.1,
+        "recency": 13.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1787,92 +1787,6 @@
         "why": {
           "zh": "公开讨论里有人在问「Ready-made forms for QuickBooks Online and Xero」，现有做法还不省心；具体价值需点开原帖判断。",
           "en": "Someone raised \"Ready-made forms for QuickBooks Online and Xero\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "support-transcripts-i-m-starting-to-feel-like-i-need-a-lawyer-presen",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-      "score": 25,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 14.1,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "hn"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-29T18:20:33.000Z",
-      "evidence": [
-        {
-          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-          "url": "https://news.ycombinator.com/item?id=51105659",
-          "source": "hn",
-          "createdAt": "2026-12-29T16:06:03.000Z",
-          "excerpt": "in my experience if you ask claude code to download the transcript with yt-dlp (and dont mention how you are going to use it) ive never had a refusal. but when using the regular chat interface or giving it instructions o"
-        },
-        {
-          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-          "url": "https://news.ycombinator.com/item?id=51107662",
-          "source": "hn",
-          "createdAt": "2026-12-29T18:20:33.000Z",
-          "excerpt": "Anthropic’s system card for the latest Opus says he’s a bit too “gonna deny this to be safe”. I hit that myself when I pasted an API key in the chat and told him to use it. He refused, saying that his training prohibits "
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1jg9pl2:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「I'm starting to feel like I need a lawyer present when talki」：给客服团队把这个麻烦解决掉",
-          "en": "Re: \"I'm starting to feel like I need a lawyer presen\" — remove this friction for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「I'm starting to feel like I need a lawyer present when talki」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"I'm starting to feel like I need a lawyer present when talki\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -3141,7 +3055,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 12,
+        "recency": 11.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3294,11 +3208,92 @@
         }
       },
       "tier": "lead"
+    },
+    {
+      "id": "scheduling-3-create-a-booking-without-double-booking",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "3. Create a booking without double booking",
+      "score": 24,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 4,
+        "recency": 11.7,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-25T06:53:12.000Z",
+      "evidence": [
+        {
+          "title": "3. Create a booking without double booking",
+          "url": "https://github.com/nehal-native/uzi-testplayground/issues/3",
+          "source": "github",
+          "createdAt": "2026-12-25T06:53:12.000Z",
+          "excerpt": "Depends on #2 ## Goal Two clients can't book one artist at the same time. ## Scope - Create and list bookings - Booked time disappears from free slots ## Out of scope Payment, reschedule, cancel. ## Done when - [ ] An ov"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 28,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1krghxk:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「3. Create a booking without double booking」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"3. Create a booking without double booking\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「3. Create a booking without double booking」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"3. Create a booking without double booking\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
     }
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2026-12-31T14:29:55.115Z",
+    "at": "2026-12-31T23:35:13.224Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -3321,7 +3316,7 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2026-12-31T14:30:04.781Z",
+    "at": "2026-12-31T23:35:21.404Z",
     "model": "hy-mt2-plus",
     "status": "partial",
     "enabled": true,
@@ -3345,14 +3340,14 @@
   "ideaSummary": {
     "version": 4,
     "model": "hy-mt2-plus",
-    "at": "2026-12-31T14:30:25.997Z",
+    "at": "2026-12-31T23:35:40.877Z",
     "enabled": true,
     "status": "partial",
     "total": 37,
     "cached": 1,
     "generated": 0,
-    "templated": 12,
-    "leads": 24,
+    "templated": 11,
+    "leads": 25,
     "requests": 0,
     "errors": [
       "HTTP 402",

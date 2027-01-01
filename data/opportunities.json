@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T06:48:01.882Z",
+  "generatedAt": "2027-01-01T19:49:51.516Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
@@ -51,41 +51,41 @@
       {
         "niche": "solo-crm",
         "method": "relevance",
-        "raw": 239,
-        "itemCount": 7,
-        "recallTitleRate": 0.497907949790795,
-        "finalTitleRate": 0.5714285714285714
+        "raw": 237,
+        "itemCount": 6,
+        "recallTitleRate": 0.4936708860759494,
+        "finalTitleRate": 0.5
       },
       {
         "niche": "invoice-export",
         "method": "relevance",
-        "raw": 220,
+        "raw": 224,
         "itemCount": 13,
-        "recallTitleRate": 0.5363636363636364,
+        "recallTitleRate": 0.5178571428571429,
         "finalTitleRate": 0.6923076923076923
       },
       {
         "niche": "support-transcripts",
         "method": "relevance",
-        "raw": 239,
+        "raw": 238,
         "itemCount": 8,
-        "recallTitleRate": 0.5104602510460251,
+        "recallTitleRate": 0.5126050420168067,
         "finalTitleRate": 0.75
       },
       {
         "niche": "scheduling",
         "method": "relevance",
         "raw": 252,
-        "itemCount": 16,
-        "recallTitleRate": 0.6031746031746031,
-        "finalTitleRate": 0.6875
+        "itemCount": 17,
+        "recallTitleRate": 0.6150793650793651,
+        "finalTitleRate": 0.7058823529411765
       },
       {
         "niche": "dev-workflow",
         "method": "relevance",
-        "raw": 204,
+        "raw": 216,
         "itemCount": 9,
-        "recallTitleRate": 0.45588235294117646,
+        "recallTitleRate": 0.42592592592592593,
         "finalTitleRate": 0.4444444444444444
       }
     ]
@@ -95,13 +95,13 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 609
+      "rows": 607
     },
     {
       "id": "so",
       "label": "Stack Exchange / Stack Overflow (official API)",
       "enabled": true,
-      "rows": 16
+      "rows": 31
     },
     {
       "id": "github",
@@ -119,7 +119,7 @@
       "id": "rss",
       "label": "Configured RSS / Atom feeds",
       "enabled": true,
-      "rows": 4
+      "rows": 2
     },
     {
       "id": "firstParty",
@@ -135,60 +135,11 @@
     }
   ],
   "totals": {
-    "rawRecords": 1477,
+    "rawRecords": 1488,
     "complaintRecords": 216,
     "opportunities": 37
   },
-  "errors": [
-    {
-      "source": "so",
-      "niche": "dev-workflow",
-      "query": "webhook",
-      "message": "HTTP 400 for api.stackexchange.com"
-    },
-    {
-      "source": "so",
-      "niche": "dev-workflow",
-      "query": "ci pipeline",
-      "message": "HTTP 400 for api.stackexchange.com"
-    },
-    {
-      "source": "so",
-      "niche": "dev-workflow",
-      "query": "oauth",
-      "message": "HTTP 400 for api.stackexchange.com"
-    },
-    {
-      "source": "so",
-      "niche": "dev-workflow",
-      "query": "api integration",
-      "message": "HTTP 429 for api.stackexchange.com"
-    },
-    {
-      "source": "so",
-      "niche": "auto-pet-app-booking",
-      "query": "pet app booking",
-      "message": "HTTP 429 for api.stackexchange.com"
-    },
-    {
-      "source": "so",
-      "niche": "auto-6c3c0d95be",
-      "query": "宠物寄养",
-      "message": "HTTP 429 for api.stackexchange.com"
-    },
-    {
-      "source": "so",
-      "niche": "auto-6c3c0d95be",
-      "query": "pet app",
-      "message": "HTTP 400 for api.stackexchange.com"
-    },
-    {
-      "source": "so",
-      "niche": "auto-6c3c0d95be",
-      "query": "pet care",
-      "message": "HTTP 400 for api.stackexchange.com"
-    }
-  ],
+  "errors": [],
   "items": [
     {
       "id": "scheduling-appointment-booking",
@@ -199,7 +150,7 @@
       "breakdown": {
         "frequency": 21,
         "intensity": 4,
-        "recency": 14.5,
+        "recency": 14.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -307,7 +258,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 2.8,
+        "recency": 2.6,
         "corroboration": 5,
         "willingnessToPay": 15
       },
@@ -431,7 +382,7 @@
       "breakdown": {
         "frequency": 9,
         "intensity": 4,
-        "recency": 14.5,
+        "recency": 14.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -525,7 +476,7 @@
       "breakdown": {
         "frequency": 9,
         "intensity": 4,
-        "recency": 12.4,
+        "recency": 12.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -602,257 +553,6 @@
         "why": {
           "zh": "公开讨论里有人在问「Export the invoices to CSV」，现有做法还不省心；具体价值需点开原帖判断。",
           "en": "Someone raised \"Export the invoices to CSV\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "scheduling-d1-scheduling",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "D1: Scheduling",
-      "score": 30,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 10,
-        "recency": 11.7,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken",
-        "manual"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-25T15:04:16.000Z",
-      "evidence": [
-        {
-          "title": "D1: Scheduling",
-          "url": "https://github.com/puneeth-grinds/devOps-Lab/issues/186",
-          "source": "github",
-          "createdAt": "2026-12-25T15:04:16.000Z",
-          "excerpt": "## Description Allow the scanner to run automatically on an interval instead of manually every time. network hiccup) doesn't crash the whole process"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 6,
-          "urgency": 5,
-          "feasibility": 6,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 42,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "2rreje:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「D1: Scheduling」：给天天排期、约时间的人把这件反复手动折腾的事一步做完",
-          "en": "Re: \"D1: Scheduling\" — turn this repeated manual chore into one step for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「D1: Scheduling」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"D1: Scheduling\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "scheduling-appointment-scheduling-issue",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Appointment Scheduling Issue",
-      "score": 29,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 4,
-        "recency": 14.5,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "churn"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-31T05:28:55.000Z",
-      "evidence": [
-        {
-          "title": "Appointment Scheduling Issue",
-          "url": "https://github.com/Chirantar3004/Health-Care-System/issues/3",
-          "source": "github",
-          "createdAt": "2026-12-31T05:28:55.000Z",
-          "excerpt": "Patients may face problems booking, cancelling, or rescheduling doctor appointments. The system should provide an easy appointment management facility."
-        },
-        {
-          "title": "Appointment Scheduling Issue",
-          "url": "https://github.com/Chirantar3004/Health-Care-System/issues/3",
-          "source": "github",
-          "createdAt": "2026-12-31T05:28:55.000Z",
-          "excerpt": "Patients may face problems booking, cancelling, or rescheduling doctor appointments. The system should provide an easy appointment management facility."
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "18y4wd4:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Appointment Scheduling Issue」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Appointment Scheduling Issue\" — make this failing step reliable for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Appointment Scheduling Issue」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Appointment Scheduling Issue\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
-      "id": "invoice-export-quickbooks-reconnect-can-keep-serving-the-old-ac",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "QuickBooks reconnect can keep serving the old access token",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.5,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-31T07:18:55.000Z",
-      "evidence": [
-        {
-          "title": "QuickBooks reconnect can keep serving the old access token",
-          "url": "https://github.com/alzproducts/alz-core/issues/1835",
-          "source": "github",
-          "createdAt": "2026-12-31T07:18:55.000Z",
-          "excerpt": "Short name: qb-reconnect-old-access-token Type: bug-fix ## Goal After a QuickBooks reconnect, alz-core never hands out an access token that was granted under the replaced connection. ## Context * Found by the advanced su"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "12tbtrb:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "bookkeeper",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「QuickBooks reconnect can keep serving the old access token」：给代账会计和管报销的财务把这个老出错的环节做稳",
-          "en": "Re: \"QuickBooks reconnect can keep serving the old ac\" — make this failing step reliable for bookkeepers and finance staff"
-        },
-        "who": {
-          "zh": "代账会计和管报销的财务",
-          "en": "bookkeepers and finance staff"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「QuickBooks reconnect can keep serving the old access token」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"QuickBooks reconnect can keep serving the old access token\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -948,6 +648,169 @@
       "tier": "lead"
     },
     {
+      "id": "scheduling-d1-scheduling",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "D1: Scheduling",
+      "score": 29,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 10,
+        "recency": 11.4,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken",
+        "manual"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-25T15:04:16.000Z",
+      "evidence": [
+        {
+          "title": "D1: Scheduling",
+          "url": "https://github.com/puneeth-grinds/devOps-Lab/issues/186",
+          "source": "github",
+          "createdAt": "2026-12-25T15:04:16.000Z",
+          "excerpt": "## Description Allow the scanner to run automatically on an interval instead of manually every time. network hiccup) doesn't crash the whole process"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 6,
+          "urgency": 5,
+          "feasibility": 6,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 42,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "2rreje:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「D1: Scheduling」：给天天排期、约时间的人把这件反复手动折腾的事一步做完",
+          "en": "Re: \"D1: Scheduling\" — turn this repeated manual chore into one step for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「D1: Scheduling」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"D1: Scheduling\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "scheduling-trips-show-refused-bookings-from-a-multi-booking",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Trips: show refused bookings from a multi-booking email",
+      "score": 29,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 14.8,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2027-01-01T08:56:14.000Z",
+      "evidence": [
+        {
+          "title": "Trips: show refused bookings from a multi-booking email",
+          "url": "https://github.com/AndyRKeys/MyPortfolioSite/issues/774",
+          "source": "github",
+          "createdAt": "2027-01-01T08:56:14.000Z",
+          "excerpt": "## What When one forwarded email holds several bookings and some are saved but one is refused (it fails the booking rules on insert), the owner isn't told. The push and the Forwarded emails list look like a full import. "
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1tex4uy:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Trips: show refused bookings from a multi-booking email」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Trips: show refused bookings from a multi-bookin\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Trips: show refused bookings from a multi-booking email」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Trips: show refused bookings from a multi-booking email\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "dev-workflow-we-are-entering-the-software-singularity",
       "nicheId": "dev-workflow",
       "nicheLabel": "Developer workflow and integration friction",
@@ -956,7 +819,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 6,
-        "recency": 11.1,
+        "recency": 10.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1036,34 +899,34 @@
       "tier": "opportunity"
     },
     {
-      "id": "dev-workflow-be-careful-you-cannot-trust-vibe-coded-projects-",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+      "id": "invoice-export-quickbooks-reconnect-can-keep-serving-the-old-ac",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "QuickBooks reconnect can keep serving the old access token",
       "score": 28,
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 13.7,
+        "recency": 14.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
       "mentions": 1,
       "sources": [
-        "hn"
+        "github"
       ],
       "signals": [
         "broken"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-29T17:14:47.000Z",
+      "lastSeen": "2026-12-31T07:18:55.000Z",
       "evidence": [
         {
-          "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
-          "url": "https://news.ycombinator.com/item?id=51106728",
-          "source": "hn",
-          "createdAt": "2026-12-29T17:14:47.000Z",
-          "excerpt": "My local test suite does, and runs the whole thing in VMs (macOS 26 and 27, separately) to contain the potential mess. It is run before pushing anything. The CI pipeline on Github only tests same-process crashes. The FSK"
+          "title": "QuickBooks reconnect can keep serving the old access token",
+          "url": "https://github.com/alzproducts/alz-core/issues/1835",
+          "source": "github",
+          "createdAt": "2026-12-31T07:18:55.000Z",
+          "excerpt": "Short name: qb-reconnect-old-access-token Type: bug-fix ## Goal After a QuickBooks reconnect, alz-core never hands out an access token that was granted under the replaced connection. ## Context * Found by the advanced su"
         }
       ],
       "opportunityCard": {
@@ -1081,7 +944,7 @@
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
         "total": 32,
-        "audience": "unknown",
+        "audience": "ops",
         "validation": "interview",
         "riskFlags": [
           "single-source",
@@ -1090,24 +953,24 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "1vme4ef:v1",
+      "cardKey": "12tbtrb:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "indie-dev",
+        "persona": "bookkeeper",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Be careful, you cannot trust vibe coded projects even if the」：给独立开发者把这个老出错的环节做稳",
-          "en": "Re: \"Be careful, you cannot trust vibe coded projects\" — make this failing step reliable for indie developers"
+          "zh": "关于「QuickBooks reconnect can keep serving the old access token」：给代账会计和管报销的财务把这个老出错的环节做稳",
+          "en": "Re: \"QuickBooks reconnect can keep serving the old ac\" — make this failing step reliable for bookkeepers and finance staff"
         },
         "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Be careful, you cannot trust vibe coded projects even if the」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Be careful, you cannot trust vibe coded projects even if the\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「QuickBooks reconnect can keep serving the old access token」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"QuickBooks reconnect can keep serving the old access token\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -1125,7 +988,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.3,
+        "recency": 14,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1206,7 +1069,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 5,
-        "recency": 14.9,
+        "recency": 14.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1279,6 +1142,87 @@
       "tier": "opportunity"
     },
     {
+      "id": "dev-workflow-be-careful-you-cannot-trust-vibe-coded-projects-",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+      "score": 27,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 13.4,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "hn"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-29T17:14:47.000Z",
+      "evidence": [
+        {
+          "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+          "url": "https://news.ycombinator.com/item?id=51106728",
+          "source": "hn",
+          "createdAt": "2026-12-29T17:14:47.000Z",
+          "excerpt": "My local test suite does, and runs the whole thing in VMs (macOS 26 and 27, separately) to contain the potential mess. It is run before pushing anything. The CI pipeline on Github only tests same-process crashes. The FSK"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1vme4ef:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "indie-dev",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Be careful, you cannot trust vibe coded projects even if the」：给独立开发者把这个老出错的环节做稳",
+          "en": "Re: \"Be careful, you cannot trust vibe coded projects\" — make this failing step reliable for indie developers"
+        },
+        "who": {
+          "zh": "独立开发者",
+          "en": "indie developers"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Be careful, you cannot trust vibe coded projects even if the」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Be careful, you cannot trust vibe coded projects even if the\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
       "id": "scheduling-humane",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -1287,7 +1231,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 13.5,
+        "recency": 13.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1360,87 +1304,6 @@
       "tier": "lead"
     },
     {
-      "id": "scheduling-us06-cancel-appointment",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "US06 - Cancel Appointment",
-      "score": 27,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 4,
-        "recency": 14.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "churn"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-31T09:27:18.000Z",
-      "evidence": [
-        {
-          "title": "US06 - Cancel Appointment",
-          "url": "https://github.com/Saibabaclg/Online-Hospital-Appointment-Management-System/issues/6",
-          "source": "github",
-          "createdAt": "2026-12-31T09:27:18.000Z",
-          "excerpt": "### User Story As a patient, I want to cancel my appointment, so that I can free the appointment slot when needed. ### Priority High ### Status Backlog"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 3,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "vjvmct:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「US06 - Cancel Appointment」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"US06 - Cancel Appointment\" — make this failing step reliable for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「US06 - Cancel Appointment」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"US06 - Cancel Appointment\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
       "id": "support-transcripts-cannot-add-unifi-intercom-g3",
       "nicheId": "support-transcripts",
       "nicheLabel": "Support tooling and transcript exports",
@@ -1449,7 +1312,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 13,
+        "recency": 12.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1522,6 +1385,87 @@
       "tier": "lead"
     },
     {
+      "id": "scheduling-appointment-scheduling-issue",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Appointment Scheduling Issue",
+      "score": 26,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 4,
+        "recency": 14.2,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-31T05:28:55.000Z",
+      "evidence": [
+        {
+          "title": "Appointment Scheduling Issue",
+          "url": "https://github.com/Chirantar3004/Health-Care-System/issues/3",
+          "source": "github",
+          "createdAt": "2026-12-31T05:28:55.000Z",
+          "excerpt": "Patients may face problems booking, cancelling, or rescheduling doctor appointments. The system should provide an easy appointment management facility."
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 3,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "18y4wd4:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Appointment Scheduling Issue」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Appointment Scheduling Issue\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Appointment Scheduling Issue」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Appointment Scheduling Issue\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
       "id": "scheduling-booking-management",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -1530,7 +1474,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.5,
+        "recency": 14.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1603,15 +1547,15 @@
       "tier": "lead"
     },
     {
-      "id": "scheduling-cancel-an-appointment",
+      "id": "scheduling-us06-cancel-appointment",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
-      "title": "Cancel an appointment",
+      "title": "US06 - Cancel Appointment",
       "score": 26,
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 13.8,
+        "recency": 14.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1623,14 +1567,14 @@
         "churn"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-29T18:48:26.000Z",
+      "lastSeen": "2026-12-31T09:27:18.000Z",
       "evidence": [
         {
-          "title": "Cancel an appointment",
-          "url": "https://github.com/Eduardofagundesfontele/odontogama-scheduling-service/issues/26",
+          "title": "US06 - Cancel Appointment",
+          "url": "https://github.com/Saibabaclg/Online-Hospital-Appointment-Management-System/issues/6",
           "source": "github",
-          "createdAt": "2026-12-29T18:48:26.000Z",
-          "excerpt": "Today an appointment cannot be cancelled, so its time slot stays blocked. - [ ] `PATCH /appointments/{id}/cancel` changes the status to CANCELLED - [ ] Return 404 when the appointment does not exist - [ ] Return 409 when"
+          "createdAt": "2026-12-31T09:27:18.000Z",
+          "excerpt": "### User Story As a patient, I want to cancel my appointment, so that I can free the appointment slot when needed. ### Priority High ### Status Backlog"
         }
       ],
       "opportunityCard": {
@@ -1657,7 +1601,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "5vh6ql:v1",
+      "cardKey": "vjvmct:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -1665,16 +1609,16 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Cancel an appointment」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Cancel an appointment\" — make this failing step reliable for people scheduling appointments"
+          "zh": "关于「US06 - Cancel Appointment」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"US06 - Cancel Appointment\" — make this failing step reliable for people scheduling appointments"
         },
         "who": {
           "zh": "天天排期、约时间的人",
           "en": "people scheduling appointments"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Cancel an appointment」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Cancel an appointment\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「US06 - Cancel Appointment」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"US06 - Cancel Appointment\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -1682,92 +1626,6 @@
         }
       },
       "tier": "lead"
-    },
-    {
-      "id": "invoice-export-ready-made-forms-for-quickbooks-online-and-xero",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "Ready-made forms for QuickBooks Online and Xero",
-      "score": 25,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 0,
-        "recency": 13.7,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "github"
-      ],
-      "signals": [],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-29T17:05:27.000Z",
-      "evidence": [
-        {
-          "title": "Ready-made forms for QuickBooks Online and Xero",
-          "url": "https://github.com/SamyBaouche/mimic/issues/8",
-          "source": "github",
-          "createdAt": "2026-12-29T17:05:27.000Z",
-          "excerpt": "**Why**: most small businesses use one of the two. Today a person teaches the form once; a ready-made form would work out of the box. **What**: sandbox accounts (QuickBooks developer sandbox, Xero demo company), a learne"
-        },
-        {
-          "title": "Ready-made forms for QuickBooks Online and Xero",
-          "url": "https://github.com/SamyBaouche/mimic/issues/8",
-          "source": "github",
-          "createdAt": "2026-12-29T17:05:27.000Z",
-          "excerpt": "**Why**: most small businesses use one of the two. Today a person teaches the form once; a ready-made form would work out of the box. **What**: sandbox accounts (QuickBooks developer sandbox, Xero demo company), a learne"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 2,
-          "urgency": 3,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 22,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1a220rk:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "bookkeeper",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Ready-made forms for QuickBooks Online and Xero」：给代账会计和管报销的财务把这个麻烦解决掉",
-          "en": "Re: \"Ready-made forms for QuickBooks Online and Xero\" — remove this friction for bookkeepers and finance staff"
-        },
-        "who": {
-          "zh": "代账会计和管报销的财务",
-          "en": "bookkeepers and finance staff"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Ready-made forms for QuickBooks Online and Xero」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Ready-made forms for QuickBooks Online and Xero\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
     },
     {
       "id": "dev-workflow-backdoor-in-upstream-anacron-since-dec-2025",
@@ -1778,7 +1636,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 11.4,
+        "recency": 11.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -2114,7 +1972,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 11.4,
+        "recency": 11.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3183,42 +3041,42 @@
       "tier": "lead"
     },
     {
-      "id": "dev-workflow-opus-disagreed-with-my-decisions-changed-my-proj",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "Opus disagreed with my decisions changed my project and lied about it",
-      "score": 24,
+      "id": "scheduling-cancel-an-appointment",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Cancel an appointment",
+      "score": 25,
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 11.7,
+        "recency": 13.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
       "mentions": 1,
       "sources": [
-        "hn"
+        "github"
       ],
       "signals": [
-        "manual"
+        "churn"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-25T16:26:22.000Z",
+      "lastSeen": "2026-12-29T18:48:26.000Z",
       "evidence": [
         {
-          "title": "Opus disagreed with my decisions changed my project and lied about it",
-          "url": "https://news.ycombinator.com/item?id=51051031",
-          "source": "hn",
-          "createdAt": "2026-12-25T16:26:22.000Z",
-          "excerpt": "I have it make commits under a feature branch under its own identity, which then runs the CI pipeline giving feedback to the agent. If it \"thinks\" it’s all good it creates a merge request I manually review. If I think it"
+          "title": "Cancel an appointment",
+          "url": "https://github.com/Eduardofagundesfontele/odontogama-scheduling-service/issues/26",
+          "source": "github",
+          "createdAt": "2026-12-29T18:48:26.000Z",
+          "excerpt": "Today an appointment cannot be cancelled, so its time slot stays blocked. - [ ] `PATCH /appointments/{id}/cancel` changes the status to CANCELLED - [ ] Return 404 when the appointment does not exist - [ ] Return 409 when"
         }
       ],
       "opportunityCard": {
         "version": 1,
         "dimensions": {
           "demand": 3,
-          "urgency": 2,
-          "feasibility": 6,
+          "urgency": 6,
+          "feasibility": 2,
           "monetization": 0,
           "confidence": 4,
           "competition": null,
@@ -3228,7 +3086,7 @@
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
         "total": 30,
-        "audience": "unknown",
+        "audience": "ops",
         "validation": "interview",
         "riskFlags": [
           "single-source",
@@ -3237,24 +3095,24 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "1mgbarz:v1",
+      "cardKey": "5vh6ql:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "indie-dev",
+        "persona": "scheduler",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Opus disagreed with my decisions changed my project and lied」：给独立开发者把这件反复手动折腾的事一步做完",
-          "en": "Re: \"Opus disagreed with my decisions changed my proj\" — turn this repeated manual chore into one step for indie developers"
+          "zh": "关于「Cancel an appointment」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Cancel an appointment\" — make this failing step reliable for people scheduling appointments"
         },
         "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Opus disagreed with my decisions changed my project and lied」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Opus disagreed with my decisions changed my project and lied\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Cancel an appointment」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Cancel an appointment\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -3262,6 +3120,92 @@
         }
       },
       "tier": "lead"
+    },
+    {
+      "id": "invoice-export-ready-made-forms-for-quickbooks-online-and-xero",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Ready-made forms for QuickBooks Online and Xero",
+      "score": 24,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 0,
+        "recency": 13.4,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "github"
+      ],
+      "signals": [],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-29T17:05:27.000Z",
+      "evidence": [
+        {
+          "title": "Ready-made forms for QuickBooks Online and Xero",
+          "url": "https://github.com/SamyBaouche/mimic/issues/8",
+          "source": "github",
+          "createdAt": "2026-12-29T17:05:27.000Z",
+          "excerpt": "**Why**: most small businesses use one of the two. Today a person teaches the form once; a ready-made form would work out of the box. **What**: sandbox accounts (QuickBooks developer sandbox, Xero demo company), a learne"
+        },
+        {
+          "title": "Ready-made forms for QuickBooks Online and Xero",
+          "url": "https://github.com/SamyBaouche/mimic/issues/8",
+          "source": "github",
+          "createdAt": "2026-12-29T17:05:27.000Z",
+          "excerpt": "**Why**: most small businesses use one of the two. Today a person teaches the form once; a ready-made form would work out of the box. **What**: sandbox accounts (QuickBooks developer sandbox, Xero demo company), a learne"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 2,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 22,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1a220rk:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "bookkeeper",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Ready-made forms for QuickBooks Online and Xero」：给代账会计和管报销的财务把这个麻烦解决掉",
+          "en": "Re: \"Ready-made forms for QuickBooks Online and Xero\" — remove this friction for bookkeepers and finance staff"
+        },
+        "who": {
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Ready-made forms for QuickBooks Online and Xero」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Ready-made forms for QuickBooks Online and Xero\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
     },
     {
       "id": "personal-admin-automatically-run-find-merge-duplicates-in-gmail",
@@ -3348,7 +3292,7 @@
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2027-01-01T06:54:13.729Z",
+    "at": "2027-01-01T19:51:17.823Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -3371,7 +3315,7 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2027-01-01T06:54:22.028Z",
+    "at": "2027-01-01T19:51:26.522Z",
     "model": "hy-mt2-plus",
     "status": "partial",
     "enabled": true,
@@ -3395,14 +3339,14 @@
   "ideaSummary": {
     "version": 4,
     "model": "hy-mt2-plus",
-    "at": "2027-01-01T06:54:41.969Z",
+    "at": "2027-01-01T19:51:44.211Z",
     "enabled": true,
     "status": "partial",
     "total": 37,
     "cached": 1,
     "generated": 0,
-    "templated": 11,
-    "leads": 25,
+    "templated": 10,
+    "leads": 26,
     "requests": 0,
     "errors": [
       "HTTP 402",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T23:33:50.218Z",
+  "generatedAt": "2027-01-01T06:48:01.882Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
@@ -51,41 +51,41 @@
       {
         "niche": "solo-crm",
         "method": "relevance",
-        "raw": 240,
+        "raw": 239,
         "itemCount": 7,
-        "recallTitleRate": 0.49166666666666664,
+        "recallTitleRate": 0.497907949790795,
         "finalTitleRate": 0.5714285714285714
       },
       {
         "niche": "invoice-export",
         "method": "relevance",
-        "raw": 226,
+        "raw": 220,
         "itemCount": 13,
-        "recallTitleRate": 0.5221238938053098,
+        "recallTitleRate": 0.5363636363636364,
         "finalTitleRate": 0.6923076923076923
       },
       {
         "niche": "support-transcripts",
         "method": "relevance",
-        "raw": 243,
-        "itemCount": 9,
-        "recallTitleRate": 0.5061728395061729,
-        "finalTitleRate": 0.7777777777777778
+        "raw": 239,
+        "itemCount": 8,
+        "recallTitleRate": 0.5104602510460251,
+        "finalTitleRate": 0.75
       },
       {
         "niche": "scheduling",
         "method": "relevance",
-        "raw": 251,
+        "raw": 252,
         "itemCount": 16,
-        "recallTitleRate": 0.5856573705179283,
-        "finalTitleRate": 0.75
+        "recallTitleRate": 0.6031746031746031,
+        "finalTitleRate": 0.6875
       },
       {
         "niche": "dev-workflow",
         "method": "relevance",
-        "raw": 218,
+        "raw": 204,
         "itemCount": 9,
-        "recallTitleRate": 0.44495412844036697,
+        "recallTitleRate": 0.45588235294117646,
         "finalTitleRate": 0.4444444444444444
       }
     ]
@@ -95,13 +95,13 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 618
+      "rows": 609
     },
     {
       "id": "so",
       "label": "Stack Exchange / Stack Overflow (official API)",
       "enabled": true,
-      "rows": 32
+      "rows": 16
     },
     {
       "id": "github",
@@ -135,26 +135,75 @@
     }
   ],
   "totals": {
-    "rawRecords": 1502,
-    "complaintRecords": 220,
+    "rawRecords": 1477,
+    "complaintRecords": 216,
     "opportunities": 37
   },
-  "errors": [],
+  "errors": [
+    {
+      "source": "so",
+      "niche": "dev-workflow",
+      "query": "webhook",
+      "message": "HTTP 400 for api.stackexchange.com"
+    },
+    {
+      "source": "so",
+      "niche": "dev-workflow",
+      "query": "ci pipeline",
+      "message": "HTTP 400 for api.stackexchange.com"
+    },
+    {
+      "source": "so",
+      "niche": "dev-workflow",
+      "query": "oauth",
+      "message": "HTTP 400 for api.stackexchange.com"
+    },
+    {
+      "source": "so",
+      "niche": "dev-workflow",
+      "query": "api integration",
+      "message": "HTTP 429 for api.stackexchange.com"
+    },
+    {
+      "source": "so",
+      "niche": "auto-pet-app-booking",
+      "query": "pet app booking",
+      "message": "HTTP 429 for api.stackexchange.com"
+    },
+    {
+      "source": "so",
+      "niche": "auto-6c3c0d95be",
+      "query": "宠物寄养",
+      "message": "HTTP 429 for api.stackexchange.com"
+    },
+    {
+      "source": "so",
+      "niche": "auto-6c3c0d95be",
+      "query": "pet app",
+      "message": "HTTP 400 for api.stackexchange.com"
+    },
+    {
+      "source": "so",
+      "niche": "auto-6c3c0d95be",
+      "query": "pet care",
+      "message": "HTTP 400 for api.stackexchange.com"
+    }
+  ],
   "items": [
     {
       "id": "scheduling-appointment-booking",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
       "title": "Appointment Booking",
-      "score": 50,
+      "score": 44,
       "breakdown": {
-        "frequency": 27,
+        "frequency": 21,
         "intensity": 4,
-        "recency": 13.8,
+        "recency": 14.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
-      "mentions": 9,
+      "mentions": 7,
       "sources": [
         "github"
       ],
@@ -162,22 +211,8 @@
         "churn"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-29T15:55:51.000Z",
+      "lastSeen": "2026-12-31T05:26:25.000Z",
       "evidence": [
-        {
-          "title": "Appointment Booking",
-          "url": "https://github.com/AjayK-Yadav/Hospital-Management-System/issues/3",
-          "source": "github",
-          "createdAt": "2026-12-02T06:43:01.000Z",
-          "excerpt": "Develop a feature that allows patients to book, cancel and view appointments with doctors."
-        },
-        {
-          "title": "Appointment Booking",
-          "url": "https://github.com/umana200525/hospital-management-system/issues/3",
-          "source": "github",
-          "createdAt": "2026-12-02T07:14:28.000Z",
-          "excerpt": "Allow patients to book, view and cancel doctor appointments online."
-        },
         {
           "title": "Appointment Booking",
           "url": "https://github.com/JayasriM2005/hospital-management-system/issues/4",
@@ -198,12 +233,26 @@
           "source": "github",
           "createdAt": "2026-12-29T15:55:51.000Z",
           "excerpt": "## Why Already promised on the landing page. ## What it must have - Services, length, price, staff and opening hours - Offer free times, book, move and cancel - No double bookings - Clear time zones ## Done when A salon "
+        },
+        {
+          "title": "Appointment booking",
+          "url": "https://github.com/natnael340/Adey/issues/122",
+          "source": "github",
+          "createdAt": "2026-12-29T15:55:51.000Z",
+          "excerpt": "## Why Already promised on the landing page. ## What it must have - Services, length, price, staff and opening hours - Offer free times, book, move and cancel - No double bookings - Clear time zones ## Done when A salon "
+        },
+        {
+          "title": "Appointment Booking",
+          "url": "https://github.com/Nikh1607/Health-Care-System/issues/2",
+          "source": "github",
+          "createdAt": "2026-12-31T05:26:25.000Z",
+          "excerpt": "Patients face difficulties booking, rescheduling, or cancelling appointments online."
         }
       ],
       "opportunityCard": {
         "version": 1,
         "dimensions": {
-          "demand": 10,
+          "demand": 9,
           "urgency": 6,
           "feasibility": 2,
           "monetization": 0,
@@ -214,7 +263,7 @@
         },
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
-        "total": 50,
+        "total": 48,
         "audience": "ops",
         "validation": "interview",
         "riskFlags": [
@@ -223,7 +272,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "1kqa2le:v1",
+      "cardKey": "1pwtzt5:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -258,7 +307,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 3,
+        "recency": 2.8,
         "corroboration": 5,
         "willingnessToPay": 15
       },
@@ -374,15 +423,109 @@
       "tier": "opportunity"
     },
     {
+      "id": "scheduling-appointment-scheduling",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Appointment Scheduling",
+      "score": 32,
+      "breakdown": {
+        "frequency": 9,
+        "intensity": 4,
+        "recency": 14.5,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 3,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-31T05:22:43.000Z",
+      "evidence": [
+        {
+          "title": "Appointment Scheduling",
+          "url": "https://github.com/Gaurav900/Health-Care-System/issues/3",
+          "source": "github",
+          "createdAt": "2026-12-31T05:22:43.000Z",
+          "excerpt": "Problems with booking, cancelling, and managing doctor appointments."
+        },
+        {
+          "title": "Appointment Scheduling",
+          "url": "https://github.com/Gaurav900/Health-Care-System/issues/3",
+          "source": "github",
+          "createdAt": "2026-12-31T05:22:43.000Z",
+          "excerpt": "Problems with booking, cancelling, and managing doctor appointments."
+        },
+        {
+          "title": "Appointment Scheduling",
+          "url": "https://github.com/Gaurav900/Health-Care-System/issues/3",
+          "source": "github",
+          "createdAt": "2026-12-31T05:22:43.000Z",
+          "excerpt": "Problems with booking, cancelling, and managing doctor appointments."
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 5,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 5,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 36,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1mjc4gy:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Appointment Scheduling」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Appointment Scheduling\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Appointment Scheduling」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Appointment Scheduling\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "invoice-export-export-the-invoices-to-csv",
       "nicheId": "invoice-export",
       "nicheLabel": "Invoicing and expense export failures",
       "title": "Export the invoices to CSV",
-      "score": 31,
+      "score": 30,
       "breakdown": {
         "frequency": 9,
         "intensity": 4,
-        "recency": 12.6,
+        "recency": 12.4,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -422,7 +565,7 @@
         "version": 1,
         "dimensions": {
           "demand": 5,
-          "urgency": 3,
+          "urgency": 2,
           "feasibility": 6,
           "monetization": 0,
           "confidence": 5,
@@ -432,7 +575,7 @@
         },
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
-        "total": 38,
+        "total": 36,
         "audience": "ops",
         "validation": "interview",
         "riskFlags": [
@@ -468,49 +611,43 @@
       "tier": "opportunity"
     },
     {
-      "id": "scheduling-appointment-scheduling",
+      "id": "scheduling-d1-scheduling",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
-      "title": "Appointment Scheduling",
+      "title": "D1: Scheduling",
       "score": 30,
       "breakdown": {
-        "frequency": 6,
-        "intensity": 4,
-        "recency": 14.6,
+        "frequency": 3,
+        "intensity": 10,
+        "recency": 11.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
-      "mentions": 2,
+      "mentions": 1,
       "sources": [
         "github"
       ],
       "signals": [
-        "churn"
+        "broken",
+        "manual"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-31T05:22:43.000Z",
+      "lastSeen": "2026-12-25T15:04:16.000Z",
       "evidence": [
         {
-          "title": "Appointment Scheduling",
-          "url": "https://github.com/Gaurav900/Health-Care-System/issues/3",
+          "title": "D1: Scheduling",
+          "url": "https://github.com/puneeth-grinds/devOps-Lab/issues/186",
           "source": "github",
-          "createdAt": "2026-12-31T05:22:43.000Z",
-          "excerpt": "Problems with booking, cancelling, and managing doctor appointments."
-        },
-        {
-          "title": "Appointment Scheduling",
-          "url": "https://github.com/Gaurav900/Health-Care-System/issues/3",
-          "source": "github",
-          "createdAt": "2026-12-31T05:22:43.000Z",
-          "excerpt": "Problems with booking, cancelling, and managing doctor appointments."
+          "createdAt": "2026-12-25T15:04:16.000Z",
+          "excerpt": "## Description Allow the scanner to run automatically on an interval instead of manually every time. network hiccup) doesn't crash the whole process"
         }
       ],
       "opportunityCard": {
         "version": 1,
         "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
+          "demand": 6,
+          "urgency": 5,
+          "feasibility": 6,
           "monetization": 0,
           "confidence": 4,
           "competition": null,
@@ -519,7 +656,7 @@
         },
         "evaluatedDimensions": 5,
         "totalDimensions": 8,
-        "total": 32,
+        "total": 42,
         "audience": "ops",
         "validation": "interview",
         "riskFlags": [
@@ -529,7 +666,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "1mjc4gy:v1",
+      "cardKey": "2rreje:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -537,16 +674,16 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Appointment Scheduling」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Appointment Scheduling\" — make this failing step reliable for people scheduling appointments"
+          "zh": "关于「D1: Scheduling」：给天天排期、约时间的人把这件反复手动折腾的事一步做完",
+          "en": "Re: \"D1: Scheduling\" — turn this repeated manual chore into one step for people scheduling appointments"
         },
         "who": {
           "zh": "天天排期、约时间的人",
           "en": "people scheduling appointments"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Appointment Scheduling」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Appointment Scheduling\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「D1: Scheduling」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"D1: Scheduling\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -560,11 +697,11 @@
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
       "title": "Appointment Scheduling Issue",
-      "score": 30,
+      "score": 29,
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 14.6,
+        "recency": 14.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -644,88 +781,6 @@
       "tier": "opportunity"
     },
     {
-      "id": "scheduling-d1-scheduling",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "D1: Scheduling",
-      "score": 30,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 10,
-        "recency": 11.8,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken",
-        "manual"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-25T15:04:16.000Z",
-      "evidence": [
-        {
-          "title": "D1: Scheduling",
-          "url": "https://github.com/puneeth-grinds/devOps-Lab/issues/186",
-          "source": "github",
-          "createdAt": "2026-12-25T15:04:16.000Z",
-          "excerpt": "## Description Allow the scanner to run automatically on an interval instead of manually every time. network hiccup) doesn't crash the whole process"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 6,
-          "urgency": 5,
-          "feasibility": 6,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 42,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "2rreje:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「D1: Scheduling」：给天天排期、约时间的人把这件反复手动折腾的事一步做完",
-          "en": "Re: \"D1: Scheduling\" — turn this repeated manual chore into one step for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「D1: Scheduling」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"D1: Scheduling\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
       "id": "invoice-export-quickbooks-reconnect-can-keep-serving-the-old-ac",
       "nicheId": "invoice-export",
       "nicheLabel": "Invoicing and expense export failures",
@@ -734,7 +789,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.7,
+        "recency": 14.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -901,7 +956,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 6,
-        "recency": 11.2,
+        "recency": 11.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -989,7 +1044,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 13.9,
+        "recency": 13.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1070,7 +1125,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.4,
+        "recency": 14.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1143,15 +1198,96 @@
       "tier": "opportunity"
     },
     {
+      "id": "scheduling-what-do-people-do-all-day",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "What do people do all day?",
+      "score": 28,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 5,
+        "recency": 14.9,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "hn"
+      ],
+      "signals": [
+        "pain"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2027-01-01T01:32:42.000Z",
+      "evidence": [
+        {
+          "title": "What do people do all day?",
+          "url": "https://news.ycombinator.com/item?id=51141445",
+          "source": "hn",
+          "createdAt": "2027-01-01T01:32:42.000Z",
+          "excerpt": "I can say the same thing; we worked our agent like a rented mule. Then, we were leaving one showing headed to another showing, one that we already knew was a waste of time, and we drove past a \"for sale by owner\", and st"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "11bhlzx:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「What do people do all day?」：给天天排期、约时间的人把这个麻烦解决掉",
+          "en": "Re: \"What do people do all day?\" — remove this friction for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「What do people do all day?」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"What do people do all day?\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "scheduling-humane",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
       "title": "Humane",
-      "score": 28,
+      "score": 27,
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 13.6,
+        "recency": 13.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1221,87 +1357,6 @@
           "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
         }
       },
-      "tier": "opportunity"
-    },
-    {
-      "id": "scheduling-booking-management",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Booking Management",
-      "score": 27,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 4,
-        "recency": 14.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "churn"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-31T05:36:35.000Z",
-      "evidence": [
-        {
-          "title": "Booking Management",
-          "url": "https://github.com/prajwalkorde140-collab/Agile-Process-Lab/issues/21",
-          "source": "github",
-          "createdAt": "2026-12-31T05:36:35.000Z",
-          "excerpt": "As a Parking Owner, I want to manage customer bookings so that I can track and control parking reservations. - View booking details. - Approve or reject booking requests. - Update booking status. - Cancel bookings when r"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 3,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "173ddz4:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Booking Management」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Booking Management\" — make this failing step reliable for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Booking Management」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Booking Management\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
       "tier": "lead"
     },
     {
@@ -1313,7 +1368,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.7,
+        "recency": 14.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1394,7 +1449,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 13.2,
+        "recency": 13,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1467,96 +1522,15 @@
       "tier": "lead"
     },
     {
-      "id": "dev-workflow-backdoor-in-upstream-anacron-since-dec-2025",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "Backdoor in upstream anacron since Dec 2025",
+      "id": "scheduling-booking-management",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Booking Management",
       "score": 26,
       "breakdown": {
         "frequency": 3,
-        "intensity": 6,
-        "recency": 11.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "hn"
-      ],
-      "signals": [
-        "frustration"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-25T04:06:05.000Z",
-      "evidence": [
-        {
-          "title": "Backdoor in upstream anacron since Dec 2025",
-          "url": "https://news.ycombinator.com/item?id=51046010",
-          "source": "hn",
-          "createdAt": "2026-12-25T04:06:05.000Z",
-          "excerpt": "Nearly any modern development, PR workflow would have caught this. The entire OSS ecosystems needs to abandon many outdated practices. 1. Mailing lists just suck. I absolutely HATE having to read through 12 part patch se"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 4,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 28,
-        "audience": "unknown",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "6ynw2s:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "indie-dev",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Backdoor in upstream anacron since Dec 2025」：给独立开发者把这个麻烦解决掉",
-          "en": "Re: \"Backdoor in upstream anacron since Dec 2025\" — remove this friction for indie developers"
-        },
-        "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Backdoor in upstream anacron since Dec 2025」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Backdoor in upstream anacron since Dec 2025\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
-      "id": "invoice-export-bug-expense-descriptions-are-missing-from-export",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "Bug: Expense descriptions are missing from exported reports",
-      "score": 26,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 11.5,
+        "intensity": 4,
+        "recency": 14.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1565,24 +1539,24 @@
         "github"
       ],
       "signals": [
-        "broken"
+        "churn"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-24T23:58:25.000Z",
+      "lastSeen": "2026-12-31T05:36:35.000Z",
       "evidence": [
         {
-          "title": "Bug: Expense descriptions are missing from exported reports",
-          "url": "https://github.com/skj-skj/Money-Swield/issues/2",
+          "title": "Booking Management",
+          "url": "https://github.com/prajwalkorde140-collab/Agile-Process-Lab/issues/21",
           "source": "github",
-          "createdAt": "2026-12-24T23:58:25.000Z",
-          "excerpt": "Bug: Expense descriptions are missing from exported reports Application: Money Swield Issue: When creating an expense, the application provides a field called \"Description (optional)\". The description is successfully sav"
+          "createdAt": "2026-12-31T05:36:35.000Z",
+          "excerpt": "As a Parking Owner, I want to manage customer bookings so that I can track and control parking reservations. - View booking details. - Approve or reject booking requests. - Update booking status. - Cancel bookings when r"
         }
       ],
       "opportunityCard": {
         "version": 1,
         "dimensions": {
-          "demand": 4,
-          "urgency": 5,
+          "demand": 3,
+          "urgency": 6,
           "feasibility": 2,
           "monetization": 0,
           "confidence": 4,
@@ -1602,24 +1576,24 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "15bljyp:v1",
+      "cardKey": "173ddz4:v1",
       "idea": {
         "version": 4,
         "origin": "template",
-        "persona": "bookkeeper",
+        "persona": "scheduler",
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Bug: Expense descriptions are missing from exported reports」：给代账会计和管报销的财务把这个老出错的环节做稳",
-          "en": "Re: \"Bug: Expense descriptions are missing from expor\" — make this failing step reliable for bookkeepers and finance staff"
+          "zh": "关于「Booking Management」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Booking Management\" — make this failing step reliable for people scheduling appointments"
         },
         "who": {
-          "zh": "代账会计和管报销的财务",
-          "en": "bookkeepers and finance staff"
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Bug: Expense descriptions are missing from exported reports」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Bug: Expense descriptions are missing from exported reports\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「Booking Management」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Booking Management\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -1637,7 +1611,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 13.9,
+        "recency": 13.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1718,7 +1692,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 13.9,
+        "recency": 13.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1794,6 +1768,87 @@
         }
       },
       "tier": "opportunity"
+    },
+    {
+      "id": "dev-workflow-backdoor-in-upstream-anacron-since-dec-2025",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "score": 25,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 11.4,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "hn"
+      ],
+      "signals": [
+        "frustration"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-25T04:06:05.000Z",
+      "evidence": [
+        {
+          "title": "Backdoor in upstream anacron since Dec 2025",
+          "url": "https://news.ycombinator.com/item?id=51046010",
+          "source": "hn",
+          "createdAt": "2026-12-25T04:06:05.000Z",
+          "excerpt": "Nearly any modern development, PR workflow would have caught this. The entire OSS ecosystems needs to abandon many outdated practices. 1. Mailing lists just suck. I absolutely HATE having to read through 12 part patch se"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 4,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 28,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "6ynw2s:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "indie-dev",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Backdoor in upstream anacron since Dec 2025」：给独立开发者把这个麻烦解决掉",
+          "en": "Re: \"Backdoor in upstream anacron since Dec 2025\" — remove this friction for indie developers"
+        },
+        "who": {
+          "zh": "独立开发者",
+          "en": "indie developers"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Backdoor in upstream anacron since Dec 2025」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Backdoor in upstream anacron since Dec 2025\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
     },
     {
       "id": "everyday-money-good-application-for-tracking-member-subscriptio",
@@ -2042,6 +2097,87 @@
         "why": {
           "zh": "公开讨论里有人在问「如何在The Old Reader中合并RSS源？」，现有做法还不省心；具体价值需点开原帖判断。",
           "en": "Someone raised \"How do I merge my RSS feeds in \"The Old Reader\"?\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
+      "id": "invoice-export-bug-expense-descriptions-are-missing-from-export",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "Bug: Expense descriptions are missing from exported reports",
+      "score": 25,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 11.4,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-24T23:58:25.000Z",
+      "evidence": [
+        {
+          "title": "Bug: Expense descriptions are missing from exported reports",
+          "url": "https://github.com/skj-skj/Money-Swield/issues/2",
+          "source": "github",
+          "createdAt": "2026-12-24T23:58:25.000Z",
+          "excerpt": "Bug: Expense descriptions are missing from exported reports Application: Money Swield Issue: When creating an expense, the application provides a field called \"Description (optional)\". The description is successfully sav"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "15bljyp:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "bookkeeper",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Bug: Expense descriptions are missing from exported reports」：给代账会计和管报销的财务把这个老出错的环节做稳",
+          "en": "Re: \"Bug: Expense descriptions are missing from expor\" — make this failing step reliable for bookkeepers and finance staff"
+        },
+        "who": {
+          "zh": "代账会计和管报销的财务",
+          "en": "bookkeepers and finance staff"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Bug: Expense descriptions are missing from exported reports」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Bug: Expense descriptions are missing from exported reports\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -3055,7 +3191,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 11.9,
+        "recency": 11.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3208,92 +3344,11 @@
         }
       },
       "tier": "lead"
-    },
-    {
-      "id": "scheduling-3-create-a-booking-without-double-booking",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "3. Create a booking without double booking",
-      "score": 24,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 4,
-        "recency": 11.7,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "churn"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-25T06:53:12.000Z",
-      "evidence": [
-        {
-          "title": "3. Create a booking without double booking",
-          "url": "https://github.com/nehal-native/uzi-testplayground/issues/3",
-          "source": "github",
-          "createdAt": "2026-12-25T06:53:12.000Z",
-          "excerpt": "Depends on #2 ## Goal Two clients can't book one artist at the same time. ## Scope - Create and list bookings - Booked time disappears from free slots ## Out of scope Payment, reschedule, cancel. ## Done when - [ ] An ov"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 3,
-          "urgency": 5,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 28,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1krghxk:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「3. Create a booking without double booking」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"3. Create a booking without double booking\" — make this failing step reliable for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「3. Create a booking without double booking」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"3. Create a booking without double booking\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
     }
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2026-12-31T23:35:13.224Z",
+    "at": "2027-01-01T06:54:13.729Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -3316,7 +3371,7 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2026-12-31T23:35:21.404Z",
+    "at": "2027-01-01T06:54:22.028Z",
     "model": "hy-mt2-plus",
     "status": "partial",
     "enabled": true,
@@ -3340,7 +3395,7 @@
   "ideaSummary": {
     "version": 4,
     "model": "hy-mt2-plus",
-    "at": "2026-12-31T23:35:40.877Z",
+    "at": "2027-01-01T06:54:41.969Z",
     "enabled": true,
     "status": "partial",
     "total": 37,

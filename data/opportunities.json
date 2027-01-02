@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T19:49:51.516Z",
+  "generatedAt": "2027-01-02T06:05:58.832Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
@@ -8,7 +8,7 @@
     "rejected": 1,
     "pinned": 0,
     "cards": 37,
-    "activeNiches": 9
+    "activeNiches": 10
   },
   "recall": {
     "method": "relevance",
@@ -52,16 +52,16 @@
         "niche": "solo-crm",
         "method": "relevance",
         "raw": 237,
-        "itemCount": 6,
-        "recallTitleRate": 0.4936708860759494,
-        "finalTitleRate": 0.5
+        "itemCount": 7,
+        "recallTitleRate": 0.48523206751054854,
+        "finalTitleRate": 0.5714285714285714
       },
       {
         "niche": "invoice-export",
         "method": "relevance",
         "raw": 224,
         "itemCount": 13,
-        "recallTitleRate": 0.5178571428571429,
+        "recallTitleRate": 0.5133928571428571,
         "finalTitleRate": 0.6923076923076923
       },
       {
@@ -69,24 +69,32 @@
         "method": "relevance",
         "raw": 238,
         "itemCount": 8,
-        "recallTitleRate": 0.5126050420168067,
+        "recallTitleRate": 0.5084033613445378,
         "finalTitleRate": 0.75
       },
       {
         "niche": "scheduling",
         "method": "relevance",
-        "raw": 252,
+        "raw": 226,
         "itemCount": 17,
-        "recallTitleRate": 0.6150793650793651,
-        "finalTitleRate": 0.7058823529411765
+        "recallTitleRate": 0.6238938053097345,
+        "finalTitleRate": 0.7647058823529411
       },
       {
         "niche": "dev-workflow",
         "method": "relevance",
-        "raw": 216,
-        "itemCount": 9,
-        "recallTitleRate": 0.42592592592592593,
-        "finalTitleRate": 0.4444444444444444
+        "raw": 215,
+        "itemCount": 8,
+        "recallTitleRate": 0.4232558139534884,
+        "finalTitleRate": 0.375
+      },
+      {
+        "niche": "auto-6c3c0d95be",
+        "method": "relevance",
+        "raw": 125,
+        "itemCount": 1,
+        "recallTitleRate": 0.208,
+        "finalTitleRate": 1
       }
     ]
   },
@@ -95,13 +103,13 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 607
+      "rows": 584
     },
     {
       "id": "so",
       "label": "Stack Exchange / Stack Overflow (official API)",
       "enabled": true,
-      "rows": 31
+      "rows": 29
     },
     {
       "id": "github",
@@ -135,8 +143,8 @@
     }
   ],
   "totals": {
-    "rawRecords": 1488,
-    "complaintRecords": 216,
+    "rawRecords": 1463,
+    "complaintRecords": 214,
     "opportunities": 37
   },
   "errors": [],
@@ -150,7 +158,7 @@
       "breakdown": {
         "frequency": 21,
         "intensity": 4,
-        "recency": 14.2,
+        "recency": 14,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -250,130 +258,6 @@
       "tier": "opportunity"
     },
     {
-      "id": "invoice-export-so-all-software-is-free-as-in-money-now",
-      "nicheId": "invoice-export",
-      "nicheLabel": "Invoicing and expense export failures",
-      "title": "So all software is free as in money now?",
-      "score": 33,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 4,
-        "recency": 2.6,
-        "corroboration": 5,
-        "willingnessToPay": 15
-      },
-      "mentions": 2,
-      "sources": [
-        "hn"
-      ],
-      "signals": [
-        "churn"
-      ],
-      "willingnessToPay": true,
-      "lastSeen": "2026-12-07T22:23:29.000Z",
-      "evidence": [
-        {
-          "title": "So all software is free as in money now?",
-          "url": "https://news.ycombinator.com/item?id=50799911",
-          "source": "hn",
-          "createdAt": "2026-12-07T20:08:20.000Z",
-          "excerpt": "I built a custom accounting package for my little business in one weekend that got rid of all the annoyances I had with QuickBooks, and is about 10x faster. I was never happier to cancel a subscription in my life."
-        },
-        {
-          "title": "So all software is free as in money now?",
-          "url": "https://news.ycombinator.com/item?id=50801509",
-          "source": "hn",
-          "createdAt": "2026-12-07T22:23:29.000Z",
-          "excerpt": "QBO has gone up in price more over the last 6 years than gas, groceries, housing and higher ed!! its a total racket LazyBooks is a qb alternative at $19 a month. It imports from QuickBooks Online, so you don't start over"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 4,
-          "feasibility": 2,
-          "monetization": 8,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 44,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "unverified-competition",
-          "stale"
-        ]
-      },
-      "cardKey": "16xorul:v1",
-      "idea": {
-        "version": 4,
-        "origin": "llm",
-        "persona": "indie-dev",
-        "brief": {
-          "jobStory": {
-            "zh": "当独立开发者需要给客户开发票时，他想快速生成并发送，不要被复杂菜单和等待时间打断工作流。",
-            "en": "When an indie developer needs to invoice a client, he wants to generate and send it quickly without breaking his flow with complex menus and waiting."
-          },
-          "pain": {
-            "zh": "他在 QuickBooks 里受到各种烦人操作的困扰，做同样的事速度慢了 10 倍，最终浪费了时间并取消订阅。",
-            "en": "He is bothered by annoyances in QuickBooks, making the same tasks 10x slower, ultimately wasting time and churning."
-          },
-          "workaround": {
-            "zh": "他自己写了一个定制会计包，但大多数小团队可能继续忍受或者用 Excel 拼凑（假设）。",
-            "en": "He built his own custom accounting package; most small teams likely suffer through or cobble together Excel (assumption)."
-          },
-          "rootObstacle": {
-            "zh": "传统记账工具将简单操作包裹在臃肿流程中，导致微型业务的核心记账动作（开发票、记支出）变得极度缓慢。",
-            "en": "Legacy accounting tools wrap simple actions in bloated workflows, making core micro-business tasks (invoice, expense) extremely slow."
-          },
-          "build": {
-            "zh": "一个只做开发票和支出记录的极简桌面应用，一键导入 QuickBooks 数据，零菜单囤积，操作当即完成。",
-            "en": "A minimal desktop app for invoicing and expense tracking only, with one-click QuickBooks import and zero menu clutter, where actions finish instantly."
-          },
-          "test": {
-            "zh": "在快速建站工具里放一个交互原型，演示从打开到发票发出的秒级体验，并附上「放弃 QuickBooks 的 10 倍加速」按钮，观察点击。",
-            "en": "Put an interactive prototype in a quick site builder showing a sub-5-second invoice flow, with a '10x faster than QuickBooks' CTA; observe clicks."
-          },
-          "stopIf": {
-            "zh": "展示了加速概念后，小团队用户依然没有明显从 QuickBooks 迁离的兴趣，或没有人主动询问导入功能。",
-            "en": "After showing the speed concept, micro-business users show no clear desire to leave QuickBooks and no one asks about importing."
-          },
-          "whyNow": {
-            "zh": "已有用户因速度烦躁而主动退订，信号表明市场对轻量化记账替代品有真实需求。",
-            "en": "Real churn signals driven by speed frustration indicate a live demand for a lighter accounting alternative."
-          }
-        },
-        "direction": {
-          "zh": "为被慢速记账软件折磨的小团队，做一个极速开发票和记支出的轻量工具。",
-          "en": "For small teams annoyed by slow accounting software, build a blazing-fast invoicing and expense tracking tool."
-        },
-        "headline": {
-          "zh": "为被慢速记账软件折磨的小团队，做一个极速开发票和记支出的轻量工具。",
-          "en": "For small teams annoyed by slow accounting software, build a blazing-fast invoicing and expense tracking tool."
-        },
-        "who": {
-          "zh": "当独立开发者需要给客户开发票时，他想快速生成并发送，不要被复杂菜单和等待时间打断工作流。",
-          "en": "When an indie developer needs to invoice a client, he wants to generate and send it quickly without breaking his flow with complex menus and waiting."
-        },
-        "why": {
-          "zh": "传统记账工具将简单操作包裹在臃肿流程中，导致微型业务的核心记账动作（开发票、记支出）变得极度缓慢。",
-          "en": "Legacy accounting tools wrap simple actions in bloated workflows, making core micro-business tasks (invoice, expense) extremely slow."
-        },
-        "step": {
-          "zh": "在快速建站工具里放一个交互原型，演示从打开到发票发出的秒级体验，并附上「放弃 QuickBooks 的 10 倍加速」按钮，观察点击。",
-          "en": "Put an interactive prototype in a quick site builder showing a sub-5-second invoice flow, with a '10x faster than QuickBooks' CTA; observe clicks."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
       "id": "scheduling-appointment-scheduling",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -382,7 +266,7 @@
       "breakdown": {
         "frequency": 9,
         "intensity": 4,
-        "recency": 14.2,
+        "recency": 14,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -468,6 +352,130 @@
       "tier": "opportunity"
     },
     {
+      "id": "invoice-export-so-all-software-is-free-as-in-money-now",
+      "nicheId": "invoice-export",
+      "nicheLabel": "Invoicing and expense export failures",
+      "title": "So all software is free as in money now?",
+      "score": 32,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 4,
+        "recency": 2.3,
+        "corroboration": 5,
+        "willingnessToPay": 15
+      },
+      "mentions": 2,
+      "sources": [
+        "hn"
+      ],
+      "signals": [
+        "churn"
+      ],
+      "willingnessToPay": true,
+      "lastSeen": "2026-12-07T22:23:29.000Z",
+      "evidence": [
+        {
+          "title": "So all software is free as in money now?",
+          "url": "https://news.ycombinator.com/item?id=50799911",
+          "source": "hn",
+          "createdAt": "2026-12-07T20:08:20.000Z",
+          "excerpt": "I built a custom accounting package for my little business in one weekend that got rid of all the annoyances I had with QuickBooks, and is about 10x faster. I was never happier to cancel a subscription in my life."
+        },
+        {
+          "title": "So all software is free as in money now?",
+          "url": "https://news.ycombinator.com/item?id=50801509",
+          "source": "hn",
+          "createdAt": "2026-12-07T22:23:29.000Z",
+          "excerpt": "QBO has gone up in price more over the last 6 years than gas, groceries, housing and higher ed!! its a total racket LazyBooks is a qb alternative at $19 a month. It imports from QuickBooks Online, so you don't start over"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 3,
+          "feasibility": 2,
+          "monetization": 8,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 42,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "unverified-competition",
+          "stale"
+        ]
+      },
+      "cardKey": "16xorul:v1",
+      "idea": {
+        "version": 4,
+        "origin": "llm",
+        "persona": "indie-dev",
+        "brief": {
+          "jobStory": {
+            "zh": "当独立开发者需要给客户开发票时，他想快速生成并发送，不要被复杂菜单和等待时间打断工作流。",
+            "en": "When an indie developer needs to invoice a client, he wants to generate and send it quickly without breaking his flow with complex menus and waiting."
+          },
+          "pain": {
+            "zh": "他在 QuickBooks 里受到各种烦人操作的困扰，做同样的事速度慢了 10 倍，最终浪费了时间并取消订阅。",
+            "en": "He is bothered by annoyances in QuickBooks, making the same tasks 10x slower, ultimately wasting time and churning."
+          },
+          "workaround": {
+            "zh": "他自己写了一个定制会计包，但大多数小团队可能继续忍受或者用 Excel 拼凑（假设）。",
+            "en": "He built his own custom accounting package; most small teams likely suffer through or cobble together Excel (assumption)."
+          },
+          "rootObstacle": {
+            "zh": "传统记账工具将简单操作包裹在臃肿流程中，导致微型业务的核心记账动作（开发票、记支出）变得极度缓慢。",
+            "en": "Legacy accounting tools wrap simple actions in bloated workflows, making core micro-business tasks (invoice, expense) extremely slow."
+          },
+          "build": {
+            "zh": "一个只做开发票和支出记录的极简桌面应用，一键导入 QuickBooks 数据，零菜单囤积，操作当即完成。",
+            "en": "A minimal desktop app for invoicing and expense tracking only, with one-click QuickBooks import and zero menu clutter, where actions finish instantly."
+          },
+          "test": {
+            "zh": "在快速建站工具里放一个交互原型，演示从打开到发票发出的秒级体验，并附上「放弃 QuickBooks 的 10 倍加速」按钮，观察点击。",
+            "en": "Put an interactive prototype in a quick site builder showing a sub-5-second invoice flow, with a '10x faster than QuickBooks' CTA; observe clicks."
+          },
+          "stopIf": {
+            "zh": "展示了加速概念后，小团队用户依然没有明显从 QuickBooks 迁离的兴趣，或没有人主动询问导入功能。",
+            "en": "After showing the speed concept, micro-business users show no clear desire to leave QuickBooks and no one asks about importing."
+          },
+          "whyNow": {
+            "zh": "已有用户因速度烦躁而主动退订，信号表明市场对轻量化记账替代品有真实需求。",
+            "en": "Real churn signals driven by speed frustration indicate a live demand for a lighter accounting alternative."
+          }
+        },
+        "direction": {
+          "zh": "为被慢速记账软件折磨的小团队，做一个极速开发票和记支出的轻量工具。",
+          "en": "For small teams annoyed by slow accounting software, build a blazing-fast invoicing and expense tracking tool."
+        },
+        "headline": {
+          "zh": "为被慢速记账软件折磨的小团队，做一个极速开发票和记支出的轻量工具。",
+          "en": "For small teams annoyed by slow accounting software, build a blazing-fast invoicing and expense tracking tool."
+        },
+        "who": {
+          "zh": "当独立开发者需要给客户开发票时，他想快速生成并发送，不要被复杂菜单和等待时间打断工作流。",
+          "en": "When an indie developer needs to invoice a client, he wants to generate and send it quickly without breaking his flow with complex menus and waiting."
+        },
+        "why": {
+          "zh": "传统记账工具将简单操作包裹在臃肿流程中，导致微型业务的核心记账动作（开发票、记支出）变得极度缓慢。",
+          "en": "Legacy accounting tools wrap simple actions in bloated workflows, making core micro-business tasks (invoice, expense) extremely slow."
+        },
+        "step": {
+          "zh": "在快速建站工具里放一个交互原型，演示从打开到发票发出的秒级体验，并附上「放弃 QuickBooks 的 10 倍加速」按钮，观察点击。",
+          "en": "Put an interactive prototype in a quick site builder showing a sub-5-second invoice flow, with a '10x faster than QuickBooks' CTA; observe clicks."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "invoice-export-export-the-invoices-to-csv",
       "nicheId": "invoice-export",
       "nicheLabel": "Invoicing and expense export failures",
@@ -476,7 +484,7 @@
       "breakdown": {
         "frequency": 9,
         "intensity": 4,
-        "recency": 12.2,
+        "recency": 11.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -656,7 +664,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 10,
-        "recency": 11.4,
+        "recency": 11.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -738,7 +746,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.8,
+        "recency": 14.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -811,6 +819,87 @@
       "tier": "opportunity"
     },
     {
+      "id": "solo-crm-facing-crmarena-b2b-salesforce-authentication-fa",
+      "nicheId": "solo-crm",
+      "nicheLabel": "CRM complexity for solo founders",
+      "title": "Facing CRMArena B2B Salesforce Authentication Failure",
+      "score": 29,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 15,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2027-01-02T04:52:20.000Z",
+      "evidence": [
+        {
+          "title": "Facing CRMArena B2B Salesforce Authentication Failure",
+          "url": "https://github.com/SalesforceAIResearch/CRMArena/issues/36",
+          "source": "github",
+          "createdAt": "2027-01-02T04:52:20.000Z",
+          "excerpt": "## Issue The **B2B Salesforce credentials provided for CRMArena-Pro** are currently failing authentication when running CRMArena. The authentication attempt returns: ```text Authentication failed (code: INVALID_LOGIN): I"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "solo",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "gvrrod:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "solo-founder",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Facing CRMArena B2B Salesforce Authentication Failure」：给一个人干全部活的独立创业者把这个老出错的环节做稳",
+          "en": "Re: \"Facing CRMArena B2B Salesforce Authentication Fa\" — make this failing step reliable for solo founders doing everything themselves"
+        },
+        "who": {
+          "zh": "一个人干全部活的独立创业者",
+          "en": "solo founders doing everything themselves"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Facing CRMArena B2B Salesforce Authentication Failure」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Facing CRMArena B2B Salesforce Authentication Failure\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "dev-workflow-we-are-entering-the-software-singularity",
       "nicheId": "dev-workflow",
       "nicheLabel": "Developer workflow and integration friction",
@@ -819,7 +908,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 6,
-        "recency": 10.8,
+        "recency": 10.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -907,7 +996,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14.2,
+        "recency": 14,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -988,7 +1077,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14,
+        "recency": 13.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1061,87 +1150,6 @@
       "tier": "opportunity"
     },
     {
-      "id": "scheduling-what-do-people-do-all-day",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "What do people do all day?",
-      "score": 28,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 5,
-        "recency": 14.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "hn"
-      ],
-      "signals": [
-        "pain"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2027-01-01T01:32:42.000Z",
-      "evidence": [
-        {
-          "title": "What do people do all day?",
-          "url": "https://news.ycombinator.com/item?id=51141445",
-          "source": "hn",
-          "createdAt": "2027-01-01T01:32:42.000Z",
-          "excerpt": "I can say the same thing; we worked our agent like a rented mule. Then, we were leaving one showing headed to another showing, one that we already knew was a waste of time, and we drove past a \"for sale by owner\", and st"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 5,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 30,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "11bhlzx:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「What do people do all day?」：给天天排期、约时间的人把这个麻烦解决掉",
-          "en": "Re: \"What do people do all day?\" — remove this friction for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「What do people do all day?」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"What do people do all day?\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
       "id": "dev-workflow-be-careful-you-cannot-trust-vibe-coded-projects-",
       "nicheId": "dev-workflow",
       "nicheLabel": "Developer workflow and integration friction",
@@ -1150,7 +1158,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 13.4,
+        "recency": 13.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1223,15 +1231,15 @@
       "tier": "lead"
     },
     {
-      "id": "scheduling-humane",
+      "id": "scheduling-what-do-people-do-all-day",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
-      "title": "Humane",
+      "title": "What do people do all day?",
       "score": 27,
       "breakdown": {
         "frequency": 3,
-        "intensity": 6,
-        "recency": 13.2,
+        "intensity": 5,
+        "recency": 14.4,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1240,17 +1248,17 @@
         "hn"
       ],
       "signals": [
-        "frustration"
+        "pain"
       ],
       "willingnessToPay": false,
-      "lastSeen": "2026-12-29T05:30:46.000Z",
+      "lastSeen": "2027-01-01T01:32:42.000Z",
       "evidence": [
         {
-          "title": "Humane",
-          "url": "https://news.ycombinator.com/item?id=51099374",
+          "title": "What do people do all day?",
+          "url": "https://news.ycombinator.com/item?id=51141445",
           "source": "hn",
-          "createdAt": "2026-12-29T05:30:46.000Z",
-          "excerpt": "As much as I hate the idea of always-on AI wearables and many AI products in general, I think there could be such demand. Not mainstream as is anyone on the street, but in the area of business people who want good produc"
+          "createdAt": "2027-01-01T01:32:42.000Z",
+          "excerpt": "I can say the same thing; we worked our agent like a rented mule. Then, we were leaving one showing headed to another showing, one that we already knew was a waste of time, and we drove past a \"for sale by owner\", and st"
         }
       ],
       "opportunityCard": {
@@ -1277,7 +1285,7 @@
           "unverified-competition"
         ]
       },
-      "cardKey": "1mw94i7:v1",
+      "cardKey": "11bhlzx:v1",
       "idea": {
         "version": 4,
         "origin": "template",
@@ -1285,16 +1293,16 @@
         "brief": null,
         "direction": null,
         "headline": {
-          "zh": "关于「Humane」：给天天排期、约时间的人把这个麻烦解决掉",
-          "en": "Re: \"Humane\" — remove this friction for people scheduling appointments"
+          "zh": "关于「What do people do all day?」：给天天排期、约时间的人把这个麻烦解决掉",
+          "en": "Re: \"What do people do all day?\" — remove this friction for people scheduling appointments"
         },
         "who": {
           "zh": "天天排期、约时间的人",
           "en": "people scheduling appointments"
         },
         "why": {
-          "zh": "公开讨论里有人在问「Humane」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Humane\" in public Q&A; open the source to judge the value."
+          "zh": "公开讨论里有人在问「What do people do all day?」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"What do people do all day?\" in public Q&A; open the source to judge the value."
         },
         "step": {
           "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
@@ -1312,7 +1320,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 12.7,
+        "recency": 12.5,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1393,7 +1401,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.2,
+        "recency": 14,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1474,7 +1482,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.2,
+        "recency": 14,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1555,7 +1563,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.3,
+        "recency": 14.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1636,7 +1644,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 11.2,
+        "recency": 11,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1972,7 +1980,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 11.1,
+        "recency": 10.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3049,7 +3057,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 13.5,
+        "recency": 13.3,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3130,7 +3138,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 13.4,
+        "recency": 13.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3292,7 +3300,7 @@
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2027-01-01T19:51:17.823Z",
+    "at": "2027-01-02T06:07:49.763Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -3315,7 +3323,7 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2027-01-01T19:51:26.522Z",
+    "at": "2027-01-02T06:07:58.469Z",
     "model": "hy-mt2-plus",
     "status": "partial",
     "enabled": true,
@@ -3339,7 +3347,7 @@
   "ideaSummary": {
     "version": 4,
     "model": "hy-mt2-plus",
-    "at": "2027-01-01T19:51:44.211Z",
+    "at": "2027-01-02T06:08:15.746Z",
     "enabled": true,
     "status": "partial",
     "total": 37,

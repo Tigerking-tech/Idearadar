@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T06:05:58.832Z",
+  "generatedAt": "2027-01-02T13:38:40.247Z",
   "lookbackDays": 30,
   "minScore": 20,
   "curation": {
@@ -8,7 +8,7 @@
     "rejected": 1,
     "pinned": 0,
     "cards": 37,
-    "activeNiches": 10
+    "activeNiches": 9
   },
   "recall": {
     "method": "relevance",
@@ -51,50 +51,42 @@
       {
         "niche": "solo-crm",
         "method": "relevance",
-        "raw": 237,
+        "raw": 232,
         "itemCount": 7,
-        "recallTitleRate": 0.48523206751054854,
+        "recallTitleRate": 0.49137931034482757,
         "finalTitleRate": 0.5714285714285714
       },
       {
         "niche": "invoice-export",
         "method": "relevance",
-        "raw": 224,
-        "itemCount": 13,
-        "recallTitleRate": 0.5133928571428571,
-        "finalTitleRate": 0.6923076923076923
+        "raw": 225,
+        "itemCount": 14,
+        "recallTitleRate": 0.5155555555555555,
+        "finalTitleRate": 0.6428571428571429
       },
       {
         "niche": "support-transcripts",
         "method": "relevance",
         "raw": 238,
-        "itemCount": 8,
-        "recallTitleRate": 0.5084033613445378,
-        "finalTitleRate": 0.75
+        "itemCount": 10,
+        "recallTitleRate": 0.5042016806722689,
+        "finalTitleRate": 0.7
       },
       {
         "niche": "scheduling",
         "method": "relevance",
-        "raw": 226,
-        "itemCount": 17,
-        "recallTitleRate": 0.6238938053097345,
-        "finalTitleRate": 0.7647058823529411
+        "raw": 249,
+        "itemCount": 18,
+        "recallTitleRate": 0.6385542168674698,
+        "finalTitleRate": 0.7777777777777778
       },
       {
         "niche": "dev-workflow",
         "method": "relevance",
-        "raw": 215,
+        "raw": 214,
         "itemCount": 8,
-        "recallTitleRate": 0.4232558139534884,
+        "recallTitleRate": 0.4158878504672897,
         "finalTitleRate": 0.375
-      },
-      {
-        "niche": "auto-6c3c0d95be",
-        "method": "relevance",
-        "raw": 125,
-        "itemCount": 1,
-        "recallTitleRate": 0.208,
-        "finalTitleRate": 1
       }
     ]
   },
@@ -103,7 +95,7 @@
       "id": "hn",
       "label": "Hacker News (official API)",
       "enabled": true,
-      "rows": 584
+      "rows": 603
     },
     {
       "id": "so",
@@ -127,7 +119,7 @@
       "id": "rss",
       "label": "Configured RSS / Atom feeds",
       "enabled": true,
-      "rows": 2
+      "rows": 1
     },
     {
       "id": "firstParty",
@@ -143,8 +135,8 @@
     }
   ],
   "totals": {
-    "rawRecords": 1463,
-    "complaintRecords": 214,
+    "rawRecords": 1481,
+    "complaintRecords": 216,
     "opportunities": 37
   },
   "errors": [],
@@ -158,7 +150,7 @@
       "breakdown": {
         "frequency": 21,
         "intensity": 4,
-        "recency": 14,
+        "recency": 13.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -266,7 +258,7 @@
       "breakdown": {
         "frequency": 9,
         "intensity": 4,
-        "recency": 14,
+        "recency": 13.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -360,7 +352,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 4,
-        "recency": 2.3,
+        "recency": 2.2,
         "corroboration": 5,
         "willingnessToPay": 15
       },
@@ -484,7 +476,7 @@
       "breakdown": {
         "frequency": 9,
         "intensity": 4,
-        "recency": 11.9,
+        "recency": 11.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -664,7 +656,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 10,
-        "recency": 11.2,
+        "recency": 11,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -738,87 +730,6 @@
       "tier": "opportunity"
     },
     {
-      "id": "scheduling-trips-show-refused-bookings-from-a-multi-booking",
-      "nicheId": "scheduling",
-      "nicheLabel": "Scheduling and booking workflows",
-      "title": "Trips: show refused bookings from a multi-booking email",
-      "score": 29,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 14.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2027-01-01T08:56:14.000Z",
-      "evidence": [
-        {
-          "title": "Trips: show refused bookings from a multi-booking email",
-          "url": "https://github.com/AndyRKeys/MyPortfolioSite/issues/774",
-          "source": "github",
-          "createdAt": "2027-01-01T08:56:14.000Z",
-          "excerpt": "## What When one forwarded email holds several bookings and some are saved but one is refused (it fails the booking rules on insert), the owner isn't told. The push and the Forwarded emails list look like a full import. "
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "ops",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "1tex4uy:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "scheduler",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Trips: show refused bookings from a multi-booking email」：给天天排期、约时间的人把这个老出错的环节做稳",
-          "en": "Re: \"Trips: show refused bookings from a multi-bookin\" — make this failing step reliable for people scheduling appointments"
-        },
-        "who": {
-          "zh": "天天排期、约时间的人",
-          "en": "people scheduling appointments"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Trips: show refused bookings from a multi-booking email」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Trips: show refused bookings from a multi-booking email\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
       "id": "solo-crm-facing-crmarena-b2b-salesforce-authentication-fa",
       "nicheId": "solo-crm",
       "nicheLabel": "CRM complexity for solo founders",
@@ -827,7 +738,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 15,
+        "recency": 14.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -900,94 +811,6 @@
       "tier": "opportunity"
     },
     {
-      "id": "dev-workflow-we-are-entering-the-software-singularity",
-      "nicheId": "dev-workflow",
-      "nicheLabel": "Developer workflow and integration friction",
-      "title": "We are entering the software singularity",
-      "score": 28,
-      "breakdown": {
-        "frequency": 6,
-        "intensity": 6,
-        "recency": 10.6,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 2,
-      "sources": [
-        "hn"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-24T10:12:01.000Z",
-      "evidence": [
-        {
-          "title": "We are entering the software singularity",
-          "url": "https://news.ycombinator.com/item?id=51029896",
-          "source": "hn",
-          "createdAt": "2026-12-23T22:27:09.000Z",
-          "excerpt": "Just yesterday Opus 5.6 suggested commenting out a failing test so the CI pipeline would succeed. What’s singular is the collective grand delusion."
-        },
-        {
-          "title": "We are entering the software singularity",
-          "url": "https://news.ycombinator.com/item?id=51035589",
-          "source": "hn",
-          "createdAt": "2026-12-24T10:12:01.000Z",
-          "excerpt": "I see your first paragraph at my company, and it annoys me so much. People spend more time complaining the CI pipeline is slow/buggy and trying to find who should fix it than they would spend asking Claude what the issue"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 5,
-          "urgency": 5,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "unknown",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "59jop2:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "indie-dev",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「We are entering the software singularity」：给独立开发者把这个老出错的环节做稳",
-          "en": "Re: \"We are entering the software singularity\" — make this failing step reliable for indie developers"
-        },
-        "who": {
-          "zh": "独立开发者",
-          "en": "indie developers"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「We are entering the software singularity」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"We are entering the software singularity\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "opportunity"
-    },
-    {
       "id": "invoice-export-quickbooks-reconnect-can-keep-serving-the-old-ac",
       "nicheId": "invoice-export",
       "nicheLabel": "Invoicing and expense export failures",
@@ -996,7 +819,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 14,
+        "recency": 13.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1077,7 +900,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 13.8,
+        "recency": 13.6,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1150,6 +973,175 @@
       "tier": "opportunity"
     },
     {
+      "id": "scheduling-trips-show-refused-bookings-from-a-multi-booking",
+      "nicheId": "scheduling",
+      "nicheLabel": "Scheduling and booking workflows",
+      "title": "Trips: show refused bookings from a multi-booking email",
+      "score": 28,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 14.4,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2027-01-01T08:56:14.000Z",
+      "evidence": [
+        {
+          "title": "Trips: show refused bookings from a multi-booking email",
+          "url": "https://github.com/AndyRKeys/MyPortfolioSite/issues/774",
+          "source": "github",
+          "createdAt": "2027-01-01T08:56:14.000Z",
+          "excerpt": "## What When one forwarded email holds several bookings and some are saved but one is refused (it fails the booking rules on insert), the owner isn't told. The push and the Forwarded emails list look like a full import. "
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 6,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "ops",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "1tex4uy:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "scheduler",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Trips: show refused bookings from a multi-booking email」：给天天排期、约时间的人把这个老出错的环节做稳",
+          "en": "Re: \"Trips: show refused bookings from a multi-bookin\" — make this failing step reliable for people scheduling appointments"
+        },
+        "who": {
+          "zh": "天天排期、约时间的人",
+          "en": "people scheduling appointments"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Trips: show refused bookings from a multi-booking email」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Trips: show refused bookings from a multi-booking email\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
+      "id": "dev-workflow-we-are-entering-the-software-singularity",
+      "nicheId": "dev-workflow",
+      "nicheLabel": "Developer workflow and integration friction",
+      "title": "We are entering the software singularity",
+      "score": 27,
+      "breakdown": {
+        "frequency": 6,
+        "intensity": 6,
+        "recency": 10.4,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 2,
+      "sources": [
+        "hn"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-24T10:12:01.000Z",
+      "evidence": [
+        {
+          "title": "We are entering the software singularity",
+          "url": "https://news.ycombinator.com/item?id=51029896",
+          "source": "hn",
+          "createdAt": "2026-12-23T22:27:09.000Z",
+          "excerpt": "Just yesterday Opus 5.6 suggested commenting out a failing test so the CI pipeline would succeed. What’s singular is the collective grand delusion."
+        },
+        {
+          "title": "We are entering the software singularity",
+          "url": "https://news.ycombinator.com/item?id=51035589",
+          "source": "hn",
+          "createdAt": "2026-12-24T10:12:01.000Z",
+          "excerpt": "I see your first paragraph at my company, and it annoys me so much. People spend more time complaining the CI pipeline is slow/buggy and trying to find who should fix it than they would spend asking Claude what the issue"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 5,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 32,
+        "audience": "unknown",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "59jop2:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "indie-dev",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「We are entering the software singularity」：给独立开发者把这个老出错的环节做稳",
+          "en": "Re: \"We are entering the software singularity\" — make this failing step reliable for indie developers"
+        },
+        "who": {
+          "zh": "独立开发者",
+          "en": "indie developers"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「We are entering the software singularity」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"We are entering the software singularity\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "opportunity"
+    },
+    {
       "id": "dev-workflow-be-careful-you-cannot-trust-vibe-coded-projects-",
       "nicheId": "dev-workflow",
       "nicheLabel": "Developer workflow and integration friction",
@@ -1158,7 +1150,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 13.2,
+        "recency": 13.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1239,7 +1231,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 5,
-        "recency": 14.4,
+        "recency": 14.2,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1312,87 +1304,6 @@
       "tier": "lead"
     },
     {
-      "id": "support-transcripts-cannot-add-unifi-intercom-g3",
-      "nicheId": "support-transcripts",
-      "nicheLabel": "Support tooling and transcript exports",
-      "title": "Cannot add UniFi Intercom G3",
-      "score": 27,
-      "breakdown": {
-        "frequency": 3,
-        "intensity": 6,
-        "recency": 12.5,
-        "corroboration": 5,
-        "willingnessToPay": 0
-      },
-      "mentions": 1,
-      "sources": [
-        "github"
-      ],
-      "signals": [
-        "broken"
-      ],
-      "willingnessToPay": false,
-      "lastSeen": "2026-12-28T07:31:19.000Z",
-      "evidence": [
-        {
-          "title": "Cannot add UniFi Intercom G3",
-          "url": "https://github.com/steffjenl/com-homey-unifiprotect/issues/88",
-          "source": "github",
-          "createdAt": "2026-12-28T07:31:19.000Z",
-          "excerpt": "**Describe the bug** The Intercom G3 in my UniFi setup is not discovered, even though it is exposed through the access API correctly **To Reproduce** Steps to reproduce the behavior: - Try to add new device - Select UniF"
-        }
-      ],
-      "opportunityCard": {
-        "version": 1,
-        "dimensions": {
-          "demand": 4,
-          "urgency": 6,
-          "feasibility": 2,
-          "monetization": 0,
-          "confidence": 4,
-          "competition": null,
-          "marketSize": null,
-          "retention": null
-        },
-        "evaluatedDimensions": 5,
-        "totalDimensions": 8,
-        "total": 32,
-        "audience": "support",
-        "validation": "interview",
-        "riskFlags": [
-          "single-source",
-          "thin-evidence",
-          "no-wtp",
-          "unverified-competition"
-        ]
-      },
-      "cardKey": "wgiy6m:v1",
-      "idea": {
-        "version": 4,
-        "origin": "template",
-        "persona": "support-team",
-        "brief": null,
-        "direction": null,
-        "headline": {
-          "zh": "关于「Cannot add UniFi Intercom G3」：给客服团队把这个老出错的环节做稳",
-          "en": "Re: \"Cannot add UniFi Intercom G3\" — make this failing step reliable for support teams"
-        },
-        "who": {
-          "zh": "客服团队",
-          "en": "support teams"
-        },
-        "why": {
-          "zh": "公开讨论里有人在问「Cannot add UniFi Intercom G3」，现有做法还不省心；具体价值需点开原帖判断。",
-          "en": "Someone raised \"Cannot add UniFi Intercom G3\" in public Q&A; open the source to judge the value."
-        },
-        "step": {
-          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
-          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
-        }
-      },
-      "tier": "lead"
-    },
-    {
       "id": "scheduling-appointment-scheduling-issue",
       "nicheId": "scheduling",
       "nicheLabel": "Scheduling and booking workflows",
@@ -1401,7 +1312,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14,
+        "recency": 13.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1482,7 +1393,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14,
+        "recency": 13.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1563,7 +1474,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 14.1,
+        "recency": 13.9,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1636,6 +1547,87 @@
       "tier": "lead"
     },
     {
+      "id": "support-transcripts-cannot-add-unifi-intercom-g3",
+      "nicheId": "support-transcripts",
+      "nicheLabel": "Support tooling and transcript exports",
+      "title": "Cannot add UniFi Intercom G3",
+      "score": 26,
+      "breakdown": {
+        "frequency": 3,
+        "intensity": 6,
+        "recency": 12.4,
+        "corroboration": 5,
+        "willingnessToPay": 0
+      },
+      "mentions": 1,
+      "sources": [
+        "github"
+      ],
+      "signals": [
+        "broken"
+      ],
+      "willingnessToPay": false,
+      "lastSeen": "2026-12-28T07:31:19.000Z",
+      "evidence": [
+        {
+          "title": "Cannot add UniFi Intercom G3",
+          "url": "https://github.com/steffjenl/com-homey-unifiprotect/issues/88",
+          "source": "github",
+          "createdAt": "2026-12-28T07:31:19.000Z",
+          "excerpt": "**Describe the bug** The Intercom G3 in my UniFi setup is not discovered, even though it is exposed through the access API correctly **To Reproduce** Steps to reproduce the behavior: - Try to add new device - Select UniF"
+        }
+      ],
+      "opportunityCard": {
+        "version": 1,
+        "dimensions": {
+          "demand": 4,
+          "urgency": 5,
+          "feasibility": 2,
+          "monetization": 0,
+          "confidence": 4,
+          "competition": null,
+          "marketSize": null,
+          "retention": null
+        },
+        "evaluatedDimensions": 5,
+        "totalDimensions": 8,
+        "total": 30,
+        "audience": "support",
+        "validation": "interview",
+        "riskFlags": [
+          "single-source",
+          "thin-evidence",
+          "no-wtp",
+          "unverified-competition"
+        ]
+      },
+      "cardKey": "wgiy6m:v1",
+      "idea": {
+        "version": 4,
+        "origin": "template",
+        "persona": "support-team",
+        "brief": null,
+        "direction": null,
+        "headline": {
+          "zh": "关于「Cannot add UniFi Intercom G3」：给客服团队把这个老出错的环节做稳",
+          "en": "Re: \"Cannot add UniFi Intercom G3\" — make this failing step reliable for support teams"
+        },
+        "who": {
+          "zh": "客服团队",
+          "en": "support teams"
+        },
+        "why": {
+          "zh": "公开讨论里有人在问「Cannot add UniFi Intercom G3」，现有做法还不省心；具体价值需点开原帖判断。",
+          "en": "Someone raised \"Cannot add UniFi Intercom G3\" in public Q&A; open the source to judge the value."
+        },
+        "step": {
+          "zh": "先点开原始讨论，确认这是不是反复出现、有人真的愿意解决的麻烦。",
+          "en": "Open the original discussion first and check whether this is a recurring problem people actually want solved."
+        }
+      },
+      "tier": "lead"
+    },
+    {
       "id": "dev-workflow-backdoor-in-upstream-anacron-since-dec-2025",
       "nicheId": "dev-workflow",
       "nicheLabel": "Developer workflow and integration friction",
@@ -1644,7 +1636,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 11,
+        "recency": 10.8,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -1980,7 +1972,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 6,
-        "recency": 10.9,
+        "recency": 10.7,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3057,7 +3049,7 @@
       "breakdown": {
         "frequency": 3,
         "intensity": 4,
-        "recency": 13.3,
+        "recency": 13.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3138,7 +3130,7 @@
       "breakdown": {
         "frequency": 6,
         "intensity": 0,
-        "recency": 13.2,
+        "recency": 13.1,
         "corroboration": 5,
         "willingnessToPay": 0
       },
@@ -3300,7 +3292,7 @@
   ],
   "translation": {
     "model": "hy-mt2-plus",
-    "at": "2027-01-02T06:07:49.763Z",
+    "at": "2027-01-02T13:40:07.954Z",
     "status": "skipped",
     "skippedReason": null,
     "errors": [
@@ -3323,7 +3315,7 @@
   },
   "denoise": {
     "version": 1,
-    "at": "2027-01-02T06:07:58.469Z",
+    "at": "2027-01-02T13:40:17.274Z",
     "model": "hy-mt2-plus",
     "status": "partial",
     "enabled": true,
@@ -3347,7 +3339,7 @@
   "ideaSummary": {
     "version": 4,
     "model": "hy-mt2-plus",
-    "at": "2027-01-02T06:08:15.746Z",
+    "at": "2027-01-02T13:40:35.465Z",
     "enabled": true,
     "status": "partial",
     "total": 37,
